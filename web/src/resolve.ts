@@ -82,9 +82,38 @@ export function resolve(cat: Catalog, pathname: string): View {
   return { kind: "volume", col, vol, node, shown, shared };
 }
 
-export function pageTitle(cat: Catalog, pathname: string): string {
-  const view = resolve(cat, pathname);
-  if (view.kind === "reader") return `${displayTitle(view.node)} — ${cat.title}`;
-  if (view.kind === "volume") return `${view.shown.title || view.vol.title} — ${cat.title}`;
+export const EDITION_LABEL: Record<string, string> = {
+  new: "Bản dịch AI",
+  vn: "Bản dịch sưu tầm",
+  pali: "Tiếng Pali gốc",
+};
+
+function clip(text: string, max: number): string {
+  return text.length > max ? `${text.slice(0, max - 1).trimEnd()}…` : text;
+}
+
+/** The node one level above a reader leaf, so titles tell apart suttas that share a name. */
+export function parentOf(view: ReaderView): CatNode | undefined {
+  const rest = view.node.route.split("/").filter(Boolean).slice(2, -1);
+  return rest.length ? findByRoute(view.vol, rest) : undefined;
+}
+
+/** Document title. The prerenderer and the client router both call this, so they never disagree. */
+export function viewTitle(cat: Catalog, view: View): string {
+  if (view.kind === "reader") {
+    const parent = parentOf(view);
+    const leaf = clip(displayTitle(view.node), 90);
+    const where = parent ? ` · ${clip(displayTitle(parent), 60)}` : "";
+    const edition = view.commentary ? "Giải nghĩa" : (EDITION_LABEL[view.col.id] ?? "");
+    return `${leaf}${where} — ${edition} — ${cat.title}`;
+  }
+  if (view.kind === "volume") {
+    const own = displayTitle(view.node) || view.vol.title;
+    return `${clip(own, 90)} — ${view.col.title} — ${cat.title}`;
+  }
   return cat.title;
+}
+
+export function pageTitle(cat: Catalog, pathname: string): string {
+  return viewTitle(cat, resolve(cat, pathname));
 }

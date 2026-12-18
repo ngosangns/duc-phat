@@ -4,7 +4,7 @@ import { displayTitle } from "../catalog";
 import { parallelEdition, type Edition } from "../editions";
 import { useApp } from "../app-state";
 import { arm, inFrames, motionOk, navDir, outFrames, type Dir } from "../nav";
-import { dataUrl, pathOf } from "../paths";
+import { dataUrl, pathOf, SUTTA_CLOSE, SUTTA_OPEN } from "../paths";
 import { readingFrame, type Hop } from "../reading";
 import type { ReaderView } from "../resolve";
 import { flushSession, setSession, takePlace } from "../session";
@@ -55,10 +55,23 @@ function jumpPara(dir: number): void {
   });
 }
 
-async function loadSutta(path: string): Promise<string> {
-  const res = await fetch(dataUrl(path));
+/**
+ * Production ships no per-sutta fragments: the prerendered page of the sutta
+ * carries the text between two markers. The dev server still reads public/data.
+ */
+async function loadSutta(route: string, path: string): Promise<string> {
+  if (import.meta.env.DEV) {
+    const res = await fetch(dataUrl(path));
+    if (!res.ok) throw new Error("Không tải được kinh.");
+    return res.text();
+  }
+  const res = await fetch(pathOf(route));
   if (!res.ok) throw new Error("Không tải được kinh.");
-  return res.text();
+  const page = await res.text();
+  const start = page.indexOf(SUTTA_OPEN);
+  const end = page.indexOf(SUTTA_CLOSE);
+  if (start < 0 || end < start) throw new Error("Không tải được kinh.");
+  return page.slice(start + SUTTA_OPEN.length, end);
 }
 
 function framesLater(): Promise<void> {
@@ -180,7 +193,7 @@ export function Reader(props: { view: ReaderView }) {
     setSession({ route: view.node.route, title: displayTitle(view.node), root, ready: false });
     const first = !el.dataset.live;
     if (first && !view.commentary) el.innerHTML = `<p class="loading">Đang mở sách…</p>`;
-    const htmlPromise = view.commentary ? Promise.resolve(NOTE_HTML) : loadSutta(view.node.path ?? "");
+    const htmlPromise = view.commentary ? Promise.resolve(NOTE_HTML) : loadSutta(view.node.route, view.node.path ?? "");
     if (!first && motionOk()) {
       anim = el.animate(outFrames(dir), { duration: 150, easing: "ease", fill: "forwards" });
       await anim.finished.catch(() => undefined);

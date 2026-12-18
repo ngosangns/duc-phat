@@ -38,3 +38,7 @@ export function prepareLocation(): void {
   if (!path) return;
   window.history.replaceState(window.history.state, "", path + window.location.search);
 }
+
+/** Markers around the sutta HTML inside every prerendered page. The client reads text between them. */
+export const SUTTA_OPEN = "<!--sutta-->";
+export const SUTTA_CLOSE = "<!--/sutta-->";

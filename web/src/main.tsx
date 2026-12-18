@@ -20,6 +20,7 @@ function escapeHtml(value: string): string {
 loadCatalog()
   .then((catalog) => {
     document.title = catalog.title;
+    root.replaceChildren();
     render(
       () => (
         <AppProvider catalog={catalog}>

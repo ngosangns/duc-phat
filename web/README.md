@@ -21,7 +21,13 @@ python3 scripts/build-web.py --only new/dn
 cd web && npm install && npm run dev
 ```
 
-Bản production: `task web` → `web/dist/`. Đẩy Cloudflare Pages: `task web:deploy`.
+Bản production: `task web` → `web/dist/`. Đẩy Cloudflare Pages: `task web:deploy`. Kiểm thử SEO sau khi build: `cd web && npm test`.
+
+## SEO và prerender
+
+`npm run build` chạy `scripts/prerender.mjs` sau `vite build`: mỗi route trong catalog thành một file HTML thật (`dist/<route>.html`, ~10.100 file) có `<title>`, meta description, canonical tự trỏ, hreflang (Pali `pi` ↔ bản dịch AI `vi`) và nội dung kinh nằm trong `<article id="sutta">` (giữa hai marker `<!--sutta-->`). Client vẫn dựng lại bằng JS và đọc kinh từ chính trang prerender, nên `dist/data/texts` bị xoá để tổng file còn ~10.150 (giới hạn Pages: 20.000 file). Cùng một văn bản lặp trong một bản thì canonical về bản đầu và không vào sitemap.
+
+Cũng sinh `robots.txt`, `sitemap.xml` (tự tách index khi quá 45.000 URL), `404.html` (Pages trả mã 404 khi không có rewrite `/*`) và `_worker.js` chỉ chạy cho `/note/*` (đường dẫn hợp lệ trả 200 kèm `noindex`, còn lại 404). `/vn`, `/pali`, `/new`, `/note` chuyển 301 về `/` trong `public/_redirects`. Khi dev (`npm run dev`) client vẫn đọc `public/data/texts`.
 
 ## Cấu trúc
 
