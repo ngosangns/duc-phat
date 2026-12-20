@@ -1053,7 +1053,7 @@ Nghe vậy, vua Ajātasattu vẫn im lặng.
 #super[6] Một vị đại thần khác lại tâu như vậy về Xan-cha-da (Sañcaya)
 Bê-la-tha (Belaṭṭhaputta). Nghe vậy, vua Ajātasattu vẫn im lặng.
 
-#super[7] Một vị đại thần khác lại tâu như vậy về Ni kiền tử (Nigaṇṭha) Ni-kiền-tử (Nāṭaputta).
+#super[7] Một vị đại thần khác lại tâu như vậy về Ni-kiền-tử Nāṭaputta (Nigaṇṭha Nāṭaputta).
 Nghe vậy, vua Ajātasattu vẫn im lặng.
 
 #strong[Jīvaka Đề Nghị]
@@ -2242,11 +2242,11 @@ thành tựu Minh và Hạnh, có đi theo cả bốn cửa ngõ sa đọa ấy 
 không?" — "Thưa không, thưa Tôn giả Gotama."
 
 #super[29] "Này Ambaṭṭha, như vậy, ông không những không đạt được
-sự thành tựu Minh và Hạnh vô thượng, mà ông và thầy của ông cũng
-chẳng đi theo cả bốn cửa ngõ sa đọa ấy. Vậy mà, này Ambaṭṭha, ông đã
-từng nói lời của thầy ông, Bà-la-môn Pokkharasāti: 'Những kẻ trọc
+sự thành tựu Minh và Hạnh vô thượng, mà ông và thầy của ông còn
+thua kém cả bốn cửa ngõ sa đọa ấy. Vậy mà, này Ambaṭṭha, thầy ông,
+Bà-la-môn Pokkharasāti, đã nói với ông: 'Những kẻ trọc
 đầu, giả danh Sa-môn, hạ tiện, đen đúa ấy thì có gì đáng để bàn luận
-cùng hàng Bà-la-môn tam minh?' — trong khi chính ông còn chưa đạt
+cùng hàng Bà-la-môn tam minh?' — trong khi chính thầy ông còn chưa đạt
 được dù chỉ phần nhỏ nhất trong những điều ấy. Này Ambaṭṭha, hãy xem
 thầy ông, Bà-la-môn Pokkharasāti, đã xúc phạm đến ông như thế nào."
 
@@ -2373,7 +2373,7 @@ che phủ trọn cả vầng trán.
 #super[43] Bà-la-môn Pokkharasāti nghĩ: "Sa-môn Gotama quả thật có
 đầy đủ ba mươi hai tướng của bậc Đại nhân, không thiếu tướng nào."
 Rồi thưa với Thế Tôn: "Xin Tôn giả Gotama cùng chúng Tỷ-kheo nhận
-lời mời thọ trai của con vào ngày mai." Thế Tôn im lặng nhận lời.
+lời mời thọ trai của con vào hôm nay." Thế Tôn im lặng nhận lời.
 
 #super[44] Biết Thế Tôn đã nhận lời, Bà-la-môn Pokkharasāti thưa:
 "Bạch Tôn giả Gotama, đã đến giờ, cơm đã chuẩn bị xong." Sáng hôm
@@ -3245,8 +3245,8 @@ chánh định. Này Mahāli, đó là con đường, đó là phương pháp đ
 #strong[Chuyện Hai Vị Xuất Gia]
 
 #super[18] "Này Mahāli, một thời Ta trú tại Kiều-thưởng-di (Kosambī), trong tu viện
-Cù-sư-la (Ghosita). Có hai vị xuất gia — du sĩ Muṇḍiya và đệ tử phái khổ hạnh
-mặc y bằng gỗ Xa-li-da (Jāliya) — đến gặp Ta, cùng Ta trao đổi lời thăm hỏi xã
+Cù-sư-la (Ghosita). Có hai vị xuất gia — du sĩ Muṇḍiya và đệ tử của vị khổ hạnh
+dùng bát gỗ (Dārupattika), Xa-li-da (Jāliya) — đến gặp Ta, cùng Ta trao đổi lời thăm hỏi xã
 giao, rồi đứng qua một bên. Đứng một bên, hai vị ấy hỏi Ta: 'Thưa
 hiền giả Gotama, mạng sống và thân xác là một, hay mạng sống và thân
 xác là khác nhau?'
@@ -3277,7 +3277,7 @@ hoan hỷ tín thọ lời Thế Tôn dạy.
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú tại Kiều-thưởng-di (Kosambī), trong
 tu viện Cù-sư-la (Ghosita). Lúc bấy giờ, có hai vị xuất gia — du sĩ Muṇḍiya và
-đệ tử phái khổ hạnh mặc y bằng gỗ Xa-li-da (Jāliya) — đến chỗ Thế Tôn, cùng Thế
+đệ tử của vị khổ hạnh dùng bát gỗ (Dārupattika), Xa-li-da (Jāliya) — đến chỗ Thế Tôn, cùng Thế
 Tôn trao đổi lời thăm hỏi xã giao, rồi đứng qua một bên. Đứng một
 bên, hai vị ấy bạch Thế Tôn: "Thưa hiền giả Cù-đàm (Gotama), mạng sống và thân
 xác là một, hay mạng sống và thân xác là khác nhau?"

@@ -2968,9 +2968,9 @@ làm nghiệp gì mà có được tướng này.'"
 
 #strong[Tướng Bàn Chân Đặt Vững Chãi]
 
-#super[4] Tướng thứ nhất: bàn chân đặt vững chãi.
+Tướng thứ nhất: bàn chân đặt vững chãi.
 
-#super[5] "Này các Tỷ-kheo, Như Lai trong đời trước, kiếp sống trước,
+#super[4] "Này các Tỷ-kheo, Như Lai trong đời trước, kiếp sống trước,
 khi còn là người, đã kiên trì giữ vững các pháp lành — kiên trì giữ
 vững thân hành lành, khẩu hành lành, ý hành lành; giữ vững việc bố
 thí, chia sẻ; giữ vững giới hạnh; giữ vững ngày trai giới; hiếu kính
@@ -2986,7 +2986,7 @@ người, Như Lai có được tướng Đại Nhân này: bàn chân đặt v�
 đặt xuống đất đều khắp, nhấc lên đều khắp, chạm đất đều khắp bằng cả
 gan bàn chân.
 
-#super[6] "Có tướng ấy, nếu sống đời gia chủ, sẽ trở thành Chuyển Luân
+#super[5] "Có tướng ấy, nếu sống đời gia chủ, sẽ trở thành Chuyển Luân
 Thánh Vương, đúng Chánh pháp, trị nước đúng Chánh pháp, thống lãnh
 bốn phương, chiến thắng, đất nước vững bền, đầy đủ bảy báu — xe báu,
 voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Vua
@@ -3001,7 +3001,7 @@ Sa-môn, Bà-la-môn, chư thiên, Ác ma, Phạm thiên, hay bất cứ ai trê
 đời, có thể lay chuyển được Phật. Đó là điều Phật được." Thế Tôn
 thuyết như vậy.
 
-#super[7] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
+#super[6] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
 kiên trì giữ vững sự chân thật, giữ vững Chánh pháp, sự tự chế, sự
 thu nhiếp; giữ vững sự trong sạch, giới hạnh, ngày trai giới; ưa
 thích bố thí, không hại ai, không hành động liều lĩnh. Do nghiệp ấy,
@@ -3018,9 +3018,9 @@ tánh tự nhiên của vị ấy."
 
 #strong[Tướng Bánh Xe Dưới Lòng Bàn Chân]
 
-#super[8] Tướng thứ hai: dưới lòng bàn chân có hình bánh xe.
+Tướng thứ hai: dưới lòng bàn chân có hình bánh xe.
 
-#super[9] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[7] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã mang lại an lạc cho nhiều người, xua tan mọi sự sợ hãi,
 kinh hoàng, lo lắng cho họ; đã khéo sắp đặt sự bảo hộ, che chở đúng
 pháp; đã bố thí kèm theo các vật tùy thuộc. Do nghiệp ấy đã làm, đã
@@ -3039,7 +3039,7 @@ tùng; các Tỷ-kheo, Tỷ-kheo-ni, cận sự nam, cận sự nữ, chư thiê
 loài người, A-tu-la, Na-già (Nāga), Càn-thát-bà, tất cả đều đông đảo theo hầu
 Phật. Đó là điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[10] Về ý nghĩa này, có lời được nói lên như sau: "Trong đời
+#super[8] Về ý nghĩa này, có lời được nói lên như sau: "Trong đời
 trước, những kiếp sống trước, khi còn là người, người ấy đã mang lại
 an lạc cho nhiều người, xua tan mọi sợ hãi kinh hoàng, tận tâm che
 chở bảo vệ. Do nghiệp ấy, người ấy đi đến cõi trời, hưởng an lạc và
@@ -3057,7 +3057,7 @@ loài người tôn thờ, với danh tiếng lớn lao."
 
 #strong[Ba Tướng: Gót Chân Dài, Ngón Tay Ngón Chân Dài, Thân Ngay Thẳng Như Phạm Thiên]
 
-#super[11] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[9] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từ bỏ sát sinh, xa lánh sát sinh, bỏ dao bỏ gậy, biết hổ
 thẹn, có lòng thương xót, sống với tâm từ bi đối với mọi loài chúng
 sinh. Do nghiệp ấy đã làm... sau khi thân hoại mạng chung, được sinh
@@ -3073,7 +3073,7 @@ Bà-la-môn, chư thiên, Ác ma, Phạm thiên, hay bất cứ ai trên đời 
 thể đoạn mạng Phật giữa đời. Đó là điều Phật được." Thế Tôn thuyết
 như vậy.
 
-#super[12] Về ý nghĩa này, có lời được nói lên như sau: "Biết rõ nỗi
+#super[10] Về ý nghĩa này, có lời được nói lên như sau: "Biết rõ nỗi
 sợ chết, sợ bị giết hại nơi chính mình, người ấy đã từ bỏ việc giết
 hại kẻ khác; nhờ hạnh lành ấy, người ấy đi đến cõi trời, hưởng quả
 báo của việc lành đã làm. Từ đó mạng chung, trở lại nơi đây, có được
@@ -3087,9 +3087,9 @@ lâu này."
 
 #strong[Tướng Bảy Chỗ Đầy Đặn]
 
-#super[13] Tướng thứ sáu: bảy chỗ trên thân đầy đặn, nở nang.
+Tướng thứ sáu: bảy chỗ trên thân đầy đặn, nở nang.
 
-#super[14] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[11] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từng bố thí các loại đồ ăn, thức uống thượng vị, tinh
 khiết — các món để nhai, để ăn, để nhấm, để nuốt, để uống. Do nghiệp
 ấy đã làm... Từ đó mạng chung, trở lại làm người, Như Lai có được
@@ -3102,7 +3102,7 @@ vị, tinh khiết — các món để nhai, để ăn, để nhấm, để nu�
 gì? Cũng được các loại đồ ăn thức uống thượng vị như vậy. Đó là điều
 Phật được." Thế Tôn thuyết như vậy.
 
-#super[15] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
+#super[12] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
 từng là người bố thí các món ăn để nhai, để ăn, để nhấm, để nuốt,
 những vị thượng hạng nhất; nhờ nghiệp lành ấy, người ấy an vui lâu
 dài nơi cõi trời Hoan Hỷ (Nandana). Nay ở đây, người ấy có được bảy
@@ -3114,7 +3114,7 @@ nhất — được xem là điều cởi bỏ mọi ràng buộc của đời s
 
 #strong[Hai Tướng: Tay Chân Mềm Mại, Tay Chân Có Màng Lưới]
 
-#super[16] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[13] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã dùng bốn nền tảng thu phục lòng người để thu phục mọi người
 — bằng bố thí, lời nói dễ thương, làm việc lợi ích, và đối xử bình
 đẳng. Do nghiệp ấy đã làm... Từ đó mạng chung, trở lại làm người, Như
@@ -3129,7 +3129,7 @@ léo; các Tỷ-kheo, Tỷ-kheo-ni, cận sự nam, cận sự nữ, chư thiên
 người, A-tu-la, Nāga, Càn-thát-bà, tất cả đều được thu phục khéo léo.
 Đó là điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[17] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
+#super[14] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
 từng bố thí, làm việc lợi ích, nói lời dễ thương, đối xử bình đẳng,
 khéo thu phục nhiều người bằng những việc làm ấy; nhờ đức hạnh không
 gì sánh được, người ấy đi đến cõi trời. Từ đó mạng chung, trở lại nơi
@@ -3144,7 +3144,7 @@ rồi thực hành đúng theo Chánh pháp."
 
 #strong[Hai Tướng: Mắt Cá Chân Nổi Cao, Lông Mọc Hướng Lên]
 
-#super[18] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[15] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã nói lời gắn liền với lợi ích, gắn liền với Chánh pháp, chỉ
 dạy cho nhiều người, mang lại lợi ích an lạc cho mọi loài, là người
 'hiến tế bằng Chánh pháp' (không sát sinh tế thần mà đem Chánh pháp
@@ -3158,7 +3158,7 @@ thành Phật. Làm Phật, Phật được gì? Là bậc đứng đầu, cao q
 dẫn đầu, tối thượng, hơn hẳn trong tất cả chúng sinh. Đó là điều Phật
 được." Thế Tôn thuyết như vậy.
 
-#super[19] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
+#super[16] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
 người ấy đã nói lời gắn liền với lợi ích và Chánh pháp, chỉ dạy nhiều
 người, mang lại lợi ích an lạc cho chúng sinh, hiến tế bằng Chánh
 pháp, không bỏn xẻn; nhờ hạnh lành ấy, người ấy đi đến cõi lành, an
@@ -3173,9 +3173,9 @@ gian."
 
 #strong[Tướng Ống Chân Như Chân Sơn Dương]
 
-#super[20] Tướng thứ mười một: ống chân thon như chân con sơn dương.
+Tướng thứ mười một: ống chân thon như chân con sơn dương.
 
-#super[21] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[17] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã tận tâm dạy người khác một nghề, một môn học, một nếp sống,
 hay một công việc, với ý nghĩ: 'Làm sao để họ hiểu nhanh, thực hành
 nhanh, không phải khổ sở lâu dài.' Do nghiệp ấy đã làm... Từ đó mạng
@@ -3188,7 +3188,7 @@ Phật. Làm Phật, Phật được gì? Những gì xứng đáng, thích hợ
 dùng, nên có đối với một vị Sa-môn, Phật đều nhanh chóng có được. Đó
 là điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[22] Về ý nghĩa này, có lời được nói lên như sau: "Đối với các
+#super[18] Về ý nghĩa này, có lời được nói lên như sau: "Đối với các
 nghề, các môn học, các nếp sống, các công việc, người ấy mong muốn:
 'Làm sao để họ hiểu nhanh' — không gây hại cho ai, dạy nhanh, không
 để người khác khổ sở lâu. Làm việc lành ấy đưa đến an lạc, người ấy
@@ -3202,9 +3202,9 @@ gia. Còn nếu người như vậy xuất gia, với sự nỗ lực không gì
 
 #strong[Tướng Da Mịn]
 
-#super[23] Tướng thứ mười hai: da mịn.
+Tướng thứ mười hai: da mịn.
 
-#super[24] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[19] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã đến gặp các Sa-môn, Bà-la-môn, hỏi han: 'Bạch ngài, thế nào
 là thiện, thế nào là bất thiện, thế nào là có lỗi, thế nào là không
 lỗi, điều gì nên làm, điều gì không nên làm, làm điều gì sẽ khiến con
@@ -3220,7 +3220,7 @@ mau lẹ, trí tuệ sắc bén, trí tuệ thấu suốt; không một chúng s
 sánh bằng hay hơn được về trí tuệ. Đó là điều Phật được." Thế Tôn
 thuyết như vậy.
 
-#super[25] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
+#super[20] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
 trong những kiếp sống trước, muốn hiểu biết, người ấy đã hỏi han, gần
 gũi phục vụ người xuất gia, chú tâm lắng nghe lời giảng giải ý nghĩa.
 Nhờ nghiệp đạt được trí tuệ ấy, khi làm người, người ấy có da mịn;
@@ -3233,9 +3233,9 @@ tối thắng, đạt đến giác ngộ, với tuệ giác rộng lớn cao qu�
 
 #strong[Tướng Màu Da Vàng Ánh]
 
-#super[26] Tướng thứ mười ba: màu da vàng ánh như sắc vàng.
+Tướng thứ mười ba: màu da vàng ánh như sắc vàng.
 
-#super[27] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[21] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, không hay giận dữ, không hay lo âu phiền muộn; dù bị nhiều
 người chỉ trích, cũng không nổi giận, không tức tối, không chống đối,
 không để lộ ra sự giận hờn, oán ghét, bất bình. Lại còn là người bố
@@ -3249,7 +3249,7 @@ gì? Được các loại chăn đắp, y phục mềm mại, mịn màng như v
 Cũng được các loại y phục mềm mại, mịn màng như vậy. Đó là điều Phật
 được." Thế Tôn thuyết như vậy.
 
-#super[28] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
+#super[22] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
 giữ vững tâm không giận dữ, đã bố thí những tấm vải mềm mại, mịn
 màng, đẹp đẽ — như một anh hùng mạnh mẽ rộng lòng ban phát ngay từ
 kiếp sống trước. Làm việc ấy rồi, từ đó mạng chung, được sinh lên cõi
@@ -3264,9 +3264,9 @@ không hề mất đi."
 
 #strong[Tướng Ẩn Mật Được Che Kín]
 
-#super[29] Tướng thứ mười bốn: tướng ẩn mật (nam căn) được che kín.
+Tướng thứ mười bốn: tướng ẩn mật (nam căn) được che kín.
 
-#super[30] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[23] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từng là người gắn kết lại những bà con, bạn bè, thân hữu đã
 xa cách từ lâu, đã đi xa lâu ngày. Mẹ được gắn kết lại với con, con
 được gắn kết lại với mẹ; cha được gắn kết lại với con, con được gắn
@@ -3284,7 +3284,7 @@ gì? Có nhiều người con (đệ tử), nhiều ngàn người, đều dũng
 khả năng đánh tan mọi quân địch (nội tâm). Đó là điều Phật được." Thế
 Tôn thuyết như vậy.
 
-#super[31] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
+#super[24] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
 trong những kiếp sống trước, người ấy đã gắn kết lại những bà con,
 bạn bè, thân hữu đã xa cách, đã đi xa lâu ngày, đã tạo sự hòa hợp và
 vui mừng tán thán. Nhờ nghiệp ấy, người ấy đi đến cõi trời, hưởng an
@@ -3300,7 +3300,7 @@ dạy — dù là người tại gia hay người xuất gia, tướng ấy đ�
 
 #strong[Hai Tướng: Thân Cân Đối Như Cây Đa, Đứng Thẳng Sờ Đến Đầu Gối]
 
-#super[32] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[25] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, khi quan sát, sắp đặt việc thu phục đông đảo dân chúng, đã
 biết rõ sự công bằng, tự mình hiểu rõ, biết rõ từng người, biết rõ sự
 khác biệt giữa người này với người khác — 'người này xứng đáng việc
@@ -3319,7 +3319,7 @@ sản của tàm (hổ), tài sản của quý (sợ điều ác), tài sản c�
 tài sản của bố thí, tài sản của trí tuệ. Đó là điều Phật được." Thế
 Tôn thuyết như vậy.
 
-#super[33] Về ý nghĩa này, có lời được nói lên như sau: "Sau khi cân
+#super[26] Về ý nghĩa này, có lời được nói lên như sau: "Sau khi cân
 nhắc, suy xét kỹ càng, người ấy đã quan sát việc thu phục đông đảo
 dân chúng, biết rõ đâu là điều xứng đáng cho từng người, đã từng đối
 xử thích hợp như vậy. Đứng thẳng, không khom mình, hai tay có thể sờ
@@ -3333,7 +3333,7 @@ gì hơn được."
 
 #strong[Ba Tướng: Thân Trước Như Sư Tử, Vai Đầy Đặn, Vai Tròn Đều]
 
-#super[34] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[27] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã mong muốn lợi ích, mong muốn an lành, mong muốn thoải mái,
 mong muốn an ổn cho nhiều người, nghĩ rằng: 'Làm sao để họ tăng
 trưởng lòng tin, tăng trưởng giới hạnh, tăng trưởng học rộng, tăng
@@ -3353,7 +3353,7 @@ nào. Đó là điều vua được. Nếu xuất gia, sẽ thành Phật. Làm 
 học rộng, bố thí, trí tuệ; không suy giảm bất cứ thành tựu nào. Đó là
 điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[35] Về ý nghĩa này, có lời được nói lên như sau: "Bằng lòng
+#super[28] Về ý nghĩa này, có lời được nói lên như sau: "Bằng lòng
 tin, giới hạnh, học rộng, hiểu biết, bố thí, Chánh pháp, và nhiều
 điều lành khác; bằng tiền của, lúa gạo, ruộng đất nhà cửa, con cái,
 vợ chồng, súc vật bốn chân; bằng bà con, bạn bè, thân tộc, bằng sức
@@ -3367,9 +3367,9 @@ pháp không hề suy giảm."
 
 #strong[Tướng Vị Giác Nhạy Bén]
 
-#super[36] Tướng thứ hai mươi: vị giác nhạy bén tuyệt vời.
+Tướng thứ hai mươi: vị giác nhạy bén tuyệt vời.
 
-#super[37] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[29] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, có bản tính không hại chúng sinh — không hại bằng tay, bằng
 cục đất, bằng gậy, hay bằng dao. Do nghiệp ấy đã làm... Từ đó mạng
 chung, trở lại làm người, Như Lai có được tướng Đại Nhân này: vị
@@ -3382,7 +3382,7 @@ tật; có sự tiêu hóa điều hòa, không quá lạnh, không quá nóng. 
 nóng, vừa phải, thích hợp cho việc tinh cần tu tập. Đó là điều Phật
 được." Thế Tôn thuyết như vậy.
 
-#super[38] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
+#super[30] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
 không hại chúng sinh bằng tay, bằng cục đất, bằng dao, hay bằng hình
 phạt giết hại; không áp bức, không đe dọa ai — không có bản tính hại
 người. Nhờ nghiệp ấy, người ấy đi đến cõi lành, an vui, hưởng quả báo
@@ -3393,7 +3393,7 @@ người xuất gia, tướng ấy đều báo trước ý nghĩa đó."
 
 #strong[Hai Tướng: Mắt Xanh Thẫm, Lông Mi Như Lông Mi Bò]
 
-#super[39] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[31] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, không nhìn lấm lét, không nhìn ngang, không nhìn dò xét; nhìn
 thẳng, với tâm ngay thật, cởi mở, nhìn mọi người bằng ánh mắt yêu
 thương. Do nghiệp ấy đã làm... Từ đó mạng chung, trở lại làm người,
@@ -3408,7 +3408,7 @@ cận sự nam, cận sự nữ, chư thiên, loài người, A-tu-la, Nāga,
 Càn-thát-bà yêu mến, ưa thích. Đó là điều Phật được." Thế Tôn thuyết
 như vậy.
 
-#super[40] Về ý nghĩa này, có lời được nói lên như sau: "Không nhìn
+#super[32] Về ý nghĩa này, có lời được nói lên như sau: "Không nhìn
 lấm lét, không nhìn ngang, không nhìn dò xét; nhìn thẳng, với tâm
 ngay thật, cởi mở, nhìn mọi người bằng ánh mắt yêu thương. Nhờ quả
 báo ấy, người ấy hưởng an lạc, vui thích nơi cõi lành; nay ở đây có
@@ -3420,10 +3420,10 @@ yêu mến, là người xóa tan sầu khổ cho nhiều người."
 
 #strong[Tướng Nhục Kế]
 
-#super[41] Tướng thứ hai mươi ba: đỉnh đầu có nhục kế nhô cao tự
+Tướng thứ hai mươi ba: đỉnh đầu có nhục kế nhô cao tự
 nhiên.
 
-#super[42] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[33] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã đi đầu trong các pháp lành, dẫn đầu nhiều người trong các
 pháp lành — trong thân hành lành, khẩu hành lành, ý hành lành, bố
 thí chia sẻ, giữ giới, ngày trai giới, hiếu kính mẹ cha, tôn trọng
@@ -3439,7 +3439,7 @@ vua được. Nếu xuất gia, sẽ thành Phật. Làm Phật, Phật được
 nữ, chư thiên, loài người, A-tu-la, Nāga, Càn-thát-bà đều theo về với
 Phật. Đó là điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[43] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
+#super[34] Về ý nghĩa này, có lời được nói lên như sau: "Ngày trước,
 người ấy đã đi đầu trong các hạnh lành, ưa thích thực hành đúng
 Chánh pháp trong các pháp ấy, đã dẫn đầu đông đảo người khác, hưởng
 được quả phước nơi cõi trời. Biết rõ quả của hạnh lành ấy, nay đạt
@@ -3453,7 +3453,7 @@ người ấy dẫn dắt."
 
 #strong[Hai Tướng: Mỗi Lỗ Chân Lông Một Lông, Bạch Hào Giữa Chân Mày]
 
-#super[44] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[35] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từ bỏ nói dối, xa lánh nói dối, nói lời chân thật, giữ
 đúng lời hứa, đáng tin cậy, không lừa dối ai trên đời. Do nghiệp ấy
 đã làm... Từ đó mạng chung, trở lại làm người, Như Lai có được hai
@@ -3468,7 +3468,7 @@ các Tỷ-kheo, Tỷ-kheo-ni, cận sự nam, cận sự nữ, chư thiên, loà
 người, A-tu-la, Nāga, Càn-thát-bà đều quy phục Phật. Đó là điều Phật
 được." Thế Tôn thuyết như vậy.
 
-#super[45] Về ý nghĩa này, có lời được nói lên như sau: "Trong những
+#super[36] Về ý nghĩa này, có lời được nói lên như sau: "Trong những
 kiếp sống trước, người ấy đã tự nhận giữ lời chân thật, tránh xa
 điều giả dối, không hề lừa dối ai, luôn nói đúng sự thật, chân thật,
 đúng như vậy. Nhờ đó, làm người, có được da mịn màng đẹp đẽ, có lông
@@ -3482,7 +3482,7 @@ tạo từ trước; người xuất gia, không còn sở hữu gì, cũng đư
 
 #strong[Hai Tướng: Bốn Mươi Răng, Răng Khít Đều]
 
-#super[46] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[37] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từ bỏ nói lời đâm thọc, xa lánh nói lời đâm thọc — nghe
 điều gì ở đây, không đem nói ở nơi khác để gây chia rẽ; nghe điều gì
 ở nơi khác, không đem nói ở đây để gây chia rẽ. Ngược lại, là người
@@ -3500,7 +3500,7 @@ chia rẽ; các Tỷ-kheo, Tỷ-kheo-ni, cận sự nam, cận sự nữ, chư t
 loài người, A-tu-la, Nāga, Càn-thát-bà đều không thể bị chia rẽ. Đó
 là điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[47] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
+#super[38] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
 không nói lời gây chia rẽ những ai đã hòa hợp, không nói lời làm
 tăng thêm chia rẽ, gây tranh chấp, không nói lời làm tăng thêm cãi
 vã, gây bất hòa, không nói lời gây chia rẽ cho những ai đang hòa
@@ -3515,7 +3515,7 @@ sẽ theo về, không dao động, không lay chuyển."
 
 #strong[Hai Tướng: Lưỡi Rộng Dài, Giọng Nói Như Phạm Thiên]
 
-#super[48] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[39] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từ bỏ lời nói thô ác, xa lánh lời nói thô ác. Những lời nói
 nào không có lỗi, êm tai, dễ thương, đi vào lòng người, thanh nhã,
 được nhiều người ưa thích, được nhiều người hài lòng — Như Lai chỉ
@@ -3531,7 +3531,7 @@ vua. Đó là điều vua được. Nếu xuất gia, sẽ thành Phật. Làm P
 cận sự nữ, chư thiên, loài người, A-tu-la, Nāga, Càn-thát-bà đều nghe
 theo lời Phật. Đó là điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[49] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
+#super[40] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
 không nói lời mắng nhiếc, tranh cãi, gây tổn hại, áp bức, làm tổn
 thương nhiều người; không nói lời thô bạo, mà chỉ nói lời ngọt ngào,
 gắn kết, dịu dàng. Người ấy nói ra những lời dễ thương, đi vào lòng
@@ -3544,9 +3544,9 @@ từ vị ấy."
 
 #strong[Tướng Hàm Như Hàm Sư Tử]
 
-#super[50] Tướng thứ ba mươi: hàm như hàm sư tử.
+Tướng thứ ba mươi: hàm như hàm sư tử.
 
-#super[51] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[41] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từ bỏ lời nói vô ích, xa lánh lời nói vô ích; nói đúng lúc,
 nói đúng sự thật, nói có ý nghĩa, nói về Chánh pháp, nói về giới
 luật; nói những lời đáng ghi nhớ, hợp lý, có giới hạn, gắn liền với
@@ -3560,7 +3560,7 @@ hay ngoài, dù là tham, sân, si, hay Sa-môn, Bà-la-môn, chư thiên, Ác
 ma, Phạm thiên, hay bất cứ ai trên đời, có thể áp đảo được Phật. Đó
 là điều Phật được." Thế Tôn thuyết như vậy.
 
-#super[52] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
+#super[42] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy
 không nói lời vô ích, không rối rắm; không nói lời gây hại, mà nói
 lời lợi ích, mang lại an lạc cho nhiều người. Làm việc ấy rồi, từ đó
 mạng chung, sinh lên cõi trời, hưởng quả báo của việc lành đã làm;
@@ -3574,7 +3574,7 @@ hướng nào — đông, tây, nam, bắc hay các phương phụ — cũng kh�
 
 #strong[Hai Tướng: Răng Đều, Răng Nanh Trắng Sáng]
 
-#super[53] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
+#super[43] "Này các Tỷ-kheo, Như Lai trong đời trước, khi còn là
 người, đã từ bỏ tà mạng, sống bằng chánh mạng — xa lánh việc dùng cân
 non, tiền giả, đấu đong gian, hối lộ, lừa gạt, dối trá, quanh co,
 chặt chém, giết hại, bắt giữ, cướp bóc trên đường, cướp đoạt, dùng vũ
@@ -3601,7 +3601,7 @@ cận sự nam, cận sự nữ, chư thiên, loài người, A-tu-la, Nāga,
 Càn-thát-bà đều trong sạch, thanh liêm. Đó là điều Phật được." Thế
 Tôn thuyết như vậy.
 
-#super[54] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
+#super[44] Về ý nghĩa này, có lời được nói lên như sau: "Người ấy đã
 từ bỏ tà mạng, sống ngay thẳng, chân chính, trong sạch, đúng Chánh
 pháp; đã xua tan điều bất lợi, mang lại lợi ích an lạc cho nhiều
 người. Nhờ đó, hưởng quả báo an lạc nơi cõi trời, được các vị khôn

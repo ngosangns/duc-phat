@@ -1,0 +1,215 @@
+{
+ "nikaya": "dn",
+ "source": "https://suttacentral.net/dn (Mahāsaṅgīti root text, Bhikkhu Sujato titles)",
+ "vaggaOrder": [
+  "silakkhandhavagga",
+  "mahavagga",
+  "pathikavagga"
+ ],
+ "suttas": [
+  {
+   "n": 1,
+   "vagga": "silakkhandhavagga",
+   "pali": "Brahmajālasutta",
+   "en": "The Divine Net"
+  },
+  {
+   "n": 2,
+   "vagga": "silakkhandhavagga",
+   "pali": "Sāmaññaphalasutta",
+   "en": "The Fruits of the Ascetic Life"
+  },
+  {
+   "n": 3,
+   "vagga": "silakkhandhavagga",
+   "pali": "Ambaṭṭhasutta",
+   "en": "With Ambaṭṭha"
+  },
+  {
+   "n": 4,
+   "vagga": "silakkhandhavagga",
+   "pali": "Soṇadaṇḍasutta",
+   "en": "With Soṇadaṇḍa"
+  },
+  {
+   "n": 5,
+   "vagga": "silakkhandhavagga",
+   "pali": "Kūṭadantasutta",
+   "en": "With Kūṭadanta"
+  },
+  {
+   "n": 6,
+   "vagga": "silakkhandhavagga",
+   "pali": "Mahālisutta",
+   "en": "With Mahāli"
+  },
+  {
+   "n": 7,
+   "vagga": "silakkhandhavagga",
+   "pali": "Jāliyasutta",
+   "en": "With Jāliya"
+  },
+  {
+   "n": 8,
+   "vagga": "silakkhandhavagga",
+   "pali": "Mahāsīhanādasutta",
+   "en": "The Lion’s Roar to the Naked Ascetic Kassapa"
+  },
+  {
+   "n": 9,
+   "vagga": "silakkhandhavagga",
+   "pali": "Poṭṭhapādasutta",
+   "en": "With Poṭṭhapāda"
+  },
+  {
+   "n": 10,
+   "vagga": "silakkhandhavagga",
+   "pali": "Subhasutta",
+   "en": "With Subha"
+  },
+  {
+   "n": 11,
+   "vagga": "silakkhandhavagga",
+   "pali": "Kevaṭṭasutta",
+   "en": "With Kevaḍḍha"
+  },
+  {
+   "n": 12,
+   "vagga": "silakkhandhavagga",
+   "pali": "Lohiccasutta",
+   "en": "With Lohicca"
+  },
+  {
+   "n": 13,
+   "vagga": "silakkhandhavagga",
+   "pali": "Tevijjasutta",
+   "en": "Experts in the Three Vedas"
+  },
+  {
+   "n": 14,
+   "vagga": "mahavagga",
+   "pali": "Mahāpadānasutta",
+   "en": "The Great Discourse on Traces Left Behind"
+  },
+  {
+   "n": 15,
+   "vagga": "mahavagga",
+   "pali": "Mahānidānasutta",
+   "en": "The Great Discourse on Causation"
+  },
+  {
+   "n": 16,
+   "vagga": "mahavagga",
+   "pali": "Mahāparinibbānasutta",
+   "en": "The Great Discourse on the Buddha’s Extinguishment"
+  },
+  {
+   "n": 17,
+   "vagga": "mahavagga",
+   "pali": "Mahāsudassanasutta",
+   "en": "King Mahāsudassana"
+  },
+  {
+   "n": 18,
+   "vagga": "mahavagga",
+   "pali": "Janavasabhasutta",
+   "en": "With Janavasabha"
+  },
+  {
+   "n": 19,
+   "vagga": "mahavagga",
+   "pali": "Mahāgovindasutta",
+   "en": "The Great Steward"
+  },
+  {
+   "n": 20,
+   "vagga": "mahavagga",
+   "pali": "Mahāsamayasutta",
+   "en": "The Great Congregation"
+  },
+  {
+   "n": 21,
+   "vagga": "mahavagga",
+   "pali": "Sakkapañhasutta",
+   "en": "Sakka’s Questions"
+  },
+  {
+   "n": 22,
+   "vagga": "mahavagga",
+   "pali": "Mahāsatipaṭṭhānasutta",
+   "en": "The Longer Discourse on Mindfulness Meditation"
+  },
+  {
+   "n": 23,
+   "vagga": "mahavagga",
+   "pali": "Pāyāsisutta",
+   "en": "With Pāyāsi"
+  },
+  {
+   "n": 24,
+   "vagga": "pathikavagga",
+   "pali": "Pāthikasutta",
+   "en": "About Pāṭikaputta"
+  },
+  {
+   "n": 25,
+   "vagga": "pathikavagga",
+   "pali": "Udumbarikasutta",
+   "en": "The Lion’s Roar at the Monastery of Lady Udumbarikā"
+  },
+  {
+   "n": 26,
+   "vagga": "pathikavagga",
+   "pali": "Cakkavattisutta",
+   "en": "The Wheel-Turning Monarch"
+  },
+  {
+   "n": 27,
+   "vagga": "pathikavagga",
+   "pali": "Aggaññasutta",
+   "en": "What Came First"
+  },
+  {
+   "n": 28,
+   "vagga": "pathikavagga",
+   "pali": "Sampasādanīyasutta",
+   "en": "Inspiring Confidence"
+  },
+  {
+   "n": 29,
+   "vagga": "pathikavagga",
+   "pali": "Pāsādikasutta",
+   "en": "An Impressive Discourse"
+  },
+  {
+   "n": 30,
+   "vagga": "pathikavagga",
+   "pali": "Lakkhaṇasutta",
+   "en": "The Marks of a Great Man"
+  },
+  {
+   "n": 31,
+   "vagga": "pathikavagga",
+   "pali": "Siṅgālasutta",
+   "en": "Advice to Sigālaka"
+  },
+  {
+   "n": 32,
+   "vagga": "pathikavagga",
+   "pali": "Āṭānāṭiyasutta",
+   "en": "The Āṭānāṭiya Protection"
+  },
+  {
+   "n": 33,
+   "vagga": "pathikavagga",
+   "pali": "Saṅgītisutta",
+   "en": "Reciting in Concert"
+  },
+  {
+   "n": 34,
+   "vagga": "pathikavagga",
+   "pali": "Dasuttarasutta",
+   "en": "Up to Ten"
+  }
+ ]
+}

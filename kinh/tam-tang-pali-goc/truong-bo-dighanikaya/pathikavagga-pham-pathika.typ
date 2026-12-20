@@ -1,4 +1,7 @@
-=== 1. Pāthikasuttaṃ Sunakkhattavatthu
+=== 24. Pāthikasuttaṃ
+
+Sunakkhattavatthu
+
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā mallesu viharati anupiyaṃ nāma
   \[anuppiyaṃ nāma (syā.)\] mallānaṃ nigamo. Atha kho bhagavā
   pubbaṇhasamayaṃ nivāsetvā pattacīvaramādāya anupiyaṃ piṇḍāya pāvisi.
@@ -1001,7 +1004,10 @@ desetuṃ, yathā ahaṃ subhaṃ vimokkhaṃ upasampajja vihareyya''nti.
 Pāthikasuttaṃ \[pāṭikasuttantaṃ (sī. syā. kaṃ. pī.)\] niṭṭhitaṃ
 paṭhamaṃ.
 
-=== 2. Udumbarikasuttaṃ Nigrodhaparibbājakavatthu
+=== 25. Udumbarikasuttaṃ
+
+Nigrodhaparibbājakavatthu
+
 #block[
 #set enum(numbering: "1.", start: 49)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe
@@ -1657,7 +1663,10 @@ Paribbājakānaṃ pajjhāyanaṃ
 
 Udumbarikasuttaṃ niṭṭhitaṃ dutiyaṃ.
 
-=== 3. Cakkavattisuttaṃ Attadīpasaraṇatā
+=== 26. Cakkavattisuttaṃ
+
+Attadīpasaraṇatā
+
 #block[
 #set enum(numbering: "1.", start: 80)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā magadhesu viharati mātulāyaṃ.
@@ -1686,7 +1695,7 @@ Daḷhanemicakkavattirājā
 + ‘‘Bhūtapubbaṃ, bhikkhave, rājā daḷhanemi nāma ahosi cakkavattī
   \[cakkavatti (syā. pī.)\] dhammiko dhammarājā cāturanto vijitāvī
   janapadatthāvariyappatto sattaratanasamannāgato. Tassimāni satta
-  ratanāni ahesuṃ seyyathidaṃ -- cakkaratanaṃu hatthiratanaṃ assaratanaṃ
+  ratanāni ahesuṃ seyyathidaṃ -- cakkaratanaṃ hatthiratanaṃ assaratanaṃ
   maṇiratanaṃ itthiratanaṃ gahapatiratanaṃ pariṇāyakaratanameva
   sattamaṃ. Parosahassaṃ kho panassa puttā ahesuṃ sūrā vīraṅgarūpā
   parasenappamaddanā. So imaṃ pathaviṃ sāgarapariyantaṃ adaṇḍena
@@ -1778,7 +1787,7 @@ Cakkaratanapātubhāvo
 ]
 
 ‘‘Atha kho, bhikkhave, rājā khattiyo muddhābhisitto uṭṭhāyāsanā ekaṃsaṃ
-utarāsaṅgaṃ karitvā vāmena hatthena bhiṅkāraṃ gahetvā dakkhiṇena
+uttarāsaṅgaṃ karitvā vāmena hatthena bhiṅkāraṃ gahetvā dakkhiṇena
 hatthena cakkaratanaṃ abbhukkiri -- ‘pavattatu bhavaṃ cakkaratanaṃ,
 abhivijinātu bhavaṃ cakkaratana'nti.
 
@@ -2325,7 +2334,10 @@ te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Cakkavattisuttaṃ niṭṭhitaṃ tatiyaṃ.
 
-=== 4. Aggaññasuttaṃ Vāseṭṭhabhāradvājā
+=== 27. Aggaññasuttaṃ
+
+Vāseṭṭhabhāradvājā
+
 #block[
 #set enum(numbering: "1.", start: 111)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati pubbārāme
@@ -2907,7 +2919,10 @@ abhinandunti.
 
 Aggaññasuttaṃ niṭṭhitaṃ catutthaṃ.
 
-=== 5. Sampasādanīyasuttaṃ Sāriputtasīhanādo
+=== 28. Sampasādanīyasuttaṃ
+
+Sāriputtasīhanādo
+
 #block[
 #set enum(numbering: "1.", start: 141)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā nāḷandāyaṃ viharati
@@ -3452,7 +3467,7 @@ evaṃmahānubhāvo, atha ca pana nevattānaṃ pātukarissatī'''ti!
 
 Sampasādanīyasuttaṃ niṭṭhitaṃ pañcamaṃ.
 
-=== 6. Pāsādikasuttaṃ
+=== 29. Pāsādikasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 164)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sakkesu viharati vedhaññā nāma
@@ -4213,7 +4228,10 @@ satipaṭṭhānā desitā paññattā''ti.
 
 Pāsādikasuttaṃ niṭṭhitaṃ chaṭṭhaṃ.
 
-=== 7. Lakkhaṇasuttaṃ Dvattiṃsamahāpurisalakkhaṇāni
+=== 30. Lakkhaṇasuttaṃ
+
+Dvattiṃsamahāpurisalakkhaṇāni
+
 #block[
 #set enum(numbering: "1.", start: 198)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -4286,10 +4304,7 @@ vivaṭṭacchado.
 bāhirakāpi isayo dhārenti, no ca kho te jānanti -- ‘imassa kammassa
 kaṭattā idaṃ lakkhaṇaṃ paṭilabhatī'ti.
 
-#block[
-#set enum(numbering: "(1)", start: 1)
-+ Suppatiṭṭhitapādatālakkhaṇaṃ
-]
+Suppatiṭṭhitapādatālakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 201)
@@ -4348,10 +4363,7 @@ Manussabhūtenidha hoti kenaci, Akkhambhiyo tassa phalena kammuno.
 ‘‘Sace ca pabbajjamupeti tādiso, Nekkhammachandābhirato vicakkhaṇo; Aggo
 na so gacchati jātu khambhanaṃ, Naruttamo esa hi tassa dhammatā''ti.
 
-#block[
-#set enum(numbering: "(1)", start: 2)
-+ Pādatalacakkalakkhaṇaṃ
-]
+Pādatalacakkalakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 204)
@@ -4443,10 +4455,7 @@ kumāramādisanti.
 ‘‘Bhavati yadi gihī ciraṃ yapeti, Cirataraṃ pabbajati yadi tato hi;
 Yāpayati ca vasiddhibhāvanāya, Iti dīghāyukatāya taṃ nimitta''nti.
 
-#block[
-#set enum(numbering: "(1)", start: 6)
-+ Sattussadatālakkhaṇaṃ
-]
+Sattussadatālakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 208)
@@ -4569,10 +4578,7 @@ Jambudīpamabhibhuyya iriyati.
 ‘‘Pabbajampi ca anomanikkamo, Aggataṃ vajati sabbapāṇinaṃ; Tena
 uttaritaro na vijjati, Sabbalokamabhibhuyya viharatī''ti.
 
-#block[
-#set enum(numbering: "(1)", start: 11)
-+ Eṇijaṅghalakkhaṇaṃ
-]
+Eṇijaṅghalakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 214)
@@ -4612,10 +4618,7 @@ khippamidhādhigacchati \[khippamidādhigacchati (?)\].
 Anucchavikassa yadānulomikaṃ, Taṃ vindati khippamanomavikkamo \[nikkamo
 (sī. syā. pī.)\]''ti.
 
-#block[
-#set enum(numbering: "(1)", start: 12)
-+ Sukhumacchavilakkhaṇaṃ
-]
+Sukhumacchavilakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 216)
@@ -4658,10 +4661,7 @@ Atthānusiṭṭhīsu pariggahesu ca, Na tena seyyo sadiso ca vijjati.
 ‘‘Sace ca pabbajjamupeti tādiso, Nekkhammachandābhirato vicakkhaṇo;
 Paññāvisiṭṭhaṃ labhate anuttaraṃ, Pappoti bodhiṃ varabhūrimedhaso''ti.
 
-#block[
-#set enum(numbering: "(1)", start: 13)
-+ Suvaṇṇavaṇṇalakkhaṇaṃ
-]
+Suvaṇṇavaṇṇalakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 218)
@@ -4708,10 +4708,7 @@ sukhumacchaviṃ suciñca.
 upeti; Sahito \[suhita (syā.), sa hi (sī. pī.)\] purimakataphalaṃ
 anubhavati, Na bhavati katassa panāso''ti.
 
-#block[
-#set enum(numbering: "(1)", start: 14)
-+ Kosohitavatthaguyhalakkhaṇaṃ
-]
+Kosohitavatthaguyhalakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 220)
@@ -4845,10 +4842,7 @@ Pubbe suciṇṇena katena kammunā, Ahāniyaṃ pubbanimittamassa taṃ.
 Akiñcano pabbajito anuttaraṃ, Pappoti bodhiṃ asahānadhammata''nti
 \[sambodhimahānadhammatanti (syā. ka.) ṭīkā oloketabbā\].
 
-#block[
-#set enum(numbering: "(1)", start: 20)
-+ Rasaggasaggitālakkhaṇaṃ
-]
+Rasaggasaggitālakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 226)
@@ -4926,10 +4920,7 @@ manujā, Piyadassanoti abhiniddisanti naṃ.
 ‘‘Piyadassano gihīpi santo ca, Bhavati bahujanapiyāyito; Yadi ca na
 bhavati gihī samaṇo hoti, Piyo bahūnaṃ sokanāsano''ti.
 
-#block[
-#set enum(numbering: "(1)", start: 23)
-+ Uṇhīsasīsalakkhaṇaṃ
-]
+Uṇhīsasīsalakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 230)
@@ -5087,10 +5078,7 @@ hoti vipulā puthulā, Ādeyyavākyavacano bhavati.
 ‘‘Gihinopi ijjhati yathā bhaṇato, Atha ce pabbajati so manujo;
 Ādiyantissa vacanaṃ janatā, Bahuno bahuṃ subhaṇitaṃ bhaṇato''ti.
 
-#block[
-#set enum(numbering: "(1)", start: 30)
-+ Sīhahanulakkhaṇaṃ
-]
+Sīhahanulakkhaṇaṃ
 
 #block[
 #set enum(numbering: "1.", start: 238)
@@ -5204,7 +5192,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Lakkhaṇasuttaṃ niṭṭhitaṃ sattamaṃ.
 
-=== 8. Siṅgālasuttaṃ
+=== 31. Siṅgālasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 242)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -5631,7 +5619,10 @@ papponti, pāsaṃsā ca bhavanti te''ti.
 
 Siṅgālasuttaṃ \[siṅgālovādasuttantaṃ (pī.)\] niṭṭhitaṃ aṭṭhamaṃ.
 
-=== 9. Āṭānāṭiyasuttaṃ Paṭhamabhāṇavāro
+=== 32. Āṭānāṭiyasuttaṃ
+
+Paṭhamabhāṇavāro
+
 #block[
 #set enum(numbering: "1.", start: 275)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe
@@ -6251,7 +6242,7 @@ mahārājāno kālaṃ maññathā'''ti.
 
 Āṭānāṭiyasuttaṃ niṭṭhitaṃ navamaṃ.
 
-=== 10. Saṅgītisuttaṃ
+=== 33. Saṅgītisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 296)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā mallesu cārikaṃ caramāno mahatā
@@ -7914,7 +7905,7 @@ atthaṅgamā nānattasaññānaṃ amanasikārā ‘ananto ākāso'ti
 viññāṇa'nti viññāṇañcāyatanūpagā. Ayaṃ sattamo sattāvāso.
 
 ‘‘Santāvuso, sattā sabbaso viññāṇañcāyatanaṃ samatikkamma ‘natthi
-kiñcī'ti ākiñcāññāyatanūpagā. Ayaṃ aṭṭhamo sattāvāso.
+kiñcī'ti ākiñcaññāyatanūpagā. Ayaṃ aṭṭhamo sattāvāso.
 
 ‘‘Santāvuso, sattā sabbaso ākiñcaññāyatanaṃ samatikkamma \[samatikkamma
 santametaṃ paṇītametanti (syā. kaṃ.)\] nevasaññānāsaññāyatanūpagā. Ayaṃ
@@ -8095,7 +8086,7 @@ sammādiṭṭhi.
 
 ‘‘Kathañcāvuso, bhikkhu pañcaṅgavippahīno hoti? Idhāvuso, bhikkhuno
 kāmacchando pahīno hoti, byāpādo pahīno hoti, thinamiddhaṃ pahīnaṃ hoti,
-uddhaccakukuccaṃ pahīnaṃ hoti, vicikicchā pahīnā hoti. Evaṃ kho, āvuso,
+uddhaccakukkuccaṃ pahīnaṃ hoti, vicikicchā pahīnā hoti. Evaṃ kho, āvuso,
 bhikkhu pañcaṅgavippahīno hoti.
 
 ‘‘Kathañcāvuso, bhikkhu chaḷaṅgasamannāgato hoti? Idhāvuso, bhikkhu
@@ -8165,7 +8156,7 @@ sukhāya devamanussāna''nti.
 
 Saṅgītisuttaṃ niṭṭhitaṃ dasamaṃ.
 
-=== 11. Dasuttarasuttaṃ
+=== 34. Dasuttarasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 350)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā campāyaṃ viharati gaggarāya
@@ -8395,7 +8386,7 @@ viññāṇupādānakkhandho. Ime pañca dhammā pariññeyyā.
 
 \(Gha) ‘‘katame pañca dhammā pahātabbā? Pañca nīvaraṇāni --
 kāmacchandanīvaraṇaṃ, byāpādanīvaraṇaṃ, thinamiddhanīvaraṇaṃ,
-uddhaccakukuccanīvaraṇaṃ, vicikicchānīvaraṇaṃ. Ime
+uddhaccakukkuccanīvaraṇaṃ, vicikicchānīvaraṇaṃ. Ime
 
 pañca dhammā pahātabbā.
 
@@ -8741,8 +8732,8 @@ idhāvuso, bhikkhu sikkhāsamādāne tibbacchando hoti, āyatiñca
 sikkhāsamādāne avigatapemo. Dhammanisantiyā tibbacchando hoti, āyatiñca
 dhammanisantiyā avigatapemo. Icchāvinaye tibbacchando hoti, āyatiñca
 icchāvinaye avigatapemo. Paṭisallāne tibbacchando hoti, āyatiñca
-paṭisallāne avigatapemo. Vīriyāramme tibbacchando hoti, āyatiñca
-vīriyāramme avigatapemo. Satinepakke tibbacchando hoti, āyatiñca
+paṭisallāne avigatapemo. Vīriyārambhe tibbacchando hoti, āyatiñca
+vīriyārambhe avigatapemo. Satinepakke tibbacchando hoti, āyatiñca
 satinepakke avigatapemo. Diṭṭhipaṭivedhe tibbacchando hoti, āyatiñca
 diṭṭhipaṭivedhe avigatapemo. Ime satta dhammā abhiññeyyā.
 

@@ -3,12 +3,6 @@ import { leaves } from "./catalog";
 
 export type Edition = "new" | "vn" | "pali";
 
-const DN_OFFSET: Record<string, number> = {
-  silakkhandhavagga: 0,
-  mahavagga: 13,
-  pathikavagga: 23,
-};
-
 const AN_NIP: Record<string, number> = {
   ekakanipata: 1,
   dukanipata: 2,
@@ -412,8 +406,7 @@ export function buildIndex(cat: Catalog): Index {
         const book = parts(n)[2] ?? "";
         const num = lead(n);
         if (nik === "dn") {
-          if ((ed === "new" || ed === "vn") && num) put(index, `dn/${num}`, ed, n.route);
-          else if (ed === "pali" && num && book in DN_OFFSET) put(index, `dn/${DN_OFFSET[book] + num}`, ed, n.route);
+          if (num) put(index, `dn/${num}`, ed, n.route);
         } else if (nik === "mn" && ed === "pali") {
           paliMn.push(n);
         } else if (nik === "mn" && (ed === "new" || ed === "vn") && num) {
