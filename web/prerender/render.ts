@@ -12,8 +12,23 @@ const HREFLANG: Partial<Record<Edition, string>> = { pali: "pi", new: "vi" };
 const DEFAULT_DESCRIPTION = "Thư viện đọc Kinh điển Nam Tông — lời Phật.";
 const SITEMAP_CHUNK = 45000;
 
-export type Page = { route: string; file: string; html: string; indexable: boolean };
-export type Site = { pages: Page[]; sitemaps: Record<string, string>; notFound: string; noteRoutes: string[] };
+export type Page = { route: string; file: string; html: string; indexable: boolean; lastmod: string };
+/** route -> [content hash, date (YYYY-MM-DD) the hash was first seen]. Committed so dates survive rebuilds. */
+export type Lastmods = Record<string, [string, string]>;
+export type Site = {
+  pages: Page[];
+  sitemaps: Record<string, string>;
+  notFound: string;
+  noteRoutes: string[];
+  lastmods: Lastmods;
+};
+
+const EDITION_NOTE: Record<string, string> = {
+  new: "Bản dịch độc lập do AI dịch thẳng từ nguyên bản Pāli, chưa được tăng sĩ hay học giả thẩm định. Đối chiếu bản Pāli gốc hoặc bản dịch đã xuất bản khi cần độ tin cậy.",
+  vn: "Bản dịch tiếng Việt đã xuất bản (sưu tầm), do các dịch giả như HT. Thích Minh Châu thực hiện; không phải bản dịch AI của kho này.",
+  pali: "Nguyên bản Pāli, ấn bản Chaṭṭha Saṅgāyana. Đây là văn bản gốc, không phải bản dịch.",
+};
+const EDITION_SHORT: Record<string, string> = { new: "Bản dịch AI", vn: "Bản dịch sưu tầm", pali: "Pāli gốc" };
 
 export function esc(value: string): string {
   return value
@@ -38,13 +53,19 @@ export function plainText(html: string): string {
   return decode(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 }
 
-function describe(fragment: string, title: string): string {
+function clipWords(text: string, max: number): string {
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return `${cut.slice(0, Math.max(cut.lastIndexOf(" "), Math.floor(max / 2))).trimEnd()}…`;
+}
+
+/** "<sutta> (<edition>): <opening words>", so sibling suttas with the same opening still differ. */
+function describe(fragment: string, label: string, editionId: string): string {
   const body = fragment.replace(/<h1[\s\S]*?<\/h1>/i, " ");
   const text = plainText(body.replace(/<sup[^>]*>[\s\S]*?<\/sup>/gi, " "));
-  if (text.length < 40) return title;
-  if (text.length <= 160) return text;
-  const cut = text.slice(0, 157);
-  return `${cut.slice(0, Math.max(cut.lastIndexOf(" "), 100)).trimEnd()}…`;
+  const head = `${clipWords(label, 70)} (${EDITION_SHORT[editionId] ?? ""})`;
+  if (text.length < 20) return head;
+  return `${head}: ${clipWords(text, Math.max(160 - head.length - 2, 40))}`;
 }
 
 function url(route: string): string {
@@ -154,6 +175,7 @@ function readerBody(cat: Catalog, view: ReaderView, fragment: string): string {
     chrome(),
     crumbs(cat, route),
     `<nav class="edition-tabs" aria-label="Bản đọc">${tabs.join(" ")}</nav>`,
+    `<p class="edition-note"><strong>${esc(EDITION_SHORT[view.col.id] ?? "")}.</strong> ${esc(EDITION_NOTE[view.col.id] ?? "")}</p>`,
     `<article class="paper sutta" id="sutta"${lang}><div class="sutta-body">${SUTTA_OPEN}${fragment}${SUTTA_CLOSE}</div></article>`,
     `<nav class="nav-sutta">${hop("prev", frame.prev, "←")} <span class="pos">${esc(frame.pos)}</span> ${hop("next", frame.next, "→")}</nav>`,
   ].join("\n");
@@ -162,9 +184,19 @@ function readerBody(cat: Catalog, view: ReaderView, fragment: string): string {
 function volumeBody(cat: Catalog, view: VolumeView): string {
   const node = view.node;
   const title = displayTitle(node) || view.vol.title;
+  const others = EDITIONS.filter((id) => id !== view.col.id)
+    .map((id) => {
+      const dest = parallelEdition(cat, node, view.vol.id, id);
+      return dest ? link(dest, EDITION_LABEL[id]) : "";
+    })
+    .filter(Boolean);
   return [
     chrome(),
     crumbs(cat, node.route),
+    others.length
+      ? `<nav class="edition-tabs" aria-label="Bản khác">${EDITION_LABEL[view.col.id]}: ${others.join(" ")}</nav>`
+      : "",
+    `<p class="edition-note">${esc(EDITION_NOTE[view.col.id] ?? "")}</p>`,
     `<main class="wrap toc-page"><header class="toc-head"><h1>${esc(title)}</h1>${node.pali ? `<p class="pali">${esc(node.pali)}</p>` : ""}<p class="toc-meta">${countLeaves(node)} mục</p></header>${tree(node)}</main>`,
   ].join("\n");
 }
@@ -175,7 +207,7 @@ function homeBody(cat: Catalog): string {
     .map(
       (col) =>
         `<section><h2>${esc(col.title)}</h2><p>${esc(col.blurb)}</p><ul>${col.volumes
-          .map((vol) => `<li>${link(vol.route, displayTitle(vol) || vol.title)}</li>`)
+          .map((vol) => `<li>${link(vol.route, displayTitle(vol) || vol.title)} <span>(${countLeaves(vol)} mục)</span></li>`)
           .join("")}</ul></section>`,
     );
   return `${chrome()}\n<main class="wrap"><h1>${esc(cat.title)}</h1><p>${esc(cat.subtitle)}</p>${cols.join("")}</main>`;
@@ -203,30 +235,54 @@ function* nodes(root: CatNode): Generator<CatNode> {
   for (const kid of root.children ?? []) yield* nodes(kid);
 }
 
-function sitemapXml(urls: string[]): string {
-  const rows = urls.map((u) => `  <url><loc>${esc(u)}</loc></url>`).join("\n");
+function sitemapXml(entries: { url: string; lastmod: string }[]): string {
+  const rows = entries
+    .map((e) => `  <url><loc>${esc(e.url)}</loc><lastmod>${e.lastmod}</lastmod></url>`)
+    .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows}\n</urlset>\n`;
 }
 
-function sitemapIndexXml(files: string[]): string {
-  const rows = files.map((f) => `  <sitemap><loc>${SITE}/${f}</loc></sitemap>`).join("\n");
+function sitemapIndexXml(files: { name: string; lastmod: string }[]): string {
+  const rows = files
+    .map((f) => `  <sitemap><loc>${SITE}/${f.name}</loc><lastmod>${f.lastmod}</lastmod></sitemap>`)
+    .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rows}\n</sitemapindex>\n`;
 }
 
-export function buildSite(cat: Catalog, shell: string, readFragment: (path: string) => string): Site {
-  const pages: Page[] = [];
+type Draft = { route: string; file: string; head: Head; body: string; indexable: boolean; vol: string };
+
+/** 12 hex chars (two independent 32-bit FNV-1a-style passes) over the parts of a page that carry content, not the hashed asset names in the shell. */
+function contentHash(head: Head, body: string): string {
+  const input = JSON.stringify([head.title, head.description, head.canonical, head.alternates ?? [], body]);
+  let a = 0x811c9dc5;
+  let b = 0x9747b28c;
+  for (let i = 0; i < input.length; i++) {
+    const c = input.charCodeAt(i);
+    a = Math.imul(a ^ c, 0x01000193) >>> 0;
+    b = Math.imul(b ^ (c + i), 0x85ebca6b) >>> 0;
+    b ^= b >>> 13;
+  }
+  return (a.toString(16).padStart(8, "0") + (b >>> 0).toString(16).padStart(8, "0")).slice(0, 12);
+}
+
+export function buildSite(
+  cat: Catalog,
+  shell: string,
+  readFragment: (path: string) => string,
+  previous: Lastmods = {},
+  today: string = new Date().toISOString().slice(0, 10),
+): Site {
+  const drafts: Draft[] = [];
   const noteRoutes: string[] = [];
   const firstWithText = new Map<string, string>();
 
-  pages.push({
+  drafts.push({
     route: "",
     file: "index.html",
     indexable: true,
-    html: fill(
-      shell,
-      { title: cat.title, description: DEFAULT_DESCRIPTION, canonical: url(""), ogType: "website" },
-      homeBody(cat),
-    ),
+    vol: "",
+    head: { title: cat.title, description: DEFAULT_DESCRIPTION, canonical: url(""), ogType: "website" },
+    body: homeBody(cat),
   });
 
   for (const col of cat.collections) {
@@ -258,57 +314,82 @@ export function buildSite(cat: Catalog, shell: string, readFragment: (path: stri
             }
           }
           noteRoutes.push(node.route);
-          pages.push({
+          drafts.push({
             route: node.route,
             file: `${node.route}.html`,
             indexable: !first,
-            html: fill(
-              shell,
-              {
-                title,
-                description: describe(fragment, title),
-                canonical: url(canonicalRoute),
-                alternates,
-              },
-              readerBody(cat, view as ReaderView, fragment),
-            ),
+            vol: vol.title,
+            head: {
+              title,
+              description: describe(fragment, displayTitle(node) || node.title, col.id),
+              canonical: url(canonicalRoute),
+              alternates,
+            },
+            body: readerBody(cat, view as ReaderView, fragment),
           });
         } else if (view.kind === "volume") {
           const label = displayTitle(node) || vol.title;
-          pages.push({
+          drafts.push({
             route: node.route,
             file: `${node.route}.html`,
             indexable: true,
-            html: fill(
-              shell,
-              {
-                title,
-                description: `${label}: ${countLeaves(node)} mục trong ${col.title}. ${DEFAULT_DESCRIPTION}`,
-                canonical: url(node.route),
-                ogType: "website",
-              },
-              volumeBody(cat, view as VolumeView),
-            ),
+            vol: vol.title,
+            head: {
+              title,
+              description: `${label}: ${countLeaves(node)} mục trong ${col.title} (${EDITION_SHORT[col.id] ?? ""}). ${DEFAULT_DESCRIPTION}`,
+              canonical: url(node.route),
+              ogType: "website",
+            },
+            body: volumeBody(cat, view as VolumeView),
           });
         }
       }
     }
   }
 
-  const urls = pages.filter((p) => p.indexable).map((p) => url(p.route));
+  // Titles must be unique. Where two pages collide, say which volume and which entry each one is.
+  const byTitle = new Map<string, Draft[]>();
+  for (const d of drafts) byTitle.set(d.head.title, [...(byTitle.get(d.head.title) ?? []), d]);
+  for (const group of byTitle.values()) {
+    if (group.length < 2) continue;
+    for (const d of group) {
+      const tail = d.route.split("/").slice(2).join("/");
+      d.head.title = `${d.head.title} [${d.vol} · ${tail}]`;
+    }
+  }
+
+  const byDescription = new Map<string, Draft[]>();
+  for (const d of drafts) byDescription.set(d.head.description, [...(byDescription.get(d.head.description) ?? []), d]);
+  for (const group of byDescription.values()) {
+    if (group.length < 2) continue;
+    for (const d of group) d.head.description = `${d.head.description} [${d.vol} · ${d.route.split("/").slice(2).join("/")}]`;
+  }
+
+  const pages: Page[] = [];
+  const lastmods: Lastmods = {};
+  for (const d of drafts) {
+    const hash = contentHash(d.head, d.body);
+    const old = previous[d.route];
+    const lastmod = old && old[0] === hash ? old[1] : today;
+    lastmods[d.route] = [hash, lastmod];
+    pages.push({ route: d.route, file: d.file, indexable: d.indexable, lastmod, html: fill(shell, d.head, d.body) });
+  }
+
+  const entries = pages.filter((p) => p.indexable).map((p) => ({ url: url(p.route), lastmod: p.lastmod }));
   const sitemaps: Record<string, string> = {};
-  if (urls.length <= SITEMAP_CHUNK) {
-    sitemaps["sitemap.xml"] = sitemapXml(urls);
+  if (entries.length <= SITEMAP_CHUNK) {
+    sitemaps["sitemap.xml"] = sitemapXml(entries);
   } else {
-    const names: string[] = [];
-    for (let i = 0; i * SITEMAP_CHUNK < urls.length; i++) {
+    const names: { name: string; lastmod: string }[] = [];
+    for (let i = 0; i * SITEMAP_CHUNK < entries.length; i++) {
       const name = `sitemap-${i + 1}.xml`;
-      names.push(name);
-      sitemaps[name] = sitemapXml(urls.slice(i * SITEMAP_CHUNK, (i + 1) * SITEMAP_CHUNK));
+      const chunk = entries.slice(i * SITEMAP_CHUNK, (i + 1) * SITEMAP_CHUNK);
+      names.push({ name, lastmod: chunk.reduce((m, e) => (e.lastmod > m ? e.lastmod : m), "") });
+      sitemaps[name] = sitemapXml(chunk);
     }
     sitemaps["sitemap.xml"] = sitemapIndexXml(names);
   }
-  return { pages, sitemaps, notFound: NOT_FOUND_HTML, noteRoutes };
+  return { pages, sitemaps, notFound: NOT_FOUND_HTML, noteRoutes, lastmods };
 }
 
 export function robotsTxt(): string {

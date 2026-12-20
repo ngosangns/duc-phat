@@ -1,6 +1,6 @@
 // Runs against the output of `npm run build` (web/dist).
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -101,4 +101,99 @@ test("/note/* worker: known note is 200 noindex, fake routes are 404", async () 
   assert.equal(slash.status, 301);
   const routes = JSON.parse(readFileSync(join(dist, "_routes.json"), "utf8"));
   assert.deepEqual(routes.include, ["/note/*"]);
+});
+
+const sitemapEntries = () => {
+  const xml = readFileSync(join(dist, "sitemap.xml"), "utf8");
+  return [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]*)<\/lastmod>)?<\/url>/g)].map((m) => ({
+    url: m[1],
+    lastmod: m[2],
+  }));
+};
+
+test("every sitemap URL has a real W3C-date lastmod that matches the committed manifest", () => {
+  const manifest = JSON.parse(readFileSync(join(dirname(fileURLToPath(import.meta.url)), "..", "lastmod.json"), "utf8"));
+  const today = new Date().toISOString().slice(0, 10);
+  const entries = sitemapEntries();
+  for (const { url, lastmod } of entries) {
+    assert.match(lastmod ?? "", /^\d{4}-\d{2}-\d{2}$/, url);
+    assert.ok(lastmod <= today && lastmod >= "2026-01-01", `${url} lastmod ${lastmod}`);
+    const route = url.slice(SITE.length + 1);
+    assert.equal(manifest[route]?.[1], lastmod, `${url} lastmod follows the manifest`);
+  }
+  // dates come from content, not from the build clock: more than one distinct value is not required,
+  // but the manifest must hold a content hash for each page
+  assert.ok(entries.every(({ url }) => manifest[url.slice(SITE.length + 1)]?.[0]?.length === 12));
+});
+
+const hrefs = (html) =>
+  [...html.matchAll(/<a\b[^>]*?\shref="(\/[^"#?]*)"/g)].map((m) => decodeURI(m[1]).replace(/^\/+|\/+$/g, ""));
+
+test("every sitemap URL is reachable from the home page through <a href> links in prerendered HTML", () => {
+  const targets = new Set(sitemapEntries().map((e) => e.url.slice(SITE.length + 1)));
+  const seen = new Set([""]);
+  const queue = [""];
+  while (queue.length) {
+    const route = queue.pop();
+    const file = join(dist, route ? `${route}.html` : "index.html");
+    if (!existsSync(file)) continue;
+    for (const next of hrefs(readFileSync(file, "utf8"))) {
+      if (next.startsWith("note/") || seen.has(next)) continue;
+      seen.add(next);
+      queue.push(next);
+    }
+  }
+  const missing = [...targets].filter((r) => !seen.has(r));
+  assert.deepEqual(missing.slice(0, 5), [], `${missing.length} sitemap URLs unreachable`);
+});
+
+test("the chain is hierarchical: home -> each volume -> its entries, and sutta pages link up via breadcrumb", () => {
+  const home = hrefs(page(""));
+  for (const vol of ["pali/dn", "pali/kn", "new/an", "vn/sn"]) assert.ok(home.includes(vol), `home links ${vol}`);
+  assert.ok(hrefs(page("pali/kn")).includes("pali/kn/dhammapada"));
+  assert.ok(hrefs(page("pali/kn/dhammapada")).includes("pali/kn/dhammapada/5"));
+  const up = hrefs(page("pali/kn/dhammapada/5"));
+  for (const r of ["", "pali/kn", "pali/kn/dhammapada"]) assert.ok(up.includes(r), `breadcrumb ${r}`);
+});
+
+test("reader pages have unique title and description, and state which edition they are", () => {
+  const titles = new Map();
+  const descriptions = new Map();
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const p = join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (!["assets", "data"].includes(entry.name)) walk(p);
+      } else if (p.endsWith(".html") && !["404.html"].includes(entry.name)) {
+        const html = readFileSync(p, "utf8");
+        if (!html.includes("<!--sutta-->")) continue;
+        const t = title(html);
+        const d = description(html);
+        assert.ok(!titles.has(t), `duplicate title ${t}: ${p} / ${titles.get(t)}`);
+        titles.set(t, p);
+        // descriptions may repeat only between a page and itself
+        assert.ok(!descriptions.has(d), `duplicate description ${d}: ${p} / ${descriptions.get(d)}`);
+        descriptions.set(d, p);
+        assert.match(html, /<p class="edition-note"><strong>(Bản dịch AI|Bản dịch sưu tầm|Pāli gốc)\./, p);
+        const text = html.slice(html.indexOf("<!--sutta-->"), html.indexOf("<!--/sutta-->")).replace(/<[^>]+>/g, "").trim();
+        assert.ok(text.length > 10, `${p} has sutta text`);
+      }
+    }
+  };
+  walk(dist);
+  assert.ok(titles.size > 9000);
+});
+
+test("Pali, AI and collected editions of one text are separate pages with distinct text", () => {
+  const body = (route) => {
+    const h = page(route);
+    return h.slice(h.indexOf("<!--sutta-->"), h.indexOf("<!--/sutta-->")).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  };
+  const pali = body("pali/kn/dhammapada/5");
+  const ai = body("new/kn/dhammapada/5");
+  assert.notEqual(pali, ai);
+  assert.match(pali, /Bālavaggo/);
+  assert.match(page("pali/kn/dhammapada/5"), /<strong>Pāli gốc\./);
+  assert.match(page("new/kn/dhammapada/5"), /<strong>Bản dịch AI\./);
+  assert.match(page("new/kn/dhammapada/5"), /<link rel="canonical" href="https:\/\/phat\.gnas\.dev\/new\/kn\/dhammapada\/5"/);
 });

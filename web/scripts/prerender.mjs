@@ -3,7 +3,7 @@
 //   - robots.txt, sitemap.xml, 404.html, redirects, and a small worker for /note/*
 // Run after `vite build` and after public/data was copied into dist/.
 import { build } from "esbuild";
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -24,7 +24,12 @@ const { buildSite, robotsTxt } = await import(`${pathToFileURL(bundle).href}?t=$
 
 const catalog = JSON.parse(readFileSync(join(dist, "data/catalog.json"), "utf8"));
 const shell = readFileSync(join(dist, "index.html"), "utf8");
-const site = buildSite(catalog, shell, (path) => readFileSync(join(dist, "data", path), "utf8"));
+// lastmod.json (committed) remembers when each page's content last changed: a page keeps its
+// date until its content hash changes, so a rebuild without edits leaves every date alone.
+const manifestFile = join(root, "lastmod.json");
+const previous = existsSync(manifestFile) ? JSON.parse(readFileSync(manifestFile, "utf8")) : {};
+const site = buildSite(catalog, shell, (path) => readFileSync(join(dist, "data", path), "utf8"), previous);
+writeFileSync(manifestFile, JSON.stringify(site.lastmods, null, 0).replace(/\],"/g, '],\n"') + "\n");
 
 const write = (file, text) => {
   const target = join(dist, file);
