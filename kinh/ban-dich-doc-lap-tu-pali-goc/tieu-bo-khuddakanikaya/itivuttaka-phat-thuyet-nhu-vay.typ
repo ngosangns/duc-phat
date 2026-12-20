@@ -614,7 +614,9 @@ gồm hai mươi bảy.
 
 == Chương Hai Pháp (Dukanipāto)
 
-=== 28. Kinh Trú Khổ (Dukkhavihārasuttaṃ)
+=== 1. Phẩm Thứ Nhất (Paṭhamavaggo)
+
+==== 28. Kinh Trú Khổ (Dukkhavihārasuttaṃ)
 
 #super[1] Hai pháp, không lược bỏ. Điều này được Thế Tôn thuyết, được bậc
 A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, Tỷ-kheo thành tựu
@@ -641,7 +643,7 @@ kẻ như vậy sống khổ." \
 
 #strong[(Kinh thứ nhất.)]
 
-=== 29. Kinh Trú Lạc (Sukhavihārasuttaṃ)
+==== 29. Kinh Trú Lạc (Sukhavihārasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Tỷ-kheo thành tựu hai pháp thì ngay trong
@@ -667,7 +669,7 @@ kẻ như vậy sống lạc." \
 
 #strong[(Kinh thứ hai.)]
 
-=== 30. Kinh Đáng Ăn Năn (Tapanīyasuttaṃ)
+==== 30. Kinh Đáng Ăn Năn (Tapanīyasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, có hai pháp đáng ăn năn. Hai pháp ấy là gì?
@@ -679,7 +681,7 @@ và cũng ăn năn: 'Ta đã làm việc ác'. Này các thầy, đó là hai ph
 "Đã làm thân ác hạnh, \
 và các khẩu ác hạnh; \
 Đã làm ý ác hạnh, \
-và những gì khác liên hệ đến sân. \
+và những điều khác liên hệ đến lỗi lầm. \
 Không làm nghiệp thiện, \
 đã làm nhiều bất thiện; \
 Khi thân hoại, kẻ vô trí \
@@ -688,7 +690,7 @@ sanh vào địa ngục." \
 
 #strong[(Kinh thứ ba.)]
 
-=== 31. Kinh Không Đáng Ăn Năn (Atapanīyasuttaṃ)
+==== 31. Kinh Không Đáng Ăn Năn (Atapanīyasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, có hai pháp không đáng ăn năn. Hai pháp ấy
@@ -710,7 +712,7 @@ sanh lên cõi trời." \
 
 #strong[(Kinh thứ tư.)]
 
-=== 32. Kinh Giới (Paṭhamasīlasuttaṃ)
+==== 32. Kinh Giới (Paṭhamasīlasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, người thành tựu hai pháp thì như bị mang đi
@@ -726,7 +728,7 @@ sanh vào địa ngục." \
 
 #strong[(Kinh thứ năm.)]
 
-=== 33. Kinh Giới (Dutiyasīlasuttaṃ)
+==== 33. Kinh Giới (Dutiyasīlasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, người thành tựu hai pháp thì như bị mang đi
@@ -743,7 +745,7 @@ sanh lên cõi trời." \
 
 #strong[(Kinh thứ sáu.)]
 
-=== 34. Kinh Nhiệt Tâm (Ātāpīsuttaṃ)
+==== 34. Kinh Nhiệt Tâm (Ātāpīsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Tỷ-kheo không nhiệt tâm, không sợ tội, không
@@ -765,7 +767,7 @@ ngay ở đây chạm đến chánh giác vô thượng." \
 
 #strong[(Kinh thứ bảy.)]
 
-=== 35. Kinh Không Giả Dối (Paṭhamanakuhanasuttaṃ)
+==== 35. Kinh Không Giả Dối (Paṭhamanakuhanasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Phạm hạnh này không được sống vì mục đích
@@ -787,7 +789,7 @@ những người làm theo lời dạy của Đạo Sư." \
 
 #strong[(Kinh thứ tám.)]
 
-=== 36. Kinh Không Giả Dối (Dutiyanakuhanasuttaṃ)
+==== 36. Kinh Không Giả Dối (Dutiyanakuhanasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Phạm hạnh này không được sống vì mục đích
@@ -809,7 +811,7 @@ những người làm theo lời dạy của Đạo Sư." \
 
 #strong[(Kinh thứ chín.)]
 
-=== 37. Kinh Hỷ (Somanassasuttaṃ)
+==== 37. Kinh Hỷ (Somanassasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Tỷ-kheo thành tựu hai pháp thì ngay trong
@@ -841,7 +843,9 @@ không đáng ăn năn với các lợi ích đời sau; \
 Nhiệt tâm, hai không lừa dối, \
 với hỷ — ấy là mười.
 
-=== 38. Kinh Tầm (Vitakkasuttaṃ)
+=== 2. Phẩm Thứ Hai (Dutiyavaggo)
+
+==== 38. Kinh Tầm (Vitakkasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, đối với Như Lai, bậc A-la-hán, Chánh Đẳng
@@ -877,7 +881,7 @@ bị sanh già chi phối." \
 
 #strong[(Kinh thứ nhất.)]
 
-=== 39. Kinh Thuyết Pháp (Desanāsuttaṃ)
+==== 39. Kinh Thuyết Pháp (Desanāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, Như Lai, bậc A-la-hán, Chánh Đẳng Giác, có hai cách thuyết pháp theo thứ tự. Những gì là hai? 'Hãy thấy điều ác là ác' — đây là cách thuyết pháp thứ nhất. 'Thấy điều ác là ác rồi, hãy nhàm chán ở đó, hãy ly tham, hãy giải thoát' — đây là cách thuyết pháp thứ hai. Này các thầy, Như Lai, bậc A-la-hán, Chánh Đẳng Giác, có hai cách thuyết pháp theo thứ tự như vậy." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Hãy nhìn lời thuyết theo thứ tự \
@@ -890,7 +894,7 @@ từ đó, với tâm đã ly tham, \
 các thầy sẽ làm chấm dứt khổ." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 40. Kinh Minh (Vijjāsuttaṃ)
+==== 40. Kinh Minh (Vijjāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, vô minh đi trước cho sự thành tựu các pháp bất thiện, theo sau là vô tàm, vô quý. Còn minh, này các thầy, đi trước cho sự thành tựu các pháp thiện, theo sau là tàm quý." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Phàm có đường dữ nào, \
@@ -907,7 +911,7 @@ khởi lên minh, hãy từ bỏ \
 tất cả các đường dữ." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 41. Kinh Thiếu Tuệ (Paññāparihīnasuttaṃ)
+==== 41. Kinh Thiếu Tuệ (Paññāparihīnasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, những chúng sanh nào thiếu Thánh tuệ thì bị tổn thất nặng. Họ sống khổ ngay trong hiện tại, với tổn hại, với ưu não, với nhiệt não; sau khi thân hoại mạng chung, đường dữ là điều phải chờ đợi. Này các thầy, những chúng sanh nào không thiếu Thánh tuệ thì không bị tổn thất. Họ sống an lạc ngay trong hiện tại, không tổn hại, không ưu não, không nhiệt não; sau khi thân hoại mạng chung, đường lành là điều phải chờ đợi." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Hãy nhìn thế giới cùng chư thiên, \
@@ -924,7 +928,7 @@ những vị tuệ hoan hỷ, \
 mang thân xác cuối cùng." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 42. Kinh Pháp Trắng (Sukkadhammasuttaṃ)
+==== 42. Kinh Pháp Trắng (Sukkadhammasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có hai pháp trắng này hộ trì thế gian. Những gì là hai? Tàm và quý. Này các thầy, nếu hai pháp trắng này không hộ trì thế gian, thì ở đây người ta sẽ không nhận ra: 'Đây là mẹ', hay 'Đây là dì', hay 'Đây là mợ', hay 'Đây là vợ thầy', hay 'Đây là vợ các bậc tôn trưởng'. Thế gian sẽ rơi vào hỗn loạn như dê, cừu, gà, heo, chó và chó rừng. Nhưng này các thầy, vì hai pháp trắng này hộ trì thế gian, nên người ta nhận ra: 'Đây là mẹ', hay 'Đây là dì', hay 'Đây là mợ', hay 'Đây là vợ thầy', hay 'Đây là vợ các bậc tôn trưởng'." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Những ai không có tàm quý \
@@ -937,7 +941,7 @@ họ tăng trưởng Phạm hạnh, \
 tịch tịnh, đoạn tận tái sanh." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 43. Kinh Không Sanh (Ajātasuttaṃ)
+==== 43. Kinh Không Sanh (Ajātasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có cái không sanh, không hiện thành, không làm ra, không tạo tác. Này các thầy, nếu không có cái không sanh, không hiện thành, không làm ra, không tạo tác ấy, thì ở đây không thể chỉ ra sự xuất ly cho cái đã sanh, đã hiện thành, đã làm ra, đã tạo tác. Nhưng này các thầy, vì có cái không sanh, không hiện thành, không làm ra, không tạo tác, nên sự xuất ly cho cái đã sanh, đã hiện thành, đã làm ra, đã tạo tác được chỉ ra." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Cái đã sanh, đã hiện thành, đã khởi lên, \
@@ -954,7 +958,7 @@ sự diệt các pháp khổ, \
 sự an chỉ các hành — ấy là an lạc." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 44. Kinh Giới Tánh Niết-bàn (Nibbānadhātusuttaṃ)
+==== 44. Kinh Giới Tánh Niết-bàn (Nibbānadhātusuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có hai Niết-bàn giới này. Những gì là hai? Niết-bàn giới hữu dư y, và Niết-bàn giới vô dư y.
 Này các thầy, thế nào là Niết-bàn giới hữu dư y? Ở đây, này các thầy, Tỷ-kheo là A-la-hán, đã đoạn tận các lậu hoặc, đã sống xong, đã làm những việc cần làm, đã đặt gánh nặng xuống, đã đạt được mục đích của mình, đã đoạn tận kiết sử hữu, đã giải thoát nhờ chánh trí. Năm căn của vị ấy vẫn còn; vì chúng chưa bị hủy hoại, vị ấy cảm nhận khả ái và không khả ái, cảm thọ lạc và khổ. Sự đoạn tận tham, đoạn tận sân, đoạn tận si của vị ấy — này các thầy, đây gọi là Niết-bàn giới hữu dư y.
@@ -971,7 +975,7 @@ họ chứng đạt tinh túy của Pháp, ưa thích sự đoạn tận; \
 những bậc Như Thị ấy đã từ bỏ tất cả các hữu." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 45. Kinh Ẩn Cư (Paṭisallānasuttaṃ)
+==== 45. Kinh Ẩn Cư (Paṭisallānasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, hãy sống ưa thích ẩn cư, vui thích ẩn cư, chuyên chú nội tâm chỉ tịnh, không bỏ thiền, đầy đủ quán, làm tăng trưởng các ngôi nhà trống. Này các thầy, với những vị sống ưa thích ẩn cư, vui thích ẩn cư, chuyên chú nội tâm chỉ tịnh, không bỏ thiền, đầy đủ quán, làm tăng trưởng các ngôi nhà trống, một trong hai quả là điều phải chờ đợi: thắng trí ngay trong hiện tại, hoặc nếu còn dư y thì quả Bất lai." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Những vị tâm tịch tịnh, thông tuệ, \
@@ -984,7 +988,7 @@ không thể bị thoái thất, \
 đang ở ngay gần Niết-bàn." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 46. Kinh Lợi Ích Học Giới (Sikkhānisaṃsasuttaṃ)
+==== 46. Kinh Lợi Ích Học Giới (Sikkhānisaṃsasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, hãy sống lấy học giới làm lợi ích, lấy tuệ làm tối thượng, lấy giải thoát làm tinh túy, lấy niệm làm chủ đạo. Này các thầy, với những vị sống lấy học giới làm lợi ích, lấy tuệ làm tối thượng, lấy giải thoát làm tinh túy, lấy niệm làm chủ đạo, một trong hai quả là điều phải chờ đợi: thắng trí ngay trong hiện tại, hoặc nếu còn dư y thì quả Bất lai." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Vị học giới viên mãn, pháp không bị bỏ rơi, \
@@ -997,7 +1001,7 @@ này các Tỷ-kheo, hãy thắng Ma cùng quân ma, \
 hãy trở thành người đã vượt sang bờ kia của sanh tử." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 47. Kinh Tỉnh Thức (Jāgariyasuttaṃ)
+==== 47. Kinh Tỉnh Thức (Jāgariyasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, Tỷ-kheo hãy sống tỉnh thức, có niệm, tỉnh giác, định tĩnh, hoan hỷ, trong sáng, và kịp thời quán các pháp thiện ở đó. Này các thầy, với Tỷ-kheo sống tỉnh thức, có niệm, tỉnh giác, định tĩnh, hoan hỷ, trong sáng, kịp thời quán các pháp thiện ở đó, một trong hai quả là điều phải chờ đợi: thắng trí ngay trong hiện tại, hoặc nếu còn dư y thì quả Bất lai." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Hỡi những người đang thức, hãy nghe điều này; \
@@ -1014,7 +1018,7 @@ cắt đứt kiết sử của sanh già, \
 ngay ở đây chạm đến giác ngộ vô thượng." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 48. Kinh Đọa Xứ (Āpāyikasuttaṃ)
+==== 48. Kinh Đọa Xứ (Āpāyikasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có hai hạng người này thuộc về đọa xứ, thuộc về địa ngục, nếu không từ bỏ điều ấy. Những gì là hai? Người không Phạm hạnh mà xưng là Phạm hạnh; và người vu khống, không có căn cứ, bằng tội không Phạm hạnh, đối với người đang hành Phạm hạnh viên mãn, thanh tịnh. Này các thầy, đó là hai hạng người thuộc về đọa xứ, thuộc về địa ngục, nếu không từ bỏ điều ấy." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Người nói điều không thật đi đến địa ngục, \
@@ -1031,7 +1035,7 @@ còn hơn kẻ phá giới, không tự chế, \
 ăn đồ khất thực của quốc độ." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 49. Kinh Tà Kiến (Diṭṭhigatasuttaṃ)
+==== 49. Kinh Tà Kiến (Diṭṭhigatasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, bị hai tà kiến chiếm ngự, một số chư thiên và loài người bị tụt lại, một số chạy quá trớn; còn những vị có mắt thì thấy.
 Này các thầy, thế nào là một số bị tụt lại? Này các thầy, chư thiên và loài người ưa hữu, thích hữu, vui thích hữu; khi pháp được thuyết để diệt hữu, tâm họ không nhảy tới, không tịnh tín, không an trú, không quyết định. Như vậy, này các thầy, một số bị tụt lại.
@@ -1067,7 +1071,9 @@ hai mươi hai đã được tuyên thuyết.
 
 == Chương Ba Pháp (Tikanipāto)
 
-=== 50. Kinh Gốc (Mūlasuttaṃ)
+=== 1. Phẩm Thứ Nhất (Paṭhamavaggo)
+
+==== 50. Kinh Gốc (Mūlasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba bất thiện căn này. Những gì là ba? Tham là bất thiện căn, sân là bất thiện căn, si là bất thiện căn — này các thầy, đó là ba bất thiện căn." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Tham, sân và si \
@@ -1076,7 +1082,7 @@ chúng sanh ra từ chính mình, \
 như trái chín hại cây lõi vỏ." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 51. Kinh Giới (Dhātusuttaṃ)
+==== 51. Kinh Giới (Dhātusuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba giới này. Những gì là ba? Sắc giới, vô sắc giới, diệt giới — này các thầy, đó là ba giới." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Liễu tri sắc giới, \
@@ -1090,7 +1096,7 @@ bậc Chánh Đẳng Giác thuyết \
 đạo lộ không sầu, không bụi." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 52. Kinh Thọ (Paṭhamavedanāsuttaṃ)
+==== 52. Kinh Thọ (Paṭhamavedanāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba thọ này. Những gì là ba? Lạc thọ, khổ thọ, bất khổ bất lạc thọ — này các thầy, đó là ba thọ." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Định tĩnh, tỉnh giác, \
@@ -1103,7 +1109,7 @@ do đoạn tận các thọ, Tỷ-kheo \
 không còn đói khát, đã hoàn toàn tịch diệt." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 53. Kinh Thọ (Dutiyavedanāsuttaṃ)
+==== 53. Kinh Thọ (Dutiyavedanāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba thọ này. Những gì là ba? Lạc thọ, khổ thọ, bất khổ bất lạc thọ. Này các thầy, lạc thọ cần được nhìn là khổ; khổ thọ cần được nhìn là mũi tên; bất khổ bất lạc thọ cần được nhìn là vô thường. Này các thầy, khi nào Tỷ-kheo đã nhìn lạc thọ là khổ, khổ thọ là mũi tên, bất khổ bất lạc thọ là vô thường, vị ấy được gọi là 'Tỷ-kheo Thánh, thấy đúng, đã cắt đứt ái, đã tháo kiết sử, do chánh ngộ mạn, đã làm chấm dứt khổ'." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Ai đã thấy lạc là khổ, \
@@ -1116,7 +1122,7 @@ vì giải thoát ở đó; \
 thật sự là ẩn sĩ đã vượt các phối hợp." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 54. Kinh Tầm Cầu (Paṭhamaesanāsuttaṃ)
+==== 54. Kinh Tầm Cầu (Paṭhamaesanāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba tầm cầu này. Những gì là ba? Tầm cầu dục, tầm cầu hữu, tầm cầu Phạm hạnh — này các thầy, đó là ba tầm cầu." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Định tĩnh, tỉnh giác, \
@@ -1129,7 +1135,7 @@ do đoạn tận các tầm cầu, Tỷ-kheo \
 không còn đói khát, đã hoàn toàn tịch diệt." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 55. Kinh Tầm Cầu (Dutiyaesanāsuttaṃ)
+==== 55. Kinh Tầm Cầu (Dutiyaesanāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba tầm cầu này. Những gì là ba? Tầm cầu dục, tầm cầu hữu, tầm cầu Phạm hạnh — này các thầy, đó là ba tầm cầu." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Tầm cầu dục, tầm cầu hữu, \
@@ -1144,7 +1150,7 @@ do đoạn tận các tầm cầu, Tỷ-kheo \
 không còn mong cầu, không còn nghi hoặc." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 56. Kinh Lậu Hoặc (Paṭhamaāsavasuttaṃ)
+==== 56. Kinh Lậu Hoặc (Paṭhamaāsavasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba lậu hoặc này. Những gì là ba? Dục lậu, hữu lậu, vô minh lậu — này các thầy, đó là ba lậu hoặc." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Định tĩnh, tỉnh giác, \
@@ -1157,7 +1163,7 @@ do đoạn tận các lậu hoặc, Tỷ-kheo \
 không còn đói khát, đã hoàn toàn tịch diệt." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 57. Kinh Lậu Hoặc (Dutiyaāsavasuttaṃ)
+==== 57. Kinh Lậu Hoặc (Dutiyaāsavasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba lậu hoặc này. Những gì là ba? Dục lậu, hữu lậu, vô minh lậu — này các thầy, đó là ba lậu hoặc." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Vị nào dục lậu đã đoạn, \
@@ -1168,7 +1174,7 @@ mang thân cuối cùng, \
 đã thắng Ma cùng quân ma." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 58. Kinh Ái (Taṇhāsuttaṃ)
+==== 58. Kinh Ái (Taṇhāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba ái này. Những gì là ba? Dục ái, hữu ái, phi hữu ái — này các thầy, đó là ba ái." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Bị trói bởi ái phối, \
@@ -1183,7 +1189,7 @@ họ thật sự đã sang bờ kia ở đời, \
 những vị đã đạt sự đoạn tận các lậu hoặc." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 59. Kinh Cảnh Giới Ác Ma (Māradheyyasuttaṃ)
+==== 59. Kinh Cảnh Giới Ác Ma (Māradheyyasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, Tỷ-kheo đầy đủ ba pháp thì vượt qua cảnh giới Ma, chói sáng như mặt trời. Những gì là ba? Ở đây, này các thầy, Tỷ-kheo đầy đủ giới uẩn vô học, đầy đủ định uẩn vô học, đầy đủ tuệ uẩn vô học — này các thầy, Tỷ-kheo đầy đủ ba pháp ấy thì vượt qua cảnh giới Ma, chói sáng như mặt trời." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Giới, định và tuệ, \
@@ -1201,7 +1207,9 @@ hai Tầm Cầu và hai Lậu; \
 Ái rồi Cảnh Giới Ác Ma — \
 gọi là phẩm thứ nhất, tối thắng.
 
-=== 60. Kinh Phước Sự (Puññakiriyavatthusuttaṃ)
+=== 2. Phẩm Thứ Hai (Dutiyavaggo)
+
+==== 60. Kinh Phước Sự (Puññakiriyavatthusuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba phước sự này. Những gì là ba? Phước sự do bố thí, phước sự do giới, phước sự do tu tập — này các thầy, đó là ba phước sự." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Người ấy hãy học chính phước đức, \
@@ -1214,7 +1222,7 @@ bậc trí sanh vào \
 thế giới an lạc, không sân hại." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 61. Kinh Mắt (Cakkhusuttaṃ)
+==== 61. Kinh Mắt (Cakkhusuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba mắt này. Những gì là ba? Nhục nhãn, thiên nhãn, tuệ nhãn — này các thầy, đó là ba mắt." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Nhục nhãn, thiên nhãn, \
@@ -1229,7 +1237,7 @@ do chứng được mắt ấy, \
 người ta được giải thoát khỏi mọi khổ." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 62. Kinh Căn (Indriyasuttaṃ)
+==== 62. Kinh Căn (Indriyasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba căn này. Những gì là ba? Căn 'Tôi sẽ biết điều chưa biết', căn thắng trí, căn của bậc đã thắng trí — này các thầy, đó là ba căn." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Với vị hữu học đang học, \
@@ -1246,7 +1254,7 @@ mang thân cuối cùng, \
 đã thắng Ma cùng quân ma." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 63. Kinh Thời Phần (Addhāsuttaṃ)
+==== 63. Kinh Thời Phần (Addhāsuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba thời phần này. Những gì là ba? Thời phần quá khứ, thời phần vị lai, thời phần hiện tại — này các thầy, đó là ba thời phần." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Chúng sanh tưởng đến những gì có thể được nói tên, \
@@ -1263,7 +1271,7 @@ sống bằng sự quán sát, an trú pháp, \
 bậc đã đến chỗ hiểu biết không đi đến sự tính đếm." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 64. Kinh Ác Hạnh (Duccaritasuttaṃ)
+==== 64. Kinh Ác Hạnh (Duccaritasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba ác hạnh này. Những gì là ba? Thân ác hạnh, khẩu ác hạnh, ý ác hạnh — này các thầy, đó là ba ác hạnh." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Làm thân ác hạnh, \
@@ -1276,7 +1284,7 @@ sau khi thân hoại, kẻ kém tuệ \
 sanh vào địa ngục." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 65. Kinh Thiện Hạnh (Sucaritasuttaṃ)
+==== 65. Kinh Thiện Hạnh (Sucaritasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba thiện hạnh này. Những gì là ba? Thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh — này các thầy, đó là ba thiện hạnh." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Bỏ thân ác hạnh, \
@@ -1289,7 +1297,7 @@ sau khi thân hoại, người có tuệ \
 sanh vào thiên giới." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 66. Kinh Thanh Tịnh (Soceyyasuttaṃ)
+==== 66. Kinh Thanh Tịnh (Soceyyasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba sự thanh tịnh này. Những gì là ba? Thân thanh tịnh, khẩu thanh tịnh, ý thanh tịnh — này các thầy, đó là ba sự thanh tịnh." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Thanh tịnh thân, thanh tịnh khẩu, \
@@ -1298,7 +1306,7 @@ bậc thanh tịnh, đầy đủ sự thanh tịnh, \
 được gọi là người đã từ bỏ tất cả." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 67. Kinh Hạnh Ẩn Sĩ (Moneyyasuttaṃ)
+==== 67. Kinh Hạnh Ẩn Sĩ (Moneyyasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, có ba hạnh ẩn sĩ này. Những gì là ba? Thân hạnh ẩn sĩ, khẩu hạnh ẩn sĩ, ý hạnh ẩn sĩ — này các thầy, đó là ba hạnh ẩn sĩ." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Ẩn sĩ về thân, ẩn sĩ về khẩu, \
@@ -1307,7 +1315,7 @@ bậc ẩn sĩ đầy đủ hạnh ẩn sĩ, \
 được gọi là người đã rửa sạch điều ác." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 68. Kinh Tham (Paṭhamarāgasuttaṃ)
+==== 68. Kinh Tham (Paṭhamarāgasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, với ai tham chưa được từ bỏ, sân chưa được từ bỏ, si chưa được từ bỏ — này các thầy, vị ấy được gọi là 'bị Ma trói, bị tròng lưới Ma, bị Ác ma muốn làm gì thì làm'. Này các thầy, với ai tham đã được từ bỏ, sân đã được từ bỏ, si đã được từ bỏ — này các thầy, vị ấy được gọi là 'không bị Ma trói, đã cởi lưới Ma, không bị Ác ma muốn làm gì thì làm'." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Với ai tham, sân \
@@ -1318,7 +1326,7 @@ bậc Giác Ngộ, đã vượt hận thù và sợ hãi, \
 được gọi là người đã từ bỏ tất cả." \
 Ý này cũng được Thế Tôn thuyết; tôi đã nghe như vậy.
 
-=== 69. Kinh Tham (Dutiyarāgasuttaṃ)
+==== 69. Kinh Tham (Dutiyarāgasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã nghe như vậy. "Này các thầy, với Tỷ-kheo hay Tỷ-kheo-ni nào tham chưa được từ bỏ, sân chưa được từ bỏ, si chưa được từ bỏ — này các thầy, vị ấy được gọi là chưa vượt biển có sóng, có ba đào, có xoáy nước, có cá sấu, có quỷ rakkhasa. Này các thầy, với Tỷ-kheo hay Tỷ-kheo-ni nào tham đã được từ bỏ, sân đã được từ bỏ, si đã được từ bỏ — này các thầy, vị ấy được gọi là đã vượt biển có sóng, có ba đào, có xoáy nước, có cá sấu, có quỷ rakkhasa, đã sang, đã đến bờ kia, đứng trên đất liền, là Bà-la-môn." Thế Tôn đã nói ý ấy. Ở đây, điều ấy được nói như vầy: \
 "Với ai tham, sân \
@@ -2252,9 +2260,9 @@ những vị đã đạt sự đoạn tận lậu hoặc." \
 
 #strong[(Kinh thứ bảy.)]
 
-#strong[Kinh Thiện Giới]
+==== 97. Kinh Thiện Giới (Kalyāṇasīlasuttaṃ)
 
-#super[2] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
+#super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Tỷ-kheo thiện giới, thiện pháp, thiện tuệ,
 trong Pháp và Luật này được gọi là 'bậc hoàn toàn, đã sống xong, bậc
 thượng nhân'.
@@ -2266,7 +2274,7 @@ thọ trì và học tập trong các học giới. Như vậy, này các thầy
 là thiện giới. Ấy là thiện giới.
 
 Còn thiện pháp là thế nào? Ở đây, này các thầy, Tỷ-kheo sống chuyên tâm
-tu tập bảy nhóm pháp trợ đạo. Như vậy, này các thầy, Tỷ-kheo là thiện
+tu tập bảy pháp trợ giác ngộ. Như vậy, này các thầy, Tỷ-kheo là thiện
 pháp. Ấy là thiện giới, thiện pháp.
 
 Còn thiện tuệ là thế nào? Ở đây, này các thầy, Tỷ-kheo do đoạn tận các
@@ -2297,7 +2305,7 @@ không dính mắc với tất cả thế gian — \
 
 #strong[(Kinh thứ tám.)]
 
-==== 97. Kinh Bố Thí (Dānasuttaṃ)
+==== 98. Kinh Bố Thí (Dānasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, có hai sự bố thí: tài thí và pháp thí. Này
@@ -2322,7 +2330,7 @@ những vị không phóng dật trong giáo pháp Thiện Thệ." \
 
 #strong[(Kinh thứ chín.)]
 
-==== 98. Kinh Tam Minh (Tevijjasuttaṃ)
+==== 99. Kinh Tam Minh (Tevijjasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Ta tuyên bố Bà-la-môn tam minh theo pháp,
@@ -2392,7 +2400,9 @@ bố thí, với pháp — ấy là mười.
 
 == Chương Bốn Pháp (Catukkanipāto)
 
-=== 99. Kinh Tế Pháp Bà-la-môn (Brāhmaṇadhammayāgasuttaṃ)
+=== 1. Phẩm Tế Pháp Bà-la-môn (Brāhmaṇadhammayāgavaggo)
+
+==== 100. Kinh Tế Pháp Bà-la-môn (Brāhmaṇadhammayāgasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Ta là Bà-la-môn, đáng được thỉnh cầu, luôn
@@ -2422,7 +2432,7 @@ tối thắng giữa chư thiên và loài người, \
 
 #strong[(Kinh thứ nhất.)]
 
-=== 100. Kinh Dễ Được (Sulabhasuttaṃ)
+==== 101. Kinh Dễ Được (Sulabhasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, có bốn pháp này ít ỏi, dễ được, và chúng
@@ -2449,7 +2459,7 @@ biết đủ, không phóng dật." \
 
 #strong[(Kinh thứ hai.)]
 
-=== 101. Kinh Đoạn Lậu (Āsavakkhayasuttaṃ)
+==== 102. Kinh Đoạn Lậu (Āsavakkhayasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, Ta nói sự đoạn tận các lậu hoặc cho người
@@ -2478,7 +2488,7 @@ kẻ ngu không tuệ tri." \
 
 #strong[(Kinh thứ ba.)]
 
-=== 102. Kinh Sa-môn Bà-la-môn (Samaṇabrāhmaṇasuttaṃ)
+==== 103. Kinh Sa-môn Bà-la-môn (Samaṇabrāhmaṇasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, những Sa-môn hay Bà-la-môn nào không như
@@ -2522,7 +2532,7 @@ họ không còn đi đến sanh già." \
 
 #strong[(Kinh thứ tư.)]
 
-=== 103. Kinh Thành Tựu Giới (Sīlasampannasuttaṃ)
+==== 104. Kinh Thành Tựu Giới (Sīlasampannasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, những Tỷ-kheo thành tựu giới, thành tựu
@@ -2564,7 +2574,7 @@ không còn đi đến tái sanh." \
 
 #strong[(Kinh thứ năm.)]
 
-=== 104. Kinh Sanh Ái (Taṇhuppādasuttaṃ)
+==== 105. Kinh Sanh Ái (Taṇhuppādasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, có bốn sự sanh ái, chỗ ái của Tỷ-kheo khi
@@ -2586,7 +2596,7 @@ có niệm, hãy đi khất thực." \
 
 #strong[(Kinh thứ sáu.)]
 
-=== 105. Kinh Cùng Phạm Thiên (Sabrahmakasuttaṃ)
+==== 106. Kinh Cùng Phạm Thiên (Sabrahmakasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, những gia đình nào, đối với con cái, cha mẹ
@@ -2622,7 +2632,7 @@ sau khi chết vui thú cõi trời." \
 
 #strong[(Kinh thứ bảy.)]
 
-=== 106. Kinh Nhiều Công Đức (Bahukārasuttaṃ)
+==== 107. Kinh Nhiều Công Đức (Bahukārasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, các Bà-la-môn và gia chủ có nhiều công đức
@@ -2652,7 +2662,7 @@ hoan hỷ, còn ưa dục." \
 
 #strong[(Kinh thứ tám.)]
 
-=== 107. Kinh Lừa Dối (Kuhasuttaṃ)
+==== 108. Kinh Lừa Dối (Kuhasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, những Tỷ-kheo nào lừa dối, cứng cỏi, nịnh
@@ -2678,7 +2688,7 @@ do bậc Chánh Đẳng Giác thuyết." \
 
 #strong[(Kinh thứ chín.)]
 
-=== 108. Kinh Dòng Sông (Nadīsotasuttaṃ)
+==== 109. Kinh Dòng Sông (Nadīsotasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, ví như một người bị dòng sông cuốn đi, dòng
@@ -2709,7 +2719,7 @@ Vị ấy đạt minh, đã sống xong Phạm hạnh, \
 
 #strong[(Kinh thứ mười.)]
 
-=== 109. Kinh Đi (Carasuttaṃ)
+==== 110. Kinh Đi (Carasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, dù khi Tỷ-kheo đang đi, nếu dục tầm, sân
@@ -2778,7 +2788,7 @@ chạm đến Chánh giác tối thượng." \
 
 #strong[(Kinh thứ mười một.)]
 
-=== 110. Kinh Đầy Đủ Giới (Sampannasīlasuttaṃ)
+==== 111. Kinh Đầy Đủ Giới (Sampannasīlasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, hãy sống đầy đủ giới, đầy đủ giới bổn
@@ -2823,7 +2833,7 @@ thường xuyên, liên tục tinh tấn đã phát khởi, dốc lòng." Thế 
 ngồi có chế ngự, nằm có chế ngự; \
 Tỷ-kheo hãy co có chế ngự, \
 hãy duỗi có chế ngự. \
-Trên, ngang, phía sau, \
+Trên, ngang, phía dưới, \
 cho đến đâu là đường đi của thế gian, \
 hãy quán sát các pháp, \
 sanh diệt của các uẩn. \
@@ -2837,7 +2847,7 @@ Tỷ-kheo như thế ấy \
 
 #strong[(Kinh thứ mười hai.)]
 
-=== 111. Kinh Thế Gian (Lokasuttaṃ)
+==== 112. Kinh Thế Gian (Lokasuttaṃ)
 
 #super[1] Điều này được Thế Tôn thuyết, được bậc A-la-hán thuyết; tôi đã
 nghe như vậy. "Này các thầy, thế gian đã được Như Lai giác ngộ; Như Lai

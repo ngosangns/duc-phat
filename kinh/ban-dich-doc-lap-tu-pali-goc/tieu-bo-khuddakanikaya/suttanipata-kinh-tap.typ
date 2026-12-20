@@ -1204,8 +1204,8 @@ như sen không dính nước, \
 dẫn dắt người khác, không bị người khác dẫn — \
 bậc trí cũng nhận biết người ấy là ẩn sĩ.
 
-#super[8] Ai đứng vững như cột trụ khi bị dìm xuống, \
-khi người khác nói đến tận cùng lời lẽ; \
+#super[8] Ai đứng vững như cột trụ nơi bến tắm, \
+khi người khác nói hết lời chê bai; \
 người ấy hết tham, các căn khéo định — \
 bậc trí cũng nhận biết người ấy là ẩn sĩ.
 
@@ -1644,8 +1644,8 @@ họ gìn giữ kho tàng Phạm thiên.
 
 #super[3] Những gì được sửa soạn cho họ, \
 cơm đặt sẵn nơi cửa; \
-họ nghĩ rằng nên bố thí \
-vật được sửa soạn với lòng tin, cho những người đang tìm.
+người ta nghĩ nên dâng cho họ \
+vật được sửa soạn với lòng tin.
 
 #super[4] Với các loại y phục sắc màu, \
 với giường nằm và chỗ ở; \
@@ -1668,7 +1668,7 @@ họ cùng nhau ưa thích \
 sống chung chỉ bởi sự thương yêu lẫn nhau.
 
 #super[8] Ngoài thời ấy ra, \
-khi người chồng đã kiêng cho đến hết thời thụ thai; \
+khi không phải thời có thể thụ thai; \
 ở khoảng giữa, các Bà-la-môn \
 không đi đến pháp dâm dục.
 
@@ -1713,7 +1713,7 @@ dòng người này tăng trưởng trong an vui.
 
 #super[16] Nơi họ có sự đảo ngược, \
 thấy dần từ ít đến nhiều: \
-đội ngũ của vua, \
+vẻ huy hoàng của vua, \
 và những người nữ trang điểm.
 
 #super[17] Các xe thắng ngựa thuần chủng, \
@@ -1869,7 +1869,7 @@ bỏ cứng đầu, sống khiêm hạ; \
 nghĩa, pháp, thu thúc, Phạm hạnh — \
 hãy nhớ nghĩ và cũng hãy thực hành.
 
-#super[4] Lấy pháp làm vườn, ưa pháp, \
+#super[4] Vui trong pháp, yêu thích pháp, \
 an trú trong pháp, biết phân tích pháp; \
 chớ theo luận làm hỏng pháp, \
 hãy để những lời chân thật, khéo nói dẫn dắt.
@@ -3344,10 +3344,10 @@ vì vậy bậc trí không sầu, \
 không thấy cả hai đầu, \
 ông khóc than vô ích.
 
-#super[10] Nếu người đang khóc than \
-có thể mang lại chút lợi ích, \
-thì kẻ sáng suốt, \
-dù si mê tự hại mình, cũng nên làm vậy.
+#super[10] Nếu người si mê khóc than, tự hại mình \
+có thể nhờ đó được chút lợi ích, \
+thì người sáng suốt \
+cũng sẽ làm như vậy.
 
 #super[11] Không phải bằng khóc, bằng sầu \
 mà tâm đạt được an tịnh; \
@@ -3823,7 +3823,7 @@ bước vào lửa đang cháy rực.
 #super[13] Bị trùm bằng lưới, \
 tại đó chúng bị đánh bằng chày sắt; \
 đi vào bóng tối mù mịt, \
-rộng lớn như thân hình chúng.
+lan rộng như đám sương mù.
 
 #super[14] Rồi chúng bước vào vạc đồng \
 đang cháy rực lửa; \
@@ -3831,14 +3831,14 @@ chúng bị nấu trong ấy lâu dài, \
 trồi lên hụp xuống trong những vạc như lửa.
 
 #super[15] Rồi trong hỗn hợp mủ và máu, \
-kẻ làm tội bị nấu ở đó như thế nào? \
+kẻ làm tội bị nấu ở đó; \
 Hướng nào nó nằm xuống, \
 chỗ ấy nó bị ô nhiễm khi chạm vào.
 
 #super[16] Trong nước là chỗ ở của giòi, \
-kẻ làm tội bị nấu ở đó như thế nào? \
+kẻ làm tội bị nấu ở đó; \
 Không có bờ để đi tới, \
-vì tất cả đều bằng phẳng, quanh đều như cái thúng.
+vì chung quanh đều là những chum vạc như nhau.
 
 #super[17] Rừng lá kiếm thì sắc nhọn, \
 chúng bước vào, thân bị cắt đứt; \
@@ -4620,7 +4620,7 @@ thấy vậy, chớ ở tại gia.
 #super[3] Cái người nghĩ "cái này của ta" \
 cũng bị bỏ lại vì chết; \
 biết vậy, bậc trí, \
-người thuộc về Ta, chớ hướng về ngã sở.
+người đệ tử của Ta chớ hướng về ngã sở.
 
 #super[4] Như người gặp trong mộng, \
 thức rồi không còn thấy; \
@@ -6035,7 +6035,7 @@ ta nói: vị ấy đã vượt sanh già."
 "Tôi hỏi Ngài, xin Thế Tôn nói cho tôi — \
 bậc Đại sĩ, tôi khao khát lời Ngài; \
 nghe tiếng Ngài, \
-hãy học Niết-bàn cho chính mình."
+tôi sẽ học Niết-bàn cho chính mình."
 
 #super[2] Thế Tôn nói với Dhotaka: \
 "Vậy hãy tinh cần, \
@@ -6048,7 +6048,7 @@ Bà-la-môn không sở hữu đang đi; \
 tôi đảnh lễ Ngài, đấng Toàn nhãn, \
 bạch đấng Thích, hãy giải tôi khỏi các nghi."
 
-#super[4] "Ta không chịu giải thoát \
+#super[4] "Ta không thể giải thoát \
 một kẻ nghi nào trong đời, này Dhotaka; \
 biết pháp tối thắng, \
 ngươi hãy tự vượt dòng lũ này."
@@ -6347,12 +6347,12 @@ ta nói sự giải thoát nhờ thắng trí, \
 sự phá vô minh."
 
 #super[4] "Cái gì trói buộc thế gian, \
-cái gì là sự suy xét của nó; \
+cái gì làm nó vận hành; \
 do đoạn cái gì \
 được gọi là Niết-bàn?"
 
 #super[5] "Hỷ ái trói buộc thế gian, \
-suy xét thuộc tầm; \
+nó vận hành do tầm; \
 do đoạn khát ái \
 được gọi là Niết-bàn."
 
@@ -6455,7 +6455,7 @@ hãy bỏ khát ái để không còn tái sanh."
 
 #strong[(Hết Câu hỏi của thanh niên Piṅgiya, câu hỏi thứ mười sáu.)]
 
-#strong[Kệ tán thán Pārāyana]
+=== 72. Kệ Tán Thán Pārāyana (Pārāyanatthutigāthā)
 
 Thế Tôn đã nói như vậy, khi ngụ giữa dân Ma-kiệt-đà (Magadha) tại Pāsāṇaka cetiya; được mười sáu Bà-la-môn tùy tùng thỉnh, từng câu hỏi được hỏi, Ngài đã đáp. Nếu hiểu nghĩa, hiểu pháp dù chỉ một câu hỏi, rồi thực hành đúng pháp, người ấy sẽ đi đến bờ kia của già chết. Những pháp này đưa đến bờ kia; vì vậy pháp môn này có tên là Ba-la-diên (Pārāyana).
 
@@ -6496,7 +6496,7 @@ tu tập con đường tối thượng; \
 con đường ấy để đi đến bờ kia, \
 nên gọi là Pārāyana.
 
-#strong[Kệ tùy vịnh Pārāyana]
+=== 73. Kệ Tùy Vịnh Pārāyana (Pārāyanānugītigāthā)
 
 #super[12] Tôn giả Piṅgiya: \
 "Tôi sẽ tùy vịnh Pārāyana. \

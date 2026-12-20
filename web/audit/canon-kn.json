@@ -1,0 +1,4601 @@
+{
+ "source": "https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms/sutta/kn",
+ "commit": "8105c9fa86e604e7aa7399fc3b2453faceac9686",
+ "books": {
+  "khuddakapatha": {
+   "folder": "kp",
+   "count": 9,
+   "items": [
+    {
+     "n": 1,
+     "uid": "kp1",
+     "pali": "Saraṇattaya",
+     "path": [
+      "Khuddakapāṭha 1"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "kp2",
+     "pali": "Dasasikkhāpada",
+     "path": [
+      "Khuddakapāṭha 2"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "kp3",
+     "pali": "Dvattiṁsākāra",
+     "path": [
+      "Khuddakapāṭha 3"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "kp4",
+     "pali": "Kumārapañhā",
+     "path": [
+      "Khuddakapāṭha 4"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "kp5",
+     "pali": "Maṅgalasutta",
+     "path": [
+      "Khuddakapāṭha 5"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "kp6",
+     "pali": "Ratanasutta",
+     "path": [
+      "Khuddakapāṭha 6"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "kp7",
+     "pali": "Tirokuṭṭasutta",
+     "path": [
+      "Khuddakapāṭha 7"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "kp8",
+     "pali": "Nidhikaṇḍasutta",
+     "path": [
+      "Khuddakapāṭha 8"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "kp9",
+     "pali": "Mettasutta",
+     "path": [
+      "Khuddakapāṭha 9"
+     ]
+    }
+   ]
+  },
+  "dhammapada": {
+   "folder": "dhp",
+   "count": 26,
+   "items": [
+    {
+     "n": 1,
+     "uid": "dhp1-20",
+     "pali": "Yamakavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "dhp21-32",
+     "pali": "Appamādavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "dhp33-43",
+     "pali": "Cittavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "dhp44-59",
+     "pali": "Pupphavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "dhp60-75",
+     "pali": "Bālavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "dhp76-89",
+     "pali": "Paṇḍitavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "dhp90-99",
+     "pali": "Arahantavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "dhp100-115",
+     "pali": "Sahassavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "dhp116-128",
+     "pali": "Pāpavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "dhp129-145",
+     "pali": "Daṇḍavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "dhp146-156",
+     "pali": "Jarāvagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "dhp157-166",
+     "pali": "Attavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "dhp167-178",
+     "pali": "Lokavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "dhp179-196",
+     "pali": "Buddhavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "dhp197-208",
+     "pali": "Sukhavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "dhp209-220",
+     "pali": "Piyavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "dhp221-234",
+     "pali": "Kodhavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "dhp235-255",
+     "pali": "Malavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "dhp256-272",
+     "pali": "Dhammaṭṭhavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "dhp273-289",
+     "pali": "Maggavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "dhp290-305",
+     "pali": "Pakiṇṇakavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "dhp306-319",
+     "pali": "Nirayavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "dhp320-333",
+     "pali": "Nāgavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "dhp334-359",
+     "pali": "Taṇhāvagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "dhp360-382",
+     "pali": "Bhikkhuvagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "dhp383-423",
+     "pali": "Brāhmaṇavagga",
+     "path": [
+      "Khuddakanikāya",
+      "Dhammapada"
+     ]
+    }
+   ]
+  },
+  "udana": {
+   "folder": "ud",
+   "count": 80,
+   "items": [
+    {
+     "n": 1,
+     "uid": "ud1.1",
+     "pali": "Paṭhamabodhisutta",
+     "path": [
+      "Udāna 1.1"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "ud1.2",
+     "pali": "Dutiyabodhisutta",
+     "path": [
+      "Udāna 1.2"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "ud1.3",
+     "pali": "Tatiyabodhisutta",
+     "path": [
+      "Udāna 1.3"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "ud1.4",
+     "pali": "Huṁhuṅkasutta",
+     "path": [
+      "Udāna 1.4"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "ud1.5",
+     "pali": "Brāhmaṇasutta",
+     "path": [
+      "Udāna 1.5"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "ud1.6",
+     "pali": "Mahākassapasutta",
+     "path": [
+      "Udāna 1.6"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "ud1.7",
+     "pali": "Ajakalāpakasutta",
+     "path": [
+      "Udāna 1.7"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "ud1.8",
+     "pali": "Saṅgāmajisutta",
+     "path": [
+      "Udāna 1.8"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "ud1.9",
+     "pali": "Jaṭilasutta",
+     "path": [
+      "Udāna 1.9"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "ud1.10",
+     "pali": "Bāhiyasutta",
+     "path": [
+      "Udāna 1.10"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "ud2.1",
+     "pali": "Mucalindasutta",
+     "path": [
+      "Udāna 2.1"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "ud2.2",
+     "pali": "Rājasutta",
+     "path": [
+      "Udāna 2.2"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "ud2.3",
+     "pali": "Daṇḍasutta",
+     "path": [
+      "Udāna 2.3"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "ud2.4",
+     "pali": "Sakkārasutta",
+     "path": [
+      "Udāna 2.4"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "ud2.5",
+     "pali": "Upāsakasutta",
+     "path": [
+      "Udāna 2.5"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "ud2.6",
+     "pali": "Gabbhinīsutta",
+     "path": [
+      "Udāna 2.6"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "ud2.7",
+     "pali": "Ekaputtakasutta",
+     "path": [
+      "Udāna 2.7"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "ud2.8",
+     "pali": "Suppavāsāsutta",
+     "path": [
+      "Udāna 2.8"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "ud2.9",
+     "pali": "Visākhāsutta",
+     "path": [
+      "Udāna 2.9"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "ud2.10",
+     "pali": "Bhaddiyasutta",
+     "path": [
+      "Udāna 2.10"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "ud3.1",
+     "pali": "Kammavipākajasutta",
+     "path": [
+      "Udāna 3.1"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "ud3.2",
+     "pali": "Nandasutta",
+     "path": [
+      "Udāna 3.2"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "ud3.3",
+     "pali": "Yasojasutta",
+     "path": [
+      "Udāna 3.3"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "ud3.4",
+     "pali": "Sāriputtasutta",
+     "path": [
+      "Udāna 3.4"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "ud3.5",
+     "pali": "Mahāmoggallānasutta",
+     "path": [
+      "Udāna 3.5"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "ud3.6",
+     "pali": "Pilindavacchasutta",
+     "path": [
+      "Udāna 3.6"
+     ]
+    },
+    {
+     "n": 27,
+     "uid": "ud3.7",
+     "pali": "Sakkudānasutta",
+     "path": [
+      "Udāna 3.7"
+     ]
+    },
+    {
+     "n": 28,
+     "uid": "ud3.8",
+     "pali": "Piṇḍapātikasutta",
+     "path": [
+      "Udāna 3.8"
+     ]
+    },
+    {
+     "n": 29,
+     "uid": "ud3.9",
+     "pali": "Sippasutta",
+     "path": [
+      "Udāna 3.9"
+     ]
+    },
+    {
+     "n": 30,
+     "uid": "ud3.10",
+     "pali": "Lokasutta",
+     "path": [
+      "Udāna 3.10"
+     ]
+    },
+    {
+     "n": 31,
+     "uid": "ud4.1",
+     "pali": "Meghiyasutta",
+     "path": [
+      "Udāna 4.1"
+     ]
+    },
+    {
+     "n": 32,
+     "uid": "ud4.2",
+     "pali": "Uddhatasutta",
+     "path": [
+      "Udāna 4.2"
+     ]
+    },
+    {
+     "n": 33,
+     "uid": "ud4.3",
+     "pali": "Gopālakasutta",
+     "path": [
+      "Udāna 4.3"
+     ]
+    },
+    {
+     "n": 34,
+     "uid": "ud4.4",
+     "pali": "Yakkhapahārasutta",
+     "path": [
+      "Udāna 4.4"
+     ]
+    },
+    {
+     "n": 35,
+     "uid": "ud4.5",
+     "pali": "Nāgasutta",
+     "path": [
+      "Udāna 4.5"
+     ]
+    },
+    {
+     "n": 36,
+     "uid": "ud4.6",
+     "pali": "Piṇḍolasutta",
+     "path": [
+      "Udāna 4.6"
+     ]
+    },
+    {
+     "n": 37,
+     "uid": "ud4.7",
+     "pali": "Sāriputtasutta",
+     "path": [
+      "Udāna 4.7"
+     ]
+    },
+    {
+     "n": 38,
+     "uid": "ud4.8",
+     "pali": "Sundarīsutta",
+     "path": [
+      "Udāna 4.8"
+     ]
+    },
+    {
+     "n": 39,
+     "uid": "ud4.9",
+     "pali": "Upasenasutta",
+     "path": [
+      "Udāna 4.9"
+     ]
+    },
+    {
+     "n": 40,
+     "uid": "ud4.10",
+     "pali": "Sāriputtaupasamasutta",
+     "path": [
+      "Udāna 4.10"
+     ]
+    },
+    {
+     "n": 41,
+     "uid": "ud5.1",
+     "pali": "Piyatarasutta",
+     "path": [
+      "Udāna 5.1"
+     ]
+    },
+    {
+     "n": 42,
+     "uid": "ud5.2",
+     "pali": "Appāyukasutta",
+     "path": [
+      "Udāna 5.2"
+     ]
+    },
+    {
+     "n": 43,
+     "uid": "ud5.3",
+     "pali": "Suppabuddhakuṭṭhisutta",
+     "path": [
+      "Udāna 5.3"
+     ]
+    },
+    {
+     "n": 44,
+     "uid": "ud5.4",
+     "pali": "Kumārakasutta",
+     "path": [
+      "Udāna 5.4"
+     ]
+    },
+    {
+     "n": 45,
+     "uid": "ud5.5",
+     "pali": "Uposathasutta",
+     "path": [
+      "Udāna 5.5"
+     ]
+    },
+    {
+     "n": 46,
+     "uid": "ud5.6",
+     "pali": "Soṇasutta",
+     "path": [
+      "Udāna 5.6"
+     ]
+    },
+    {
+     "n": 47,
+     "uid": "ud5.7",
+     "pali": "Kaṅkhārevatasutta",
+     "path": [
+      "Udāna 5.7"
+     ]
+    },
+    {
+     "n": 48,
+     "uid": "ud5.8",
+     "pali": "Saṅghabhedasutta",
+     "path": [
+      "Udāna 5.8"
+     ]
+    },
+    {
+     "n": 49,
+     "uid": "ud5.9",
+     "pali": "Sadhāyamānasutta",
+     "path": [
+      "Udāna 5.9"
+     ]
+    },
+    {
+     "n": 50,
+     "uid": "ud5.10",
+     "pali": "Cūḷapanthakasutta",
+     "path": [
+      "Udāna 5.10"
+     ]
+    },
+    {
+     "n": 51,
+     "uid": "ud6.1",
+     "pali": "Āyusaṅkhārossajjanasutta",
+     "path": [
+      "Udāna 6.1"
+     ]
+    },
+    {
+     "n": 52,
+     "uid": "ud6.2",
+     "pali": "Sattajaṭilasutta",
+     "path": [
+      "Udāna 6.2"
+     ]
+    },
+    {
+     "n": 53,
+     "uid": "ud6.3",
+     "pali": "Paccavekkhaṇasutta",
+     "path": [
+      "Udāna 6.3"
+     ]
+    },
+    {
+     "n": 54,
+     "uid": "ud6.4",
+     "pali": "Paṭhamanānātitthiyasutta",
+     "path": [
+      "Udāna 6.4"
+     ]
+    },
+    {
+     "n": 55,
+     "uid": "ud6.5",
+     "pali": "Dutiyanānātitthiyasutta",
+     "path": [
+      "Udāna 6.5"
+     ]
+    },
+    {
+     "n": 56,
+     "uid": "ud6.6",
+     "pali": "Tatiyanānātitthiyasutta",
+     "path": [
+      "Udāna 6.6"
+     ]
+    },
+    {
+     "n": 57,
+     "uid": "ud6.7",
+     "pali": "Subhūtisutta",
+     "path": [
+      "Udāna 6.7"
+     ]
+    },
+    {
+     "n": 58,
+     "uid": "ud6.8",
+     "pali": "Gaṇikāsutta",
+     "path": [
+      "Udāna 6.8"
+     ]
+    },
+    {
+     "n": 59,
+     "uid": "ud6.9",
+     "pali": "Upātidhāvantisutta",
+     "path": [
+      "Udāna 6.9"
+     ]
+    },
+    {
+     "n": 60,
+     "uid": "ud6.10",
+     "pali": "Uppajjantisutta",
+     "path": [
+      "Udāna 6.10"
+     ]
+    },
+    {
+     "n": 61,
+     "uid": "ud7.1",
+     "pali": "Paṭhamalakuṇḍakabhaddiyasutta",
+     "path": [
+      "Udāna 7.1"
+     ]
+    },
+    {
+     "n": 62,
+     "uid": "ud7.2",
+     "pali": "Dutiyalakuṇḍakabhaddiyasutta",
+     "path": [
+      "Udāna 7.2"
+     ]
+    },
+    {
+     "n": 63,
+     "uid": "ud7.3",
+     "pali": "Paṭhamasattasutta",
+     "path": [
+      "Udāna 7.3"
+     ]
+    },
+    {
+     "n": 64,
+     "uid": "ud7.4",
+     "pali": "Dutiyasattasutta",
+     "path": [
+      "Udāna 7.4"
+     ]
+    },
+    {
+     "n": 65,
+     "uid": "ud7.5",
+     "pali": "Aparalakuṇḍakabhaddiyasutta",
+     "path": [
+      "Udāna 7.5"
+     ]
+    },
+    {
+     "n": 66,
+     "uid": "ud7.6",
+     "pali": "Taṇhāsaṅkhayasutta",
+     "path": [
+      "Udāna 7.6"
+     ]
+    },
+    {
+     "n": 67,
+     "uid": "ud7.7",
+     "pali": "Papañcakhayasutta",
+     "path": [
+      "Udāna 7.7"
+     ]
+    },
+    {
+     "n": 68,
+     "uid": "ud7.8",
+     "pali": "Kaccānasutta",
+     "path": [
+      "Udāna 7.8"
+     ]
+    },
+    {
+     "n": 69,
+     "uid": "ud7.9",
+     "pali": "Udapānasutta",
+     "path": [
+      "Udāna 7.9"
+     ]
+    },
+    {
+     "n": 70,
+     "uid": "ud7.10",
+     "pali": "Utenasutta",
+     "path": [
+      "Udāna 7.10"
+     ]
+    },
+    {
+     "n": 71,
+     "uid": "ud8.1",
+     "pali": "Paṭhamanibbānapaṭisaṁyuttasutta",
+     "path": [
+      "Udāna 8.1"
+     ]
+    },
+    {
+     "n": 72,
+     "uid": "ud8.2",
+     "pali": "Dutiyanibbānapaṭisaṁyuttasutta",
+     "path": [
+      "Udāna 8.2"
+     ]
+    },
+    {
+     "n": 73,
+     "uid": "ud8.3",
+     "pali": "Tatiyanibbānapaṭisaṁyuttasutta",
+     "path": [
+      "Udāna 8.3"
+     ]
+    },
+    {
+     "n": 74,
+     "uid": "ud8.4",
+     "pali": "Catutthanibbānapaṭisaṁyuttasutta",
+     "path": [
+      "Udāna 8.4"
+     ]
+    },
+    {
+     "n": 75,
+     "uid": "ud8.5",
+     "pali": "Cundasutta",
+     "path": [
+      "Udāna 8.5"
+     ]
+    },
+    {
+     "n": 76,
+     "uid": "ud8.6",
+     "pali": "Pāṭaligāmiyasutta",
+     "path": [
+      "Udāna 8.6"
+     ]
+    },
+    {
+     "n": 77,
+     "uid": "ud8.7",
+     "pali": "Dvidhāpathasutta",
+     "path": [
+      "Udāna 8.7"
+     ]
+    },
+    {
+     "n": 78,
+     "uid": "ud8.8",
+     "pali": "Visākhāsutta",
+     "path": [
+      "Udāna 8.8"
+     ]
+    },
+    {
+     "n": 79,
+     "uid": "ud8.9",
+     "pali": "Paṭhamadabbasutta",
+     "path": [
+      "Udāna 8.9"
+     ]
+    },
+    {
+     "n": 80,
+     "uid": "ud8.10",
+     "pali": "Dutiyadabbasutta",
+     "path": [
+      "Udāna 8.10"
+     ]
+    }
+   ]
+  },
+  "itivuttaka": {
+   "folder": "iti",
+   "count": 112,
+   "items": [
+    {
+     "n": 1,
+     "uid": "iti1",
+     "pali": "Lobhasutta",
+     "path": [
+      "Itivuttaka 1",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "iti2",
+     "pali": "Dosasutta",
+     "path": [
+      "Itivuttaka 2",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "iti3",
+     "pali": "Mohasutta",
+     "path": [
+      "Itivuttaka 3",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "iti4",
+     "pali": "Kodhasutta",
+     "path": [
+      "Itivuttaka 4",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "iti5",
+     "pali": "Makkhasutta",
+     "path": [
+      "Itivuttaka 5",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "iti6",
+     "pali": "Mānasutta",
+     "path": [
+      "Itivuttaka 6",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "iti7",
+     "pali": "Sabbapariññāsutta",
+     "path": [
+      "Itivuttaka 7",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "iti8",
+     "pali": "Mānapariññāsutta",
+     "path": [
+      "Itivuttaka 8",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "iti9",
+     "pali": "Lobhapariññāsutta",
+     "path": [
+      "Itivuttaka 9",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "iti10",
+     "pali": "Dosapariññāsutta",
+     "path": [
+      "Itivuttaka 10",
+      "Ekakanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "iti11",
+     "pali": "Mohapariññāsutta",
+     "path": [
+      "Itivuttaka 11",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "iti12",
+     "pali": "Kodhapariññāsutta",
+     "path": [
+      "Itivuttaka 12",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "iti13",
+     "pali": "Makkhapariññāsutta",
+     "path": [
+      "Itivuttaka 13",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "iti14",
+     "pali": "Avijjānīvaraṇasutta",
+     "path": [
+      "Itivuttaka 14",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "iti15",
+     "pali": "Taṇhāsaṁyojanasutta",
+     "path": [
+      "Itivuttaka 15",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "iti16",
+     "pali": "Paṭhamasekhasutta",
+     "path": [
+      "Itivuttaka 16",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "iti17",
+     "pali": "Dutiyasekhasutta",
+     "path": [
+      "Itivuttaka 17",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "iti18",
+     "pali": "Saṅghabhedasutta",
+     "path": [
+      "Itivuttaka 18",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "iti19",
+     "pali": "Saṅghasāmaggīsutta",
+     "path": [
+      "Itivuttaka 19",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "iti20",
+     "pali": "Paduṭṭhacittasutta",
+     "path": [
+      "Itivuttaka 20",
+      "Ekakanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "iti21",
+     "pali": "Pasannacittasutta",
+     "path": [
+      "Itivuttaka 21",
+      "Ekakanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "iti22",
+     "pali": "Mettasutta",
+     "path": [
+      "Itivuttaka 22",
+      "Ekakanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "iti23",
+     "pali": "Ubhayatthasutta",
+     "path": [
+      "Itivuttaka 23",
+      "Ekakanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "iti24",
+     "pali": "Aṭṭhipuñjasutta",
+     "path": [
+      "Itivuttaka 24",
+      "Ekakanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "iti25",
+     "pali": "Musāvādasutta",
+     "path": [
+      "Itivuttaka 25",
+      "Ekakanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "iti26",
+     "pali": "Dānasutta",
+     "path": [
+      "Itivuttaka 26",
+      "Ekakanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 27,
+     "uid": "iti27",
+     "pali": "Mettābhāvanāsutta",
+     "path": [
+      "Itivuttaka 27",
+      "Ekakanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 28,
+     "uid": "iti28",
+     "pali": "Dukkhavihārasutta",
+     "path": [
+      "Itivuttaka 28",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 29,
+     "uid": "iti29",
+     "pali": "Sukhavihārasutta",
+     "path": [
+      "Itivuttaka 29",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 30,
+     "uid": "iti30",
+     "pali": "Tapanīyasutta",
+     "path": [
+      "Itivuttaka 30",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 31,
+     "uid": "iti31",
+     "pali": "Atapanīyasutta",
+     "path": [
+      "Itivuttaka 31",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 32,
+     "uid": "iti32",
+     "pali": "Paṭhamasīlasutta",
+     "path": [
+      "Itivuttaka 32",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 33,
+     "uid": "iti33",
+     "pali": "Dutiyasīlasutta",
+     "path": [
+      "Itivuttaka 33",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 34,
+     "uid": "iti34",
+     "pali": "Ātāpīsutta",
+     "path": [
+      "Itivuttaka 34",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 35,
+     "uid": "iti35",
+     "pali": "Paṭhamajananakuhanasutta",
+     "path": [
+      "Itivuttaka 35",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 36,
+     "uid": "iti36",
+     "pali": "Dutiyajananakuhanasutta",
+     "path": [
+      "Itivuttaka 36",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 37,
+     "uid": "iti37",
+     "pali": "Somanassasutta",
+     "path": [
+      "Itivuttaka 37",
+      "Dukanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 38,
+     "uid": "iti38",
+     "pali": "Vitakkasutta",
+     "path": [
+      "Itivuttaka 38",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 39,
+     "uid": "iti39",
+     "pali": "Desanāsutta",
+     "path": [
+      "Itivuttaka 39",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 40,
+     "uid": "iti40",
+     "pali": "Vijjāsutta",
+     "path": [
+      "Itivuttaka 40",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 41,
+     "uid": "iti41",
+     "pali": "Paññāparihīnasutta",
+     "path": [
+      "Itivuttaka 41",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 42,
+     "uid": "iti42",
+     "pali": "Sukkadhammasutta",
+     "path": [
+      "Itivuttaka 42",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 43,
+     "uid": "iti43",
+     "pali": "Ajātasutta",
+     "path": [
+      "Itivuttaka 43",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 44,
+     "uid": "iti44",
+     "pali": "Nibbānadhātusutta",
+     "path": [
+      "Itivuttaka 44",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 45,
+     "uid": "iti45",
+     "pali": "Paṭisallānasutta",
+     "path": [
+      "Itivuttaka 45",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 46,
+     "uid": "iti46",
+     "pali": "Sikkhānisaṁsasutta",
+     "path": [
+      "Itivuttaka 46",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 47,
+     "uid": "iti47",
+     "pali": "Jāgariyasutta",
+     "path": [
+      "Itivuttaka 47",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 48,
+     "uid": "iti48",
+     "pali": "Āpāyikasutta",
+     "path": [
+      "Itivuttaka 48",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 49,
+     "uid": "iti49",
+     "pali": "Diṭṭhigatasutta",
+     "path": [
+      "Itivuttaka 49",
+      "Dukanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 50,
+     "uid": "iti50",
+     "pali": "Mūlasutta",
+     "path": [
+      "Itivuttaka 50",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 51,
+     "uid": "iti51",
+     "pali": "Dhātusutta",
+     "path": [
+      "Itivuttaka 51",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 52,
+     "uid": "iti52",
+     "pali": "Paṭhamavedanāsutta",
+     "path": [
+      "Itivuttaka 52",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 53,
+     "uid": "iti53",
+     "pali": "Dutiyavedanāsutta",
+     "path": [
+      "Itivuttaka 53",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 54,
+     "uid": "iti54",
+     "pali": "Paṭhamaesanāsutta",
+     "path": [
+      "Itivuttaka 54",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 55,
+     "uid": "iti55",
+     "pali": "Dutiyaesanāsutta",
+     "path": [
+      "Itivuttaka 55",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 56,
+     "uid": "iti56",
+     "pali": "Paṭhamaāsavasutta",
+     "path": [
+      "Itivuttaka 56",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 57,
+     "uid": "iti57",
+     "pali": "Dutiyaāsavasutta",
+     "path": [
+      "Itivuttaka 57",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 58,
+     "uid": "iti58",
+     "pali": "Taṇhāsutta",
+     "path": [
+      "Itivuttaka 58",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 59,
+     "uid": "iti59",
+     "pali": "Māradheyyasutta",
+     "path": [
+      "Itivuttaka 59",
+      "Tikanipāta",
+      "Paṭhamavagga"
+     ]
+    },
+    {
+     "n": 60,
+     "uid": "iti60",
+     "pali": "Puññakiriyavatthusutta",
+     "path": [
+      "Itivuttaka 60",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 61,
+     "uid": "iti61",
+     "pali": "Cakkhusutta",
+     "path": [
+      "Itivuttaka 61",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 62,
+     "uid": "iti62",
+     "pali": "Indriyasutta",
+     "path": [
+      "Itivuttaka 62",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 63,
+     "uid": "iti63",
+     "pali": "Addhāsutta",
+     "path": [
+      "Itivuttaka 63",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 64,
+     "uid": "iti64",
+     "pali": "Duccaritasutta",
+     "path": [
+      "Itivuttaka 64",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 65,
+     "uid": "iti65",
+     "pali": "Sucaritasutta",
+     "path": [
+      "Itivuttaka 65",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 66,
+     "uid": "iti66",
+     "pali": "Soceyyasutta",
+     "path": [
+      "Itivuttaka 66",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 67,
+     "uid": "iti67",
+     "pali": "Moneyyasutta",
+     "path": [
+      "Itivuttaka 67",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 68,
+     "uid": "iti68",
+     "pali": "Paṭhamarāgasutta",
+     "path": [
+      "Itivuttaka 68",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 69,
+     "uid": "iti69",
+     "pali": "Dutiyarāgasutta",
+     "path": [
+      "Itivuttaka 69",
+      "Tikanipāta",
+      "Dutiyavagga"
+     ]
+    },
+    {
+     "n": 70,
+     "uid": "iti70",
+     "pali": "Micchādiṭṭhikasutta",
+     "path": [
+      "Itivuttaka 70",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 71,
+     "uid": "iti71",
+     "pali": "Sammādiṭṭhikasutta",
+     "path": [
+      "Itivuttaka 71",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 72,
+     "uid": "iti72",
+     "pali": "Nissaraṇiyasutta",
+     "path": [
+      "Itivuttaka 72",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 73,
+     "uid": "iti73",
+     "pali": "Santatarasutta",
+     "path": [
+      "Itivuttaka 73",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 74,
+     "uid": "iti74",
+     "pali": "Puttasutta",
+     "path": [
+      "Itivuttaka 74",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 75,
+     "uid": "iti75",
+     "pali": "Avuṭṭhikasutta",
+     "path": [
+      "Itivuttaka 75",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 76,
+     "uid": "iti76",
+     "pali": "Sukhapatthanāsutta",
+     "path": [
+      "Itivuttaka 76",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 77,
+     "uid": "iti77",
+     "pali": "Bhidurasutta",
+     "path": [
+      "Itivuttaka 77",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 78,
+     "uid": "iti78",
+     "pali": "Dhātusosaṁsandanasutta",
+     "path": [
+      "Itivuttaka 78",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 79,
+     "uid": "iti79",
+     "pali": "Parihānasutta",
+     "path": [
+      "Itivuttaka 79",
+      "Tikanipāta",
+      "Tatiyavagga"
+     ]
+    },
+    {
+     "n": 80,
+     "uid": "iti80",
+     "pali": "Vitakkasutta",
+     "path": [
+      "Itivuttaka 80",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 81,
+     "uid": "iti81",
+     "pali": "Sakkārasutta",
+     "path": [
+      "Itivuttaka 81",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 82,
+     "uid": "iti82",
+     "pali": "Devasaddasutta",
+     "path": [
+      "Itivuttaka 82",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 83,
+     "uid": "iti83",
+     "pali": "Pañcapubbanimittasutta",
+     "path": [
+      "Itivuttaka 83",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 84,
+     "uid": "iti84",
+     "pali": "Bahujanahitasutta",
+     "path": [
+      "Itivuttaka 84",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 85,
+     "uid": "iti85",
+     "pali": "Asubhānupassīsutta",
+     "path": [
+      "Itivuttaka 85",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 86,
+     "uid": "iti86",
+     "pali": "Dhammānudhammapaṭipannasutta",
+     "path": [
+      "Itivuttaka 86",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 87,
+     "uid": "iti87",
+     "pali": "Andhakaraṇasutta",
+     "path": [
+      "Itivuttaka 87",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 88,
+     "uid": "iti88",
+     "pali": "Antarāmalasutta",
+     "path": [
+      "Itivuttaka 88",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 89,
+     "uid": "iti89",
+     "pali": "Devadattasutta",
+     "path": [
+      "Itivuttaka 89",
+      "Tikanipāta",
+      "Catutthavagga"
+     ]
+    },
+    {
+     "n": 90,
+     "uid": "iti90",
+     "pali": "Aggappasādasutta",
+     "path": [
+      "Itivuttaka 90",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 91,
+     "uid": "iti91",
+     "pali": "Jīvikasutta",
+     "path": [
+      "Itivuttaka 91",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 92,
+     "uid": "iti92",
+     "pali": "Saṅghāṭikaṇṇasutta",
+     "path": [
+      "Itivuttaka 92",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 93,
+     "uid": "iti93",
+     "pali": "Aggisutta",
+     "path": [
+      "Itivuttaka 93",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 94,
+     "uid": "iti94",
+     "pali": "Upaparikkhasutta",
+     "path": [
+      "Itivuttaka 94",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 95,
+     "uid": "iti95",
+     "pali": "Kāmūpapattisutta",
+     "path": [
+      "Itivuttaka 95",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 96,
+     "uid": "iti96",
+     "pali": "Kāmayogasutta",
+     "path": [
+      "Itivuttaka 96",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 97,
+     "uid": "iti97",
+     "pali": "Kalyāṇasīlasutta",
+     "path": [
+      "Itivuttaka 97",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 98,
+     "uid": "iti98",
+     "pali": "Dānasutta",
+     "path": [
+      "Itivuttaka 98",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 99,
+     "uid": "iti99",
+     "pali": "Tevijjasutta",
+     "path": [
+      "Itivuttaka 99",
+      "Tikanipāta",
+      "Pañcamavagga"
+     ]
+    },
+    {
+     "n": 100,
+     "uid": "iti100",
+     "pali": "Brāhmaṇadhammayāgasutta",
+     "path": [
+      "Itivuttaka 100",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 101,
+     "uid": "iti101",
+     "pali": "Sulabhasutta",
+     "path": [
+      "Itivuttaka 101",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 102,
+     "uid": "iti102",
+     "pali": "Āsavakkhayasutta",
+     "path": [
+      "Itivuttaka 102",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 103,
+     "uid": "iti103",
+     "pali": "Samaṇabrāhmaṇasutta",
+     "path": [
+      "Itivuttaka 103",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 104,
+     "uid": "iti104",
+     "pali": "Sīlasampannasutta",
+     "path": [
+      "Itivuttaka 104",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 105,
+     "uid": "iti105",
+     "pali": "Taṇhuppādasutta",
+     "path": [
+      "Itivuttaka 105",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 106,
+     "uid": "iti106",
+     "pali": "Sabrahmakasutta",
+     "path": [
+      "Itivuttaka 106",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 107,
+     "uid": "iti107",
+     "pali": "Bahukārasutta",
+     "path": [
+      "Itivuttaka 107",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 108,
+     "uid": "iti108",
+     "pali": "Kuhasutta",
+     "path": [
+      "Itivuttaka 108",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 109,
+     "uid": "iti109",
+     "pali": "Nadīsotasutta",
+     "path": [
+      "Itivuttaka 109",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 110,
+     "uid": "iti110",
+     "pali": "Carasutta",
+     "path": [
+      "Itivuttaka 110",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 111,
+     "uid": "iti111",
+     "pali": "Sampannasīlasutta",
+     "path": [
+      "Itivuttaka 111",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    },
+    {
+     "n": 112,
+     "uid": "iti112",
+     "pali": "Lokasutta",
+     "path": [
+      "Itivuttaka 112",
+      "Catukkanipāta",
+      "Brāhmaṇadhammayāgavagga"
+     ]
+    }
+   ]
+  },
+  "suttanipata": {
+   "folder": "snp",
+   "count": 73,
+   "items": [
+    {
+     "n": 1,
+     "uid": "snp1.1",
+     "pali": "Uragasutta",
+     "path": [
+      "Sutta Nipāta 1.1"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "snp1.2",
+     "pali": "Dhaniyasutta",
+     "path": [
+      "Sutta Nipāta 1.2"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "snp1.3",
+     "pali": "Khaggavisāṇasutta",
+     "path": [
+      "Sutta Nipāta 1.3"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "snp1.4",
+     "pali": "Kasibhāradvājasutta",
+     "path": [
+      "Sutta Nipāta 1.4"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "snp1.5",
+     "pali": "Cundasutta",
+     "path": [
+      "Sutta Nipāta 1.5"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "snp1.6",
+     "pali": "Parābhavasutta",
+     "path": [
+      "Sutta Nipāta 1.6"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "snp1.7",
+     "pali": "Vasalasutta",
+     "path": [
+      "Sutta Nipāta 1.7"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "snp1.8",
+     "pali": "Mettasutta",
+     "path": [
+      "Sutta Nipāta 1.8"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "snp1.9",
+     "pali": "Hemavatasutta",
+     "path": [
+      "Sutta Nipāta 1.9"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "snp1.10",
+     "pali": "Āḷavakasutta",
+     "path": [
+      "Sutta Nipāta 1.10"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "snp1.11",
+     "pali": "Vijayasutta",
+     "path": [
+      "Sutta Nipāta 1.11"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "snp1.12",
+     "pali": "Munisutta",
+     "path": [
+      "Sutta Nipāta 1.12"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "snp2.1",
+     "pali": "Ratanasutta",
+     "path": [
+      "Sutta Nipāta 2.1"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "snp2.2",
+     "pali": "Āmagandhasutta",
+     "path": [
+      "Sutta Nipāta 2.2"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "snp2.3",
+     "pali": "Hirisutta",
+     "path": [
+      "Sutta Nipāta 2.3"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "snp2.4",
+     "pali": "Maṅgalasutta",
+     "path": [
+      "Sutta Nipāta 2.4"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "snp2.5",
+     "pali": "Sūcilomasutta",
+     "path": [
+      "Sutta Nipāta 2.5"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "snp2.6",
+     "pali": "Kapilasutta (dhammacariyasutta)",
+     "path": [
+      "Sutta Nipāta 2.6"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "snp2.7",
+     "pali": "Brāhmaṇadhammikasutta",
+     "path": [
+      "Sutta Nipāta 2.7"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "snp2.8",
+     "pali": "Dhamma (nāvā) sutta",
+     "path": [
+      "Sutta Nipāta 2.8"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "snp2.9",
+     "pali": "Kiṁsīlasutta",
+     "path": [
+      "Sutta Nipāta 2.9"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "snp2.10",
+     "pali": "Uṭṭhānasutta",
+     "path": [
+      "Sutta Nipāta 2.10"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "snp2.11",
+     "pali": "Rāhulasutta",
+     "path": [
+      "Sutta Nipāta 2.11"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "snp2.12",
+     "pali": "Nigrodhakappa (vaṅgīsa) sutta",
+     "path": [
+      "Sutta Nipāta 2.12"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "snp2.13",
+     "pali": "Sammāparibbājanīyasutta",
+     "path": [
+      "Sutta Nipāta 2.13"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "snp2.14",
+     "pali": "Dhammikasutta",
+     "path": [
+      "Sutta Nipāta 2.14"
+     ]
+    },
+    {
+     "n": 27,
+     "uid": "snp3.1",
+     "pali": "Pabbajjāsutta",
+     "path": [
+      "Sutta Nipāta 3.1"
+     ]
+    },
+    {
+     "n": 28,
+     "uid": "snp3.2",
+     "pali": "Padhānasutta",
+     "path": [
+      "Sutta Nipāta 3.2"
+     ]
+    },
+    {
+     "n": 29,
+     "uid": "snp3.3",
+     "pali": "Subhāsitasutta",
+     "path": [
+      "Sutta Nipāta 3.3"
+     ]
+    },
+    {
+     "n": 30,
+     "uid": "snp3.4",
+     "pali": "Pūraḷāsa (sundarikabhāradvāja) sutta",
+     "path": [
+      "Sutta Nipāta 3.4"
+     ]
+    },
+    {
+     "n": 31,
+     "uid": "snp3.5",
+     "pali": "Māghasutta",
+     "path": [
+      "Sutta Nipāta 3.5"
+     ]
+    },
+    {
+     "n": 32,
+     "uid": "snp3.6",
+     "pali": "Sabhiyasutta",
+     "path": [
+      "Sutta Nipāta 3.6"
+     ]
+    },
+    {
+     "n": 33,
+     "uid": "snp3.7",
+     "pali": "Selasutta",
+     "path": [
+      "Sutta Nipāta 3.7"
+     ]
+    },
+    {
+     "n": 34,
+     "uid": "snp3.8",
+     "pali": "Sallasutta",
+     "path": [
+      "Sutta Nipāta 3.8"
+     ]
+    },
+    {
+     "n": 35,
+     "uid": "snp3.9",
+     "pali": "Vāseṭṭhasutta",
+     "path": [
+      "Sutta Nipāta 3.9"
+     ]
+    },
+    {
+     "n": 36,
+     "uid": "snp3.10",
+     "pali": "Kokālikasutta",
+     "path": [
+      "Sutta Nipāta 3.10"
+     ]
+    },
+    {
+     "n": 37,
+     "uid": "snp3.11",
+     "pali": "Nālakasutta",
+     "path": [
+      "Sutta Nipāta 3.11"
+     ]
+    },
+    {
+     "n": 38,
+     "uid": "snp3.12",
+     "pali": "Dvayatānupassanāsutta",
+     "path": [
+      "Sutta Nipāta 3.12"
+     ]
+    },
+    {
+     "n": 39,
+     "uid": "snp4.1",
+     "pali": "Kāmasutta",
+     "path": [
+      "Sutta Nipāta 4.1"
+     ]
+    },
+    {
+     "n": 40,
+     "uid": "snp4.2",
+     "pali": "Guhaṭṭhakasutta",
+     "path": [
+      "Sutta Nipāta 4.2"
+     ]
+    },
+    {
+     "n": 41,
+     "uid": "snp4.3",
+     "pali": "Duṭṭhaṭṭhakasutta",
+     "path": [
+      "Sutta Nipāta 4.3"
+     ]
+    },
+    {
+     "n": 42,
+     "uid": "snp4.4",
+     "pali": "Suddhaṭṭhakasutta",
+     "path": [
+      "Sutta Nipāta 4.4"
+     ]
+    },
+    {
+     "n": 43,
+     "uid": "snp4.5",
+     "pali": "Paramaṭṭhakasutta",
+     "path": [
+      "Sutta Nipāta 4.5"
+     ]
+    },
+    {
+     "n": 44,
+     "uid": "snp4.6",
+     "pali": "Jarāsutta",
+     "path": [
+      "Sutta Nipāta 4.6"
+     ]
+    },
+    {
+     "n": 45,
+     "uid": "snp4.7",
+     "pali": "Tissametteyyasutta",
+     "path": [
+      "Sutta Nipāta 4.7"
+     ]
+    },
+    {
+     "n": 46,
+     "uid": "snp4.8",
+     "pali": "Pasūrasutta",
+     "path": [
+      "Sutta Nipāta 4.8"
+     ]
+    },
+    {
+     "n": 47,
+     "uid": "snp4.9",
+     "pali": "Māgaṇḍiyasutta",
+     "path": [
+      "Sutta Nipāta 4.9"
+     ]
+    },
+    {
+     "n": 48,
+     "uid": "snp4.10",
+     "pali": "Purābhedasutta",
+     "path": [
+      "Sutta Nipāta 4.10"
+     ]
+    },
+    {
+     "n": 49,
+     "uid": "snp4.11",
+     "pali": "Kalahavivādasutta",
+     "path": [
+      "Sutta Nipāta 4.11"
+     ]
+    },
+    {
+     "n": 50,
+     "uid": "snp4.12",
+     "pali": "Cūḷabyūhasutta",
+     "path": [
+      "Sutta Nipāta 4.12"
+     ]
+    },
+    {
+     "n": 51,
+     "uid": "snp4.13",
+     "pali": "Mahābyūhasutta",
+     "path": [
+      "Sutta Nipāta 4.13"
+     ]
+    },
+    {
+     "n": 52,
+     "uid": "snp4.14",
+     "pali": "Tuvaṭakasutta",
+     "path": [
+      "Sutta Nipāta 4.14"
+     ]
+    },
+    {
+     "n": 53,
+     "uid": "snp4.15",
+     "pali": "Attadaṇḍasutta",
+     "path": [
+      "Sutta Nipāta 4.15"
+     ]
+    },
+    {
+     "n": 54,
+     "uid": "snp4.16",
+     "pali": "Sāriputtasutta",
+     "path": [
+      "Sutta Nipāta 4.16"
+     ]
+    },
+    {
+     "n": 55,
+     "uid": "snp5.1",
+     "pali": "Vatthugāthā",
+     "path": [
+      "Sutta Nipāta 5.1"
+     ]
+    },
+    {
+     "n": 56,
+     "uid": "snp5.2",
+     "pali": "Ajitamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.2"
+     ]
+    },
+    {
+     "n": 57,
+     "uid": "snp5.3",
+     "pali": "Tissametteyyamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.3"
+     ]
+    },
+    {
+     "n": 58,
+     "uid": "snp5.4",
+     "pali": "Puṇṇakamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.4"
+     ]
+    },
+    {
+     "n": 59,
+     "uid": "snp5.5",
+     "pali": "Mettagūmāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.5"
+     ]
+    },
+    {
+     "n": 60,
+     "uid": "snp5.6",
+     "pali": "Dhotakamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.6"
+     ]
+    },
+    {
+     "n": 61,
+     "uid": "snp5.7",
+     "pali": "Upasīvamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.7"
+     ]
+    },
+    {
+     "n": 62,
+     "uid": "snp5.8",
+     "pali": "Nandamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.8"
+     ]
+    },
+    {
+     "n": 63,
+     "uid": "snp5.9",
+     "pali": "Hemakamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.9"
+     ]
+    },
+    {
+     "n": 64,
+     "uid": "snp5.10",
+     "pali": "Todeyyamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.10"
+     ]
+    },
+    {
+     "n": 65,
+     "uid": "snp5.11",
+     "pali": "Kappamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.11"
+     ]
+    },
+    {
+     "n": 66,
+     "uid": "snp5.12",
+     "pali": "Jatukaṇṇimāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.12"
+     ]
+    },
+    {
+     "n": 67,
+     "uid": "snp5.13",
+     "pali": "Bhadrāvudhamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.13"
+     ]
+    },
+    {
+     "n": 68,
+     "uid": "snp5.14",
+     "pali": "Udayamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.14"
+     ]
+    },
+    {
+     "n": 69,
+     "uid": "snp5.15",
+     "pali": "Posālamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.15"
+     ]
+    },
+    {
+     "n": 70,
+     "uid": "snp5.16",
+     "pali": "Mogharājamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.16"
+     ]
+    },
+    {
+     "n": 71,
+     "uid": "snp5.17",
+     "pali": "Piṅgiyamāṇavapucchā",
+     "path": [
+      "Sutta Nipāta 5.17"
+     ]
+    },
+    {
+     "n": 72,
+     "uid": "snp5.18",
+     "pali": "Pārāyanatthutigāthā",
+     "path": [
+      "Sutta Nipāta 5.18"
+     ]
+    },
+    {
+     "n": 73,
+     "uid": "snp5.19",
+     "pali": "Pārāyanānugītigāthā",
+     "path": [
+      "Sutta Nipāta 5.19"
+     ]
+    }
+   ]
+  },
+  "vimanavatthu": {
+   "folder": "vv",
+   "count": 85,
+   "items": [
+    {
+     "n": 1,
+     "uid": "vv1",
+     "pali": "1. Paṭhamapīṭhavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "vv2",
+     "pali": "2. Dutiyapīṭhavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "vv3",
+     "pali": "3. Tatiyapīṭhavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "vv4",
+     "pali": "4. Catutthapīṭhavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "vv5",
+     "pali": "5. Kuñjaravimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "vv6",
+     "pali": "6. Paṭhamanāvāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "vv7",
+     "pali": "7. Dutiyanāvāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "vv8",
+     "pali": "8. Tatiyanāvāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "vv9",
+     "pali": "9. Dīpavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "vv10",
+     "pali": "10. Tiladakkhiṇavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "vv11",
+     "pali": "11. Paṭhamapatibbatāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "vv12",
+     "pali": "12. Dutiyapatibbatāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "vv13",
+     "pali": "13. Paṭhamasuṇisāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "vv14",
+     "pali": "14. Dutiyasuṇisāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "vv15",
+     "pali": "15. Uttarāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "vv16",
+     "pali": "16. Sirimāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "vv17",
+     "pali": "17. Kesakārīvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pīṭhavagga"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "vv18",
+     "pali": "1. Dāsivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "vv19",
+     "pali": "2. Lakhumāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "vv20",
+     "pali": "3. Ācāmadāyikāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "vv21",
+     "pali": "4. Caṇḍālivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "vv22",
+     "pali": "5. Bhadditthivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "vv23",
+     "pali": "6. Soṇadinnāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "vv24",
+     "pali": "7. Uposathāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "vv25",
+     "pali": "8. Niddāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "vv26",
+     "pali": "9. Suniddāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 27,
+     "uid": "vv27",
+     "pali": "10. Paṭhamabhikkhādāyikāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 28,
+     "uid": "vv28",
+     "pali": "11. Dutiyabhikkhādāyikāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Cittalatāvagga"
+     ]
+    },
+    {
+     "n": 29,
+     "uid": "vv29",
+     "pali": "1. Uḷāravimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 30,
+     "uid": "vv30",
+     "pali": "2. Ucchudāyikāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 31,
+     "uid": "vv31",
+     "pali": "3. Pallaṅkavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 32,
+     "uid": "vv32",
+     "pali": "4. Latāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 33,
+     "uid": "vv33",
+     "pali": "Guttilavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 34,
+     "uid": "vv34",
+     "pali": "6. Daddallavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 35,
+     "uid": "vv35",
+     "pali": "7. Pesavatīvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 36,
+     "uid": "vv36",
+     "pali": "8. Mallikāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 37,
+     "uid": "vv37",
+     "pali": "9. Visālakkhivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 38,
+     "uid": "vv38",
+     "pali": "10. Pāricchattakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Pāricchattakavagga"
+     ]
+    },
+    {
+     "n": 39,
+     "uid": "vv39",
+     "pali": "1. Mañjiṭṭhakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 40,
+     "uid": "vv40",
+     "pali": "2. Pabhassaravimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 41,
+     "uid": "vv41",
+     "pali": "3. Nāgavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 42,
+     "uid": "vv42",
+     "pali": "4. Alomavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 43,
+     "uid": "vv43",
+     "pali": "5. Kañjikadāyikāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 44,
+     "uid": "vv44",
+     "pali": "6. Vihāravimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 45,
+     "uid": "vv45",
+     "pali": "7. Caturitthivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 46,
+     "uid": "vv46",
+     "pali": "8. Ambavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 47,
+     "uid": "vv47",
+     "pali": "9. Pītavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 48,
+     "uid": "vv48",
+     "pali": "10. Ucchuvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 49,
+     "uid": "vv49",
+     "pali": "11. Vandanavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 50,
+     "uid": "vv50",
+     "pali": "12. Rajjumālāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Itthivimāna",
+      "Mañjiṭṭhakavagga"
+     ]
+    },
+    {
+     "n": 51,
+     "uid": "vv51",
+     "pali": "1. Maṇḍūkadevaputtavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 52,
+     "uid": "vv52",
+     "pali": "2. Revatīvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 53,
+     "uid": "vv53",
+     "pali": "3. Chattamāṇavakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 54,
+     "uid": "vv54",
+     "pali": "4. Kakkaṭakarasadāyakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 55,
+     "uid": "vv55",
+     "pali": "5. Dvārapālavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 56,
+     "uid": "vv56",
+     "pali": "6. Paṭhamakaraṇīyavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 57,
+     "uid": "vv57",
+     "pali": "7. Dutiyakaraṇīyavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 58,
+     "uid": "vv58",
+     "pali": "8. Paṭhamasūcivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 59,
+     "uid": "vv59",
+     "pali": "9. Dutiyasūcivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 60,
+     "uid": "vv60",
+     "pali": "10. Paṭhamanāgavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 61,
+     "uid": "vv61",
+     "pali": "11. Dutiyanāgavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 62,
+     "uid": "vv62",
+     "pali": "12. Tatiyanāgavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 63,
+     "uid": "vv63",
+     "pali": "13. Cūḷarathavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 64,
+     "uid": "vv64",
+     "pali": "14. Mahārathavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Mahārathavagga"
+     ]
+    },
+    {
+     "n": 65,
+     "uid": "vv65",
+     "pali": "1. Paṭhamaagāriyavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 66,
+     "uid": "vv66",
+     "pali": "2. Dutiyaagāriyavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 67,
+     "uid": "vv67",
+     "pali": "3. Phaladāyakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 68,
+     "uid": "vv68",
+     "pali": "4. Paṭhamaupassayadāyakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 69,
+     "uid": "vv69",
+     "pali": "5. Dutiyaupassayadāyakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 70,
+     "uid": "vv70",
+     "pali": "6. Bhikkhādāyakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 71,
+     "uid": "vv71",
+     "pali": "7. Yavapālakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 72,
+     "uid": "vv72",
+     "pali": "8. Paṭhamakuṇḍalīvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 73,
+     "uid": "vv73",
+     "pali": "9. Dutiyakuṇḍalīvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 74,
+     "uid": "vv74",
+     "pali": "10. (Uttara) Pāyāsivimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Pāyāsivagga"
+     ]
+    },
+    {
+     "n": 75,
+     "uid": "vv75",
+     "pali": "1. Cittalatāvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 76,
+     "uid": "vv76",
+     "pali": "2. Nandanavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 77,
+     "uid": "vv77",
+     "pali": "3. Maṇithūṇavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 78,
+     "uid": "vv78",
+     "pali": "4. Suvaṇṇavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 79,
+     "uid": "vv79",
+     "pali": "5. Ambavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 80,
+     "uid": "vv80",
+     "pali": "6. Gopālavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 81,
+     "uid": "vv81",
+     "pali": "7. Kaṇḍakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 82,
+     "uid": "vv82",
+     "pali": "8. Anekavaṇṇavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 83,
+     "uid": "vv83",
+     "pali": "9. Maṭṭhakuṇḍalīvimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 84,
+     "uid": "vv84",
+     "pali": "10. Serīsakavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    },
+    {
+     "n": 85,
+     "uid": "vv85",
+     "pali": "11. Sunikkhittavimānavatthu",
+     "path": [
+      "Vimānavatthu",
+      "Purisavimāna",
+      "Sunikkhittavagga"
+     ]
+    }
+   ]
+  },
+  "petavatthu": {
+   "folder": "pv",
+   "count": 51,
+   "items": [
+    {
+     "n": 1,
+     "uid": "pv1",
+     "pali": "1. Khettūpamapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "pv2",
+     "pali": "2. Sūkaramukhapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "pv3",
+     "pali": "3. Pūtimukhapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "pv4",
+     "pali": "4. Piṭṭhadhītalikapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "pv5",
+     "pali": "5. Tirokuṭṭapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "pv6",
+     "pali": "6. Pañcaputtakhādapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "pv7",
+     "pali": "7. Sattaputtakhādapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "pv8",
+     "pali": "8. Goṇapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "pv9",
+     "pali": "9. Mahāpesakārapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "pv10",
+     "pali": "10. Khallāṭiyapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "pv11",
+     "pali": "11. Nāgapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "pv12",
+     "pali": "12. Uragapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Uragavagga"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "pv13",
+     "pali": "1. Saṁsāramocakapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "pv14",
+     "pali": "2. Sāriputtattheramātupetivatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "pv15",
+     "pali": "3. Mattāpetivatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "pv16",
+     "pali": "4. Nandāpetivatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "pv17",
+     "pali": "5. Maṭṭhakuṇḍalīpetavatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "pv18",
+     "pali": "6. Kaṇhapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "pv19",
+     "pali": "7. Dhanapālaseṭṭhipetavatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "pv20",
+     "pali": "8. Cūḷaseṭṭhipetavatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "pv21",
+     "pali": "9. Aṅkurapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "pv22",
+     "pali": "10. Uttaramātupetivatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "pv23",
+     "pali": "11. Suttapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "pv24",
+     "pali": "12. Kaṇṇamuṇḍapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "pv25",
+     "pali": "13. Ubbaripetavatthu",
+     "path": [
+      "Petavatthu",
+      "Ubbarivagga"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "pv26",
+     "pali": "1. Abhijjamānapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 27,
+     "uid": "pv27",
+     "pali": "2. Sāṇavāsītherapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 28,
+     "uid": "pv28",
+     "pali": "3. Rathakārapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 29,
+     "uid": "pv29",
+     "pali": "4. Bhusapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 30,
+     "uid": "pv30",
+     "pali": "5. Kumārapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 31,
+     "uid": "pv31",
+     "pali": "6. Seriṇīpetivatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 32,
+     "uid": "pv32",
+     "pali": "7. Migaluddakapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 33,
+     "uid": "pv33",
+     "pali": "8. Dutiyamigaluddakapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 34,
+     "uid": "pv34",
+     "pali": "9. Kūṭavinicchayikapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 35,
+     "uid": "pv35",
+     "pali": "10. Dhātuvivaṇṇapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Cūḷavagga"
+     ]
+    },
+    {
+     "n": 36,
+     "uid": "pv36",
+     "pali": "1. Ambasakkarapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 37,
+     "uid": "pv37",
+     "pali": "2. Serīsakapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 38,
+     "uid": "pv38",
+     "pali": "3. Nandakapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 39,
+     "uid": "pv39",
+     "pali": "4. Revatīpetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 40,
+     "uid": "pv40",
+     "pali": "5. Ucchupetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 41,
+     "uid": "pv41",
+     "pali": "6. Kumārapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 42,
+     "uid": "pv42",
+     "pali": "7. Rājaputtapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 43,
+     "uid": "pv43",
+     "pali": "8. Gūthakhādakapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 44,
+     "uid": "pv44",
+     "pali": "9. Gūthakhādakapetivatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 45,
+     "uid": "pv45",
+     "pali": "10. Gaṇapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 46,
+     "uid": "pv46",
+     "pali": "11. Pāṭaliputtapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 47,
+     "uid": "pv47",
+     "pali": "12. Ambavanapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 48,
+     "uid": "pv48",
+     "pali": "13. Akkharukkhapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 49,
+     "uid": "pv49",
+     "pali": "14. Bhogasaṁharaṇapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 50,
+     "uid": "pv50",
+     "pali": "15. Seṭṭhiputtapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    },
+    {
+     "n": 51,
+     "uid": "pv51",
+     "pali": "16. Saṭṭhikūṭapetavatthu",
+     "path": [
+      "Petavatthu",
+      "Mahāvagga"
+     ]
+    }
+   ]
+  },
+  "buddhavamsa": {
+   "folder": "bv",
+   "count": 29,
+   "items": [
+    {
+     "n": 1,
+     "uid": "bv1",
+     "pali": "1. Ratanacaṅkamanakaṇḍa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "bv2",
+     "pali": "2 Sumedhapatthanākathā",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "bv3",
+     "pali": "3. Dīpaṅkarabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "bv4",
+     "pali": "4. Koṇḍaññabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "bv5",
+     "pali": "5. Maṅgalabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "bv6",
+     "pali": "6. Sumanabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "bv7",
+     "pali": "7. Revatabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "bv8",
+     "pali": "8. Sobhitabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "bv9",
+     "pali": "9 Anomadassībuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "bv10",
+     "pali": "10. Padumabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "bv11",
+     "pali": "11. Nāradabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "bv12",
+     "pali": "12. Padumuttarabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "bv13",
+     "pali": "13. Sumedhabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "bv14",
+     "pali": "14. Sujātabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "bv15",
+     "pali": "15 Piyadassībuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "bv16",
+     "pali": "16 Atthadassībuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "bv17",
+     "pali": "17 Dhammadassībuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "bv18",
+     "pali": "18. Siddhatthabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "bv19",
+     "pali": "19. Tissabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "bv20",
+     "pali": "20. Phussabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "bv21",
+     "pali": "21 Vipassībuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "bv22",
+     "pali": "22. Sikhībuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "bv23",
+     "pali": "23. Vessabhūbuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "bv24",
+     "pali": "24. Kakusandhabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "bv25",
+     "pali": "25. Koṇāgamanabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "bv26",
+     "pali": "26. Kassapabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 27,
+     "uid": "bv27",
+     "pali": "27. Gotamabuddhavaṁsa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 28,
+     "uid": "bv28",
+     "pali": "28. Buddhapakiṇṇakakaṇḍa",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    },
+    {
+     "n": 29,
+     "uid": "bv29",
+     "pali": "29. Dhātubhājanīyakathā",
+     "path": [
+      "Buddhavaṁsa"
+     ]
+    }
+   ]
+  },
+  "cariyapitaka": {
+   "folder": "cp",
+   "count": 35,
+   "items": [
+    {
+     "n": 1,
+     "uid": "cp1",
+     "pali": "Akitticariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 1"
+     ]
+    },
+    {
+     "n": 2,
+     "uid": "cp2",
+     "pali": "Saṅkhacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 2"
+     ]
+    },
+    {
+     "n": 3,
+     "uid": "cp3",
+     "pali": "Kururājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 3"
+     ]
+    },
+    {
+     "n": 4,
+     "uid": "cp4",
+     "pali": "Mahāsudassanacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 4"
+     ]
+    },
+    {
+     "n": 5,
+     "uid": "cp5",
+     "pali": "Mahāgovindacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 5"
+     ]
+    },
+    {
+     "n": 6,
+     "uid": "cp6",
+     "pali": "Nimirājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 6"
+     ]
+    },
+    {
+     "n": 7,
+     "uid": "cp7",
+     "pali": "Candakumāracariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 7"
+     ]
+    },
+    {
+     "n": 8,
+     "uid": "cp8",
+     "pali": "Sivirājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 8"
+     ]
+    },
+    {
+     "n": 9,
+     "uid": "cp9",
+     "pali": "Vessantaracariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 9"
+     ]
+    },
+    {
+     "n": 10,
+     "uid": "cp10",
+     "pali": "Sasapaṇḍitacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Akittivagga",
+      "Dānapāramī 10"
+     ]
+    },
+    {
+     "n": 11,
+     "uid": "cp11",
+     "pali": "Mātuposakacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 1"
+     ]
+    },
+    {
+     "n": 12,
+     "uid": "cp12",
+     "pali": "Bhūridattacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 2"
+     ]
+    },
+    {
+     "n": 13,
+     "uid": "cp13",
+     "pali": "Campeyyanāgacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 3"
+     ]
+    },
+    {
+     "n": 14,
+     "uid": "cp14",
+     "pali": "Cūḷabodhicariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 4"
+     ]
+    },
+    {
+     "n": 15,
+     "uid": "cp15",
+     "pali": "Mahiṁsarājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 5"
+     ]
+    },
+    {
+     "n": 16,
+     "uid": "cp16",
+     "pali": "Rurumigarājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 6"
+     ]
+    },
+    {
+     "n": 17,
+     "uid": "cp17",
+     "pali": "Mātaṅgacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 7"
+     ]
+    },
+    {
+     "n": 18,
+     "uid": "cp18",
+     "pali": "Dhammadevaputtacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 8"
+     ]
+    },
+    {
+     "n": 19,
+     "uid": "cp19",
+     "pali": "Alīnasattucariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 9"
+     ]
+    },
+    {
+     "n": 20,
+     "uid": "cp20",
+     "pali": "Saṅkhapālacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Hatthināgavagga",
+      "Sīlapāramī 10"
+     ]
+    },
+    {
+     "n": 21,
+     "uid": "cp21",
+     "pali": "Yudhañjayacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Nekkhammapāramī 1"
+     ]
+    },
+    {
+     "n": 22,
+     "uid": "cp22",
+     "pali": "Somanassacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Nekkhammapāramī 2"
+     ]
+    },
+    {
+     "n": 23,
+     "uid": "cp23",
+     "pali": "Ayogharacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Nekkhammapāramī 3"
+     ]
+    },
+    {
+     "n": 24,
+     "uid": "cp24",
+     "pali": "Bhisacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Nekkhammapāramī 4"
+     ]
+    },
+    {
+     "n": 25,
+     "uid": "cp25",
+     "pali": "Soṇapaṇḍitacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Nekkhammapāramī 5"
+     ]
+    },
+    {
+     "n": 26,
+     "uid": "cp26",
+     "pali": "Temiyacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Adiṭṭhānapāramī 1"
+     ]
+    },
+    {
+     "n": 27,
+     "uid": "cp27",
+     "pali": "Kapirājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Saccapāramī 1"
+     ]
+    },
+    {
+     "n": 28,
+     "uid": "cp28",
+     "pali": "Saccatāpasacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Saccapāramī 2"
+     ]
+    },
+    {
+     "n": 29,
+     "uid": "cp29",
+     "pali": "Vaṭṭapotakacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Saccapāramī 3"
+     ]
+    },
+    {
+     "n": 30,
+     "uid": "cp30",
+     "pali": "Maccharājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Saccapāramī 4"
+     ]
+    },
+    {
+     "n": 31,
+     "uid": "cp31",
+     "pali": "Kaṇhadīpāyanacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Saccapāramī 5"
+     ]
+    },
+    {
+     "n": 32,
+     "uid": "cp32",
+     "pali": "Sutasomacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Saccapāramī 6"
+     ]
+    },
+    {
+     "n": 33,
+     "uid": "cp33",
+     "pali": "Suvaṇṇasāmacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Mettāpāramī 1"
+     ]
+    },
+    {
+     "n": 34,
+     "uid": "cp34",
+     "pali": "Ekarājacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Mettāpāramī 2"
+     ]
+    },
+    {
+     "n": 35,
+     "uid": "cp35",
+     "pali": "Mahālomahaṁsacariya",
+     "path": [
+      "Cariyāpiṭaka",
+      "Yudhañjayavagga",
+      "Upekkhāpāramī 1"
+     ]
+    }
+   ]
+  }
+ }
+}

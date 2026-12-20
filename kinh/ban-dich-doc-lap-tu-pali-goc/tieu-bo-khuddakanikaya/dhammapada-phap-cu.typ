@@ -437,7 +437,7 @@ chớ thân người hạ liệt; \
 hãy thân bạn lành, \
 hãy thân bậc thượng nhân.
 
-#super[79] Người uống Pháp ngủ an lạc, \
+#super[79] Người vui trong Pháp ngủ an lạc, \
 với tâm trong suốt; \
 bậc trí luôn vui \
 trong Pháp bậc Thánh đã tuyên.
@@ -475,7 +475,7 @@ chỉ chạy quanh bờ này.
 #super[86] Những ai theo Pháp \
 đã được khéo giảng, \
 họ sẽ đến bờ kia, \
-cõi chết rất khó vượt.
+vượt qua cõi chết rất khó vượt.
 
 #super[87] Bậc trí hãy bỏ pháp đen, \
 tu tập pháp trắng; \
@@ -585,7 +585,7 @@ không Ác ma cùng Phạm thiên, \
 có thể biến thắng thành bại \
 nơi con người như vậy.
 
-#super[106] Tháng tháng bố thí ngàn, \
+#super[106] Tháng tháng tế lễ tốn đến ngàn, \
 trăm năm như vậy; \
 cúng dường một vị đã tu tâm \
 dù chỉ trong khoảnh khắc, \
@@ -786,11 +786,11 @@ tịnh, thuần, tự chế, Phạm hạnh, \
 
 #super[143] Người lấy hổ thẹn làm ngăn, \
 hiếm có ở đời; \
-người ấy rũ bỏ lời chê, \
-như ngựa hay rũ roi.
+người ấy tránh điều đáng chê, \
+như ngựa hay tránh roi.
 
 #super[144] Như ngựa hay bị roi thúc, \
-hãy nhiệt tâm, hãy có cảm xúc dũng; \
+hãy nhiệt tâm, hãy khẩn thiết; \
 bằng tín, giới, tinh tấn, \
 định và quyết trạch Pháp, \
 đầy đủ minh hạnh, có niệm, \
@@ -828,7 +828,7 @@ còn ham thích gì?
 #super[150] Thành phố kết bằng xương, \
 trát thịt và máu; \
 trong ấy già và chết, \
-ngã mạn và giả dối được đặt vào.
+ngã mạn và khinh miệt được đặt vào.
 
 #super[151] Xe vua trang sức cũng già, \
 thân này cũng đi đến già; \
@@ -868,7 +868,7 @@ như mũi tên đã bắn hết sức.
 
 #super[157] Nếu biết tự ngã là quý, \
 hãy gìn giữ nó cho khéo; \
-bậc trí hãy tự chăm sóc \
+bậc trí hãy tỉnh thức \
 trong một trong ba canh.
 
 #super[158] Trước hết hãy tự đặt mình \
@@ -965,7 +965,7 @@ như chim thoát lưới, \
 ít người đi đến cõi trời.
 
 #super[175] Thiên nga đi trên đường mặt trời, \
-đi trên hư không bằng thần thông; \
+người có thần thông đi trên hư không; \
 bậc trí được đưa ra khỏi đời, \
 đã thắng Ác ma cùng quân.
 
@@ -1195,7 +1195,7 @@ trụ Pháp, biết chân đế, \
 làm việc của mình — \
 người đời yêu mến.
 
-#super[218] Nguyện đã sanh với điều chưa được nói, \
+#super[218] Ước nguyện hướng đến pháp không thể nói, \
 tâm tràn đầy, \
 tâm không bị buộc vào các dục — \
 được gọi là người đi ngược dòng.
@@ -1505,7 +1505,7 @@ các thầy hãy đi theo đạo này, \
 #super[275] Các thầy đi theo đạo này \
 sẽ làm cho khổ được đoạn tận; \
 Ta đã chỉ con đường, \
-sau khi biết, để rút mũi tên.
+để dùng trí tuệ rút mũi tên.
 
 #super[276] Nỗ lực là việc các thầy phải làm, \
 các Như Lai chỉ là bậc chỉ đường; \
@@ -1555,7 +1555,7 @@ tâm người ấy còn bị trói buộc, \
 như bê con bú sữa nơi mẹ.
 
 #super[285] Hãy chặt đứt ái luyến của mình, \
-như sen trắng mùa thu; \
+như tay hái sen trắng mùa thu; \
 hãy tu tập đạo an tịnh, \
 Niết-bàn được Thiện Thệ thuyết.
 
@@ -1774,7 +1774,7 @@ nặng mùi, khó ngăn; \
 bị trói, không ăn miếng nào, \
 voi nhớ rừng voi.
 
-#super[325] Khi biếng ngủ và ăn nhiều, \
+#super[325] Khi ưa ngủ và ăn nhiều, \
 nằm ngủ lăn qua lăn lại; \
 như heo lớn được nuôi bằng cám, \
 kẻ ngu hết lần này đến lần khác đi vào thai.
@@ -1811,8 +1811,8 @@ từ bỏ hết thảy khổ là lạc.
 
 #super[332] Hiếu mẹ là lạc ở đời, \
 hiếu cha cũng là lạc; \
-hạnh Sa-môn là lạc ở đời, \
-hạnh Bà-la-môn cũng là lạc.
+kính Sa-môn là lạc ở đời, \
+kính Bà-la-môn cũng là lạc.
 
 #super[333] Giới là lạc cho đến già, \
 tín được an trú là lạc; \
@@ -1852,8 +1852,8 @@ khổ này sanh lại hết lần này đến lần khác.
 
 #super[339] Ai có ba mươi sáu dòng, \
 chảy mạnh về phía khả ý; \
-các dòng cuốn kẻ tà kiến, \
-các tư duy nương nơi tham.
+các tư duy nương nơi tham \
+cuốn trôi người tà kiến.
 
 #super[340] Các dòng chảy khắp nơi, \
 dây leo sanh ra rồi đứng vững; \
@@ -1925,7 +1925,7 @@ người ấy được gọi là \
 #super[353] Ta là bậc chiến thắng tất cả, biết tất cả, \
 không dính mắc nơi hết thảy pháp; \
 đã bỏ tất cả, giải thoát nơi đoạn tận ái, \
-tự mình thắng trí, còn chỉ điểm ai?
+tự mình thắng trí, còn nhận ai làm thầy?
 
 #super[354] Bố thí pháp thắng hết thảy bố thí, \
 vị pháp thắng hết thảy vị; \
@@ -1935,7 +1935,7 @@ lạc pháp thắng hết thảy lạc, \
 #super[355] Tài sản giết kẻ ngu, \
 không giết người tìm bờ kia; \
 kẻ ngu vì ái tài sản, \
-giết hại chính mình.
+giết hại mình và người khác.
 
 #super[356] Ruộng có lỗi vì cỏ, \
 chúng sanh này có lỗi vì tham; \
@@ -1983,7 +1983,7 @@ nói có suy xét, không kiêu; \
 soi sáng nghĩa và pháp, \
 lời nói của vị ấy ngọt ngào.
 
-#super[364] Vui trong vườn pháp, thích pháp, \
+#super[364] Vui trong pháp, yêu thích pháp, \
 suy tầm pháp; \
 Tỷ-kheo tùy niệm pháp, \
 không thối thất chánh pháp.
@@ -1999,7 +1999,7 @@ chư thiên khen ngợi vị ấy, \
 sống thanh tịnh, không biếng nhác.
 
 #super[367] Nơi danh sắc, \
-ai hoàn toàn không có sự chấp là ta; \
+ai hoàn toàn không chấp là của ta; \
 không sầu vì cái không còn, \
 người ấy được gọi là Tỷ-kheo.
 
@@ -2116,9 +2116,9 @@ vì đã xua cấu uế của mình, \
 nên được gọi là xuất gia.
 
 #super[389] Chớ đánh Bà-la-môn, \
-Bà-la-môn cũng chớ buông sân ra; \
+Bà-la-môn cũng chớ đánh trả; \
 khốn thay kẻ đánh Bà-la-môn, \
-rồi khốn thay kẻ buông sân ra.
+rồi khốn thay kẻ đánh trả.
 
 #super[390] Không có gì tốt hơn cho Bà-la-môn \
 bằng sự ngăn tâm đối với những điều yêu thích; \
@@ -2136,7 +2136,7 @@ hãy kính lễ người ấy một cách cung kính, \
 như Bà-la-môn kính lửa tế.
 
 #super[393] Không phải vì búi tóc, vì dòng họ, \
-vì giai cấp mà thành Bà-la-môn; \
+vì sanh ra mà thành Bà-la-môn; \
 nơi ai có sự thật và pháp, \
 người ấy thanh tịnh, người ấy là Bà-la-môn.
 
@@ -2173,7 +2173,7 @@ lấy nhẫn lực làm quân, \
 ta gọi người ấy là Bà-la-môn.
 
 #super[400] Không sân, có hạnh, \
-có giới, không phù thũng; \
+có giới, không kiêu mạn; \
 đã thuần, thân cuối, \
 ta gọi người ấy là Bà-la-môn.
 
@@ -2198,7 +2198,7 @@ không chỗ trú, ít dục, \
 ta gọi người ấy là Bà-la-môn.
 
 #super[405] Đã đặt xuống hình phạt đối với chúng sanh, \
-cả loài run sợ lẫn loài đứng yên; \
+cả loài yếu ớt lẫn loài mạnh mẽ; \
 ai không giết, không bảo giết, \
 ta gọi người ấy là Bà-la-môn.
 

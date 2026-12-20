@@ -1,5 +1,5 @@
 == 1. Akittivaggo
-=== Akitticariyā
+=== 1. Akitticariyā
 
 + ‘‘Kappe ca satasahasse, caturo ca asaṅkhiye; Etthantare yaṃ caritaṃ,
   sabbaṃ taṃ bodhipācanaṃ.
@@ -33,9 +33,10 @@
 
 Akitticariyaṃ paṭhamaṃ.
 
+=== 2. Saṅkhacariyā
+
 #block[
 #set enum(numbering: "1.", start: 2)
-=== Saṅkhacariyā
 
 + ‘‘Punāparaṃ yadā homi, brāhmaṇo saṅkhasavhayo; Mahāsamuddaṃ
   taritukāmo, upagacchāmi paṭṭanaṃ.
@@ -68,9 +69,10 @@ Akitticariyaṃ paṭhamaṃ.
 
 Saṅkhacariyaṃ dutiyaṃ.
 
+=== 3. Kururājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 3)
-=== Kururājacariyā
 
 + ‘‘Punāparaṃ yadā homi, indapatthe \[indapatte (sī. ka.)\] puruttame;
   Rājā dhanañcayo nāma, kusale dasahupāgato.
@@ -99,9 +101,10 @@ Saṅkhacariyaṃ dutiyaṃ.
 
 Kururājacariyaṃ tatiyaṃ.
 
+=== 4. Mahāsudassanacariyā
+
 #block[
 #set enum(numbering: "1.", start: 4)
-=== Mahāsudassanacariyā
 
 + ‘‘Kusāvatimhi nagare, yadā āsiṃ mahīpati; Mahāsudassano nāma,
   cakkavattī mahabbalo.
@@ -133,9 +136,10 @@ Kururājacariyaṃ tatiyaṃ.
 
 Mahāsudassanacariyaṃ catutthaṃ.
 
+=== 5. Mahāgovindacariyā
+
 #block[
 #set enum(numbering: "1.", start: 5)
-=== Mahāgovindacariyā
 
 + ‘‘Punāparaṃ yadā homi, sattarājapurohito; Pūjito naradevehi,
   mahāgovindabrāhmaṇo.
@@ -149,9 +153,10 @@ Mahāsudassanacariyaṃ catutthaṃ.
 
 Mahāgovindacariyaṃ pañcamaṃ.
 
+=== 6. Nimirājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 6)
-=== Nimirājacariyā
 
 + ‘‘Punāparaṃ yadā homi, mithilāyaṃ puruttame; Nimi nāma mahārājā,
   paṇḍito kusalatthiko.
@@ -175,9 +180,10 @@ Tattha dānaṃ pavattesiṃ, migapakkhinarādinaṃ.
 
 Nimirājacariyaṃ chaṭṭhaṃ.
 
+=== 7. Candakumāracariyā
+
 #block[
 #set enum(numbering: "1.", start: 7)
-=== Candakumāracariyā
 
 + ‘‘Punāparaṃ yadā homi, ekarājassa atrajo; Nagare pupphavatiyā, kumāro
   candasavhayo.
@@ -200,9 +206,10 @@ Nimirājacariyaṃ chaṭṭhaṃ.
 
 Candakumāracariyaṃ sattamaṃ.
 
+=== 8. Sivirājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 8)
-=== Sivirājacariyā
 
 + ‘‘Ariṭṭhasavhaye nagare, sivināmāsi khattiyo; Nisajja pāsādavare, evaṃ
   cintesahaṃ tadā.
@@ -255,9 +262,10 @@ Candakumāracariyaṃ sattamaṃ.
 
 Sivirājacariyaṃ aṭṭhamaṃ.
 
+=== 9. Vessantaracariyā
+
 #block[
 #set enum(numbering: "1.", start: 9)
-=== Vessantaracariyā
 
 + ‘‘Yā me ahosi janikā, phussatī \[phusatī (sī.)\] nāma khattiyā; Sā
   atītāsu jātīsu, sakkassa mahesī piyā.
@@ -442,9 +450,10 @@ Sāpi dānabalā mayhaṃ, sattakkhattuṃ pakampathā''ti.
 
 Vessantaracariyaṃ navamaṃ.
 
+=== 10. Sasapaṇḍitacariyā
+
 #block[
 #set enum(numbering: "1.", start: 10)
-=== Sasapaṇḍitacariyā
 
 + ‘‘Punāparaṃ yadā homi, sasako pavanacārako; Tiṇapaṇṇasākaphalabhakkho,
   paraheṭhanavivajjito.
@@ -525,7 +534,7 @@ esā me dānapāramīti.
 Dānapāraminiddeso niṭṭhito.
 
 == 2. Hatthināgavaggo
-=== Mātuposakacariyā
+=== 11. Mātuposakacariyā
 
 + ‘‘Yadā ahosiṃ pavane, kuñjaro mātuposako; Na tadā atthi mahiyā, guṇena
   mama sādiso.
@@ -559,9 +568,10 @@ Dānapāraminiddeso niṭṭhito.
 
 Mātuposakacariyaṃ paṭhamaṃ.
 
+=== 12. Bhūridattacariyā
+
 #block[
 #set enum(numbering: "1.", start: 2)
-=== Bhūridattacariyā
 
 + ‘‘Punāparaṃ yadā homi, bhūridatto mahiddhiko; Virūpakkhena mahāraññā,
   devalokamagañchahaṃ.
@@ -593,9 +603,10 @@ Mātuposakacariyaṃ paṭhamaṃ.
 
 Bhūridattacariyaṃ dutiyaṃ.
 
+=== 13. Campeyyanāgacariyā
+
 #block[
 #set enum(numbering: "1.", start: 3)
-=== Campeyyanāgacariyā
 
 + ‘‘Punāparaṃ yadā homi, campeyyako mahiddhiko;
 ]
@@ -622,9 +633,10 @@ Tadāpi dhammiko āsiṃ, sīlabbatasamappito.
 
 Campeyyanāgacariyaṃ tatiyaṃ.
 
+=== 14. Cūḷabodhicariyā
+
 #block[
 #set enum(numbering: "1.", start: 4)
-=== Cūḷabodhicariyā
 
 + ‘‘Punāparaṃ yadā homi, cūḷabodhi susīlavā; Bhavaṃ disvāna bhayato,
   nekkhammaṃ abhinikkhamiṃ.
@@ -662,9 +674,10 @@ Campeyyanāgacariyaṃ tatiyaṃ.
 
 Cūḷabodhicariyaṃ catutthaṃ.
 
+=== 15. Mahiṃsarājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 5)
-=== Mahiṃsarājacariyā
 
 + ‘‘Punāparaṃ yadā homi, mahiṃso pavanacārako; Pavaḍḍhakāyo balavā,
   mahanto bhīmadassano.
@@ -702,9 +715,10 @@ Cūḷabodhicariyaṃ catutthaṃ.
 
 Mahiṃsarājacariyaṃ pañcamaṃ.
 
+=== 16. Rururājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 6)
-=== Rururājacariyā
 
 + ‘‘Punāparaṃ yadā homi, sutattakanakasannibho; Migarājā rurunāma,
   paramasīlasamāhito.
@@ -750,9 +764,10 @@ Puriso gaṅgāya papati, ‘jīvāmi vā marāmi vā'.
 
 Rururājacariyaṃ chaṭṭhaṃ.
 
+=== 17. Mātaṅgacariyā
+
 #block[
 #set enum(numbering: "1.", start: 7)
-=== Mātaṅgacariyā
 
 + ‘‘Punāparaṃ yadā homi, jaṭilo uggatāpano; Mātaṅgo nāma nāmena, sīlavā
   susamāhito.
@@ -775,9 +790,10 @@ Rururājacariyaṃ chaṭṭhaṃ.
 
 Mātaṅgacariyaṃ sattamaṃ.
 
+=== 18. Dhammadevaputtacariyā
+
 #block[
 #set enum(numbering: "1.", start: 8)
-=== Dhammadevaputtacariyā
 
 + ‘‘Punāparaṃ yadā homi, mahāpakkho mahiddhiko; Dhammo nāma mahāyakkho,
   sabbalokānukampako.
@@ -806,9 +822,10 @@ Mātaṅgacariyaṃ sattamaṃ.
 
 Dhammadevaputtacariyaṃ aṭṭhamaṃ.
 
+=== 19. Alīnasattucariyā
+
 #block[
 #set enum(numbering: "1.", start: 9)
-=== Alīnasattucariyā
 
 + ‘‘Pañcālaraṭṭhe nagaravare, kapilāyaṃ \[kampilāyaṃ (sī.), kappilāyaṃ
   (syā.)\] puruttame; Rājā jayaddiso nāma, sīlaguṇamupāgato.
@@ -850,9 +867,10 @@ Nikkhipitvā dhanuṃ khaggaṃ, porisādaṃ upāgamiṃ.
 
 Alīnasattucariyaṃ navamaṃ.
 
+=== 20. Saṅkhapālacariyā
+
 #block[
 #set enum(numbering: "1.", start: 10)
-=== Saṅkhapālacariyā
 
 + ‘‘Punāparaṃ yadā homi, saṅkhapālo mahiddhiko; Dāṭhāvudho ghoraviso,
   dvijivho uragādhibhū.
@@ -894,7 +912,7 @@ tasmā sā sīlapāramīti.
 Sīlapāraminiddeso niṭṭhito.
 
 == 3. Yudhañjayavaggo
-=== Yudhañjayacariyā
+=== 21. Yudhañjayacariyā
 
 + ‘‘Yadāhaṃ amitayaso, rājaputto yudhañjayo; Ussāvabinduṃ sūriyātape,
   patitaṃ disvāna saṃvijiṃ.
@@ -916,9 +934,10 @@ Sīlapāraminiddeso niṭṭhito.
 
 Yudhañjayacariyaṃ paṭhamaṃ.
 
+=== 22. Somanassacariyā
+
 #block[
 #set enum(numbering: "1.", start: 2)
-=== Somanassacariyā
 
 + ‘‘Punāparaṃ yadā homi, indapatthe puruttame; Kāmito dayito putto,
   somanassoti vissuto.
@@ -974,9 +993,10 @@ Yudhañjayacariyaṃ paṭhamaṃ.
 
 Somanassacariyaṃ dutiyaṃ.
 
+=== 23. Ayogharacariyā
+
 #block[
 #set enum(numbering: "1.", start: 3)
-=== Ayogharacariyā
 
 + ‘‘Punāparaṃ yadā homi, kāsirājassa atrajo; Ayogharamhi saṃvaḍḍho,
   nāmenāsi ayogharo.
@@ -1011,9 +1031,10 @@ Somanassacariyaṃ dutiyaṃ.
 
 Ayogharacariyaṃ tatiyaṃ.
 
+=== 24. Bhisacariyā
+
 #block[
 #set enum(numbering: "1.", start: 4)
-=== Bhisacariyā
 
 + ‘‘Punāparaṃ yadā homi, kāsīnaṃ puravaruttame; Bhaginī ca bhātaro
   satta, nibbattā sotthiye kule.
@@ -1042,9 +1063,10 @@ Ayogharacariyaṃ tatiyaṃ.
 
 Bhisacariyaṃ catutthaṃ.
 
+=== 25. Soṇapaṇḍitacariyā
+
 #block[
 #set enum(numbering: "1.", start: 5)
-=== Soṇapaṇḍitacariyā
 
 + ‘‘Punāparaṃ yadā homi, nagare brahmavaḍḍhane; Tattha kulavare seṭṭhe,
   mahāsāle ajāyahaṃ.
@@ -1071,9 +1093,10 @@ Bhisacariyaṃ catutthaṃ.
 
 Soṇapaṇḍitacariyaṃ pañcamaṃ.
 
+=== 26. Temiyacariyā
+
 #block[
 #set enum(numbering: "1.", start: 6)
-=== Temiyacariyā
 
 + ‘‘Punāparaṃ yadā homi, kāsirājassa atrajo; Mūgapakkhoti nāmena,
   temiyoti vadanti maṃ.
@@ -1144,9 +1167,10 @@ Sabbe ekamanā hutvā, chaḍḍanaṃ anumodisuṃ.
 
 Temiyacariyaṃ chaṭṭhaṃ.
 
+=== 27. Kapirājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 7)
-=== Kapirājacariyā
 
 + ‘‘Yadā ahaṃ kapi āsiṃ, nadīkūle darīsaye; Pīḷito susumārena, gamanaṃ
   na labhāmahaṃ.
@@ -1163,9 +1187,10 @@ Temiyacariyaṃ chaṭṭhaṃ.
 
 Kapirājacariyaṃ sattamaṃ.
 
+=== 28. Saccatāpasacariyā
+
 #block[
 #set enum(numbering: "1.", start: 8)
-=== Saccatāpasacariyā
 
 + ‘‘Punāparaṃ yadā homi, tāpaso saccasavhayo; Saccena lokaṃ pālesiṃ,
   samaggaṃ janamakāsaha''nti.
@@ -1173,9 +1198,10 @@ Kapirājacariyaṃ sattamaṃ.
 
 Saccatāpasacariyaṃ aṭṭhamaṃ.
 
+=== 29. Vaṭṭapotakacariyā
+
 #block[
 #set enum(numbering: "1.", start: 9)
-=== Vaṭṭapotakacariyā
 
 + ‘‘Punāparaṃ yadā homi, magadhe vaṭṭapotako;
 ]
@@ -1218,9 +1244,10 @@ Ajātapakkho taruṇo, maṃsapesi kulāvake.
 
 Vaṭṭapotakacariyaṃ navamaṃ.
 
+=== 30. Maccharājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 10)
-=== Maccharājacariyā
 
 + ‘‘Punāparaṃ yadā homi, maccharājā mahāsare; Uṇhe sūriyasantāpe, sare
   udaka khīyatha.
@@ -1254,9 +1281,10 @@ Saccena me samo natthi, esā me saccapāramī''ti.
 
 Maccharājacariyaṃ dasamaṃ.
 
+=== 31. Kaṇhadīpāyanacariyā
+
 #block[
 #set enum(numbering: "1.", start: 11)
-=== Kaṇhadīpāyanacariyā
 
 + ‘‘Punāparaṃ yadā homi, kaṇhadīpāyano isi; Paropaññāsavassāni,
   anabhiratocariṃ ahaṃ.
@@ -1300,9 +1328,10 @@ Maccharājacariyaṃ dasamaṃ.
 
 Kaṇhadīpāyanacariyaṃ ekādasamaṃ.
 
+=== 32. Sutasomacariyā
+
 #block[
 #set enum(numbering: "1.", start: 12)
-=== Sutasomacariyā
 
 + ‘‘Punāparaṃ yadā homi, sutasomo mahīpati; Gahito porisādena, brāhmaṇe
   saṅgaraṃ sariṃ.
@@ -1326,9 +1355,10 @@ Kaṇhadīpāyanacariyaṃ ekādasamaṃ.
 
 Sutasomacariyaṃ dvādasamaṃ.
 
+=== 33. Suvaṇṇasāmacariyā
+
 #block[
 #set enum(numbering: "1.", start: 13)
-=== Suvaṇṇasāmacariyā
 
 + ‘‘Sāmo yadā vane āsiṃ, sakkena abhinimmito; Pavane sīhabyagghe ca,
   mettāyamupanāmayiṃ.
@@ -1342,9 +1372,10 @@ Sutasomacariyaṃ dvādasamaṃ.
 
 Suvaṇṇasāmacariyaṃ terasamaṃ.
 
+=== 34. Ekarājacariyā
+
 #block[
 #set enum(numbering: "1.", start: 14)
-=== Ekarājacariyā
 
 + ‘‘Punāparaṃ yadā homi, ekarājāti vissuto; Paramaṃ sīlaṃ adhiṭṭhāya,
   pasāsāmi mahāmahiṃ.
@@ -1370,9 +1401,10 @@ Mettāya me samo natthi, esā me mettāpāramī''ti.
 
 Ekarājacariyaṃ cuddasamaṃ.
 
+=== 35. Mahālomahaṃsacariyā
+
 #block[
 #set enum(numbering: "1.", start: 15)
-=== Mahālomahaṃsacariyā
 
 + ‘‘Susāne seyyaṃ kappemi, chavaṭṭhikaṃ upanidhāyahaṃ; Gāmaṇḍalā
   \[gomaṇḍalā (sī.), gāmamaṇḍalā (syā.)\] upāgantvā, rūpaṃ

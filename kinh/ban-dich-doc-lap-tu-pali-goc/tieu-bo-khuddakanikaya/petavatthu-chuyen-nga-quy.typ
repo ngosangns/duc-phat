@@ -68,7 +68,7 @@ kẻ bi mẫn, kẻ thiện sẽ nói: \
 
 #strong[(Hết chuyện ngạ quỷ Pūtimukha, chuyện thứ ba.)]
 
-=== 4. Chuyện ngạ quỷ Chở Hủ Vàng (Piṭṭhadhītalikapetavatthu)
+=== 4. Chuyện ngạ quỷ Hình Nhân Bằng Bột (Piṭṭhadhītalikapetavatthu)
 
 #super[1] Dù lấy bất cứ đối tượng nào, \
 kẻ không keo kiệt hãy bố thí; \
@@ -147,8 +147,8 @@ nhớ việc đã làm thuở trước."
 
 #super[10] "Không phải khóc lóc hay sầu, \
 hay các lời than khóc khác; \
-không vì lợi ích cho ngạ quỷ \
-mà bà con đứng như vậy."
+những điều ấy không lợi ích cho ngạ quỷ, \
+dù bà con cứ mãi than khóc như vậy."
 
 #super[11] "Còn sự cúng dường này đã thí, \
 khéo an lập nơi Tăng chúng; \
@@ -295,7 +295,7 @@ thân và đầu không còn thấy; \
 há ông không phải kẻ si hơn sao?
 
 #super[5] Tôi đang cháy như lửa \
-được tưới mật; \
+được tưới bơ; \
 như rưới nước, \
 ông dập tắt hết nỗi đau.
 
@@ -1051,7 +1051,7 @@ giữa rừng, sao ông khổ vậy?
 #super[2] Khung xe bằng vàng, chói sáng, \
 đã hiện ra cho tôi; \
 tôi không tìm được đôi bánh, \
-vì nỗi khổ ấy tôi bỏ mạng.
+vì nỗi khổ ấy tôi muốn lìa đời.
 
 #super[3] Bằng vàng, bằng ngọc, \
 bằng hồng ngọc, rồi bằng bạc; \
@@ -1080,7 +1080,7 @@ như trẻ con khóc mặt trăng, \
 tôi đã mong người đã khuất.
 
 #super[8] Tôi đang cháy như lửa \
-được tưới mật; \
+được tưới bơ; \
 như rưới nước, \
 ông dập tắt hết nỗi đau.
 
@@ -1231,7 +1231,7 @@ họ đặt xuống thân này, \
 khi phước và tội đã tận.
 
 #super[16] Tôi đang cháy như lửa \
-được tưới mật; \
+được tưới bơ; \
 như rưới nước, \
 ông dập tắt hết nỗi đau.
 
@@ -2073,7 +2073,7 @@ như vậy với những đời đã qua, \
 không thấy được chỗ tận cùng."
 
 #super[13] "Tôi đang cháy như lửa \
-được tưới mật; \
+được tưới bơ; \
 như lấy nước rưới lên, \
 ngài dập tắt hết nỗi khổ.
 
@@ -4397,7 +4397,7 @@ ta sẽ làm nhiều việc lành."
 
 #strong[(Hết chuyện ngạ quỷ Seṭṭhiputta, chuyện thứ mười lăm.)]
 
-=== 51. Chuyện ngạ quỷ Sáu Mươi Gian Trá (Saṭṭhikūṭapetavatthu)
+=== 51. Chuyện ngạ quỷ Sáu Vạn Búa (Saṭṭhikūṭapetavatthu)
 
 #super[1] "Sao ngươi chạy như kẻ điên, \
 như nai thất kinh? \

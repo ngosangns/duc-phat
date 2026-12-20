@@ -9,9 +9,10 @@
 // Inputs: public/data/catalog.json (python3 scripts/build-web.py) and optional audit/canon-<nikaya>.json:
 //   { "vaggaOrder": ["silakkhandhavagga", ...], "suttas": [{ "n": 1, "vagga": "...", "pali": "Brahmajālasutta", "en": "..." }] }
 // Without a canon file the three editions are compared with each other only.
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { build } from "esbuild";
 import { dirname, join, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -170,7 +171,7 @@ function markdown(nikaya, eds, issues) {
   return lines.join("\n");
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url) && (!process.argv[2] || process.argv[2] === "dn")) {
   const args = process.argv.slice(2);
   const nikaya = args.find((a) => !a.startsWith("--")) ?? "dn";
   const flag = (name) => {
@@ -188,3 +189,337 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   else console.log(markdown(nikaya, eds, issues));
   process.exit(issues.some((i) => i.severity === "error") ? 1 : 0);
 }
+
+// Cross-edition outline audit for one nikāya.
+//
+//   node scripts/audit-toc.mjs kn                      # report to stdout
+//   node scripts/audit-toc.mjs kn --json out.json      # structured findings
+//   node scripts/audit-toc.mjs kn --check              # exit 1 when an issue is found
+//   node scripts/audit-toc.mjs kn --data dist/data     # catalog.json elsewhere
+//
+// It reads catalog.json (public/data, from scripts/build-web.py) and uses the same
+// bridge code as the site (src/editions.ts) to judge what the "Pāli gốc" / "Bản dịch AI" /
+// "Bản dịch sưu tầm" tabs and the hreflang links point at. For KN it also compares both
+// outlines with web/audit/canon-kn.json (SuttaCentral, Mahāsaṅgīti edition).
+//
+// Issue kinds:
+//   missing-in-pali / missing-in-new   a sutta one edition lists and the other does not
+//   count                              different number of suttas in a book
+//   group                              different vagga/nipāta structure in a book
+//   order                              suttas present in both, in a different order
+//   name                               same position, names differ in meaning
+//   canon-missing / canon-extra        sutta absent from / not in the SuttaCentral list
+//   link-missing                       no parallel page in a tab that should have one
+//   link-asymmetric / link-wrong       A links to B but B does not link back, or the pair
+//                                      carries different sutta names (wrong hreflang target)
+
+const knRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+
+let editionsPromise;
+async function editionsModule() {
+  editionsPromise ??= (async () => {
+    const outfile = join(knRoot, "node_modules/.cache/audit/editions.mjs");
+    await build({
+      entryPoints: [join(knRoot, "src/editions.ts")],
+      outfile,
+      bundle: true,
+      platform: "node",
+      format: "esm",
+      logLevel: "warning",
+      define: { "import.meta.env.BASE_URL": '"/"' },
+    });
+    return import(`${pathToFileURL(outfile).href}?t=${Date.now()}`);
+  })();
+  return editionsPromise;
+}
+
+const knFold = (raw) =>
+  raw
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/gi, "d")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "");
+
+/** Name stem: drop numbering and the sutta/vagga/vatthu suffix, so "Lobhasuttaṃ" == "Lobhasutta". */
+function stem(raw) {
+  let s = knFold(raw.replace(/^\s*\d+\s*[.)]?\s*/, "").replace(/\(\s*\d+\s*\)\s*$/, ""));
+  for (const suf of ["suttam", "sutta", "vatthum", "vatthu", "vaggo", "vagga", "cariya", "cariyam"]) {
+    if (s.endsWith(suf) && s.length > suf.length + 2) return s.slice(0, -suf.length);
+  }
+  return s;
+}
+
+function lev(a, b) {
+  const m = a.length;
+  const n = b.length;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[n];
+}
+
+/** Two stems name the same thing: equal, one contains the other (≥5 chars), or a small edit distance. */
+function similar(a, b) {
+  if (!a || !b) return false;
+  if (a === b) return true;
+  if (Math.min(a.length, b.length) >= 5 && (a.includes(b) || b.includes(a))) return true;
+  return lev(a, b) <= Math.max(1, Math.floor(Math.min(a.length, b.length) / 5));
+}
+
+/** LCS pairing with a fuzzy equality, so a gap does not shift every later sutta. */
+function align(a, b, eq) {
+  const n = a.length;
+  const m = b.length;
+  const dp = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  for (let i = 1; i <= n; i++)
+    for (let j = 1; j <= m; j++)
+      dp[i][j] = eq(a[i - 1], b[j - 1]) ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+  const pairs = [];
+  let i = n;
+  let j = m;
+  while (i > 0 && j > 0) {
+    if (eq(a[i - 1], b[j - 1]) && dp[i][j] === dp[i - 1][j - 1] + 1) {
+      pairs.push([i - 1, j - 1]);
+      i--;
+      j--;
+    } else if (dp[i - 1][j] >= dp[i][j - 1]) i--;
+    else j--;
+  }
+  return pairs.reverse();
+}
+
+function* walk(node, trail = []) {
+  const here = [...trail, node];
+  if (node.path) yield { node, trail: here };
+  for (const kid of node.children ?? []) yield* walk(kid, here);
+}
+
+const knIsFront = (node) => node.route.split("/").includes("mo-dau") || /^mở đầu\b/i.test(node.title);
+
+/** Pāli name of a leaf: last parenthesised word group in the AI titles, the bare title in the Pāli edition. */
+function paliName(node) {
+  const title = node.title.replace(/\[[^\]]*\]/g, "");
+  const parens = [...title.matchAll(/\(([^()]+)\)/g)].map((m) => m[1]);
+  const named = parens.filter((p) => /[a-zāīūṃṅñṭḍṇḷ]{4,}/i.test(p) && !/^\d+$/.test(p.trim()));
+  return stem(named.length ? named[named.length - 1] : title);
+}
+
+/** Books of one volume with their suttas in reading order and the vagga each sits under. */
+function booksOf(vol) {
+  const out = new Map();
+  for (const book of vol.children ?? []) {
+    if (!book.children && !book.path) continue;
+    const items = [];
+    for (const { node, trail } of walk(book)) {
+      if (knIsFront(node)) continue;
+      const groups = trail.slice(1, -1).filter((g) => !knIsFront(g));
+      items.push({
+        route: node.route,
+        title: node.title,
+        name: paliName(node),
+        group: groups.map((g) => g.title).join(" › "),
+        groupKey: groups.map((g) => g.route).join(">"),
+      });
+    }
+    out.set(book.id, { title: book.title, items });
+  }
+  return out;
+}
+
+function groupSizes(items) {
+  const sizes = [];
+  for (const it of items) {
+    const last = sizes[sizes.length - 1];
+    if (last && last.key === it.groupKey) last.n++;
+    else sizes.push({ key: it.groupKey, title: it.group, n: 1 });
+  }
+  return sizes;
+}
+
+export async function auditNikaya(cat, nik, { canon } = {}) {
+  const ed = await editionsModule();
+  const col = (id) => cat.collections.find((c) => c.id === id);
+  const vol = (id) => col(id)?.volumes.find((v) => v.id === nik);
+  const issues = [];
+  const add = (kind, book, where, detail) => issues.push({ kind, book, where, detail });
+  const counts = {};
+  const leafCount = (id) => (vol(id) ? [...walk(vol(id))].filter((l) => !knIsFront(l.node)).length : 0);
+  for (const id of ["new", "pali", "vn"]) counts[id] = leafCount(id);
+
+  const bNew = vol("new") ? booksOf(vol("new")) : new Map();
+  const bPali = vol("pali") ? booksOf(vol("pali")) : new Map();
+  const bookIds = [...new Set([...ed.canonOrder(nik, [...bNew.keys()].map((id) => ({ id }))).map((x) => x.id), ...bPali.keys()])];
+  const perBook = {};
+
+  for (const book of bookIds) {
+    const a = bNew.get(book)?.items ?? [];
+    const b = bPali.get(book)?.items ?? [];
+    perBook[book] = { new: a.length, pali: b.length, canon: canon?.books?.[book]?.count ?? null };
+    if (!a.length) add("missing-in-new", book, book, `book absent in new (pali has ${b.length})`);
+    if (!b.length) add("missing-in-pali", book, book, `book absent in pali (new has ${a.length})`);
+    if (!a.length || !b.length) continue;
+    if (a.length !== b.length) add("count", book, book, `new ${a.length} suttas, pali ${b.length}`);
+
+    const pairs = align(a.map((x) => x.name), b.map((x) => x.name), similar);
+    const inA = new Set(pairs.map((p) => p[0]));
+    const inB = new Set(pairs.map((p) => p[1]));
+    // Anything left over is first matched by position inside the same gap (renamed), otherwise reported as missing.
+    const gaps = [];
+    let pa = 0;
+    let pb = 0;
+    for (const [i, j] of [...pairs, [a.length, b.length]]) {
+      const ra = [];
+      const rb = [];
+      for (let x = pa; x < i; x++) ra.push(x);
+      for (let y = pb; y < j; y++) rb.push(y);
+      gaps.push([ra, rb]);
+      pa = i + 1;
+      pb = j + 1;
+    }
+    for (const [ra, rb] of gaps) {
+      const k = Math.min(ra.length, rb.length);
+      for (let t = 0; t < k; t++) {
+        const x = a[ra[t]];
+        const y = b[rb[t]];
+        add("name", book, `${x.route} ↔ ${y.route}`, `"${x.title}" vs "${y.title}"`);
+        inA.add(ra[t]);
+        inB.add(rb[t]);
+      }
+      for (const x of ra.slice(k)) add("missing-in-pali", book, x.route === undefined ? "" : a[x].route, a[x].title);
+      for (const y of rb.slice(k)) add("missing-in-new", book, b[y].route, b[y].title);
+    }
+    // Same names but crossed: pairs are non-crossing by construction, so count how many were skipped.
+    const sa = a.map((x) => x.name);
+    const sb = b.map((x) => x.name);
+    const bagA = sa.filter((s) => sb.some((t) => similar(s, t))).length;
+    if (bagA > pairs.length + 0) add("order", book, book, `${bagA - pairs.length} suttas appear in both editions in a different order`);
+
+    // vagga/nipāta structure
+    const ga = groupSizes(a);
+    const gb = groupSizes(b);
+    const fa = ga.map((g) => g.n).join(",");
+    const fb = gb.map((g) => g.n).join(",");
+    if (fa !== fb) add("group", book, book, `new groups [${fa}] vs pali groups [${fb}]`);
+  }
+
+  // SuttaCentral list
+  if (canon) {
+    for (const [book, ref] of Object.entries(canon.books)) {
+      const refStems = ref.items.map((it) => stem(it.pali.replace(/\(([^)]*)\)/g, " $1 ")));
+      for (const [label, books] of [["new", bNew], ["pali", bPali]]) {
+        const items = books.get(book)?.items ?? [];
+        if (!items.length) {
+          add("canon-missing", book, label, `edition has no ${book}`);
+          continue;
+        }
+        const names = items.map((x) => x.name);
+        const refAlts = ref.items.map((it) => [stem(it.pali), ...[...it.pali.matchAll(/\(([^)]+)\)/g)].map((m) => stem(m[1]))]);
+        // VRI and SuttaCentral use different documented titles for these texts.
+        const aliases = {
+          iti35: ["paṭhamanakuhanasutta"],
+          iti36: ["dutiyanakuhanasutta"],
+          cp16: ["rururājacariyā"],
+        };
+        const eq = (n, alts) => alts.some((s) => similar(n, s));
+        ref.items.forEach((it, i) => refAlts[i].push(...(aliases[it.uid] ?? []).map(stem)));
+        const pairs = align(names, refAlts, eq);
+        const usedA = new Set(pairs.map((p) => p[0]));
+        const usedB = new Set(pairs.map((p) => p[1]));
+        ref.items.forEach((it, j) => {
+          if (!usedB.has(j)) add("canon-missing", book, `${label}`, `SuttaCentral ${it.uid} ${it.pali}`);
+        });
+        items.forEach((it, i) => {
+          if (!usedA.has(i)) add("canon-extra", book, `${label}: ${it.route}`, `${it.title} (not a SuttaCentral text of its own)`);
+        });
+        void refStems;
+      }
+    }
+  }
+
+  // Links (tabs, hreflang): new <-> pali must name the same sutta; vn only has to exist.
+  const newVol = vol("new");
+  const paliVol = vol("pali");
+  const leafByRoute = new Map();
+  for (const v of [vol("new"), vol("pali"), vol("vn")].filter(Boolean)) for (const { node } of walk(v)) leafByRoute.set(node.route, node);
+  if (newVol && paliVol) {
+    for (const { node } of walk(newVol)) {
+      if (knIsFront(node)) continue;
+      const book = node.route.split("/")[2];
+      const p = ed.parallelEdition(cat, node, nik, "pali");
+      if (!p) {
+        add("link-missing", book, node.route, `no pali page for "${node.title}"`);
+        continue;
+      }
+      const target = leafByRoute.get(p);
+      if (target && !similar(paliName(node), paliName(target)))
+        add("link-wrong", book, node.route, `"${node.title}" → ${p} "${target.title}"`);
+      const back = ed.parallelEdition(cat, target, nik, "new");
+      if (back && back !== node.route) add("link-asymmetric", book, node.route, `→ ${p} → ${back}`);
+    }
+    for (const { node } of walk(paliVol)) {
+      if (knIsFront(node)) continue;
+      const book = node.route.split("/")[2];
+      if (!ed.parallelEdition(cat, node, nik, "new")) add("link-missing", book, node.route, `no new page for "${node.title}"`);
+    }
+  }
+  if (newVol && vol("vn")) {
+    const byBook = {};
+    for (const { node } of walk(newVol)) {
+      if (knIsFront(node)) continue;
+      const book = node.route.split("/")[2];
+      const hit = ed.parallelEdition(cat, node, nik, "vn");
+      byBook[book] ??= { total: 0, linked: 0, first: null };
+      byBook[book].total++;
+      if (hit) byBook[book].linked++;
+      else byBook[book].first ??= node.route;
+    }
+    for (const [book, s] of Object.entries(byBook)) {
+      perBook[book] ??= {};
+      perBook[book].vnLinked = `${s.linked}/${s.total}`;
+      if (s.linked < s.total)
+        add("link-missing", book, "vn", `${s.total - s.linked} of ${s.total} suttas have no vn page${s.linked ? "" : " (no vn text for this book)"}`);
+    }
+  }
+  return { nikaya: nik, counts, perBook, issues };
+}
+
+export function format(report) {
+  const lines = [`# ${report.nikaya}: leaves per edition ${JSON.stringify(report.counts)}`];
+  lines.push("book".padEnd(16) + "new".padStart(5) + "pali".padStart(6) + "canon".padStart(7) + "  vn-linked");
+  for (const [book, c] of Object.entries(report.perBook))
+    lines.push(book.padEnd(16) + String(c.new ?? "").padStart(5) + String(c.pali ?? "").padStart(6) + String(c.canon ?? "").padStart(7) + "  " + (c.vnLinked ?? ""));
+  const byKind = {};
+  for (const i of report.issues) (byKind[i.kind] ??= []).push(i);
+  lines.push("", "issues: " + Object.entries(byKind).map(([k, v]) => `${k}=${v.length}`).join(" "));
+  for (const [kind, list] of Object.entries(byKind)) {
+    lines.push("", `## ${kind} (${list.length})`);
+    for (const i of list) lines.push(`- [${i.book}] ${i.where}: ${i.detail}`);
+  }
+  return lines.join("\n");
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const nik = args.find((a) => !a.startsWith("--") && args[args.indexOf(a) - 1] !== "--data" && args[args.indexOf(a) - 1] !== "--json" && args[args.indexOf(a) - 1] !== "--canon");
+  if (!nik) {
+    console.error("usage: node scripts/audit-toc.mjs <dn|mn|sn|an|kn|vinaya> [--data dir] [--canon file] [--json out] [--check]");
+    process.exit(2);
+  }
+  const opt = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
+  const dataDir = resolve(opt("--data") ?? join(knRoot, "public/data"));
+  const cat = JSON.parse(readFileSync(join(dataDir, "catalog.json"), "utf8"));
+  const canonFile = resolve(opt("--canon") ?? join(knRoot, `audit/canon-${nik}.json`));
+  const canon = existsSync(canonFile) ? JSON.parse(readFileSync(canonFile, "utf8")) : undefined;
+  const report = await auditNikaya(cat, nik, { canon });
+  if (opt("--json")) writeFileSync(opt("--json"), JSON.stringify(report, null, 1) + "\n");
+  console.log(format(report));
+  if (args.includes("--check") && report.issues.some((i) => !["link-missing"].includes(i.kind) || i.where !== "vn")) process.exit(1);
+}
+
+if (process.argv[1] && process.argv[2] && process.argv[2] !== "dn" && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

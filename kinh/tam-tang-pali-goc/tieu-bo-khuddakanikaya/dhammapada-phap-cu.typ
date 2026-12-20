@@ -735,7 +735,7 @@ Buddhavaggo cuddasamo niṭṭhito.
 + Susukhaṃ vata jīvāma, āturesu anāturā; Āturesu manussesu, viharāma
   anāturā.
 
-+ Susukhaṃ vata jīvāma, ussukesu anussukā; Ussukesu manassesu, viharāma
++ Susukhaṃ vata jīvāma, ussukesu anussukā; Ussukesu manussesu, viharāma
   anussukā.
 
 + Susukhaṃ vata jīvāma, yesaṃ no natthi kiñcanaṃ; Pītibhakkhā

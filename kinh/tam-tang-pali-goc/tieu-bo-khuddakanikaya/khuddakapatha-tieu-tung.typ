@@ -1,5 +1,7 @@
-+ Saraṇattayaṃ Buddhaṃ saraṇaṃ gacchāmi; Dhammaṃ saraṇaṃ gacchāmi;
-  Saṅghaṃ saraṇaṃ gacchāmi.
+=== 1. Saraṇattayaṃ
+
+Buddhaṃ saraṇaṃ gacchāmi; Dhammaṃ saraṇaṃ gacchāmi;
+Saṅghaṃ saraṇaṃ gacchāmi.
 
 Dutiyampi buddhaṃ saraṇaṃ gacchāmi; Dutiyampi dhammaṃ saraṇaṃ gacchāmi;
 Dutiyampi saṅghaṃ saraṇaṃ gacchāmi.
@@ -9,10 +11,9 @@ Tatiyampi saṅghaṃ saraṇaṃ gacchāmi.
 
 Saraṇattayaṃ \[saraṇagamanaṃ niṭṭhitaṃ (syā.)\] niṭṭhitaṃ.
 
-#block[
-#set enum(numbering: "1.", start: 2)
-+ Dasasikkhāpadaṃ
+=== 2. Dasasikkhāpadaṃ
 
+#block[
 + Pāṇātipātā veramaṇī-sikkhāpadaṃ \[veramaṇīsikkhāpadaṃ (sī. syā.)\]
   samādiyāmi.
 
@@ -38,10 +39,7 @@ Saraṇattayaṃ \[saraṇagamanaṃ niṭṭhitaṃ (syā.)\] niṭṭhitaṃ.
 
 Dasasikkhāpadaṃ \[dasasikkhāpadaṃ niṭṭhitaṃ (syā.)\] niṭṭhitaṃ.
 
-#block[
-#set enum(numbering: "1.", start: 3)
-+ Dvattiṃsākāro
-]
+=== 3. Dvattiṃsākāro
 
 Atthi imasmiṃ kāye --
 
@@ -54,10 +52,9 @@ siṅghāṇikā lasikā muttanti \[muttaṃ, matthake matthaluṅganti (syā.)\
 
 Dvattiṃsākāro niṭṭhito.
 
-#block[
-#set enum(numbering: "1.", start: 4)
-+ Kumārapañhā
+=== 4. Kumārapañhā
 
+#block[
 + ‘‘Ekaṃ nāma kiṃ''? ‘‘Sabbe sattā āhāraṭṭhitikā''.
 
 + ‘‘Dve nāma kiṃ''? ‘‘Nāmañca rūpañca''.

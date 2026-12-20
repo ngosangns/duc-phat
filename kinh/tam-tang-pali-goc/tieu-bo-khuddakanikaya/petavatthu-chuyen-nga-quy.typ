@@ -1,5 +1,5 @@
 == 1. Uragavaggo
-=== Khettūpamapetavatthu
+=== 1. Khettūpamapetavatthu
 
 + ‘‘Khettūpamā arahanto, dāyakā kassakūpamā; Bījūpamaṃ deyyadhammaṃ,
   etto nibbattate phalaṃ.
@@ -12,9 +12,10 @@
 
 Khettūpamapetavatthu paṭhamaṃ.
 
+=== 2. Sūkaramukhapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 2)
-=== Sūkaramukhapetavatthu
 
 + ‘‘Kāyo te sabbasovaṇṇo, sabbā obhāsate disā; Mukhaṃ te sūkarasseva,
   kiṃ kammamakarī pure'' \[makarā pure (ka.)\].
@@ -28,9 +29,10 @@ Khettūpamapetavatthu paṭhamaṃ.
 
 Sūkaramukhapetavatthu dutiyaṃ.
 
+=== 3. Pūtimukhapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 3)
-=== Pūtimukhapetavatthu
 
 + ‘‘Dibbaṃ subhaṃ dhāresi vaṇṇadhātuṃ, vehāyasaṃ tiṭṭhasi antalikkhe;
   Mukhañca te kimayo pūtigandhaṃ, khādanti kiṃ kammamakāsi pubbe''.
@@ -45,9 +47,10 @@ Sūkaramukhapetavatthu dutiyaṃ.
 
 Pūtimukhapetavatthu tatiyaṃ.
 
+=== 4. Piṭṭhadhītalikapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 4)
-=== Piṭṭhadhītalikapetavatthu
 
 + ‘‘Yaṃ kiñcārammaṇaṃ katvā, dajjā dānaṃ amaccharī; Pubbapete ca
   ārabbha, atha vā vatthudevatā.
@@ -65,9 +68,10 @@ Pūtimukhapetavatthu tatiyaṃ.
 
 Piṭṭhadhītalikapetavatthu catutthaṃ.
 
+=== 5. Tirokuṭṭapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 5)
-=== Tirokuṭṭapetavatthu
 
 + \[khu. pā. 7.1 khuddakapāṭhe\] ‘‘Tirokuṭṭesu \[tirokuḍḍesu (sī. syā.
   pī.)\] tiṭṭhanti, sandhisiṅghāṭakesu ca; Dvārabāhāsu tiṭṭhanti,
@@ -111,9 +115,10 @@ Piṭṭhadhītalikapetavatthu catutthaṃ.
 
 Tirokuṭṭapetavatthu pañcamaṃ.
 
+=== 6. Pañcaputtakhādapetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 6)
-=== Pañcaputtakhādapetivatthu
 
 + ‘‘Naggā dubbaṇṇarūpāsi, duggandhā pūti vāyasi; Makkhikāhi parikiṇṇā
   \[makkhikāparikiṇṇā ca (sī.)\], kā nu tvaṃ idha tiṭṭhasī''ti.
@@ -146,9 +151,10 @@ Tirokuṭṭapetavatthu pañcamaṃ.
 Pañcaputtakhādapetivatthu \[pañcaputtakhādapetavatthu (sī. syā. pī.)
 evamuparipi\] chaṭṭhaṃ.
 
+=== 7. Sattaputtakhādapetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 7)
-=== Sattaputtakhādapetivatthu
 
 + ‘‘Naggā dubbaṇṇarūpāsi, duggandhā pūti vāyasi; Makkhikāhi parikiṇṇā,
   kā nu tvaṃ idha tiṭṭhasī''ti.
@@ -186,9 +192,10 @@ evamuparipi\] chaṭṭhaṃ.
 
 Sattaputtakhādapetivatthu sattamaṃ.
 
+=== 8. Goṇapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 8)
-=== Goṇapetavatthu
 
 + ‘‘Kiṃ nu ummattarūpova, lāyitvā haritaṃ tiṇaṃ; Khāda khādāti lapasi,
   gatasattaṃ jaraggavaṃ.
@@ -217,9 +224,10 @@ Sattaputtakhādapetivatthu sattamaṃ.
 
 Goṇapetavatthu aṭṭhamaṃ.
 
+=== 9. Mahāpesakārapetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 9)
-=== Mahāpesakārapetivatthu
 
 + ‘‘Gūthañca muttaṃ ruhirañca pubbaṃ, paribhuñjati kissa ayaṃ vipāko;
   Ayaṃ nu kiṃ kammamakāsi nārī, yā sabbadā lohitapubbabhakkhā.
@@ -239,9 +247,10 @@ Goṇapetavatthu aṭṭhamaṃ.
 
 Mahāpesakārapetivatthu navamaṃ.
 
+=== 10. Khallāṭiyapetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 10)
-=== Khallāṭiyapetivatthu
 
 + ‘‘Kā nu antovimānasmiṃ, tiṭṭhantī nūpanikkhami; Upanikkhamassu bhadde,
   passāma taṃ bahiṭṭhita''nti.
@@ -298,9 +307,10 @@ Adāsiṃ ujubhūtassa, vippasannena cetasā.
 
 Khallāṭiyapetivatthu dasamaṃ.
 
+=== 11. Nāgapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 11)
-=== Nāgapetavatthu
 
 + ‘‘Puratova \[purato ca (syā.)\] setena paleti hatthinā, majjhe pana
   assatarīrathena; Pacchā ca kaññā sivikāya nīyati, obhāsayantī dasa
@@ -347,9 +357,10 @@ Khallāṭiyapetivatthu dasamaṃ.
 
 Nāgapetavatthu ekādasamaṃ.
 
+=== 12. Uragapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 12)
-=== Uragapetavatthu
 
 + ‘‘Uragova tacaṃ jiṇṇaṃ, hitvā gacchati santanuṃ; Evaṃ sarīre nibbhoge,
   pete kālaṅkate sati.
@@ -392,7 +403,7 @@ Khettañca sūkaraṃ pūti, piṭṭhaṃ cāpi tirokuṭṭaṃ; Pañcāpi sat
 goṇaṃ pesakārakañca; Tathā khallāṭiyaṃ nāgaṃ, dvādasaṃ uragañcevāti.
 
 == 2. Ubbarivaggo
-=== Saṃsāramocakapetivatthu
+=== 13. Saṃsāramocakapetivatthu
 
 + ‘‘Naggā dubbaṇṇarūpāsi, kisā dhamanisanthatā; Upphāsulike \[uppāsuḷike
   (ka.)\] kisike, kā nu tvaṃ idha tiṭṭhasī''ti.
@@ -463,9 +474,10 @@ Koseyyakambalīyāni, khomakappāsikāni ca.
 
 Saṃsāramocakapetivatthu paṭhamaṃ.
 
+=== 14. Sāriputtattheramātupetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 2)
-=== Sāriputtattheramātupetivatthu
 
 + ‘‘Naggā dubbaṇṇarūpāsi, kisā dhamanisanthatā; Upphāsulike kisike, kā
   nu tvaṃ idha tiṭṭhasi''.
@@ -524,9 +536,10 @@ Saṃsāramocakapetivatthu paṭhamaṃ.
 
 Sāriputtattherassa mātupetivatthu dutiyaṃ.
 
+=== 15. Mattāpetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 3)
-=== Mattāpetivatthu
 
 + ‘‘Naggā dubbaṇṇarūpāsi, kisā dhamanisanthatā; Upphāsulike kisike, kā
   nu tvaṃ idha tiṭṭhasī''ti.
@@ -638,9 +651,10 @@ Sāriputtattherassa mātupetivatthu dutiyaṃ.
 
 Mattāpetivatthu tatiyaṃ.
 
+=== 16. Nandāpetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 4)
-=== Nandāpetivatthu
 
 + ‘‘Kāḷī dubbaṇṇarūpāsi, pharusā bhīrudassanā; Piṅgalāsi kaḷārāsi, na
   taṃ maññāmi mānusi''nti.
@@ -699,9 +713,10 @@ Mattāpetivatthu tatiyaṃ.
 
 Nandāpetivatthu catutthaṃ.
 
+=== 17. Maṭṭhakuṇḍalīpetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 5)
-=== Maṭṭhakuṇḍalīpetavatthu
 
 + \[vi. va. 1207\] ‘‘Alaṅkato maṭṭhakuṇḍalī, māladhārī haricandanussado;
   Bāhā paggayha kandasi, vanamajjhe kiṃ dukkhito tuva''nti.
@@ -770,9 +785,10 @@ Nandāpetivatthu catutthaṃ.
 
 Maṭṭhakuṇḍalīpetavatthu pañcamaṃ.
 
+=== 18. Kaṇhapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 6)
-=== Kaṇhapetavatthu
 
 + ‘‘Uṭṭhehi kaṇha kiṃ sesi, ko attho supanena te; Yo ca tuyhaṃ sako
   bhātā, hadayaṃ cakkhu ca \[cakkhuṃva (aṭṭha.)\] dakkhiṇaṃ; Tassa vātā
@@ -842,9 +858,10 @@ Yo me sokaparetassa, puttasokaṃ apānudi.
 
 Kaṇhapetavatthu chaṭṭhaṃ.
 
+=== 19. Dhanapālaseṭṭhipetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 7)
-=== Dhanapālaseṭṭhipetavatthu
 
 + ‘‘Naggo dubbaṇṇarūposi, kiso dhamanisanthato; Upphāsuliko kisiko, ko
   nu tvamasi mārisa''.
@@ -907,9 +924,10 @@ Kaṇhapetavatthu chaṭṭhaṃ.
 
 Dhanapālaseṭṭhipetavatthu sattamaṃ.
 
+=== 20. Cūḷaseṭṭhipetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 8)
-=== Cūḷaseṭṭhipetavatthu
 
 + ‘‘Naggo kiso pabbajitosi bhante, rattiṃ kuhiṃ gacchasi kissa hetu;
   Ācikkha me taṃ api sakkuṇemu, sabbena vittaṃ paṭipādaye tuva''nti.
@@ -955,9 +973,10 @@ Cūḷaseṭṭhipetavatthu aṭṭhamaṃ niṭṭhitaṃ.
 
 Bhāṇavāraṃ paṭhamaṃ niṭṭhitaṃ.
 
+=== 21. Aṅkurapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 9)
-=== Aṅkurapetavatthu
 
 + ‘‘Yassa atthāya gacchāma, kambojaṃ dhanahārakā; Ayaṃ kāmadado yakkho,
   imaṃ yakkhaṃ nayāmase.
@@ -1193,9 +1212,10 @@ Ekamantaṃ apakkamma, akāsiṃ kuṇaliṃ mukhaṃ.
 
 Aṅkurapetavatthu navamaṃ.
 
+=== 22. Uttaramātupetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 10)
-=== Uttaramātupetivatthu
 
 + Divāvihāragataṃ bhikkhuṃ, gaṅgātīre nisinnakaṃ; Taṃ petī upasaṅkamma,
   dubbaṇṇā bhīrudassanā.
@@ -1231,9 +1251,10 @@ Aṅkurapetavatthu navamaṃ.
 
 Uttaramātupetivatthu dasamaṃ.
 
+=== 23. Suttapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 11)
-=== Suttapetavatthu
 
 + ‘‘Ahaṃ pure pabbajitassa bhikkhuno, suttaṃ adāsiṃ upasaṅkamma yācitā;
   Tassa vipāko vipulaphalūpalabbhati, bahukā ca me uppajjare \[bahū ca
@@ -1261,9 +1282,10 @@ Uttaramātupetivatthu dasamaṃ.
 
 Suttapetavatthu ekādasamaṃ.
 
+=== 24. Kaṇṇamuṇḍapetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 12)
-=== Kaṇṇamuṇḍapetivatthu
 
 + ‘‘Soṇṇasopānaphalakā, soṇṇavālukasanthatā;
 ]
@@ -1334,9 +1356,10 @@ Tattha sogandhiyā vaggū, sucigandhā manoramā.
 
 Kaṇṇamuṇḍapetivatthu dvādasamaṃ.
 
+=== 25. Ubbaripetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 13)
-=== Ubbaripetavatthu
 
 + Ahu rājā brahmadatto, pañcālānaṃ rathesabho; Ahorattānamaccayā, rājā
   kālamakrubbatha \[rājā kālaṅkarī tadā (sī.)\].
@@ -1409,7 +1432,7 @@ Mocakaṃ \[paṇḍu (sabbattha)\] mātā mattā \[pitā (sī. ka.), patiyā
 \[vihāra (sabbattha)\] suttakaṇṇa \[sopāna (sabbattha)\] ubbarīti.
 
 == 3. Cūḷavaggo
-=== Abhijjamānapetavatthu
+=== 26. Abhijjamānapetavatthu
 
 + ‘‘Abhijjamāne vārimhi, gaṅgāya idha gacchasi; Naggo pubbaddhapetova
   māladhārī alaṅkato; Kuhiṃ gamissasi peta, kattha vāso bhavissatī''ti.
@@ -1483,9 +1506,10 @@ Petā bhattāya gacchanti, pakkamanti disodisaṃ.
 
 Abhijjamānapetavatthu paṭhamaṃ.
 
+=== 27. Sāṇavāsītherapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 2)
-=== Sāṇavāsītherapetavatthu
 
 + Kuṇḍināgariyo thero, sāṇavāsi \[sānuvāsi (sī.), sānavāsi (syā.)\]
   nivāsiko; Poṭṭhapādoti nāmena, samaṇo bhāvitindriyo.
@@ -1586,9 +1610,10 @@ Abhijjamānapetavatthu paṭhamaṃ.
 
 Sāṇavāsītherapetavatthu dutiyaṃ.
 
+=== 28. Rathakārapetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 3)
-=== Rathakārapetivatthu
 
 + ‘‘Veḷuriyathambhaṃ ruciraṃ pabhassaraṃ, vimānamāruyha anekacittaṃ;
   Tatthacchasi devi mahānubhāve, pathaddhani \[samantato (ka.)\]
@@ -1623,9 +1648,10 @@ Rathakārapetivatthu tatiyaṃ.
 
 Bhāṇavāraṃ dutiyaṃ niṭṭhitaṃ.
 
+=== 29. Bhusapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 4)
-=== Bhusapetavatthu
 
 + ‘‘Bhusāni eko sāliṃ punāparo, ayañca nārī sakamaṃsalohitaṃ; Tuvañca
   gūthaṃ asuciṃ akantaṃ \[akantikaṃ (sī. pī.)\], paribhuñjasi kissa ayaṃ
@@ -1649,9 +1675,10 @@ Bhāṇavāraṃ dutiyaṃ niṭṭhitaṃ.
 
 Bhusapetavatthu catutthaṃ.
 
+=== 30. Kumārapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 5)
-=== Kumārapetavatthu
 
 + Accherarūpaṃ sugatassa ñāṇaṃ, satthā yathā puggalaṃ byākāsi;
   Ussannapuññāpi bhavanti heke, parittapuññāpi bhavanti heke.
@@ -1695,9 +1722,10 @@ Bhusapetavatthu catutthaṃ.
 
 Kumārapetavatthu pañcamaṃ.
 
+=== 31. Seriṇīpetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 6)
-=== Seriṇīpetavatthu
 
 + ‘‘Naggā dubbaṇṇarūpāsi, kisā dhamanisanthatā; Upphāsulike kisike, kā
   nu tvaṃ idha tiṭṭhasī''ti.
@@ -1755,9 +1783,10 @@ Pāpakammaṃ karitvāna, petalokaṃ ito gatā'.
 
 Seriṇīpetavatthu chaṭṭhaṃ.
 
+=== 32. Migaluddakapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 7)
-=== Migaluddakapetavatthu
 
 + ‘‘Naranāripurakkhato yuvā, rajanīyehi kāmaguṇehi \[kāmehi (ka.)\]
   sobhasi; Divasaṃ anubhosi kāraṇaṃ, kimakāsi purimāya jātiyā''ti.
@@ -1792,9 +1821,10 @@ Seriṇīpetavatthu chaṭṭhaṃ.
 
 Migaluddakapetavatthu sattamaṃ.
 
+=== 33. Dutiyamigaluddakapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 8)
-=== Dutiyamigaluddakapetavatthu
 
 + ‘‘Kūṭāgāre ca pāsāde, pallaṅke gonakatthate; Pañcaṅgikena turiyena,
   ramasi suppavādite.
@@ -1833,9 +1863,10 @@ Migaluddakapetavatthu sattamaṃ.
 
 Dutiyamigaluddakapetavatthu aṭṭhamaṃ.
 
+=== 34. Kūṭavinicchayikapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 9)
-=== Kūṭavinicchayikapetavatthu
 
 + ‘‘Mālī kiriṭī kāyūrī \[keyūrī (sī.)\], gattā te candanussadā;
   Pasannamukhavaṇṇosi, sūriyavaṇṇova sobhasi.
@@ -1865,9 +1896,10 @@ Dutiyamigaluddakapetavatthu aṭṭhamaṃ.
 
 Kūṭavinicchayikapetavatthu navamaṃ.
 
+=== 35. Dhātuvivaṇṇapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 10)
-=== Dhātuvivaṇṇapetavatthu
 
 + ‘‘Antalikkhasmiṃ tiṭṭhanto, duggandho pūti vāyasi; Mukhañca te kimayo
   pūtigandhaṃ, khādanti kiṃ kammamakāsi pubbe.
@@ -1912,7 +1944,7 @@ Abhijjamāno kuṇḍiyo \[koṇḍañño (sabbattha)\], rathakārī bhusena ca;
 Kumāro gaṇikā ceva, dve luddā piṭṭhipūjanā; Vaggo tena pavuccatīti.
 
 == 4. Mahāvaggo
-=== Ambasakkarapetavatthu
+=== 36. Ambasakkarapetavatthu
 
 + Vesālī nāma nagaratthi vajjīnaṃ, tattha ahu licchavi ambasakkaro
   \[ambasakkharo (sī. syā.), appasakkaro (ka.)\]; Disvāna petaṃ
@@ -2227,9 +2259,10 @@ nopi ca ālapissaṃ.
 
 Ambasakkarapetavatthu paṭhamaṃ.
 
+=== 37. Serīsakapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 2)
-=== Serīsakapetavatthu
 
 + \[vi. va. 1228\] Suṇotha yakkhassa vāṇijāna ca, samāgamo yattha tadā
   ahosi; Yathā kathaṃ itaritarena cāpi, subhāsitaṃ tañca suṇātha sabbe.
@@ -2416,9 +2449,10 @@ Serīsakapetavatthu dutiyaṃ.
 
 Bhāṇavāraṃ tatiyaṃ niṭṭhitaṃ.
 
+=== 38. Nandakapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 3)
-=== Nandakapetavatthu
 
 + Rājā piṅgalako nāma, suraṭṭhānaṃ adhipati ahu; Moriyānaṃ upaṭṭhānaṃ
   gantvā, suraṭṭhaṃ punarāgamā.
@@ -2598,9 +2632,10 @@ Bhāṇavāraṃ tatiyaṃ niṭṭhitaṃ.
 
 Nandakapetavatthu tatiyaṃ.
 
+=== 39. Revatīpetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 4)
-=== Revatīpetavatthu
 
 + \[vi. va. 863\] ‘‘Uṭṭhehi revate supāpadhamme, apārutadvāre adānasīle;
   Nessāma taṃ yattha thunanti duggatā, samappitā \[samajjatā (sī.)\]
@@ -2684,9 +2719,10 @@ Taṃ dissati suriyasamānavaṇṇaṃ, so modati saggapatto vimāne''ti.
 
 Revatīpetavatthu catutthaṃ.
 
+=== 40. Ucchupetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 5)
-=== Ucchupetavatthu
 
 + ‘‘Idaṃ mama ucchuvanaṃ mahantaṃ, nibbattati puññaphalaṃ anappakaṃ; Taṃ
   dāni me na \[na dāni me taṃ (sī. ka.)\] paribhogameti, ācikkha bhante
@@ -2723,9 +2759,10 @@ Revatīpetavatthu catutthaṃ.
 
 Ucchupetavatthu pañcamaṃ.
 
+=== 41. Kumārapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 6)
-=== Kumārapetavatthu
 
 + ‘‘Sāvatthi nāma nagaraṃ, himavantassa passato; Tattha āsuṃ dve kumārā,
   rājaputtāti me sutaṃ.
@@ -2751,9 +2788,10 @@ Ucchupetavatthu pañcamaṃ.
 
 Kumārapetavatthu chaṭṭhaṃ.
 
+=== 42. Rājaputtapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 7)
-=== Rājaputtapetavatthu
 
 + Pubbe katānaṃ kammānaṃ, vipāko mathaye manaṃ; Rūpe sadde rase gandhe,
   phoṭṭhabbe ca manorame.
@@ -2797,9 +2835,10 @@ Kumārapetavatthu chaṭṭhaṃ.
 
 Rājaputtapetavatthu sattamaṃ.
 
+=== 43. Gūthakhādakapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 8)
-=== Gūthakhādakapetavatthu
 
 + ‘‘Gūthakūpato uggantvā, ko nu dīno patiṭṭhasi \[dīno hi tiṭṭhasi
   (sī.)\]; Nissaṃsayaṃ pāpakammanto, kiṃ nu saddahase tuva''nti.
@@ -2828,9 +2867,10 @@ Rājaputtapetavatthu sattamaṃ.
 
 Gūthakhādakapetavatthu aṭṭhamaṃ.
 
+=== 44. Gūthakhādakapetivatthu
+
 #block[
 #set enum(numbering: "1.", start: 9)
-=== Gūthakhādakapetivatthu
 
 + ‘‘Gūthakūpato uggantvā, kā nu dīnā patiṭṭhasi; Nissaṃsayaṃ
   pāpakammantā, kiṃ nu saddahase tuva''nti.
@@ -2863,9 +2903,10 @@ So ca paravisayaṃ patto, mameva paricārako.
 
 Gūthakhādakapetivatthu navamaṃ.
 
+=== 45. Gaṇapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 10)
-=== Gaṇapetavatthu
 
 + ‘‘Naggā dubbaṇṇarūpāttha, kisā dhamanisanthatā; Upphāsulikā
   \[uppāsuḷikā (ka.)\] kisikā, ke nu tumhettha mārisā''ti.
@@ -2903,9 +2944,10 @@ Gūthakhādakapetivatthu navamaṃ.
 
 Gaṇapetavatthu dasamaṃ.
 
+=== 46. Pāṭaliputtapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 11)
-=== Pāṭaliputtapetavatthu
 
 + ‘‘Diṭṭhā tayā nirayā tiracchānayoni, Petā asurā athavāpi mānusā devā;
   Sayamaddasa kammavipākamattano, Nessāmi taṃ pāṭaliputtamakkhataṃ;
@@ -2924,9 +2966,10 @@ Karomi tuyhaṃ vacanaṃ, tvaṃsi ācariyo mama.
 
 Pāṭaliputtapetavatthu ekādasamaṃ.
 
+=== 47. Ambavanapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 12)
-=== Ambavanapetavatthu
 
 + ‘‘Ayañca te pokkharaṇī surammā, samā sutitthā ca mahodakā ca;
   Supupphitā bhamaragaṇānukiṇṇā, kathaṃ tayā laddhā ayaṃ manuññā.
@@ -2946,15 +2989,16 @@ Pāṭaliputtapetavatthu ekādasamaṃ.
 
 Ambavanapetavatthu dvādasamaṃ.
 
+=== 48. Akkharukkhapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 13)
-=== Akkharukkhapetavatthu
 
 + ‘‘Yaṃ dadāti na taṃ hoti, detheva dānaṃ datvā ubhayaṃ tarati; Ubhayaṃ
   tena dānena \[tena (ka.)\] gacchati, jāgaratha māpamajjathā''ti.
   Akkharukkhapetavatthu terasamaṃ.
 
-=== Bhogasaṃharapetavatthu
+=== 49. Bhogasaṃharapetavatthu
 
 + ‘‘Mayaṃ bhoge saṃharimha, samena visamena ca; Te aññe paribhuñjanti,
   mayaṃ dukkhassa bhāginī''ti.
@@ -2962,9 +3006,10 @@ Ambavanapetavatthu dvādasamaṃ.
 
 Bhogasaṃharapetavatthu cuddasamaṃ.
 
+=== 50. Seṭṭhiputtapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 15)
-=== Seṭṭhiputtapetavatthu
 
 + \[jā. 1.4.54 jātakepi\] ‘‘Saṭṭhivassasahassāni, paripuṇṇāni sabbaso;
   Niraye paccamānānaṃ, kadā anto bhavissati''.
@@ -2982,9 +3027,10 @@ Bhogasaṃharapetavatthu cuddasamaṃ.
 
 Seṭṭhiputtapetavatthu pannarasamaṃ.
 
+=== 51. Saṭṭhikūṭapetavatthu
+
 #block[
 #set enum(numbering: "1.", start: 16)
-=== Saṭṭhikūṭapetavatthu
 
 + ‘‘Kiṃ nu ummattarūpova, migo bhantova dhāvasi; Nissaṃsayaṃ
   pāpakammanto \[pāpakammaṃ (syā. pī.)\], kiṃ nu saddāyase tuva''nti.

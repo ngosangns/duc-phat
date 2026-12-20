@@ -363,7 +363,7 @@ Sivaka làm theo lời; \
 móc ra rồi trao, \
 như lõi cây thốt nốt, cho người xin.
 
-#super[15] Khi đang cho, khi đã cho, \
+#super[15] Khi chuẩn bị cho, khi đang cho, \
 khi bố thí đã xong; \
 tâm Ta không đổi khác, \
 chỉ vì Bồ-đề.
@@ -1218,7 +1218,7 @@ sợ hãi, kinh hoàng, run rẩy; \
 đùi cứng đờ nơi cha, \
 khi thấy kẻ ăn thịt người.
 
-#super[5] "Hãy thả, cuộc săn đã xong, \
+#super[5] "Hãy lấy thịt săn và thả tôi, \
 rồi tôi sẽ trở lại"; \
 cho của cải cho Bà-la-môn xong, \
 cha gọi Ta.
@@ -1250,8 +1250,8 @@ hãy ăn tôi, thưa ông."
 
 #super[11] Như vậy, vì giới hạnh, \
 Ta không giữ mạng sống của mình; \
-và Ta khiến hắn xuất gia, \
-kẻ luôn sát sanh.
+và Ta khiến kẻ ấy \
+luôn từ bỏ việc sát sanh.
 
 #strong[(Sở hạnh Alīnasattu, chuyện thứ chín.)]
 
@@ -1427,7 +1427,7 @@ kẻ theo kẻ ác; \
 thấy vua, Ta thuyết phục, \
 và thu phục được vua.
 
-#super[16] Vua khiến Ta được tha ở đó, \
+#super[16] Vua xin Ta tha thứ ở đó, \
 cho Ta đại vương quốc; \
 Ta phá tan bóng tối, \
 xuất gia, không nhà.
@@ -1515,7 +1515,7 @@ mang vui trong pháp cư sĩ; \
 đối với Ta thật cứng, \
 như lưỡi cày nung đỏ.
 
-#super[5] Khi họ đang nâng Ta lên, \
+#super[5] Khi Ta từ chối, \
 họ hỏi điều Ta nguyện: \
 "Này bạn, ông nguyện gì, \
 nếu không hưởng các dục?"

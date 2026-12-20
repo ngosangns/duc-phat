@@ -489,12 +489,51 @@ def sanitize_for_html_export(text: str) -> str:
     return "".join(out)
 
 
+def mark_collected_kn(text: str) -> str:
+    """Expose the numbered Trần Phương Lan stories without altering the source."""
+    start = "\nChuyện Thiên Cung\nPhẩm I :"
+    boundary = "\nChuyện Ngạ Quỷ Phẩm I :"
+    if text.count(start) != 1 or text.count(boundary) != 1:
+        raise RuntimeError("Collected KN story boundaries changed")
+    before, rest = text.split(start, 1)
+    vv, pv = rest.split(boundary, 1)
+    pattern = re.compile(
+        r"^(?:#super\[\d+\]\s*(?:\\\((\d+)\)\s*)?|"
+        r"\d+\s*\((\d+)\)\s*|08, 09\. \(25, 26\)\s*)"
+        r"((?:Câu )?Chuyện (?:thứ )?[^\n]*)(?:\n([ \t]+[^\n]+|\([^()\n]*Vim[àa]na\)|Suniddà \(Niddà-Suniddà-Vimàna\)))?$", re.M | re.I
+    )
+
+    def mark(part: str, expected: list[int], grouped: bool = False) -> str:
+        seen: list[int] = []
+        def replace(m: re.Match[str]) -> str:
+            n = int(m.group(1) or m.group(2) or (25 if m.group(0).startswith("08, 09.") else len(seen) + 1))
+            seen.append(n)
+            title = m.group(3)
+            if m.group(4):
+                title += " " + m.group(4).strip()
+            if grouped and n == 25:
+                title = "25–26. " + title
+            else:
+                title = f"{n}. " + title
+            return "==== " + title
+        result = pattern.sub(replace, part)
+        if seen != expected:
+            raise RuntimeError(f"Collected KN story headings changed: {seen}")
+        return result
+
+    vv = mark(vv, list(range(1, 11)) + list(range(18, 26)) + list(range(27, 86)), True)
+    pv = mark(pv, list(range(1, 52)))
+    return before + "\n=== Vimanavatthu\nPhẩm I :" + vv + "\n=== Petavatthu\nPhẩm I :" + pv
+
+
 def compile_typst(src: Path, root: Path) -> str:
     with tempfile.TemporaryDirectory(prefix="typst-web-") as tmp:
         tmp_root = Path(tmp)
         dst = tmp_root / "out.html"
         raw = src.read_text(encoding="utf-8")
         cleaned = sanitize_for_html_export(raw)
+        if src.name == "kinh-tieu-bo-tuyen-tap-7-phan.typ":
+            cleaned = mark_collected_kn(cleaned)
         work = src
         compile_root = root
         if cleaned != raw:
@@ -774,7 +813,7 @@ def main() -> int:
         json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     n_files = sum(1 for _ in texts.rglob("*.html"))
-    print(f"Wrote {cat_path.relative_to(root)} and {n_files} fragments.", flush=True)
+    print(f"Wrote {cat_path} and {n_files} fragments.", flush=True)
     return 0
 
 

@@ -2240,7 +2240,7 @@ này: \
 "Chớ gắng sức mọi việc, \
 chớ làm người của kẻ khác; \
 chớ sống nương tựa người khác, \
-chớ buôn bán trái với Chánh pháp."
+chớ đem Chánh pháp ra buôn bán."
 
 #strong[(Thứ hai.)]
 

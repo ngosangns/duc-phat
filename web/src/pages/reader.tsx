@@ -30,7 +30,7 @@ const EDITIONS = [
 ] as const;
 
 const NOTE_HTML =
-  "<h1>Giải nghĩa</h1><p>Thư viện chưa có bản giải nghĩa cho bài này. Ở đây chỉ giữ lời kinh, không đưa chú giải vào.</p>";
+  "<h1>Giải nghĩa</h1><p>Thư viện chưa có bản giải nghĩa riêng cho bài này.</p>";
 
 function escapeHtml(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

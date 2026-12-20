@@ -297,6 +297,15 @@ export function buildIndex(cat: Catalog): Index {
           // Iti "Chương N - N Pháp", Snip "Chương N - Phẩm X".
           for (const n of ls) {
             const t = n.title;
+            const storyBook = parts(n).find((part) => part === "vimanavatthu" || part === "petavatthu");
+            const storyNumber = lead(n);
+            if (storyBook && storyNumber && !isFrontMatter(n)) {
+              put(index, `kn/${storyBook}/${storyNumber}`, ed, n.route);
+              if (storyBook === "vimanavatthu" && /^25–26\./.test(t)) {
+                put(index, "kn/vimanavatthu/26", ed, n.route);
+              }
+              continue;
+            }
             const rm = t.match(/^([ivxlcdm]+)[.\s)]/i);
             if (rm) {
               const roman = ROMAN[rm[1].toLowerCase()];

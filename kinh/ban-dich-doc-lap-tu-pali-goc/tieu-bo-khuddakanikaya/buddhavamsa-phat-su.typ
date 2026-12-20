@@ -449,7 +449,7 @@ có Bà-la-môn tên Sumedha, \
 tích trữ nhiều ức của cải, \
 giàu tiền của và lúa gạo.
 
-#super[5] Ông là thầy tế, trì chú, \
+#super[5] Ông là người tụng kinh, trì chú, \
 đã đến bờ kia của ba Vệ-đà; \
 về tướng số, sử ký, \
 và chánh pháp, ông đã đến bờ hoàn thiện.
@@ -494,9 +494,8 @@ thấy một hồ nước đầy, \
 mà không tìm đến hồ ấy — \
 ấy không phải lỗi của hồ."
 
-#super[14] "Cũng vậy, kẻ đang giặt cấu uế phiền não, \
-khi hồ bất tử đang có, \
-mà không tìm đến hồ ấy — \
+#super[14] "Cũng vậy, khi hồ bất tử để gột cấu uế phiền não đã có, \
+người ấy không tìm đến hồ ấy — \
 ấy không phải lỗi của hồ bất tử."
 
 #super[15] "Như người bị kẻ thù vây, \
@@ -571,8 +570,8 @@ am lá được dựng đẹp.
 
 #super[29] Ở đó ta làm đường kinh hành, \
 lìa năm lỗi, \
-đầy đủ tám đức, \
-ta dẫn đến sức mạnh thắng trí.
+ta đạt sức mạnh thắng trí \
+đầy đủ tám đức.
 
 #super[30] Ở đó ta bỏ áo vải, \
 áo có chín lỗi; \
@@ -1444,7 +1443,7 @@ một trăm koṭi vị đoạn tận lậu hoặc, hết cấu uế, \
 với chín ngàn koṭi vị.
 
 #super[13] Có lần chứng ngộ Pháp \
-của ba mươi ngàn vị; \
+của mười ngàn, hai mươi ngàn vị; \
 còn những lần chứng ngộ từng một, từng hai người \
 thì không sao đếm xiết.
 
@@ -4118,7 +4117,7 @@ của bậc Đại sĩ Sikhī.
 #super[21] Sakhilā và Padumā \
 là hai thượng thủ nữ Thanh văn; \
 cây Bồ-đề của Thế Tôn ấy \
-được gọi là Hoa sen (Puṇḍarīka).
+được gọi là Puṇḍarīka.
 
 #super[22] Si-li-bat-ha (Sirivaḍḍha) và Nanda \
 là hai nam cư sĩ hộ trì hàng đầu; \

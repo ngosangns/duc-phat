@@ -1008,14 +1008,14 @@ Và bạch Tôn giả, xin hãy nhân lời tôi, cúi đầu đảnh lễ dư�
 
 #strong[(Hết chuyện thiên cung Lakhumā, thứ hai.)]
 
-==== 20. Chuyện thiên cung Cúng Nước Súc Miệng (Ācāmadāyikāvimānavatthu)
+==== 20. Chuyện thiên cung Cúng Nước Cơm (Ācāmadāyikāvimānavatthu)
 
 #super[1] "Khi Tôn giả đi khất thực, \
 đứng lặng thinh; \
 một người nữ nghèo khó, khốn cùng, \
 dựa nhà người khác."
 
-#super[2] "Người đã dâng nước vo gạo cho Tôn giả, \
+#super[2] "Người đã dâng nước cơm cho Tôn giả, \
 với tâm tịnh tín, bằng chính đôi tay; \
 nàng bỏ thân người, \
 đã đi về phương nào?"
@@ -1025,7 +1025,7 @@ nàng bỏ thân người, \
 một người nữ nghèo khó, khốn cùng, \
 dựa nhà người khác."
 
-#super[4] "Người đã dâng nước vo gạo cho ta, \
+#super[4] "Người đã dâng nước cơm cho ta, \
 với tâm tịnh tín, bằng chính đôi tay; \
 nàng bỏ thân người, \
 đã giải thoát, thác sanh từ đây."
@@ -1033,7 +1033,7 @@ nàng bỏ thân người, \
 #super[5] "Có chư thiên đại thần lực \
 tên Hóa lạc thiên (Nimmānaratī); \
 ở đó người nữ ấy được an lạc, \
-người dâng nước vo gạo đang vui."
+người dâng nước cơm đang vui."
 
 #super[6] "Ôi, bố thí của người đàn bà khốn khổ, \
 khéo đặt nơi Ca-diếp (Kassapa); \
@@ -1045,26 +1045,26 @@ của Chuyển luân vương, \
 người nữ đẹp mọi chi phần, \
 tướng mạo vô song đối với chồng; \
 cũng không bằng một phần mười sáu \
-của sự bố thí nước vo gạo này."
+của sự bố thí nước cơm này."
 
 #super[8] "Một trăm nikkha, một trăm ngựa, \
 một trăm xe la; \
 một trăm ngàn thiếu nữ \
 đeo hoa tai ngọc; \
 cũng không bằng một phần mười sáu \
-của sự bố thí nước vo gạo này."
+của sự bố thí nước cơm này."
 
 #super[9] "Một trăm voi núi Tuyết, \
 ngà như cán cày, thân to lớn; \
 voi đeo dây vàng, \
 trang sức vàng, phủ vải; \
 cũng không bằng một phần mười sáu \
-của sự bố thí nước vo gạo này."
+của sự bố thí nước cơm này."
 
 #super[10] "Dù ai ở đây làm chúa \
 cả bốn châu; \
 cũng không bằng một phần mười sáu \
-của sự bố thí nước vo gạo này."
+của sự bố thí nước cơm này."
 
 #strong[(Hết chuyện thiên cung Ācāmadāyikā, thứ ba.)]
 
@@ -1788,7 +1788,9 @@ người nữ hành pháp vui sướng trên cõi trời."
 
 #strong[(Hết chuyện thiên cung Latā, thứ tư.)]
 
-==== 33. Chuyện thiên cung Cúng Y Tối Thượng (Vatthuttamadāyikāvimānavatthu)
+==== 33. Chuyện thiên cung Gu-ti-la (Guttilavimānavatthu)
+
+===== Chuyện thiên cung Cúng Y Tối Thượng (Vatthuttamadāyikāvimānavatthu)
 
 #super[1] "Tôi đã gảy đàn bảy dây, \
 rất ngọt, đáng ưa; \
@@ -1842,7 +1844,7 @@ và dung sắc của tôi chiếu khắp mọi phương."
 
 #strong[(Bốn thiên cung kế tiếp cần được trùng tụng đầy đủ như chuyện thiên cung người nữ bố thí y phục tối thắng.)]
 
-==== 34. Chuyện thiên cung Cúng Hoa Tối Thượng (Pupphuttamadāyikāvimānavatthu (1))
+===== Chuyện thiên cung Cúng Hoa Tối Thượng (Pupphuttamadāyikāvimānavatthu (1))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -1883,7 +1885,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 35. Chuyện thiên cung Cúng Hương Tối Thượng (Gandhuttamadāyikāvimānavatthu (2))
+===== Chuyện thiên cung Cúng Hương Tối Thượng (Gandhuttamadāyikāvimānavatthu (2))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -1924,7 +1926,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 36. Chuyện thiên cung Cúng Trái Tối Thượng (Phaluttamadāyikāvimānavatthu (3))
+===== Chuyện thiên cung Cúng Trái Tối Thượng (Phaluttamadāyikāvimānavatthu (3))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -1965,7 +1967,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 37. Chuyện thiên cung Cúng Vị Tối Thượng (Rasuttamadāyikāvimānavatthu (4))
+===== Chuyện thiên cung Cúng Vị Tối Thượng (Rasuttamadāyikāvimānavatthu (4))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2006,7 +2008,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 38. Chuyện thiên cung Cúng Hương Năm Ngón (Gandhapañcaṅgulikadāyikāvimānavatthu)
+===== Chuyện thiên cung Cúng Hương Năm Ngón (Gandhapañcaṅgulikadāyikāvimānavatthu)
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2048,7 +2050,7 @@ và dung sắc của tôi chiếu khắp mọi phương."
 
 #strong[(Bốn thiên cung kế tiếp cần được trùng tụng đầy đủ như chuyện thiên cung người nữ bố thí dấu hương năm ngón.)]
 
-==== 39. Chuyện thiên cung Một Ngày Bố-tát (Ekūposathavimānavatthu (1))
+===== Chuyện thiên cung Một Ngày Bố-tát (Ekūposathavimānavatthu (1))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2087,7 +2089,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 40. Chuyện thiên cung Cúng Nước (Udakadāyikāvimānavatthu (2))
+===== Chuyện thiên cung Cúng Nước (Udakadāyikāvimānavatthu (2))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2126,7 +2128,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 41. Chuyện thiên cung Hầu Hạ (Upaṭṭhānavimānavatthu (3))
+===== Chuyện thiên cung Hầu Hạ (Upaṭṭhānavimānavatthu (3))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2165,7 +2167,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 42. Chuyện thiên cung Người Làm (Aparakammakārinīvimānavatthu (4))
+===== Chuyện thiên cung Người Làm (Aparakammakārinīvimānavatthu (4))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2204,7 +2206,7 @@ khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, \
 và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 43. Chuyện thiên cung Cúng Cơm Sữa (Khīrodanadāyikāvimānavatthu)
+===== Chuyện thiên cung Cúng Cơm Sữa (Khīrodanadāyikāvimānavatthu)
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2246,7 +2248,7 @@ và dung sắc của tôi chiếu khắp mọi phương."
 
 #strong[(Hai mươi lăm thiên cung kế tiếp cần được trùng tụng đầy đủ như chuyện thiên cung người nữ bố thí cơm sữa.)]
 
-==== 44. Chuyện thiên cung Cúng Đường Thốt Nốt (Phāṇitadāyikāvimānavatthu (1))
+===== Chuyện thiên cung Cúng Đường Thốt Nốt (Phāṇitadāyikāvimānavatthu (1))
 
 #super[1] "Này thiên nữ, nàng đứng đây \
 với dung sắc thù thắng, \
@@ -2288,7 +2290,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 45. Chuyện thiên cung Cúng Hoa Tim-ba-lu-sa-ca (Timbarusakadāyikāvimānavatthu (3))
+===== Chuyện thiên cung Cúng Hoa Tim-ba-lu-sa-ca (Timbarusakadāyikāvimānavatthu (3))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2302,7 +2304,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 46. Chuyện thiên cung Cúng Dưa Chuột (Kakkārikadāyikāvimānavatthu (4))
+===== Chuyện thiên cung Cúng Dưa Chuột (Kakkārikadāyikāvimānavatthu (4))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2316,7 +2318,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 47. Chuyện thiên cung Cúng Dưa Leo (Eḷālukadāyikāvimānavatthu (5))
+===== Chuyện thiên cung Cúng Dưa Leo (Eḷālukadāyikāvimānavatthu (5))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2330,7 +2332,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 48. Chuyện thiên cung Cúng Trái Dây Leo (Valliphaladāyikāvimānavatthu(6))
+===== Chuyện thiên cung Cúng Trái Dây Leo (Valliphaladāyikāvimānavatthu(6))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2344,7 +2346,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 49. Chuyện thiên cung Cúng Quả Pha-lu-sa-ca (Phārusakadāyikāvimānavatthu (7))
+===== Chuyện thiên cung Cúng Quả Pha-lu-sa-ca (Phārusakadāyikāvimānavatthu (7))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2358,7 +2360,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 50. Chuyện thiên cung Cúng Che Nắng Bằng Tay (Hatthappatāpakadāyikāvimānavatthu (8))
+===== Chuyện thiên cung Cúng Che Nắng Bằng Tay (Hatthappatāpakadāyikāvimānavatthu (8))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2372,7 +2374,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 51. Chuyện thiên cung Cúng Nắm Rau (Sākamuṭṭhidāyikāvimānavatthu (9))
+===== Chuyện thiên cung Cúng Nắm Rau (Sākamuṭṭhidāyikāvimānavatthu (9))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2386,7 +2388,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 52. Chuyện thiên cung Cúng Nắm Hoa (Pupphakamuṭṭhidāyikāvimānavatthu (10))
+===== Chuyện thiên cung Cúng Nắm Hoa (Pupphakamuṭṭhidāyikāvimānavatthu (10))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2400,7 +2402,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 53. Chuyện thiên cung Cúng Củ Cải (Mūlakadāyikāvimānavatthu (11))
+===== Chuyện thiên cung Cúng Củ Cải (Mūlakadāyikāvimānavatthu (11))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2414,7 +2416,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 54. Chuyện thiên cung Cúng Nắm Xoan (Nimbamuṭṭhidāyikāvimānavatthu (12))
+===== Chuyện thiên cung Cúng Nắm Xoan (Nimbamuṭṭhidāyikāvimānavatthu (12))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2428,7 +2430,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 55. Chuyện thiên cung Cúng Cháo Xoài (Ambakañjikadāyikāvimānavatthu (13))
+===== Chuyện thiên cung Cúng Cháo Xoài (Ambakañjikadāyikāvimānavatthu (13))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2442,7 +2444,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 56. Chuyện thiên cung Cúng Máng Đong (Doṇinimmajjanidāyikāvimānavatthu (14))
+===== Chuyện thiên cung Cúng Máng Đong (Doṇinimmajjanidāyikāvimānavatthu (14))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2456,7 +2458,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 57. Chuyện thiên cung Cúng Thắt Lưng (Kāyabandhanadāyikāvimānavatthu (15))
+===== Chuyện thiên cung Cúng Thắt Lưng (Kāyabandhanadāyikāvimānavatthu (15))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2470,7 +2472,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 58. Chuyện thiên cung Cúng Bọc Vai (Aṃsabaddhakadāyikāvimānavatthu (16))
+===== Chuyện thiên cung Cúng Bọc Vai (Aṃsabaddhakadāyikāvimānavatthu (16))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2484,7 +2486,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 59. Chuyện thiên cung Cúng Tấm Sắt (Āyogapaṭṭadāyikāvimānavatthu (17))
+===== Chuyện thiên cung Cúng Tấm Sắt (Āyogapaṭṭadāyikāvimānavatthu (17))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2498,7 +2500,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 60. Chuyện thiên cung Cúng Quạt Xông (Vidhūpanadāyikāvimānavatthu (18))
+===== Chuyện thiên cung Cúng Quạt Xông (Vidhūpanadāyikāvimānavatthu (18))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2512,7 +2514,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 61. Chuyện thiên cung Cúng Quạt Cọ (Tālavaṇṭadāyikāvimānavatthu (19))
+===== Chuyện thiên cung Cúng Quạt Cọ (Tālavaṇṭadāyikāvimānavatthu (19))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2526,7 +2528,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 62. Chuyện thiên cung Cúng Quạt Đuôi Công (Morahatthadāyikāvimānavatthu (20))
+===== Chuyện thiên cung Cúng Quạt Đuôi Công (Morahatthadāyikāvimānavatthu (20))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2540,7 +2542,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 63. Chuyện thiên cung Cúng Ô (Chattadāyikāvimānavatthu (21))
+===== Chuyện thiên cung Cúng Ô (Chattadāyikāvimānavatthu (21))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2554,7 +2556,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 64. Chuyện thiên cung Cúng Giày (Upāhanadāyikāvimānavatthu (22))
+===== Chuyện thiên cung Cúng Giày (Upāhanadāyikāvimānavatthu (22))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2568,7 +2570,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 65. Chuyện thiên cung Cúng Bánh (Pūvadāyikāvimānavatthu (23))
+===== Chuyện thiên cung Cúng Bánh (Pūvadāyikāvimānavatthu (23))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2582,7 +2584,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 66. Chuyện thiên cung Cúng Bánh Ngọt (Modakadāyikāvimānavatthu (24))
+===== Chuyện thiên cung Cúng Bánh Ngọt (Modakadāyikāvimānavatthu (24))
 
 #super[1] "Này thiên nữ, nàng đứng đây với dung sắc thù thắng, chiếu sáng khắp các phương như ngôi sao Ô-sa-đi (Osadhī). Do đâu nàng có dung sắc như vậy, do đâu ở đây mọi sự thành tựu cho nàng, những của cải nào vừa ý đều hiện ra cho nàng? Tôi hỏi nàng, này thiên nữ đại oai lực, khi còn làm người nàng đã làm phước gì? Do đâu nàng có oai lực chói sáng như vậy, và dung sắc của nàng chiếu khắp mọi phương?" \
 Thiên nữ ấy hoan hỷ, được Tôn giả Mục-kiền-liên (Moggallāna) hỏi, trả lời câu hỏi — nói về nghiệp nào có quả này: \
@@ -2596,7 +2598,7 @@ những của cải nào vừa ý đều hiện ra cho tôi. \
 Tôi nói cho thầy, này Tỷ-kheo đại oai lực, khi còn làm người tôi đã làm phước gì; \
 do đó tôi có oai lực chói sáng như vậy, và dung sắc của tôi chiếu khắp mọi phương."
 
-==== 67. Chuyện thiên cung Cúng Kẹo (Sakkhalikadāyikāvimānavatthu (25))
+===== Chuyện thiên cung Cúng Kẹo (Sakkhalikadāyikāvimānavatthu (25))
 
 #super[1] "Tôi đã bố thí bánh sakkhalikā \
 cho vị Tỷ-kheo đang đi khất thực; \
@@ -2630,7 +2632,7 @@ nơi đã đến thì không còn sầu."
 
 #strong[(Hết chuyện thiên cung Guttila, thứ năm.)]
 
-==== 68. Chuyện thiên cung Rực Rỡ (Daddallavimānavatthu)
+==== 34. Chuyện thiên cung Rực Rỡ (Daddallavimānavatthu)
 
 #super[1] "Nàng chói sáng về dung sắc, \
 bậc danh xưng với danh xưng; \
@@ -2772,7 +2774,7 @@ không bị chê, họ đi đến chỗ trời."
 
 #strong[(Hết chuyện thiên cung Daddalla, thứ sáu.)]
 
-==== 69. Chuyện thiên cung Bê-sa-va-ti (Pesavatīvimānavatthu)
+==== 35. Chuyện thiên cung Bê-sa-va-ti (Pesavatīvimānavatthu)
 
 #super[1] "Phủ lưới pha lê, bạc và vàng, \
 nền hoa mỹ đủ màu, thật đáng ưa; \
@@ -2836,12 +2838,12 @@ tôi đi đến cõi Tam thập, ở đây tôi trú chỗ này."
 
 #strong[(Hết chuyện thiên cung Pesavatī, thứ bảy.)]
 
-==== 70. Chuyện thiên cung Ma-li-ca (Mallikāvimānavatthu)
+==== 36. Chuyện thiên cung Ma-li-ca (Mallikāvimānavatthu)
 
 #super[1] "Áo vàng, cờ vàng, \
 trang điểm đồ vàng; \
 với lớp trong vàng, xinh đẹp, \
-nàng rực rỡ như đang đeo.
+nàng vẫn rực rỡ dù không đeo trang sức.
 
 #super[2] "Nàng là ai, đeo vòng tay vàng, \
 trang điểm trâm vàng; \
@@ -2864,7 +2866,7 @@ với các nguyên tố nhiều màu, \
 phân bố khéo, thật rực rỡ.
 
 #super[6] "Trên xe ấy, màu như tượng vàng, \
-nàng đứng đó, nói với tôi; \
+nàng đứng đó, chiếu sáng nơi này; \
 này thiên nữ, được hỏi hãy nói, \
 đây là quả của nghiệp gì?"
 
@@ -2880,7 +2882,7 @@ tôi hoan hỷ, không bệnh tật."
 
 #strong[(Hết chuyện thiên cung Mallikā, thứ tám.)]
 
-==== 71. Chuyện thiên cung Mắt To (Visālakkhivimānavatthu)
+==== 37. Chuyện thiên cung Mắt To (Visālakkhivimānavatthu)
 
 #super[1] "Nàng tên gì, này người mắt rộng, \
 trong vườn Xit-ta-la-đa (Cittalatā) đáng ưa; \
@@ -2956,7 +2958,7 @@ và bạch Thiên chủ, tôi còn nguyện \
 
 #strong[(Hết chuyện thiên cung Visālakkhi, thứ chín.)]
 
-==== 72. Chuyện thiên cung Cây San Hô (Pāricchattakavimānavatthu)
+==== 38. Chuyện thiên cung Cây San Hô (Pāricchattakavimānavatthu)
 
 #super[1] "Nơi cây cây san hô (Pāricchattaka) koviḷāra, \
 đáng ưa, làm đẹp lòng; \
@@ -3017,7 +3019,7 @@ phẩm được gọi như vậy.
 
 === 4. Phẩm Đỏ Thẫm (Mañjiṭṭhakavaggo)
 
-==== 73. Chuyện thiên cung Đỏ Sẫm (Mañjiṭṭhakavimānavatthu)
+==== 39. Chuyện thiên cung Đỏ Sẫm (Mañjiṭṭhakavimānavatthu)
 
 #super[1] "Trong thiên cung màu đỏ thẫm, \
 trải cát vàng; \
@@ -3061,7 +3063,7 @@ tôi hoan hỷ, không bệnh tật."
 
 #strong[(Hết chuyện thiên cung Mañjiṭṭhaka, thứ nhất.)]
 
-==== 74. Chuyện thiên cung Sáng Chói (Pabhassaravimānavatthu)
+==== 40. Chuyện thiên cung Sáng Chói (Pabhassaravimānavatthu)
 
 #super[1] "Nàng có dung sắc như ánh sáng tối thắng, \
 mặc áo đỏ tươi; \
@@ -3104,7 +3106,7 @@ các vị trời khác có thần thông lớn hơn tôi."
 
 #strong[(Hết chuyện thiên cung Pabhassara, thứ hai.)]
 
-==== 75. Chuyện thiên cung Voi (Nāgavimānavatthu)
+==== 41. Chuyện thiên cung Voi (Nāgavimānavatthu)
 
 #super[1] "Được trang sức, nàng đã đến đây giữa hư không, trên không trung, \
 cỡi voi quý được sửa soạn khéo — \
@@ -3137,7 +3139,7 @@ tên Yasuttarā, nổi tiếng khắp các phương."
 
 #strong[(Hết chuyện thiên cung Nāga, thứ ba.)]
 
-==== 76. Chuyện thiên cung A-lô-ma (Alomavimānavatthu)
+==== 42. Chuyện thiên cung A-lô-ma (Alomavimānavatthu)
 
 #super[1] "Này thiên nữ, người đứng đây với dung sắc thù thắng, \
 chiếu sáng mọi phương, như sao Ô-sa-đi (Osadhī)."
@@ -3157,11 +3159,11 @@ quả của nghiệp ấy.
 
 #super[4] "Tôi ở Ba-la-nại (Bārāṇasī), \
 đã dâng Đức Phật, bà con của mặt trời, \
-một phần bánh lúa mạch khô, \
+một phần bánh kummāsa khô, \
 tâm tịnh tín, bằng chính đôi tay mình."
 
 #super[5] "Khô và không muối — \
-hãy xem quả của nắm bánh lúa mạch; \
+hãy xem quả của nắm bánh kummāsa; \
 thấy Aloma được an vui, \
 ai lại không làm phước?"
 
@@ -3176,7 +3178,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Aloma, thứ tư.)]
 
-==== 77. Chuyện thiên cung Cúng Cháo (Kañjikadāyikāvimānavatthu)
+==== 43. Chuyện thiên cung Cúng Cháo (Kañjikadāyikāvimānavatthu)
 
 #super[1] "Này thiên nữ, người đứng đây với dung sắc thù thắng, \
 chiếu sáng mọi phương, như sao Ô-sa-đi (Osadhī)."
@@ -3230,7 +3232,7 @@ của một lần bố thí nước cháo."
 
 #strong[(Hết chuyện thiên cung Kañjikadāyikā, thứ năm.)]
 
-==== 78. Chuyện thiên cung Tịnh Xá (Vihāravimānavatthu)
+==== 44. Chuyện thiên cung Tịnh Xá (Vihāravimānavatthu)
 
 #super[1] "Này thiên nữ, người đứng đây với dung sắc thù thắng, \
 chiếu sáng mọi phương, như sao Ô-sa-đi (Osadhī)."
@@ -3247,7 +3249,7 @@ hương thanh khiết, làm đẹp lòng."
 phát ra tiếng vang, \
 như nhạc cụ năm điệu."
 
-#super[5] "Những vòng hoa đội đầu bị gió thổi, \
+#super[5] "Những đồ trang sức bị gió thổi, \
 rung động theo gió, \
 phát ra tiếng vang, \
 như nhạc cụ năm điệu."
@@ -3361,7 +3363,7 @@ không bị chê trách, đi đến cảnh trời."
 
 #strong[(Hết tụng phẩm thứ hai.)]
 
-==== 79. Chuyện thiên cung Bốn Nữ Nhân (Caturitthivimānavatthu)
+==== 45. Chuyện thiên cung Bốn Nữ Nhân (Caturitthivimānavatthu)
 
 #super[1] "Này thiên nữ, người đứng đây với dung sắc thù thắng, \
 chiếu sáng mọi phương, như sao Ô-sa-đi (Osadhī). \
@@ -3483,7 +3485,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Caturitthi, thứ bảy.)]
 
-==== 80. Chuyện thiên cung Vườn Xoài (Ambavimānavatthu)
+==== 46. Chuyện thiên cung Vườn Xoài (Ambavimānavatthu)
 
 #super[1] "Rừng xoài cõi trời của người thật đáng ưa, \
 nơi đây có tòa lầu lớn; \
@@ -3544,7 +3546,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Amba, thứ tám.)]
 
-==== 81. Chuyện thiên cung Hoàng Kim (Pītavimānavatthu)
+==== 47. Chuyện thiên cung Hoàng Kim (Pītavimānavatthu)
 
 #super[1] "Y vàng, cờ vàng, \
 trang sức bằng đồ trang sức vàng; \
@@ -3613,7 +3615,7 @@ những thí chủ đi đến cõi trời."
 
 #strong[(Hết chuyện thiên cung Pīta, thứ chín.)]
 
-==== 82. Chuyện thiên cung Mía (Ucchuvimānavatthu)
+==== 48. Chuyện thiên cung Mía (Ucchuvimānavatthu)
 
 #super[1] "Chiếu sáng quả đất cùng với chư thiên, \
 người chói hơn cả mặt trăng mặt trời; \
@@ -3674,7 +3676,7 @@ tâm tịnh tín, với hỷ vô lượng."
 
 #strong[(Hết chuyện thiên cung Ucchu, thứ mười.)]
 
-==== 83. Chuyện thiên cung Đảnh Lễ (Vandanavimānavatthu)
+==== 49. Chuyện thiên cung Đảnh Lễ (Vandanavimānavatthu)
 
 #super[1] "Này thiên nữ, người đứng đây với dung sắc thù thắng, \
 chiếu sáng mọi phương, như sao Ô-sa-đi (Osadhī)."
@@ -3708,10 +3710,10 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Vandana, thứ mười một.)]
 
-==== 84. Chuyện thiên cung Lat-xu-ma-la (Rajjumālāvimānavatthu)
+==== 50. Chuyện thiên cung Lat-xu-ma-la (Rajjumālāvimānavatthu)
 
 #super[1] "Này thiên nữ, người đứng đây với dung sắc thù thắng, \
-nắm tay nắm chân, \
+vung tay vung chân, \
 múa theo nhạc khéo tấu."
 
 #super[2] "Khi người múa, từ mọi chi phần, \
@@ -3769,10 +3771,10 @@ thiền định, không sợ từ đâu."
 #super[13] "Tôi khởi lên sự xúc động, \
 kỳ diệu, lông tóc dựng lên: \
 ai đang nương tựa khu rừng này, \
-người hay là thiên nữ?"
+người hay là thiên thần?"
 
 #super[14] "Đáng tịnh tín, khiến tâm tịnh tín, \
-từ rừng đi đến chỗ không rừng; \
+từ rừng ái dục đi đến ly tham; \
 thấy Ngài, tâm tôi tịnh tín: \
 vị này không phải hạng tầm thường."
 
@@ -3879,7 +3881,7 @@ Mañjiṭṭhā, Pabhassarā, Na-già (Nāgā), Alomā, Kañjikadāyikā; Bi-ha-
 
 === 5. Phẩm Đại Xa (Mahārathavaggo)
 
-==== 85. Chuyện thiên cung Tiên Nhái (Maṇḍūkadevaputtavimānavatthu)
+==== 51. Chuyện thiên cung Tiên Nhái (Maṇḍūkadevaputtavimānavatthu)
 
 #super[1] "Ai đảnh lễ hai chân ta, \
 chói sáng bằng thần lực và danh tiếng, \
@@ -3903,7 +3905,7 @@ họ đã đạt chỗ không lay chuyển, \
 
 #strong[(Hết chuyện thiên cung Maṇḍūkadevaputta, thứ nhất.)]
 
-==== 86. Chuyện thiên cung Lê-ba-đi (Revatīvimānavatthu)
+==== 52. Chuyện thiên cung Lê-ba-đi (Revatīvimānavatthu)
 
 #super[1] "Người đi xa lâu ngày, \
 từ phương xa trở về bình an, \
@@ -4038,7 +4040,7 @@ tôi bị nấu trong địa ngục hình tướng khủng khiếp."
 
 #strong[(Hết chuyện thiên cung Revatī, thứ hai.)]
 
-==== 87. Chuyện thiên cung Nam Tử Xát-đa (Chattamāṇavakavimānavatthu)
+==== 53. Chuyện thiên cung Nam Tử Xát-đa (Chattamāṇavakavimānavatthu)
 
 #super[1] "Bậc tối thắng trong những người thuyết giữa loài người, \
 bậc Mâu-ni dòng Thích-ca (Sakya), Thế Tôn, việc cần làm đã làm; \
@@ -4162,7 +4164,7 @@ họ không còn vào thai nữa; \
 
 #strong[(Hết chuyện thiên cung Chattamāṇavaka, thứ ba.)]
 
-==== 88. Chuyện thiên cung Cúng Nước Cua (Kakkaṭakarasadāyakavimānavatthu)
+==== 54. Chuyện thiên cung Cúng Nước Cua (Kakkaṭakarasadāyakavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -4206,7 +4208,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Năm thiên cung kế tiếp cần được triển khai như thiên cung người cúng canh cua.)]
 
-==== 89. Chuyện thiên cung Người Giữ Cửa (Dvārapālavimānavatthu)
+==== 55. Chuyện thiên cung Người Giữ Cửa (Dvārapālavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -4247,7 +4249,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Dvārapāla, thứ năm.)]
 
-==== 90. Chuyện thiên cung Thiện Sự (Paṭhamakaraṇīyavimānavatthu)
+==== 56. Chuyện thiên cung Thiện Sự (Paṭhamakaraṇīyavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -4293,7 +4295,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung karaṇīya, thứ sáu.)]
 
-==== 91. Chuyện thiên cung Thiện Sự (Dutiyakaraṇīyavimānavatthu)
+==== 57. Chuyện thiên cung Thiện Sự (Dutiyakaraṇīyavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -4339,7 +4341,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung karaṇīya, thứ bảy.)]
 
-==== 92. Chuyện thiên cung Kim (Paṭhamasūcivimānavatthu)
+==== 58. Chuyện thiên cung Kim (Paṭhamasūcivimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -4379,7 +4381,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung sūci, thứ tám.)]
 
-==== 93. Chuyện thiên cung Kim (Dutiyasūcivimānavatthu)
+==== 59. Chuyện thiên cung Kim (Dutiyasūcivimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -4423,7 +4425,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung sūci, thứ chín.)]
 
-==== 94. Chuyện thiên cung Voi (Paṭhamanāgavimānavatthu)
+==== 60. Chuyện thiên cung Voi (Paṭhamanāgavimānavatthu)
 
 #super[1] "Cỡi voi thân trắng tinh, \
 không roi, có ngà, mạnh, chạy rất nhanh; \
@@ -4460,7 +4462,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung nāga, thứ mười.)]
 
-==== 95. Chuyện thiên cung Voi (Dutiyanāgavimānavatthu)
+==== 61. Chuyện thiên cung Voi (Dutiyanāgavimānavatthu)
 
 #super[1] "Cỡi voi lớn, \
 toàn trắng, voi tối thắng, \
@@ -4503,7 +4505,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung nāga, thứ mười một.)]
 
-==== 96. Chuyện thiên cung Voi (Tatiyanāgavimānavatthu)
+==== 62. Chuyện thiên cung Voi (Tatiyanāgavimānavatthu)
 
 #super[1] "Ai đang được tôn vinh giữa hư không, \
 trên xe voi toàn trắng cõi trời, \
@@ -4531,7 +4533,7 @@ bố thí một trong ba thứ ấy, \
 
 #strong[(Hết chuyện thiên cung nāga, thứ mười hai.)]
 
-==== 97. Chuyện thiên cung Cỗ Xe Nhỏ (Cūḷarathavimānavatthu)
+==== 63. Chuyện thiên cung Cỗ Xe Nhỏ (Cūḷarathavimānavatthu)
 
 #super[1] "Người đứng, tựa cung dây chắc, gỗ nisāra; \
 người là Sát-đế-lỵ dòng vua, \
@@ -4704,7 +4706,7 @@ tôi vui với múa hát, \
 
 #strong[(Hết chuyện thiên cung Cūḷaratha, thứ mười ba.)]
 
-==== 98. Chuyện thiên cung Cỗ Xe Lớn (Mahārathavimānavatthu)
+==== 64. Chuyện thiên cung Cỗ Xe Lớn (Mahārathavimānavatthu)
 
 #super[1] "Cỡi cỗ xe đẹp, thắng ngàn ngựa, \
 xe nhiều vẻ trang trí; \
@@ -4882,7 +4884,7 @@ Maṇḍūka, Lê-ba-đi (Revatī), Chatta, Kakkaṭa, Dvārapālaka; hai Kara�
 
 === 6. Phẩm Tệ Túc (Pāyāsivaggo)
 
-==== 99. Chuyện thiên cung Gia Chủ (Paṭhamaagāriyavimānavatthu)
+==== 65. Chuyện thiên cung Gia Chủ (Paṭhamaagāriyavimānavatthu)
 
 #super[1] "Như rừng Xit-ta-la-đa (Cittalatā) chói sáng, \
 vườn tối thắng, bậc nhất của chúng Tam thập tam thiên (Tāvatiṃsa); \
@@ -4914,7 +4916,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung agāriya, thứ nhất.)]
 
-==== 100. Chuyện thiên cung Gia Chủ (Dutiyaagāriyavimānavatthu)
+==== 66. Chuyện thiên cung Gia Chủ (Dutiyaagāriyavimānavatthu)
 
 #super[1] "Như rừng Xit-ta-la-đa (Cittalatā) chói sáng, \
 vườn tối thắng, bậc nhất của chúng Tam thập tam thiên (Tāvatiṃsa); \
@@ -4946,7 +4948,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung agāriya, thứ hai.)]
 
-==== 101. Chuyện thiên cung Cúng Trái Cây (Phaladāyakavimānavatthu)
+==== 67. Chuyện thiên cung Cúng Trái Cây (Phaladāyakavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười sáu do-tuần khắp bốn phía; \
@@ -4992,7 +4994,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Phaladāyaka, thứ ba.)]
 
-==== 102. Chuyện thiên cung Cúng Chỗ Cư Trú (Paṭhamaupassayadāyakavimānavatthu)
+==== 68. Chuyện thiên cung Cúng Chỗ Cư Trú (Paṭhamaupassayadāyakavimānavatthu)
 
 #super[1] "Như mặt trăng trên bầu trời hết mây, \
 đi giữa hư không chiếu sáng; \
@@ -5024,7 +5026,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung upassayadāyaka, thứ tư.)]
 
-==== 103. Chuyện thiên cung Cúng Chỗ Cư Trú (Dutiyaupassayadāyakavimānavatthu)
+==== 69. Chuyện thiên cung Cúng Chỗ Cư Trú (Dutiyaupassayadāyakavimānavatthu)
 
 #super[1] "Như mặt trời trên bầu trời hết mây, \
 đi giữa hư không chiếu sáng; \
@@ -5053,7 +5055,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung upassayadāyaka, thứ năm.)]
 
-==== 104. Chuyện thiên cung Cúng Món Khất Thực (Bhikkhādāyakavimānavatthu)
+==== 70. Chuyện thiên cung Cúng Món Khất Thực (Bhikkhādāyakavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -5085,7 +5087,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Bhikkhādāyaka, thứ sáu.)]
 
-==== 105. Chuyện thiên cung Giữ Lúa Mạch (Yavapālakavimānavatthu)
+==== 71. Chuyện thiên cung Giữ Lúa Mạch (Yavapālakavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -5121,7 +5123,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Yavapālaka, thứ bảy.)]
 
-==== 106. Chuyện thiên cung Đeo Vòng Tai (Paṭhamakuṇḍalīvimānavatthu)
+==== 72. Chuyện thiên cung Đeo Vòng Tai (Paṭhamakuṇḍalīvimānavatthu)
 
 #super[1] "Được trang sức, đeo vòng hoa, mặc y đẹp, \
 hoa tai khéo, tóc râu được sửa; \
@@ -5160,7 +5162,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung kuṇḍalī, thứ tám.)]
 
-==== 107. Chuyện thiên cung Đeo Vòng Tai (Dutiyakuṇḍalīvimānavatthu)
+==== 73. Chuyện thiên cung Đeo Vòng Tai (Dutiyakuṇḍalīvimānavatthu)
 
 #super[1] "Được trang sức, đeo vòng hoa, mặc y đẹp, \
 hoa tai khéo, tóc râu được sửa; \
@@ -5199,7 +5201,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung kuṇḍalī, thứ chín.)]
 
-==== 108. Chuyện thiên cung (Uất-đa-la) Tệ Túc ((Uttara) pāyāsivimānavatthu)
+==== 74. Chuyện thiên cung (Uất-đa-la) Tệ Túc ((Uttara) pāyāsivimānavatthu)
 
 #super[1] "Hội trường Thiện Pháp (Sudhammā) của thiên chủ, \
 chỗ chúng thiên họp hòa hợp ngồi; \
@@ -5243,7 +5245,7 @@ Hai Agārin, Phaladāyī, hai Upassayadāyī, Bhikkhāyadāyī; Yavapālaka và 
 
 === 7. Phẩm Khéo Đặt (Sunikkhittavaggo)
 
-==== 109. Chuyện thiên cung Xit-ta-la-đa (Cittalatāvimānavatthu)
+==== 75. Chuyện thiên cung Xit-ta-la-đa (Cittalatāvimānavatthu)
 
 #super[1] "Như rừng Xit-ta-la-đa (Cittalatā) chói sáng, \
 vườn tối thắng, bậc nhất của chúng Tam thập tam thiên (Tāvatiṃsa); \
@@ -5277,7 +5279,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Cittalatā, thứ nhất.)]
 
-==== 110. Chuyện thiên cung Vườn Hoan Hỷ (Nandanavimānavatthu)
+==== 76. Chuyện thiên cung Vườn Hoan Hỷ (Nandanavimānavatthu)
 
 #super[1] "Như rừng Hoan Lạc Viên (Nandana) chói sáng, \
 vườn tối thắng, bậc nhất của chúng Tam thập tam thiên (Tāvatiṃsa); \
@@ -5311,7 +5313,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Nandana, thứ hai.)]
 
-==== 111. Chuyện thiên cung Trụ Ngọc Bích (Maṇithūṇavimānavatthu)
+==== 77. Chuyện thiên cung Trụ Ngọc Bích (Maṇithūṇavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -5337,7 +5339,7 @@ và dung sắc người chiếu khắp mọi phương?"
 quả của nghiệp ấy.
 
 #super[5] "Tôi là người giữa loài người, \
-đã làm chỗ qua trên đường không rừng; \
+đã làm lối đi trên đường trong rừng; \
 tôi trồng cây vườn, \
 và những người trì giới thân thiết với tôi; \
 cơm và nước, với tâm tịnh tín, \
@@ -5354,7 +5356,7 @@ và dung sắc tôi chiếu khắp mọi phương."
 
 #strong[(Hết chuyện thiên cung Maṇithūṇa, thứ ba.)]
 
-==== 112. Chuyện thiên cung Vàng (Suvaṇṇavimānavatthu)
+==== 78. Chuyện thiên cung Vàng (Suvaṇṇavimānavatthu)
 
 #super[1] "Trên núi bằng vàng, \
 thiên cung chói sáng khắp nơi; \
@@ -5419,7 +5421,7 @@ tôi vui với múa hát, \
 
 #strong[(Hết chuyện thiên cung Suvaṇṇa, thứ tư.)]
 
-==== 113. Chuyện thiên cung Vườn Xoài (Ambavimānavatthu)
+==== 79. Chuyện thiên cung Vườn Xoài (Ambavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
@@ -5486,7 +5488,7 @@ tôi vui với múa hát, \
 
 #strong[(Hết chuyện thiên cung Amba, thứ năm.)]
 
-==== 114. Chuyện thiên cung Người Chăn Bò (Gopālavimānavatthu)
+==== 80. Chuyện thiên cung Người Chăn Bò (Gopālavimānavatthu)
 
 #super[1] "Thấy vị thiên, Tỷ-kheo hỏi, \
 trên thiên cung cao, trụ lâu; \
@@ -5549,7 +5551,7 @@ do biết ơn, tôi đảnh lễ Ngài."
 
 #strong[(Hết chuyện thiên cung Gopāla, thứ sáu.)]
 
-==== 115. Chuyện thiên cung Ngựa Kiền-trắc (Kaṇḍakavimānavatthu)
+==== 81. Chuyện thiên cung Ngựa Kiền-trắc (Kaṇḍakavimānavatthu)
 
 #super[1] "Như mặt trăng ngày rằm, \
 được các vì sao vây quanh; \
@@ -5692,7 +5694,7 @@ ngay tại đó biến mất.
 
 #strong[(Hết chuyện thiên cung Kaṇḍaka, thứ bảy.)]
 
-==== 116. Chuyện thiên cung Nhiều Màu Sắc (Anekavaṇṇavimānavatthu)
+==== 82. Chuyện thiên cung Nhiều Màu Sắc (Anekavaṇṇavimānavatthu)
 
 #super[1] "Cỡi thiên cung nhiều màu, trừ lo sợ, \
 thiên cung nhiều vẻ; \
@@ -5737,7 +5739,7 @@ cũng chưa đi đến hết phước ấy."
 
 #strong[(Hết chuyện thiên cung Anekavaṇṇa, thứ tám.)]
 
-==== 117. Chuyện thiên cung Vòng Tai Sáng Chói (Maṭṭhakuṇḍalīvimānavatthu)
+==== 83. Chuyện thiên cung Vòng Tai Sáng Chói (Maṭṭhakuṇḍalīvimānavatthu)
 
 #super[1] "Được trang sức, hoa tai bóng, \
 đeo vòng hoa, đẫm đàn hương vàng; \
@@ -5775,7 +5777,7 @@ như trẻ con khóc đòi trăng, \
 tôi đã mong người chết, đã mất."
 
 #super[8] "Tôi đang cháy, \
-như lửa được tưới mật; \
+như lửa được tưới bơ; \
 như tưới nước, \
 người dập tắt hết nỗi lo."
 
@@ -5845,7 +5847,7 @@ và thỏa mãn với vợ mình."
 
 #strong[(Hết chuyện thiên cung Maṭṭhakuṇḍalī, thứ chín.)]
 
-==== 118. Chuyện thiên cung Sê-li-sa-ca (Serīsakavimānavatthu)
+==== 84. Chuyện thiên cung Sê-li-sa-ca (Serīsakavimānavatthu)
 
 #super[1] Hãy nghe cuộc gặp của Dạ-xoa và các thương nhân, \
 chỗ khi ấy đã xảy ra; \
@@ -6127,7 +6129,7 @@ hết thảy chúng sanh đều được an vui.
 
 #strong[(Hết chuyện thiên cung Serīsaka, thứ mười.)]
 
-==== 119. Chuyện thiên cung Su-nik-khit-ta (Sunikkhittavimānavatthu)
+==== 85. Chuyện thiên cung Su-nik-khit-ta (Sunikkhittavimānavatthu)
 
 #super[1] "Cao thay thiên cung này, cột trụ bằng ngọc, \
 mười hai do-tuần khắp bốn phía; \
