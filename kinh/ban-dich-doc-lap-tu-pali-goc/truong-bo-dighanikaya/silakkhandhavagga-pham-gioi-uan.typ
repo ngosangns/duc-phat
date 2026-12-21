@@ -121,7 +121,7 @@ không xem múa hát, nhạc kịch; không đeo vòng hoa, không xức nước
 không trang điểm làm đẹp; không nằm giường cao, giường sang; không nhận
 vàng bạc; không nhận ngũ cốc còn sống; không nhận thịt sống; không nhận
 phụ nữ, con gái; không nhận người ở, kẻ hầu; không nhận dê, cừu; không
-nhận gà, heo; không nhận voi, bò, ngựa; không nhận ruộng đất; không làm
+nhận gà, heo; không nhận voi, bò, ngựa, ngựa cái; không nhận ruộng đất; không làm
 người đưa tin, chạy việc vặt; không buôn bán, đổi chác; không cân gian,
 đo thiếu, dùng tiền giả; không hối lộ, lừa lọc, gian dối; không chặt
 tay chân, giết người, bắt trói, cướp bóc, dùng bạo lực — người phàm phu
@@ -157,7 +157,7 @@ dường mà vẫn mê cờ bạc, chơi bời phóng túng — như cờ bàn t
 mười ô, cờ tưởng tượng trên không, nhảy ô, chơi sỏi, chơi que, đoán quân
 bằng tay, đổ xúc xắc, chơi vòng, nhào lộn, chong chóng đồ chơi, đồ chơi
 bằng lá cây, xe đồ chơi, cung tên đồ chơi, đoán chữ viết, đoán ý nghĩ,
-nhại điệu bộ người khuyết tật. Còn Sa-môn Gotama thì từ bỏ, không chơi
+bắt chước tiếng nhạc cụ. Còn Sa-môn Gotama thì từ bỏ, không chơi
 những trò cờ bạc phóng túng như vậy — người phàm phu khi khen Như Lai sẽ
 nói vậy.
 
@@ -187,8 +187,8 @@ hoạn nạn, chuyện ăn uống, chuyện áo quần, chuyện giường chi�
 hoa và nước hoa, chuyện bà con họ hàng, chuyện xe cộ, chuyện làng xóm,
 thị trấn, thành phố, xứ sở, chuyện đàn bà, chuyện anh hùng hảo hán,
 chuyện phố phường, chuyện bến nước giếng nước, chuyện người đã khuất,
-những chuyện linh tinh vụn vặt, chuyện bàn suông về nguồn gốc thế giới
-và biển cả, chuyện có không vẩn vơ chẳng đâu vào đâu. Còn Sa-môn Gotama
+những chuyện linh tinh vụn vặt, chuyện về thế gian và biển cả, chuyện về
+đời này đời khác. Còn Sa-môn Gotama
 thì từ bỏ, không bàn chuyện phiếm như vậy — người phàm phu khi khen Như
 Lai sẽ nói vậy.
 
@@ -237,7 +237,7 @@ ngọc, tướng vải, tướng gậy, tướng binh khí, tướng kiếm, tư
 tướng vũ khí nói chung, tướng đàn bà, tướng đàn ông, tướng con trai,
 tướng con gái, tướng người ở, tướng kẻ hầu, tướng voi, tướng ngựa,
 tướng trâu, tướng bò mộng, tướng bò, tướng dê, tướng cừu, tướng gà,
-tướng chim cút, tướng kỳ đà, tướng hoa tai, tướng rùa, tướng thú rừng.
+tướng chim cút, tướng kỳ đà, tướng thỏ, tướng rùa, tướng thú rừng.
 Còn Sa-môn Gotama thì từ bỏ, không làm những nghề thấp kém, tà vạy như
 vậy — người phàm phu khi khen Như Lai sẽ nói vậy.
 
@@ -263,7 +263,7 @@ Lai sẽ nói vậy.
 dường mà vẫn nuôi thân bằng những nghề thấp kém, tà vạy — như đoán sẽ
 mưa thuận hay mưa nghịch, được mùa hay mất mùa, yên ổn hay có biến, có
 dịch bệnh hay được an lành; hoặc làm nghề toán đốt ngón tay, tính toán,
-nhẩm tính, làm thơ, biện luận theo lối duy vật thế tục. Còn Sa-môn
+nhẩm tính, làm thơ, khoa học thế gian. Còn Sa-môn
 Gotama thì từ bỏ, không làm những nghề thấp kém, tà vạy như vậy — người
 phàm phu khi khen Như Lai sẽ nói vậy.
 
@@ -432,14 +432,14 @@ chết, nên mới sinh đến cõi này.' Này các Tỷ-kheo, đó là luận 
 
 #super[47] "Còn luận cứ thứ ba là gì? Này các Tỷ-kheo, có một hạng chư
 thiên gọi là Manopadosikā (chư thiên bị hư hỏng vì tâm ý). Các vị này
-nhìn nhau quá lâu với lòng đố kỵ, sinh tâm oán ghét lẫn nhau. Do oán
+nhìn chằm chằm nhau quá lâu, sinh tâm oán ghét lẫn nhau. Do oán
 ghét lẫn nhau, thân tâm mệt mỏi, các chư thiên ấy mạng chung, rời khỏi
 cõi đó.
 
 #super[48] "Này các Tỷ-kheo, có thể xảy ra trường hợp một chúng sinh nào
 đó, từ cõi ấy mạng chung, sinh xuống cõi người, rồi xuất gia, nhớ lại
 được đời sống ấy. Vị ấy nói: 'Những chư thiên không bị hư hỏng vì tâm ý
-thì không nhìn nhau với lòng đố kỵ, không oán ghét lẫn nhau, thân tâm
+thì không nhìn chằm chằm nhau quá lâu, không oán ghét lẫn nhau, thân tâm
 không mệt mỏi, nên không mạng chung rời cõi ấy — các vị ấy thường hằng,
 tồn tại y như vậy mãi mãi. Còn chúng ta, vì oán ghét lẫn nhau mà thân
 tâm mệt mỏi, mới mạng chung rời cõi ấy — vì vậy chúng ta vô thường, phải
@@ -1073,8 +1073,8 @@ vâng, tâu Đại vương" — Jīvaka vâng lệnh, cho thắng năm trăm th�
 cái và con voi vua thường cưỡi, rồi tâu vua: "Tâu Đại vương, voi đã
 thắng xong, xin Đại vương định liệu thời giờ thích hợp."
 
-#super[10] Rồi vua Ajātasattu cho mỗi phu nhân cưỡi một trong năm
-trăm thớt voi cái ấy, còn mình cưỡi con voi vua, rời khỏi Rājagaha
+#super[10] Rồi vua Ajātasattu cho mỗi thớt voi cái trong năm trăm thớt
+ấy một người phụ nữ cưỡi, còn mình cưỡi con voi vua, rời khỏi Rājagaha
 giữa ánh đuốc sáng rực, với đầy đủ uy nghi của một vị vua, tiến về
 vườn xoài của Jīvaka. Khi đến gần vườn xoài, vua bỗng sinh lòng sợ
 hãi, kinh hoàng, lông tóc dựng ngược. Vua hoảng sợ, run rẩy, nói với
@@ -1109,9 +1109,9 @@ con muốn hỏi Thế Tôn một vấn đề, nếu Thế Tôn cho phép con h�
 
 #super[14] "Bạch Thế Tôn, cũng như có nhiều nghề nghiệp khác nhau —
 như nài voi, nài ngựa, người đánh xe, người bắn cung, người cầm cờ
-hiệu, người điều động binh sĩ, người phân phát khẩu phần, các vị thuộc
-dòng dõi quý tộc dũng cảm xung phong hãm trận như voi lớn, các dũng sĩ
-mặc áo giáp da, con của các nô tỳ, người đầu bếp, thợ cạo, người hầu
+hiệu, người điều động binh sĩ, người phân phát khẩu phần, các thủ lĩnh
+chiến binh, vương tử, người xung phong, đại chiến binh, anh hùng, lính
+mặc giáp da, con của các nô tỳ, người đầu bếp, thợ cạo, người hầu
 tắm, người làm bánh, người làm tràng hoa, thợ giặt, thợ dệt, thợ đan
 tre, thợ gốm, người tính toán, người thư ký — hay còn những nghề
 nghiệp khác tương tự — họ đều sống nhờ vào thành quả nghề nghiệp của
@@ -1150,7 +1150,7 @@ thí, chế ngự, tự chế, nói lời chân thật, cũng không có phướ
 từ đó cả.' Bạch Thế Tôn, như vậy, khi được con hỏi về quả thiết thực
 hiện tại của hạnh Sa-môn, Pūraṇa Kassapa lại trả lời bằng thuyết vô
 tác (không có hành động thiện ác). Cũng như hỏi về trái xoài mà đáp về
-trái mít, ông ấy cũng vậy. Bạch Thế Tôn, lúc đó con nghĩ: Làm sao một
+trái sa kê, ông ấy cũng vậy. Bạch Thế Tôn, lúc đó con nghĩ: Làm sao một
 người như ta lại có thể khinh thường một vị Sa-môn hay Bà-la-môn đang
 sống trong lãnh thổ của mình? Vì vậy, con không hoan hỷ mà cũng không
 chỉ trích lời ông ấy; tuy lòng không vui, nhưng con chỉ giữ im lặng,
@@ -1186,7 +1186,7 @@ chuyển, rồi cuối cùng cũng sẽ chấm dứt khổ đau.'
 #super[20] "Bạch Thế Tôn, như vậy, khi được con hỏi về quả thiết thực
 hiện tại của hạnh Sa-môn, Makkhali Gosāla lại trả lời bằng thuyết
 thanh tịnh nhờ luân hồi (tự nhiên đến lúc sẽ hết khổ, không cần tu
-tập). Cũng như hỏi về trái xoài mà đáp về trái mít, ông ấy cũng vậy.
+tập). Cũng như hỏi về trái xoài mà đáp về trái sa kê, ông ấy cũng vậy.
 Con lại nghĩ như trước, nên chỉ giữ im lặng, đứng dậy ra về."
 
 #strong[Chủ Trương Của Ajita Kesakambala]
@@ -1212,7 +1212,7 @@ tồn tại sau khi chết.'
 
 #super[23] "Bạch Thế Tôn, như vậy, khi được con hỏi, Ajita Kesakambala
 lại trả lời bằng thuyết đoạn diệt. Cũng như hỏi về trái xoài mà đáp về
-trái mít, ông ấy cũng vậy. Con lại nghĩ như trước, nên chỉ giữ im
+trái sa kê, ông ấy cũng vậy. Con lại nghĩ như trước, nên chỉ giữ im
 lặng, đứng dậy ra về."
 
 #strong[Chủ Trương Của Pakudha Kaccāyana]
@@ -1234,7 +1234,7 @@ qua khoảng trống giữa bảy thân ấy mà thôi.'
 
 #super[26] "Bạch Thế Tôn, như vậy, khi được con hỏi, Pakudha Kaccāyana
 lại trả lời chuyện này bằng chuyện khác. Cũng như hỏi về trái xoài mà
-đáp về trái mít, ông ấy cũng vậy. Con lại nghĩ như trước, nên chỉ giữ
+đáp về trái sa kê, ông ấy cũng vậy. Con lại nghĩ như trước, nên chỉ giữ
 im lặng, đứng dậy ra về."
 
 #strong[Chủ Trương Của Nigaṇṭha Nāṭaputta]
@@ -1245,15 +1245,15 @@ cũng như có nhiều nghề nghiệp khác nhau... vậy có thể chỉ ra m�
 thiết thực hiện tại tương tự như vậy của hạnh Sa-môn hay không?
 
 #super[28] "Nghe vậy, Nigaṇṭha Nāṭaputta nói với con: 'Tâu Đại vương,
-ở đây, vị Ni-kiền tử được chế ngự bởi bốn loại cấm giới: ngăn cấm mọi
+ở đây, vị Ni-kiền tử được chế ngự bởi bốn sự chế ngự: ngăn cấm mọi
 thứ nước, chế ngự bằng mọi thứ nước, gột rửa bằng mọi thứ nước, thấm
-nhuần bằng mọi thứ nước. Khi vị Ni-kiền tử được chế ngự bởi bốn loại
-cấm giới như vậy, thì được gọi là vị đã đến nơi, đã tự chế, đã đứng
+nhuần bằng mọi thứ nước. Khi vị Ni-kiền tử được chế ngự bởi bốn sự chế
+ngự như vậy, thì được gọi là vị đã đến nơi, đã tự chế, đã đứng
 vững.'
 
 #super[29] "Bạch Thế Tôn, như vậy, khi được con hỏi, Nigaṇṭha
-Nāṭaputta lại trả lời bằng thuyết chế ngự bốn loại cấm giới. Cũng như
-hỏi về trái xoài mà đáp về trái mít, ông ấy cũng vậy. Con lại nghĩ như
+Nāṭaputta lại trả lời bằng thuyết bốn sự chế ngự. Cũng như
+hỏi về trái xoài mà đáp về trái sa kê, ông ấy cũng vậy. Con lại nghĩ như
 trước, nên chỉ giữ im lặng, đứng dậy ra về."
 
 #strong[Chủ Trương Của Sañcaya Belaṭṭhaputta]
@@ -1275,7 +1275,7 @@ nghiệp thiện ác hay không; Như Lai còn tồn tại sau khi chết hay kh
 
 #super[32] "Bạch Thế Tôn, như vậy, khi được con hỏi, Sañcaya
 Belaṭṭhaputta lại trả lời bằng lối ngụy biện trườn uốn. Cũng như hỏi
-về trái xoài mà đáp về trái mít, ông ấy cũng vậy. Bạch Thế Tôn, lúc đó
+về trái xoài mà đáp về trái sa kê, ông ấy cũng vậy. Bạch Thế Tôn, lúc đó
 con nghĩ: Đây quả là kẻ ngu si nhất, mê muội nhất trong tất cả các vị
 Sa-môn, Bà-la-môn này. Sao lại có thể, khi được hỏi về quả thiết thực
 hiện tại của hạnh Sa-môn, mà lại trả lời bằng lối ngụy biện trườn uốn
@@ -1395,7 +1395,7 @@ nhạc kịch; không đeo vòng hoa, không xức nước hoa, không trang đi
 làm đẹp; không nằm giường cao, giường sang; không nhận vàng bạc;
 không nhận ngũ cốc còn sống; không nhận thịt sống; không nhận phụ nữ,
 con gái; không nhận người ở, kẻ hầu; không nhận dê, cừu; không nhận
-gà, heo; không nhận voi, bò, ngựa; không nhận ruộng đất; không làm
+gà, heo; không nhận voi, bò, ngựa, ngựa cái; không nhận ruộng đất; không làm
 người đưa tin, chạy việc vặt; không buôn bán, đổi chác; không cân
 gian, đo thiếu, dùng tiền giả; không hối lộ, lừa lọc, gian dối; không
 chặt tay chân, giết người, bắt trói, cướp bóc, dùng bạo lực. Đó là
@@ -1428,7 +1428,7 @@ xem như vậy. Đó là giới hạnh của vị ấy.
 túng — như cờ bàn tám ô, cờ bàn mười ô, cờ tưởng tượng trên không,
 nhảy ô, chơi sỏi, chơi que, đoán quân bằng tay, đổ xúc xắc, chơi vòng,
 nhào lộn, chong chóng đồ chơi, đồ chơi bằng lá cây, xe đồ chơi, cung
-tên đồ chơi, đoán chữ viết, đoán ý nghĩ, nhại điệu bộ người khuyết tật
+tên đồ chơi, đoán chữ viết, đoán ý nghĩ, bắt chước tiếng nhạc cụ
 — thì vị ấy từ bỏ, không chơi như vậy. Đó là giới hạnh của vị ấy.
 
 #super[50] Trong khi có một số vị khác vẫn nằm giường cao, giường
@@ -1455,8 +1455,8 @@ chuyện binh lính, chuyện chiến tranh hoạn nạn, chuyện ăn uống, c
 hàng, chuyện xe cộ, chuyện làng xóm, thị trấn, thành phố, xứ sở, chuyện
 đàn bà, chuyện anh hùng hảo hán, chuyện phố phường, chuyện bến nước
 giếng nước, chuyện người đã khuất, những chuyện linh tinh vụn vặt,
-chuyện bàn suông về nguồn gốc thế giới và biển cả, chuyện có không vẩn
-vơ chẳng đâu vào đâu — thì vị ấy từ bỏ, không bàn như vậy. Đó là giới
+chuyện về thế gian và biển cả, chuyện về đời này đời khác — thì vị ấy
+từ bỏ, không bàn như vậy. Đó là giới
 hạnh của vị ấy.
 
 #super[53] Trong khi có một số vị khác vẫn cãi cọ hơn thua — nói
@@ -1496,7 +1496,7 @@ tướng — như tướng ngọc, tướng vải, tướng gậy, tướng binh
 kiếm, tướng cung tên, tướng vũ khí nói chung, tướng đàn bà, tướng đàn
 ông, tướng con trai, tướng con gái, tướng người ở, tướng kẻ hầu, tướng
 voi, tướng ngựa, tướng trâu, tướng bò mộng, tướng bò, tướng dê, tướng
-cừu, tướng gà, tướng chim cút, tướng kỳ đà, tướng hoa tai, tướng rùa,
+cừu, tướng gà, tướng chim cút, tướng kỳ đà, tướng thỏ, tướng rùa,
 tướng thú rừng — thì vị ấy từ bỏ, không làm như vậy. Đó là giới hạnh
 của vị ấy.
 
@@ -1515,8 +1515,8 @@ vị ấy.
 #super[60] Trong khi có một số vị khác vẫn nuôi thân bằng nghề đoán
 thời tiết, mùa màng — như đoán sẽ mưa thuận hay mưa nghịch, được mùa
 hay mất mùa, yên ổn hay có biến, có dịch bệnh hay được an lành; hoặc
-làm nghề toán đốt ngón tay, tính toán, nhẩm tính, làm thơ, biện luận
-theo lối duy vật thế tục — thì vị ấy từ bỏ, không làm như vậy. Đó là
+làm nghề toán đốt ngón tay, tính toán, nhẩm tính, làm thơ, khoa học
+thế gian — thì vị ấy từ bỏ, không làm như vậy. Đó là
 giới hạnh của vị ấy.
 
 #super[61] Trong khi có một số vị khác vẫn nuôi thân bằng các loại
@@ -1914,7 +1914,7 @@ thật là điều tốt lành."
 A-MA-TRÚ (Ambaṭṭha), thông thạo kinh điển, thuộc lòng chú thuật, tinh thông cả
 ba tập Vệ-đà cùng các sách chú giải từ vựng, nghi lễ, ngữ âm, từ
 nguyên, và các chuyện xưa được xem như bộ thứ năm; giỏi văn phạm, ngữ
-pháp; thông hiểu cả khoa duy vật luận và các tướng của bậc Đại nhân;
+pháp; thông hiểu cả khoa học thế gian và các tướng của bậc Đại nhân;
 được thầy công nhận là "con biết những gì ta biết, ta biết những gì
 con biết" trong bộ ba Vệ-đà mà thầy trò truyền dạy.
 
@@ -2247,9 +2247,9 @@ sự thành tựu Minh và Hạnh vô thượng, mà ông và thầy của ông 
 thua kém cả bốn cửa ngõ sa đọa ấy. Vậy mà, này Ambaṭṭha, thầy ông,
 Bà-la-môn Pokkharasāti, đã nói với ông: 'Những kẻ trọc
 đầu, giả danh Sa-môn, hạ tiện, đen đúa ấy thì có gì đáng để bàn luận
-cùng hàng Bà-la-môn tam minh?' — trong khi chính thầy ông còn chưa đạt
-được dù chỉ phần nhỏ nhất trong những điều ấy. Này Ambaṭṭha, hãy xem
-thầy ông, Bà-la-môn Pokkharasāti, đã xúc phạm đến ông như thế nào."
+cùng hàng Bà-la-môn tam minh?' — trong khi chính thầy ông còn chưa làm trọn
+dù chỉ một trong bốn cửa ngõ sa đọa ấy. Này Ambaṭṭha, hãy xem
+thầy ông, Bà-la-môn Pokkharasāti, đã gây lỗi với ông như thế nào."
 
 #strong[Về Các Vị Ẩn Sĩ Xưa]
 
@@ -2286,10 +2286,10 @@ xức dầu thơm, chải chuốt râu tóc, đeo vòng hoa trang sức, mặc y
 phục trắng, hưởng thụ đầy đủ năm thứ dục lạc như ông hiện nay hay
 không?" — "Thưa không." — "Họ có ăn cơm gạo thơm với nhiều món canh,
 nhiều món ăn như ông hiện nay hay không?" — "Thưa không." — "Họ có
-được các cô gái phục vụ như ông hiện nay hay không?" — "Thưa không."
-— "Họ có đi xe ngựa cái với roi dài thúc giục ngựa như ông hiện nay
+được các cô gái mặc y phục thắt đai khoe đường cong phục vụ như ông hiện nay hay không?" — "Thưa không."
+— "Họ có đi xe ngựa cái với bờm tết, dùng roi dài thúc giục ngựa như ông hiện nay
 hay không?" — "Thưa không." — "Họ có sống trong thành lũy có hào
-sâu, có lính canh gác bằng gươm giáo như ông hiện nay hay không?" —
+sâu, có rào chắn, có lính canh gác bằng gươm dài như ông hiện nay hay không?" —
 "Thưa không." — "Này Ambaṭṭha, như vậy ông không phải là một vị ẩn
 sĩ, cũng không đang tu theo con đường của một vị ẩn sĩ. Này Ambaṭṭha,
 nếu ông còn nghi ngờ hay phân vân điều gì về Ta, cứ hỏi, Ta sẽ giải
@@ -2331,13 +2331,13 @@ Gotama đúng như lời đồn, không khác. Tôn giả Gotama quả thật c�
 cho Bà-la-môn Pokkharasāti nghe toàn bộ cuộc trò chuyện giữa mình
 với Thế Tôn.
 
-#super[38] Nghe vậy, Bà-la-môn Pokkharasāti mắng Ambaṭṭha: "Đồ ngu
-dốt! Ta những tưởng con là kẻ thông minh, học rộng, giỏi tam minh
-của chúng ta — thế mà con lại đối xử với một người như vậy đến mức
-khiến người ấy có thể, khi thân hoại mạng chung, phải sinh vào cõi
-dữ, ác thú, địa ngục! Con đã xúc phạm Tôn giả Gotama nhiều lần như
-thế, ắt hẳn Tôn giả Gotama cũng đã có thể đáp trả lại chúng ta y như
-vậy! Đồ ngu dốt, đồ kém học, đồ hư danh tam minh!" Rồi ông đá
+#super[38] Nghe vậy, Bà-la-môn Pokkharasāti mắng Ambaṭṭha: "Thật là một
+kẻ tự xưng thông minh, tự xưng học rộng, tự xưng giỏi tam minh của chúng ta!
+Thế mà con lại đối xử với một người như vậy; ai hành xử như vậy, khi
+thân hoại mạng chung, ắt phải sinh vào cõi dữ, ác thú, địa ngục! Chính
+vì con đã liên tục công kích Tôn giả Gotama như vậy, mà Tôn giả Gotama
+mới liên tục đem chuyện đó ra nói về chúng ta! Đồ tự xưng thông minh,
+đồ tự xưng học rộng, đồ tự xưng giỏi tam minh!" Rồi ông đá
 Ambaṭṭha một cái, đùng đùng nổi giận, và ngay lập tức muốn đến yết
 kiến Thế Tôn.
 
@@ -2461,9 +2461,7 @@ Soṇadaṇḍa sinh ra từ cả hai bên nội ngoại đều thanh khiết, d
 trong sạch suốt bảy đời tổ phụ, không ai có thể chê trách hay phản
 bác về huyết thống — chỉ riêng điều ấy cũng đủ để ngài không nên đến
 yết kiến Sa-môn Gotama. Ngài lại giàu có, nhiều của cải, nhiều tài
-sản; thông thạo kinh điển, thuộc lòng chú thuật, tinh thông ba tập
-Vệ-đà cùng các sách chú giải, thông hiểu khoa duy vật luận và các
-tướng của bậc Đại nhân; ngài lại đẹp đẽ, khả ái, uy nghi, có dung sắc
+sản; thông thạo kinh điển, thuộc lòng chú thuật, tinh thông ba tập Vệ-đà cùng các sách chú giải, thông hiểu khoa học thế gian và các tướng của bậc Đại nhân; ngài lại đẹp đẽ, khả ái, uy nghi, có dung sắc
 tuyệt vời như dung sắc của Phạm thiên, dáng vẻ đường bệ, đáng chiêm
 ngưỡng; ngài lại có giới đức, giữ giới đã lâu, thành tựu giới đức lâu
 đời; ngài lại ăn nói khéo léo, lời lẽ tao nhã, rõ ràng, dễ hiểu; ngài
@@ -2586,9 +2584,7 @@ các vị Bà-la-môn mới công nhận một người là Bà-la-môn thật s
 sạch suốt bảy đời tổ phụ, không ai có thể chê trách về huyết thống;
 (2) thông thạo kinh điển, thuộc lòng chú thuật, tinh thông ba tập
 Vệ-đà cùng các sách chú giải từ vựng, nghi lễ, ngữ âm, từ nguyên, và
-các chuyện xưa được xem như bộ thứ năm, giỏi văn phạm, thông hiểu
-khoa duy vật luận và các tướng của bậc Đại nhân; (3) đẹp đẽ, khả ái,
-uy nghi, có dung sắc như Phạm thiên, dáng vẻ đường bệ, đáng chiêm
+các chuyện xưa được xem như bộ thứ năm, giỏi văn phạm, thông hiểu khoa học thế gian và các tướng của bậc Đại nhân; (3) đẹp đẽ, khả ái, uy nghi, có dung sắc như Phạm thiên, dáng vẻ đường bệ, đáng chiêm
 ngưỡng; (4) có giới đức, giữ giới đã lâu, thành tựu giới đức lâu đời;
 và (5) có trí tuệ, thông minh, đứng hàng đầu hay hàng nhì trong số
 những người dâng lễ cúng tế. Thưa Tôn giả Gotama, có đủ năm đức tính
@@ -2848,7 +2844,7 @@ vậy. Ta muốn tổ chức một đại lễ tế; xin ngài chỉ dạy cho t
 Đại vương hiện còn có trộm cướp quấy phá, dân chúng bất an — có những
 làng mạc, thị trấn, thành phố bị cướp phá, có những con đường bị chặn
 cướp. Nếu Đại vương thu thuế trong khi đất nước còn nạn trộm cướp như
-vậy, đó là việc làm không đúng. Có thể Đại vương nghĩ: Ta sẽ tiêu diệt
+vậy, thì Đại vương đã không làm tròn phận sự của mình. Có thể Đại vương nghĩ: Ta sẽ tiêu diệt
 bọn trộm cướp này bằng cách xử tử, giam cầm, phạt tiền, khiển trách,
 hay trục xuất — nhưng làm như vậy sẽ không diệt trừ được tận gốc nạn
 trộm cướp; những kẻ còn sót lại sẽ tiếp tục quấy phá đất nước về sau.
@@ -2876,11 +2872,11 @@ lạc lâu dài cho ta."
 hầu, thành thị và thôn quê, đến thưa: Trẫm muốn tổ chức đại lễ tế, xin
 quý vị chấp thuận, để đem lại lợi ích, an lạc lâu dài cho trẫm. Cũng
 mời các quan đại thần, cận thần, thành thị và thôn quê; các Bà-la-môn
-phú hào, thành thị và thôn quê; các phú thương, thành thị và thôn quê
+phú hào, thành thị và thôn quê; các gia chủ khá giả, thành thị và thôn quê
 — đều thưa như vậy, xin họ chấp thuận. Vua Mahāvijita làm theo lời
 khuyên ấy, mời tất cả các hạng người trên, và tất cả đều đáp: Xin Đại
 vương cứ tổ chức lễ tế; nay chính là thời điểm thích hợp, tâu Đại
-vương. Này Bà-la-môn, bốn sự chấp thuận ấy chính là bốn vật dụng của
+vương. Này Bà-la-môn, bốn nhóm người đồng thuận ấy chính là bốn vật dụng của
 lễ tế ấy.
 
 #strong[Tám Đức Tính Của Vua]
@@ -2903,9 +2899,7 @@ vật dụng của lễ tế ấy.
 
 #super[19] "Vị Bà-la-môn quốc sư có đầy đủ bốn đức tính: (1) sinh ra
 thanh khiết cả hai bên, dòng dõi trong sạch bảy đời tổ phụ; (2) thông
-thạo kinh điển, chú thuật, tinh thông ba tập Vệ-đà cùng các sách chú
-giải, thông hiểu khoa duy vật luận và các tướng của bậc Đại nhân; (3)
-có giới đức, giữ giới đã lâu; và (4) thông minh, đứng hàng đầu hay
+thạo kinh điển, chú thuật, tinh thông ba tập Vệ-đà cùng các sách chú giải, thông hiểu khoa học thế gian và các tướng của bậc Đại nhân; (3) có giới đức, giữ giới đã lâu; và (4) thông minh, đứng hàng đầu hay
 hàng nhì trong số những người dâng lễ cúng tế. Vị quốc sư có đầy đủ
 bốn đức tính ấy. Này Bà-la-môn, bốn đức tính ấy chính là bốn vật dụng
 của lễ tế ấy.
@@ -2924,7 +2918,7 @@ Bà-la-môn, đó là ba điều suy xét mà vị quốc sư đã giảng cho v
 Mahāvijita trước khi lễ tế diễn ra.
 
 #super[21] "Vị quốc sư cũng đã dùng mười cách để xua tan mọi hối
-tiếc có thể khởi lên nơi những người đến nhận lễ vật: Sẽ có người đến
+tiếc nơi vua Mahāvijita về những người đến nhận lễ vật: Sẽ có người đến
 dự lễ tế của Đại vương, có kẻ còn sát sinh, có người đã từ bỏ sát
 sinh — đối với kẻ còn sát sinh, đó là việc riêng của họ; còn đối với
 người đã từ bỏ sát sinh, Đại vương hãy vì họ mà tế lễ, hãy vì họ mà
@@ -2936,7 +2930,7 @@ phiếm; tham lam và không tham lam; sân hận và không sân hận; tà ki�
 và chánh kiến — đối với những người có tà kiến, đó là việc riêng của
 họ; còn đối với những người có chánh kiến, Đại vương hãy vì họ mà tế
 lễ, hãy an tâm hướng về họ. Này Bà-la-môn, đó là mười cách mà vị quốc
-sư đã dùng để xua tan mọi hối tiếc nơi những người đến nhận lễ vật.
+sư đã dùng để xua tan mọi hối tiếc nơi vua Mahāvijita về những người đến nhận lễ vật.
 
 #super[22] "Vị quốc sư cũng đã dùng mười sáu cách để khích lệ, làm
 cho tâm vua Mahāvijita, trong khi tổ chức đại lễ tế, được phấn khởi,
@@ -2944,7 +2938,7 @@ hoan hỷ: Có thể sẽ có người nói: Vua Mahāvijita tổ chức đại 
 không mời các vị Sát-đế-lỵ chư hầu tham dự — lời nói ấy không đúng sự
 thật, vì Đại vương đã mời họ rồi; xin Đại vương biết rõ điều này mà
 an tâm tế lễ. Cũng vậy đối với việc không mời các quan đại thần;
-không mời các Bà-la-môn phú hào; không mời các phú thương — đều
+không mời các Bà-la-môn phú hào; không mời các gia chủ khá giả — đều
 không đúng sự thật, vì Đại vương đã mời tất cả rồi. Có thể sẽ có
 người nói: Vua Mahāvijita tổ chức đại lễ tế mà bản thân không sinh ra
 thanh khiết cả hai bên — lời ấy không đúng, vì Đại vương quả thật
@@ -2971,7 +2965,7 @@ việc ấy, không muốn thì không làm. Lễ tế ấy chỉ hoàn thành b
 dầu, bơ đặc, sữa đông, mật ong, và đường mía mà thôi.
 
 #super[24] "Rồi các vị Sát-đế-lỵ chư hầu, các quan đại thần, các
-Bà-la-môn phú hào, các phú thương — mỗi người đều mang theo nhiều của
+Bà-la-môn phú hào, các gia chủ khá giả — mỗi người đều mang theo nhiều của
 cải đến gặp vua Mahāvijita, thưa: Tâu Đại vương, đây là của cải chúng
 thần xin dâng riêng cho Đại vương, xin Đại vương nhận lấy. — Thôi,
 các khanh, của cải trẫm có đã đủ, nhờ thu thuế đúng Chánh pháp mà có
@@ -2983,11 +2977,11 @@ theo.
 
 #super[25] "Rồi các vị Sát-đế-lỵ chư hầu dựng các trạm bố thí ở phía
 đông khu vực tế lễ; các quan đại thần dựng ở phía nam; các Bà-la-môn
-phú hào dựng ở phía tây; các phú thương dựng ở phía bắc. Trong các lễ
+phú hào dựng ở phía tây; các gia chủ khá giả dựng ở phía bắc. Trong các lễ
 tế phụ ấy cũng vậy, không có con vật nào bị giết hại, không có cây
 nào bị đốn, không có ai bị ép buộc làm việc trong nước mắt; các lễ tế
 ấy cũng chỉ hoàn thành bằng bơ lỏng, dầu, bơ đặc, sữa đông, mật ong, đường mía. Này
-Bà-la-môn, như vậy: bốn sự chấp thuận, tám đức tính của vua Mahāvijita,
+Bà-la-môn, như vậy: bốn nhóm người đồng thuận, tám đức tính của vua Mahāvijita,
 bốn đức tính của vị quốc sư, và ba điều suy xét — đó gọi là ba phần
 thành tựu và mười sáu vật dụng của lễ tế."
 
@@ -3019,9 +3013,9 @@ hơn, lợi ích lớn hơn." — "Vì sao lễ bố thí thường xuyên ấy 
 kém, ít phiền phức, mà có kết quả và lợi ích lớn hơn như vậy?" — "Này
 Bà-la-môn, các bậc A-la-hán hay những vị đang trên con đường chứng
 A-la-hán không đến dự loại lễ tế lớn kia. Vì sao? Vì ở đó còn thấy
-cảnh roi vọt, cảnh trói cổ. Còn lễ bố thí thường xuyên dâng cúng cho
+cảnh đánh đập, cảnh bóp cổ. Còn lễ bố thí thường xuyên dâng cúng cho
 các bậc xuất gia có giới đức thì các bậc A-la-hán có đến dự, vì ở đó
-không thấy cảnh roi vọt hay trói cổ. Đó là lý do vì sao lễ bố thí ấy
+không thấy cảnh đánh đập hay bóp cổ. Đó là lý do vì sao lễ bố thí ấy
 có kết quả và lợi ích lớn hơn."
 
 #strong[Lễ Tế Thù Thắng Hơn Nữa: Cúng Dường Tinh Xá]
@@ -3592,8 +3586,7 @@ chuyện giường chiếu, chuyện tràng hoa hương liệu, chuyện bà con
 tộc, chuyện xe cộ, chuyện làng mạc, thị trấn, thành phố, xứ sở,
 chuyện đàn bà, chuyện anh hùng hảo hán, chuyện phố phường, chuyện
 bến nước giếng nước, chuyện người đã khuất, những chuyện linh tinh
-vụn vặt, chuyện bàn suông về nguồn gốc thế giới và biển cả, chuyện
-có không vẩn vơ chẳng đâu vào đâu.
+vụn vặt, chuyện về thế gian và biển cả, chuyện về đời này đời khác.
 
 #super[4] Du sĩ Poṭṭhapāda thấy Thế Tôn từ xa đi đến, liền ra hiệu
 cho hội chúng của mình im lặng: "Xin quý vị hãy nhỏ tiếng, đừng gây

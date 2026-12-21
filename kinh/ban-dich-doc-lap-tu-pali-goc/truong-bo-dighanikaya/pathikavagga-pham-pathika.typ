@@ -4486,8 +4486,8 @@ biết hổ) và vô quý (không biết sợ hậu quả). Tàm và quý. Khó 
 bạn ác. Dễ dạy và có bạn lành. Khéo biết về tội và khéo biết cách ra
 khỏi tội. Khéo về nhập định và khéo về xuất định. Khéo về các giới
 (yếu tố) và khéo về tác ý. Khéo về các xứ và khéo về duyên khởi. Khéo
-biết trường hợp hợp lý và khéo biết trường hợp không hợp lý. Chất
-trực và nhu hòa. Kiên nhẫn và hòa nhã. Lời nói hòa nhã và ân cần tiếp
+biết điều có thể và khéo biết điều không thể. Ngay thẳng và biết hổ
+thẹn. Kiên nhẫn và hòa nhã. Lời nói hòa nhã và ân cần tiếp
 đón. Không hại người và trong sạch. Thất niệm và không tỉnh giác.
 Niệm và tỉnh giác. Không phòng hộ các căn và ăn uống không chừng mực.
 Phòng hộ các căn và ăn uống chừng mực. Năng lực suy xét và năng lực
@@ -4495,8 +4495,8 @@ tu tập. Niệm lực và định lực. Chỉ (định) và quán (tuệ). Tư
 và tướng của tinh cần. Sự tinh cần và sự không tán loạn. Giới bị hoại
 và tri kiến bị hoại. Giới đầy đủ và tri kiến đầy đủ. Giới thanh tịnh
 và tri kiến thanh tịnh; lại có tri kiến thanh tịnh cùng với sự tinh
-cần đúng theo tri kiến ấy. Sự xúc động tỉnh thức trước những điều
-đáng khiến xúc động, và sự tinh cần đúng đạo lý của người đã xúc động
+cần đúng theo tri kiến ấy. Sự cảm động trước những điều
+đáng cảm động, và sự tinh cần đúng đạo lý của người đã cảm động
 ấy. Không tự mãn trong các pháp lành, và không thoái lui trong sự
 tinh cần. Minh và giải thoát. Trí về đoạn tận (tận trí) và trí về
 không còn sinh khởi (vô sinh trí). Này các Hiền giả, đó là hai pháp
@@ -4746,7 +4746,7 @@ về màu xanh bầm, tưởng về sự nứt nẻ, tưởng về sự sưng ph
 là tinh cần về sự duy trì.
 
 "Bốn trí: trí về pháp, trí tùy thuận (suy ra từ pháp đã biết), trí
-biết rõ tâm người khác, trí về quy ước thế gian. Lại có bốn trí
+bao quát, trí về quy ước thế gian. Lại có bốn trí
 khác: trí về khổ, trí về nguyên nhân của khổ, trí về sự đoạn diệt
 khổ, trí về con đường đưa đến đoạn diệt khổ.
 
@@ -5015,17 +5015,17 @@ Hiện, Sắc Cứu Cánh.
 
 "Năm hạng Bất lai: hạng chứng Niết-bàn ngay trong khoảng giữa (vừa
 sinh không lâu); hạng chứng Niết-bàn sau khi đã sống một thời gian;
-hạng chứng Niết-bàn nhờ có sự tinh cần; hạng chứng Niết-bàn không cần
-nhiều cố gắng; hạng đi ngược dòng lên đến cõi Sắc Cứu Cánh rồi mới
+hạng chứng Niết-bàn không cần nhiều cố gắng; hạng chứng Niết-bàn nhờ
+có sự tinh cần; hạng đi ngược dòng lên đến cõi Sắc Cứu Cánh rồi mới
 chứng Niết-bàn.
 
-#super[24] "Năm chướng ngại của tâm. Này các Hiền giả, ở đây Tỷ-kheo
+#super[24] "Năm sự chai cứng của tâm. Này các Hiền giả, ở đây Tỷ-kheo
 hoài nghi, do dự đối với vị Đạo Sư, không có lòng tin quyết định,
 không tịnh tín; tâm của vị ấy không hướng đến sự nhiệt tâm, chuyên
-chú, kiên trì, tinh cần — đó là chướng ngại thứ nhất của tâm. Lại
+chú, kiên trì, tinh cần — đó là sự chai cứng thứ nhất của tâm. Lại
 nữa, Tỷ-kheo hoài nghi, do dự đối với Pháp... đối với Tăng... đối
 với sự học tập... hoặc phẫn nộ, không hài lòng, tâm bị tổn thương,
-trở nên hoang vu đối với các vị đồng tu — đó là chướng ngại thứ năm
+trở nên chai cứng đối với các vị đồng tu — đó là sự chai cứng thứ năm
 của tâm; tâm của vị ấy không hướng đến sự nhiệt tâm, chuyên chú,
 kiên trì, tinh cần.
 
@@ -5202,30 +5202,30 @@ lai.
 giới thức.
 
 #super[31] "Sáu yếu tố đưa đến sự thoát ly. Này các Hiền giả, nếu có
-Tỷ-kheo nói: 'Tâm giải thoát từ tâm của tôi đã được tu tập, làm cho
+Tỷ-kheo nói: 'Tâm giải thoát bằng từ tâm của tôi đã được tu tập, làm cho
 sung mãn, trở thành phương tiện, có nền tảng, được thiết lập, được
 tích lũy, khéo phát triển; tuy vậy sân hận vẫn còn chiếm ngự tâm
 tôi' — vị ấy cần được bảo: 'Đừng nói như vậy! Tôn giả đừng nói như
 vậy, đừng xuyên tạc Thế Tôn; xuyên tạc Thế Tôn là điều không tốt,
 Thế Tôn không hề nói như vậy. Này Hiền giả, không có trường hợp nào,
-không có cơ hội nào, khi từ tâm giải thoát đã được tu tập, làm cho
+không có cơ hội nào, khi tâm giải thoát bằng từ tâm đã được tu tập, làm cho
 sung mãn, trở thành phương tiện, có nền tảng, được thiết lập, được
 tích lũy, khéo phát triển như vậy, mà sân hận vẫn còn chiếm ngự tâm
-— điều đó không thể có. Này Hiền giả, chính từ tâm giải thoát là sự
+— điều đó không thể có. Này Hiền giả, chính tâm giải thoát bằng từ tâm là sự
 thoát ly khỏi sân hận.'
 
-"Lại nữa, nếu có Tỷ-kheo nói: 'Tâm giải thoát bi tâm của tôi đã được
+"Lại nữa, nếu có Tỷ-kheo nói: 'Tâm giải thoát bằng bi tâm của tôi đã được
 tu tập... tuy vậy sự muốn hại người vẫn còn chiếm ngự tâm tôi' — vị
-ấy cần được bảo tương tự như trên: chính bi tâm giải thoát là sự
+ấy cần được bảo tương tự như trên: chính tâm giải thoát bằng bi tâm là sự
 thoát ly khỏi sự muốn hại người.
 
-"Lại nữa, nếu có Tỷ-kheo nói: 'Tâm giải thoát hỷ tâm của tôi đã được
-tu tập... tuy vậy sự không vui vẫn còn chiếm ngự tâm tôi' — chính hỷ
-tâm giải thoát là sự thoát ly khỏi sự không vui.
+"Lại nữa, nếu có Tỷ-kheo nói: 'Tâm giải thoát bằng hỷ tâm của tôi đã được
+tu tập... tuy vậy sự không vui vẫn còn chiếm ngự tâm tôi' — chính tâm
+giải thoát bằng hỷ tâm là sự thoát ly khỏi sự không vui.
 
-"Lại nữa, nếu có Tỷ-kheo nói: 'Tâm giải thoát xả tâm của tôi đã được
-tu tập... tuy vậy tham vẫn còn chiếm ngự tâm tôi' — chính xả tâm
-giải thoát là sự thoát ly khỏi tham.
+"Lại nữa, nếu có Tỷ-kheo nói: 'Tâm giải thoát bằng xả tâm của tôi đã được
+tu tập... tuy vậy tham vẫn còn chiếm ngự tâm tôi' — chính tâm
+giải thoát bằng xả tâm là sự thoát ly khỏi tham.
 
 "Lại nữa, nếu có Tỷ-kheo nói: 'Tâm giải thoát vô tướng của tôi đã
 được tu tập... tuy vậy thức của tôi vẫn còn đi theo các tướng' —
@@ -5287,9 +5287,9 @@ chi, hỷ giác chi, khinh an giác chi, định giác chi, xả giác chi.
 "Bảy tư lương của định: chánh kiến, chánh tư duy, chánh ngữ, chánh
 nghiệp, chánh mạng, chánh tinh tấn, chánh niệm.
 
-"Bảy phi diệu pháp. Này các Hiền giả, ở đây Tỷ-kheo không có lòng
+"Bảy pháp bất thiện. Này các Hiền giả, ở đây Tỷ-kheo không có lòng
 tin, không biết hổ, không biết sợ hậu quả, ít nghe, lười biếng, thất
-niệm, kém tuệ. Bảy diệu pháp: Tỷ-kheo có lòng tin, biết hổ, biết sợ
+niệm, kém tuệ. Bảy pháp thiện: Tỷ-kheo có lòng tin, biết hổ, biết sợ
 hậu quả, nghe nhiều, tinh tấn, có niệm, có tuệ.
 
 "Bảy pháp của bậc chân nhân. Này các Hiền giả, ở đây Tỷ-kheo biết
@@ -5442,8 +5442,8 @@ chưa chứng, để thực chứng điều chưa thực chứng.' Vị ấy ph�
 tinh tấn — đó là các trường hợp phát khởi tinh tấn thứ ba cho đến
 thứ tám.
 
-#super[41] "Tám cơ sở của việc bố thí: có người bố thí vì bị xúc
-phạm (bố thí một cách miễn cưỡng); có người bố thí vì sợ hãi; có
+#super[41] "Tám cơ sở của việc bố thí: có người bố thí sau khi phi
+báng người nhận; có người bố thí vì sợ hãi; có
 người bố thí vì nghĩ 'người ấy đã từng cho tôi'; có người bố thí vì
 nghĩ 'người ấy sẽ cho tôi'; có người bố thí vì nghĩ 'bố thí là điều
 tốt'; có người bố thí vì nghĩ 'ta nấu ăn, những người này không nấu,
@@ -5558,9 +5558,9 @@ người tôi thương yêu, quý mến' mà ôm lòng oán hận; nghĩ 'ngư�
 lòng oán hận.
 
 "Chín cách hóa giải oán hận: nghĩ 'người ấy đã, đang, hay sẽ làm hại
-tôi, nhưng nào có được gì' mà hóa giải oán hận; cũng vậy đối với
+tôi, nhưng biết làm gì với việc ấy' mà hóa giải oán hận; cũng vậy đối với
 người mình thương yêu bị hại; cũng vậy đối với việc làm lợi cho
-người mình không ưa — trong mọi trường hợp đều nghĩ 'nào có được gì'
+người mình không ưa — trong mọi trường hợp đều nghĩ 'biết làm gì với việc ấy'
 mà hóa giải oán hận.
 
 #super[46] "Chín trú xứ của các loài hữu tình. Này các Hiền giả, có
@@ -5588,7 +5588,7 @@ nhưng người ấy lại sinh vào địa ngục. Đây là trường hợp th
 loài súc sinh — đây là trường hợp thứ hai; sinh vào cảnh giới ngạ
 quỷ — trường hợp thứ ba; sinh vào hàng A-tu-la — trường hợp thứ tư;
 sinh vào một cõi trời sống lâu nào đó — trường hợp thứ năm; sinh vào
-miền biên địa, giữa những kẻ mọi rợ ngu muội, nơi không có Tỷ-kheo,
+miền biên địa, giữa những người ngoại quốc không hiểu biết, nơi không có Tỷ-kheo,
 Tỷ-kheo-ni, cư sĩ nam, cư sĩ nữ đi đến — trường hợp thứ sáu.
 
 "Lại nữa, Như Lai xuất hiện ở đời như vậy, người ấy được sinh ra ở
@@ -5666,8 +5666,8 @@ cũng là một pháp làm chỗ nương tựa.
 cho các vị đồng tu, có khả năng suy xét để làm, để sắp đặt việc ấy
 chu đáo. Đây cũng là một pháp làm chỗ nương tựa.
 
-"Lại nữa, Tỷ-kheo yêu thích pháp, có lời nói dễ thương, hoan hỷ lớn
-đối với Thắng Pháp, Thắng Luật. Đây cũng là một pháp làm chỗ nương
+"Lại nữa, Tỷ-kheo yêu thích pháp, có lời nói dễ thương, vui thích lớn
+trong Pháp và Luật. Đây cũng là một pháp làm chỗ nương
 tựa.
 
 "Lại nữa, Tỷ-kheo bằng lòng với bất cứ thứ gì mình có, dù là y phục,
@@ -5706,7 +5706,7 @@ hận, chánh kiến.
 Tỷ-kheo đã đoạn trừ năm chi phần, đầy đủ sáu chi phần, chỉ có một sự
 phòng hộ, có bốn chỗ nương, đã trừ bỏ các chân lý riêng lẻ, đã hoàn
 toàn dứt bỏ mọi tìm cầu, có tư duy không còn vướng bận, có thân hành
-đã được an tịnh, có tâm khéo giải thoát, có tuệ khéo giải thoát.
+đã được an tịnh, có tâm khéo giải thoát, được khéo giải thoát bằng tuệ.
 
 "Này các Hiền giả, thế nào là Tỷ-kheo đã đoạn trừ năm chi phần? Ở
 đây, Tỷ-kheo đã đoạn trừ dục tham, đã đoạn trừ sân hận, đã đoạn trừ
@@ -5749,12 +5749,12 @@ Như vậy là Tỷ-kheo có thân hành đã được an tịnh.
 thoát khỏi tham, đã giải thoát khỏi sân, đã giải thoát khỏi si. Như
 vậy là Tỷ-kheo có tâm khéo giải thoát.
 
-"Thế nào là có tuệ khéo giải thoát? Ở đây, Tỷ-kheo biết rõ: 'Tham đã
+"Thế nào là được khéo giải thoát bằng tuệ? Ở đây, Tỷ-kheo biết rõ: 'Tham đã
 được đoạn trừ nơi ta, cắt đứt từ gốc rễ, như cây tāla bị chặt gốc,
 không còn tồn tại, không còn sinh khởi trong tương lai.' Biết rõ:
 'Sân đã được đoạn trừ nơi ta... không còn sinh khởi trong tương
 lai.' Biết rõ: 'Si đã được đoạn trừ nơi ta... không còn sinh khởi
-trong tương lai.' Như vậy là Tỷ-kheo có tuệ khéo giải thoát.
+trong tương lai.' Như vậy là Tỷ-kheo được khéo giải thoát bằng tuệ.
 
 "Mười pháp vô học: chánh kiến vô học, chánh tư duy vô học, chánh
 ngữ vô học, chánh nghiệp vô học, chánh mạng vô học, chánh tinh tấn
@@ -5960,7 +5960,7 @@ diệu, và định đưa đến sự thông suốt (quyết trạch). Đây là
 khó thấu suốt.
 
 "Thế nào là bốn pháp cần được làm cho sinh khởi? Đó là bốn trí: trí
-về pháp, trí suy loại theo pháp, trí phân định rõ ràng, và trí theo
+về pháp, trí suy loại theo pháp, trí bao quát, và trí theo
 quy ước thế gian. Đây là bốn pháp cần được làm cho sinh khởi.
 
 "Thế nào là bốn pháp cần được thắng tri? Đó là bốn Thánh đế: Khổ
@@ -6035,13 +6035,13 @@ không an trú nơi sân hận mà hướng về vô sân — đây là xuất l
 sân hận; khi tác ý đến sự hại tâm thì tâm hướng về vô hại — đây là
 xuất ly khỏi sự hại tâm; khi tác ý đến các sắc thì tâm hướng về vô
 sắc — đây là xuất ly khỏi các sắc. Cuối cùng, khi vị Tỷ-kheo tác ý
-đến tự thân (thân kiến), tâm không hướng vào, không an trú, không
-giải thoát nơi tự thân; nhưng khi tác ý đến sự đoạn diệt tự thân,
+đến cõi tự thân (sakkāya), tâm không hướng vào, không an trú, không
+giải thoát nơi cõi tự thân; nhưng khi tác ý đến sự đoạn diệt cõi tự thân,
 tâm liền hướng vào, tin tưởng, an trú, giải thoát — tâm vị ấy khéo
-đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, thoát ly khỏi tự
-thân; những lậu hoặc, phiền não, nhiệt não nào sinh do duyên tự
+đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, thoát ly khỏi cõi tự
+thân; những lậu hoặc, phiền não, nhiệt não nào sinh do duyên cõi tự
 thân, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy nữa.
-Đây gọi là sự xuất ly khỏi tự thân. Đây là năm pháp khó thấu suốt.
+Đây gọi là sự xuất ly khỏi cõi tự thân. Đây là năm pháp khó thấu suốt.
 
 "Thế nào là năm pháp cần được làm cho sinh khởi? Đó là định có năm
 trí: tự mình biết rõ 'định này có lạc ngay trong hiện tại, và về sau
@@ -6127,14 +6127,14 @@ tảng, kiên trì, tích lũy, khéo tinh cần; thế mà lòng sân hận v�
 chiếm ngự tâm tôi' — vị ấy cần được khuyên: 'Đừng nói vậy, đừng vu
 báng Thế Tôn như thế, vì Thế Tôn không hề nói vậy. Không có việc tâm
 giải thoát bằng từ đã được tu tập như thế mà lòng sân hận vẫn chiếm
-ngự tâm — điều đó không thể có, vì chính từ tâm giải thoát là sự
+ngự tâm — điều đó không thể có, vì chính tâm giải thoát bằng từ tâm là sự
 xuất ly khỏi sân hận.' Theo đúng cách ấy: nếu nói tâm giải thoát
 bằng bi đã tu tập mà sự hại tâm vẫn chiếm ngự, thì cũng cần được sửa
-lại — chính bi tâm giải thoát là sự xuất ly khỏi sự hại tâm; nếu nói
+lại — chính tâm giải thoát bằng bi tâm là sự xuất ly khỏi sự hại tâm; nếu nói
 tâm giải thoát bằng hỷ đã tu tập mà sự không thích thú (bất mãn) vẫn
-chiếm ngự, thì chính hỷ tâm giải thoát là sự xuất ly khỏi sự bất
+chiếm ngự, thì chính tâm giải thoát bằng hỷ tâm là sự xuất ly khỏi sự bất
 mãn; nếu nói tâm giải thoát bằng xả đã tu tập mà lòng tham vẫn chiếm
-ngự, thì chính xả tâm giải thoát là sự xuất ly khỏi tham. Nếu có
+ngự, thì chính tâm giải thoát bằng xả tâm là sự xuất ly khỏi tham. Nếu có
 Tỷ-kheo nói: 'Tâm giải thoát vô tướng đã được tôi tu tập, thực hành
 nhiều lần; thế mà thức của tôi vẫn còn chạy theo các tướng' — vị ấy
 cũng cần được sửa lại như trên, vì chính tâm giải thoát vô tướng là
@@ -6214,15 +6214,15 @@ tình vượt qua Thức Vô Biên Xứ, chứng và an trú Vô Sở Hữu Xứ
 trú xứ thứ bảy. Đây là bảy pháp cần được liễu tri.
 
 "Thế nào là bảy pháp cần được đoạn trừ? Đó là bảy tùy miên: tùy miên
-tham dục, tùy miên sân (đối nghịch), tùy miên kiến, tùy miên nghi,
+tham dục, tùy miên sân hận, tùy miên kiến, tùy miên nghi,
 tùy miên mạn, tùy miên tham hữu, tùy miên vô minh. Đây là bảy pháp
 cần được đoạn trừ.
 
-"Thế nào là bảy pháp đưa đến suy thoái? Đó là bảy pháp phi chánh:
+"Thế nào là bảy pháp đưa đến suy thoái? Đó là bảy pháp bất thiện:
 không có lòng tin, không tàm, không quý, ít nghe, biếng nhác, thất
 niệm, thiếu tuệ. Đây là bảy pháp đưa đến suy thoái.
 
-"Thế nào là bảy pháp đưa đến thắng diệu? Đó là bảy chánh pháp: có
+"Thế nào là bảy pháp đưa đến thắng diệu? Đó là bảy pháp thiện: có
 lòng tin, có tàm, có quý, học nhiều, tinh cần, có niệm, có tuệ. Đây
 là bảy pháp đưa đến thắng diệu.
 
@@ -6236,7 +6236,7 @@ tưởng vô thường, tưởng vô ngã, tưởng bất tịnh, tưởng nguy 
 làm cho sinh khởi.
 
 "Thế nào là bảy pháp cần được thắng tri? Đó là bảy nền tảng của sự
-không trì trệ. Ở đây, này hiền giả, Tỷ-kheo có ước muốn mạnh mẽ,
+không còn thoái thất. Ở đây, này hiền giả, Tỷ-kheo có ước muốn mạnh mẽ,
 không rời bỏ lòng yêu thích, đối với việc thâu nhận học giới, và
 cũng vậy đối với cả tương lai; đối với việc quán sát pháp; đối với
 việc điều phục dục vọng; đối với việc sống độc cư thiền tịnh; đối
@@ -6340,8 +6340,8 @@ không thích hợp để sống đời phạm hạnh. Một là, Như Lai xuấ
 tịnh, đưa đến Niết-bàn, đưa đến giác ngộ, do Thiện Thệ tuyên thuyết —
 nhưng người ấy lại sinh vào địa ngục. Hai là, cũng vậy nhưng người
 ấy sinh làm súc sanh. Ba là, sinh làm ngạ quỷ. Bốn là, sinh vào một
-cõi trời sống lâu. Năm là, sinh ở vùng biên địa, giữa những kẻ mọi
-rợ không hiểu biết, nơi không có Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ
+cõi trời sống lâu. Năm là, sinh ở vùng biên địa, giữa những người ngoại quốc
+không hiểu biết, nơi không có Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ
 cư sĩ lui tới. Sáu là, sinh ra ở vùng trung tâm, nhưng lại có tà
 kiến, thấy điên đảo — cho rằng không có bố thí, không có tế lễ,
 không có cúng dường, không có quả báo của nghiệp thiện ác, không có
@@ -6375,7 +6375,7 @@ bên ngoài vô lượng — đây là thắng xứ thứ hai. Không có tưở
 bên trong, thấy các sắc bên ngoài nhỏ hẹp — đây là thắng xứ thứ ba;
 thấy các sắc bên ngoài vô lượng — đây là thắng xứ thứ tư. Không có
 tưởng về sắc bên trong, thấy các sắc bên ngoài màu xanh, như hoa
-gai, hay như vải Ba-la-nại (Bārāṇasī) hai mặt láng mịn màu xanh — đây là thắng
+lanh, hay như vải Ba-la-nại (Bārāṇasī) hai mặt láng mịn màu xanh — đây là thắng
 xứ thứ năm. Cũng vậy với sắc màu vàng, như hoa kaṇikāra — thắng xứ
 thứ sáu; sắc màu đỏ, như hoa dâm bụt — thắng xứ thứ bảy; và sắc màu
 trắng, như sao mai, hay như vải Bārāṇasī màu trắng — thắng xứ thứ
@@ -6451,8 +6451,8 @@ hoặc sẽ làm điều lợi cho người ta không thích.' Đây là chín p
 
 "Thế nào là chín pháp đưa đến thắng diệu? Đó là chín cách gỡ bỏ oán
 hận, ngược lại với chín điều trên: gỡ bỏ oán hận bằng cách nghĩ
-'người ấy đã, đang, hoặc sẽ làm điều bất lợi cho ta — nhưng việc ấy
-làm sao tránh được'; cũng nghĩ như vậy đối với việc làm bất lợi cho
+'người ấy đã, đang, hoặc sẽ làm điều bất lợi cho ta — nhưng biết làm gì
+với việc ấy'; cũng nghĩ như vậy đối với việc làm bất lợi cho
 người ta yêu quý, và việc làm lợi cho người ta không thích. Đây là
 chín pháp đưa đến thắng diệu.
 
@@ -6460,7 +6460,7 @@ chín pháp đưa đến thắng diệu.
 giới khác biệt, xúc khác biệt sinh; do xúc khác biệt, thọ khác biệt
 sinh; do thọ khác biệt, tưởng khác biệt sinh; do tưởng khác biệt, tư
 duy khác biệt sinh; do tư duy khác biệt, ước muốn khác biệt sinh; do
-ước muốn khác biệt, sự nhiệt tình khác biệt sinh; do sự nhiệt tình
+ước muốn khác biệt, sự nung nau khác biệt sinh; do sự nung nau
 khác biệt, sự tìm cầu khác biệt sinh; do sự tìm cầu khác biệt, sự
 thu được khác biệt sinh. Đây là chín pháp khó thấu suốt.
 
@@ -6554,14 +6554,14 @@ hộ trì — nghĩa là tâm luôn được niệm hộ trì. Bốn là, có b�
 trì chịu đựng một điều, biết suy xét mà tránh xa một điều, biết suy
 xét mà trừ khử một điều. Năm là, đã gạt bỏ mọi 'chân lý riêng' của
 các Sa-môn, Bà-la-môn khác — tất cả đều đã bị gạt bỏ, từ chối, nhổ
-bỏ, buông xả, đoạn trừ, dứt bỏ. Sáu là, đã dứt bỏ đều đặn mọi tìm
+bỏ, buông xả, đoạn trừ, dứt bỏ. Sáu là, đã hoàn toàn dứt bỏ mọi tìm
 cầu — tìm cầu dục đã đoạn, tìm cầu hữu đã đoạn, tìm cầu đời sống
 phạm hạnh cũng đã lắng dịu. Bảy là, tư duy không còn khuấy động — tư
 duy về dục đã đoạn, tư duy sân hận đã đoạn, tư duy hại tâm đã đoạn.
 Tám là, thân hành đã tịnh chỉ — nghĩa là đã đoạn lạc, đoạn khổ, đoạn
 hỷ ưu từ trước, chứng và an trú Tứ thiền, không khổ không lạc, xả
 niệm thanh tịnh. Chín là, tâm đã khéo giải thoát — tâm đã giải thoát
-khỏi tham, khỏi sân, khỏi si. Mười là, tuệ đã khéo giải thoát — biết
+khỏi tham, khỏi sân, khỏi si. Mười là, đã được khéo giải thoát bằng tuệ — biết
 rõ: 'tham của ta đã đoạn tận, đã cắt đứt gốc rễ, như cây tālā bị
 chặt gốc, không còn tồn tại, không còn sinh khởi về sau'; và biết
 rõ như vậy đối với sân, đối với si. Đây là mười pháp khó thấu suốt.

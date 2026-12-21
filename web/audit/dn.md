@@ -121,6 +121,8 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 
 Đợt kế tiếp đọc toàn bộ 233 đoạn của DN 15 (36), DN 24 (48), DN 26 (31), DN 29 (34), DN 30 (44), thêm DN 15 đoạn 18 và DN 30 đoạn 16 đã có trong đợt trước, với Pali và Sujato. Sau đợt này còn khoảng 327/1.367 đoạn chưa đọc từng câu: DN 1 (phần còn lại), 2, 3, 5, 6, 7, 16, 33, 34.
 
+Đợt kế tiếp đọc toàn bộ 532 đoạn còn lại của DN 1 (149), DN 2 (104), DN 3 (46), DN 5 (36), DN 6 (19), DN 7 (3), DN 16 (110), DN 33 (54), DN 34 (11) với Pali và Sujato; đọc thêm DN 4 đoạn 4 và 12 vì có cụm `lokāyatamahāpurisalakkhaṇesu`. Không còn bài nào chưa đọc toàn bộ đoạn.
+
 | Vị trí | Vấn đề | Nguồn | Xử lý |
 |---|---|---|---|
 | DN 5 đoạn 5 | Thiếu cuộc du hành ở Magadha cùng khoảng năm trăm Tỷ-kheo | https://suttacentral.net/dn5/pli/ms , https://suttacentral.net/dn5/en/sujato | Bổ sung hai chi tiết theo Pali |
@@ -211,16 +213,61 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 30 đoạn 18 | “nếu không xuất gia.” cụt ý cho `yaṁ gihissapi tadatthajotakaṁ` | `dn30:1.15.10`; Sujato “as a householder, that’s what that means” | Sửa thành “đó là ý nghĩa của tướng này đối với người tại gia” |
 | DN 30 đoạn 36 | “có được da mịn màng đẹp đẽ” thêm ý không có trong kệ; “tự nhận giữ lời chân thật” cho `saccappaṭiñño` | `dn30:2.18.2`–`2.18.9`; Sujato “true to his promise”, “A tuft so very white” | Bỏ “da mịn màng đẹp đẽ”; sửa “giữ đúng lời hứa của mình” |
 | DN 30 đoạn 44 | “như hàm chim thước (loài chim có răng đều tăm tắp)” cho `susukkadāṭho` (răng trắng sáng đều) | `dn30:2.28.5`, `2.31.13`; Sujato “teeth are even and perfectly white” | Sửa thành “răng đều đặn, trong sạch, trắng sáng, đẹp đẽ” |
+| DN 1 đoạn 10; DN 2 đoạn 45 | Thiếu `vaḷavā` (ngựa cái) trong danh sách vật không nhận | `dn1:1.10.14`, `dn2:45`; Sujato “elephants, cows, horses, and mares” | Bổ sung “ngựa cái” |
+| DN 1 đoạn 14, 49; DN 2 đoạn 49 | `yathāvajjaṁ` dịch “nhại điệu bộ người khuyết tật” | `dn1:1.14.2`; Sujato “imitating musical instruments” | Sửa thành “bắt chước tiếng nhạc cụ” |
+| DN 1 đoạn 17, 52; DN 9 đoạn 3 | `lokakkhāyikaṁ samuddakkhāyikaṁ itibhavābhavakathaṁ` tách sai thành “chuyện bàn suông… nguồn gốc thế giới… có không vẩn vơ” | `dn1:1.17.2`; Sujato “tales of land and sea; talk about being reborn in this or that place” | Sửa thành “chuyện về thế gian và biển cả, chuyện về đời này đời khác” |
+| DN 1 đoạn 22, 57 | `kaṇṇikālakkhaṇaṁ` dịch “tướng hoa tai” | `dn1:1.22.2`; Sujato “rabbits” | Sửa thành “tướng thỏ” |
+| DN 1 đoạn 25, 60; DN 3 đoạn 3; DN 4 đoạn 4, 12; DN 5 đoạn 19 | `lokāyata`/`lokāyatamahāpurisalakkhaṇa` dịch “duy vật thế tục”/“khoa duy vật luận” | `dn1:1.25.2`, `dn3:1.3.1`, `dn4:5.10`, `13.6`, `dn5:6.10`; Sujato “cosmology” | Sửa thành “khoa học thế gian” |
+| DN 1 đoạn 47–48 | `upanijjhāyanti` thêm “với lòng đố kỵ” | `dn1:2.10.2`, `2.12.2`; Sujato “spend too much time gazing at each other” | Sửa thành “nhìn chằm chằm nhau quá lâu” / “không nhìn chằm chằm nhau quá lâu” |
+| DN 2 đoạn 10 | “cho mỗi phu nhân cưỡi một trong năm trăm thớt voi cái” (Pali: mỗi thớt một người nữ) | `dn2:10.1`; Sujato “had women mounted on each of the five hundred female elephants” | Sửa thành “cho mỗi thớt voi cái trong năm trăm thớt ấy một người phụ nữ cưỡi” |
+| DN 2 đoạn 14 | `ugga rājaputta pakkhandino mahānāgā sūrā cammayodhino` gộp và dịch “như voi lớn” | `dn2:14.2`; Sujato “warrior-chiefs, princes, chargers, great warriors, heroes, leather-clad soldiers” | Tách lại thành “các thủ lĩnh chiến binh, vương tử, người xung phong, đại chiến binh, anh hùng, lính mặc giáp da” |
+| DN 2 đoạn 17–32 | `labuja` (trái mít) dịch “trái mít” (breadfruit) | `dn2:18.2`, `21.2`, `24.2`, `27.2`, `30.2`, `33.2`; Sujato “breadfruit” | Sửa cả sáu chỗ thành “trái sa kê” |
+| DN 2 đoạn 28–29 | `cātuyāmasaṁvara` dịch “bốn loại cấm giới” | `dn2:29.2`–`30.3`; Sujato “fourfold constraint” | Sửa thành “bốn sự chế ngự” |
+| DN 3 đoạn 29 | `attanā āpāyikopi aparipūramāno` dịch “chưa đạt được dù chỉ phần nhỏ nhất” | `dn3:2.5.4`; Sujato “he himself has not even fulfilled one of the quittings” | Sửa thành “chưa làm trọn dù chỉ một trong bốn cửa ngõ sa đọa ấy”; “xúc phạm” → “gây lỗi” (`aparaddhaṁ`) |
+| DN 3 đoạn 33 | Thiếu chi tiết nữ trang, bờm ngựa, rào chắn và gươm dài | `dn3:2.10.5`, `2.10.8`, `2.10.11`; Sujato “girls wearing thongs that show off their curves”, “plaited manes”, “barriers”, “men with long swords” | Bổ sung theo Pali |
+| DN 3 đoạn 38 | Lời mắng Ambaṭṭha bị hiểu thành “Ta tưởng con thông minh” và “xúc phạm Tôn giả Gotama” | `dn3:2.15.2`–`2.15.4`; Sujato “our bloody fake scholar… ought to be reborn in a place of loss”, “repeatedly attacked” | Sửa lại lời mắng theo Pali |
+| DN 5 đoạn 16 | `akiccakārī assa` dịch “việc làm không đúng” | `dn5:11.3`; Sujato “he would not be doing his duty” | Sửa thành “không làm tròn phận sự của mình” |
+| DN 5 đoạn 17, 25 | `cattāro anumatipakkhā` dịch “bốn sự chấp thuận”; `gahapatinecayikā` dịch “phú thương” | `dn5:12.9`, `19.1`, `20.4`; Sujato “four consenting factions”, “well-off householders” | Sửa thành “bốn nhóm người đồng thuận”; “gia chủ khá giả” |
+| DN 5 đoạn 21 | `paṭiggāhakesu vippaṭisāraṁ` gán hối tiếc cho người nhận | `dn5:16.1`, `16.16`; Sujato “dispelled the king’s regret regarding the recipients” | Sửa thành “xua tan mọi hối tiếc nơi vua Mahāvijita về những người đến nhận lễ vật” |
+| DN 5 đoạn 27 | `daṇḍappahārāpi galaggahāpi` dịch “roi vọt, trói cổ” | `dn5:23.4`, `23.8`; Sujato “beatings and throttlings” | Sửa thành “cảnh đánh đập, cảnh bóp cổ” |
+| DN 16 đoạn 31 | Đổi chủ thể vụ va chạm xe: Ambapālī va chạm các công tử Licchavī | `dn16:2.16.1`–`2.16.3`; Sujato “Ambapālī the courtesan collided with those Licchavi youths” | Sửa lại câu, bỏ “tránh né” |
+| DN 16 đoạn 39 | `abhindī kavacamivattasambhavaṁ` dịch “phá vỡ vỏ bọc của hữu, như áo giáp tự sinh” | `dn16:3.10.7`; Sujato “shattered self-creation like a suit of armor” | Sửa thành “phá vỡ sự tự tạo của bản thân, như phá vỡ một chiếc áo giáp” |
+| DN 16 đoạn 43–44 | `ajjhattaṁ arūpasaññī` dịch “có tưởng về vô sắc bên trong” | `dn16:3.27.1`, `3.28.1`, `3.29.1`–`3.32.1`, `3.33.5`; Sujato “Not perceiving form internally” | Sửa thành “không có tưởng về sắc bên trong” (4 chỗ) |
+| DN 16 đoạn 48–49 | `dveva te vācā tathāgato paṭikkhipeyya` dịch “có thể sẽ từ chối” | `dn16:3.40.8`, `3.41.8`; Sujato “I would have turned you down twice” | Bỏ “có thể” |
+| DN 16 đoạn 53 | `jīvitahetu puna paccāvamissatīti netaṁ ṭhānaṁ vijjati` dịch “sẽ không vì mạng sống mà rút lại” | `dn16:3.48.7`; Sujato “It’s not possible… to take back the life force” | Sửa thành “không thể vì mạng sống mà rút lại lời ấy” |
+| DN 16 đoạn 71 | `pathavīsaññiniyo` dịch “tâm còn tưởng chấp vào cõi đất” | `dn16:5.6.2`, `5.6.4`; Sujato “who are aware of the earth” | Sửa thành “còn tưởng đến đất” |
+| DN 16 đoạn 81, 96 | `mallasunisa … mallapajapatiyo` dịch “dâu rể” | `dn16:6.16.1`, `6.18.5`; Sujato “daughters-in-law, and wives” | Sửa thành “con dâu và vợ” |
+| DN 16 đoạn 90 | `balappatto` dịch “đầy đủ mười lực” | `dn16:6.11.7`; Sujato “attained to power” | Sửa thành “đã đạt đến sức mạnh” |
+| DN 16 đoạn 97, 105 | `dussayugasatānaṁ` dịch “năm trăm xấp vải” | `dn16:6.23.6`; Sujato “five hundred pairs of garments” | Sửa thành “năm trăm đôi y phục” |
+| DN 16 đoạn 101 | `Ājīvaka` dịch “tu sĩ lõa thể” | `dn16:6.20.1`; Sujato “Ājīvaka ascetic” | Sửa thành “tu sĩ phái Ajivaka” |
+| DN 16 đoạn 105 | `lasikā` dịch “các khớp nối” | `dn16:6.23.1`; Sujato “synovial fluid” | Sửa thành “dịch khớp” |
+| DN 33 đoạn 9 | `ṭhānakusalatā`, `ajjavañca lajjavañca`, `saṁvego ca saṁvejanīyesu ṭhānesu` dịch sai | `dn33:1.9.15`, `1.9.16`, `1.9.33`; Sujato “skill in what is possible”, “Integrity and scrupulousness”, “Inspiration… when inspired by inspiring places” | Sửa thành “khéo biết điều có thể”, “ngay thẳng và biết hổ thẹn”, “sự cảm động trước những điều đáng cảm động” |
+| DN 33 đoạn 15; DN 34 đoạn 5 | `pariye ñāṇaṁ` dịch “trí biết rõ tâm người khác”/“trí phân định rõ ràng” | `dn33:1.11.103`, `dn34:1.5.35`; Sujato “knowledge of encompassing” | Sửa thành “trí bao quát” |
+| DN 33 đoạn 23 | Đảo thứ tự `asaṅkhāraparinibbāyī` và `sasaṅkhāraparinibbāyī` | `dn33:2.1.75`; Sujato “without extra effort”, “with extra effort” | Sửa thứ tự: “không cần nhiều cố gắng” rồi “nhờ có sự tinh cần” |
+| DN 33 đoạn 24 | `cetokhilā` dịch “năm chướng ngại của tâm”; `khilajāto` dịch “hoang vu” | `dn33:2.1.76`, `2.1.83`; Sujato “hard-heartedness”, “closed off” | Sửa thành “năm sự chai cứng của tâm”, “chai cứng” |
+| DN 33 đoạn 31; DN 34 đoạn 6 | `metta cetovimutti` dịch “tâm giải thoát từ tâm” (nghĩa sai) | `dn33:2.1.102`–`2.1.115`, `dn34:1.6.42`–`1.6.65`; Sujato “heart’s release by love” | Sửa thành “tâm giải thoát bằng từ tâm” và tương tự cho bi, hỷ, xả; bỏ “có tuệ khéo giải thoát” → “được khéo giải thoát bằng tuệ” |
+| DN 33 đoạn 35; DN 34 đoạn 8 | `asaddhammā`/`saddhammā` dịch “phi diệu pháp”/“diệu pháp”, “phi chánh”/“chánh pháp” | `dn33:2.3.10`, `dn34:1.8.32`, `1.8.36`; Sujato “bad qualities”, “good qualities” | Sửa thành “bảy pháp bất thiện” / “bảy pháp thiện” |
+| DN 33 đoạn 41 | `asajja dānaṁ deti` dịch “bị xúc phạm (miễn cưỡng)” | `dn33:2.3.34`; Sujato “after insulting the recipient” | Sửa thành “sau khi phi báng người nhận” |
+| DN 33 đoạn 45; DN 34 đoạn 10 | `taṁ kutettha labbhā` dịch “nào có được gì”/“làm sao tránh được” | `dn33:3.2.15`–`3.2.23`, `dn34:2.2.48`–`2.2.56`; Sujato “what can I possibly do?” | Sửa thành “biết làm gì với việc ấy” |
+| DN 33 đoạn 47; DN 34 đoạn 9 | `milakkha` dịch “mọi rợ” (trái quy ước dự án) | `dn33:3.2.33`, `dn34:2.1.143`; docs/independent-translation-guide.md “milakkha là tiếng ngoài” | Sửa thành “người ngoại quốc không hiểu biết” |
+| DN 33 đoạn 50 | `abhidhamme abhivinaye` dịch “Thắng Pháp, Thắng Luật” | `dn33:2.3.20`; Sujato “full of joy in the teaching and training” | Sửa thành “trong Pháp và Luật” |
+| DN 33 đoạn 53 | `suvimuttapañño` dịch “có tuệ khéo giải thoát” | `dn33:3.3.51`, `3.3.81`–`3.3.85`; Sujato “well freed by wisdom” | Sửa thành “được khéo giải thoát bằng tuệ” |
+| DN 34 đoạn 6 | `sakkāya` dịch “tự thân (thân kiến)” | `dn34:1.6.62`–`1.6.66`; Sujato “substantial reality” | Sửa thành “cõi tự thân (sakkāya)” |
+| DN 34 đoạn 8 | `paṭighānusayo` dịch “sân (đối nghịch)” | `dn34:1.8.29`; Sujato “aversion” | Sửa thành “sân hận” |
+| DN 34 đoạn 8 | `niddasavatthūni` dịch “không trì trệ” lệch với DN 33 | `dn34:1.8.48`; Sujato “qualifications for graduation” | Đổi thành “không còn thoái thất” cho khớp DN 33 đoạn 36 |
+| DN 34 đoạn 9 | `umāpuppha` dịch “hoa gai” | `dn34:2.1.174`; Sujato “flax flower” | Sửa thành “hoa lanh” |
+| DN 34 đoạn 10 | `pariḷāha` dịch “sự nhiệt tình” | `dn34:2.2.60`; Sujato “passions” | Sửa thành “sự nung nau” |
+| DN 34 đoạn 11 | `samavayasaṭṭhesano` dịch “đều đặn mọi tìm cầu”; `suvimuttapañño` dịch “tuệ đã khéo giải thoát” | `dn34:2.3.66`, `2.3.87`–`2.3.105`; Sujato “totally given up searching”, “well freed by wisdom” | Sửa thành “hoàn toàn dứt bỏ mọi tìm cầu”; “đã được khéo giải thoát bằng tuệ” |
 
-Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 3 đoạn 38; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52; DN 24 đoạn 33 (`kāmabhogīn`); DN 29 đoạn 29–32 (đã sửa trước, nay đọc lại xác nhận); DN 30 đoạn 10–15, 20, 22, 25–30, 33–35, 37–43 (kệ tóm tắt, đối chiếu Pali khớp).
+Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52; DN 24 đoạn 33 (`kāmabhogīn`); DN 29 đoạn 29–32 (đã sửa trước, nay đọc lại xác nhận); DN 30 đoạn 10–15, 20, 22, 25–30, 33–35, 37–43 (kệ tóm tắt, đối chiếu Pali khớp). Riêng DN 3 đoạn 38 đợt này đọc lại với Pali thấy lời mắng bị hiểu sai nên đã sửa (xem bảng trên).
 
 ## Còn nghi vấn, cần người xem
 
 - Đợt mẫu thứ hai (62 đoạn khác, tổng 194 đoạn, 14%): 6 đoạn bị đánh dấu. Sau khi đọc lại, DN 5 đoạn 5 bỏ cụm "ở Magadha" và "cùng năm trăm Tỷ-kheo" so với Pali (đã bổ sung). Các đoạn DN 4 đoạn 9, DN 10 đoạn 7, DN 12 đoạn 8, DN 26 đoạn 18, DN 32 đoạn 14 là rút gọn công thức hoặc kệ dịch ý, không sai nghĩa.
 
 - DN 20 đoạn 5 và các đoạn kệ diễn giải tự do khác vẫn cần đối chiếu toàn văn. DN 17 đoạn 24 và DN 30 đoạn 16 đã sửa các chi tiết nêu trên.
-- DN 1 (phần còn lại), 2, 3, 5, 6, 7, 16, 33, 34: khoảng 327 đoạn chưa đọc từng câu với Pali; cần soát tiếp trước khi coi toàn bộ Trường Bộ đã đối chiếu.
-- DN 19 và DN 33 và DN 34: tôi chỉ đối chiếu 3 đến 4 đoạn mỗi bài với Pali. 90% đoạn của bản AI chưa đọc từng câu với Pali. Cần người đọc Pali kiểm nếu muốn độ tin cậy cao.
+- Đã đọc toàn bộ đoạn còn lại của DN 1, 2, 3, 5, 6, 7, 16, 33, 34 và các đoạn DN 4 có `lokāyatamahāpurisalakkhaṇa`; toàn bộ 34 bài đã được đối chiếu đoạn. Vẫn nên để người đọc Pali kiểm lại các chỗ đã sửa.
+- DN 19, DN 33, DN 34 đã được đọc toàn bộ đoạn trong các đợt sau; vẫn cần người đọc Pali kiểm lại các chỗ đã sửa.
 - Sau khi build, `web/lastmod.json` không đổi; không cần tạo lại.
 - vn: DN 34 còn một đoạn đầu lệch nhãn "1" của budsas; giữ nguyên.
 - Sau khi push cần build và deploy lại (không làm trong lượt này). URL pali cũ đã có 301.
