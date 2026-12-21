@@ -105,6 +105,35 @@ test('SN fixed pages map to verified edition targets', async () => {
   }
 });
 
+test('SN 1 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  const s10 = await text('Kinh 1.10.');
+  assert.doesNotMatch(s10, /Chư thiên nói tiếp/);
+  assert.match(s10, /Do sự mong cầu về tương lai.*như cây lau xanh bị cắt đứt/);
+  assert.match(await text('Kinh 1.16.'), /ngáp dài/);
+  assert.match(await text('Kinh 1.18.'), /Ít người nhờ lòng xấu hổ/);
+  assert.match(await text('Kinh 1.20.'), /tịnh xá Tapodā/);
+  assert.match(await text('Kinh 1.22.'), /Người không xúc phạm ai thì không bị xúc phạm/);
+  assert.match(await text('Kinh 1.35.'), /Ta nhận lời xin lỗi của các ngươi/);
+  assert.match(await text('Kinh 1.38.'), /chân đặt lên chân/);
+  assert.match(await text('Kinh 1.46.'), /Lòng hổ thẹn/);
+  assert.match(await text('Kinh 1.73.'), /Tài Sản/);
+  assert.match(await text('Kinh 1.80.'), /bạn đồng lao/);
+  assert.match(await text('Kinh 1.81.'), /sống làm chủ chính mình/);
+  const redirects = await readFile(new URL('../public/_redirects', import.meta.url), 'utf8');
+  assert.match(redirects, /\/kinh-1-73-tam-vittasuttam \/new\/sn\/.*\/kinh-1-73-tai-san-vittasuttam 301/);
+});
+
 test('partial overlap is not reported as a fully labelled canonical range', () => {
   const catalog = { collections: [{ id: 'new', volumes: [{ id: 'sn', children: [
     { title: 'Kinh 1.2. Hai', route: 'new/sn/a', path: 'a' },
