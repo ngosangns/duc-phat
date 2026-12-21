@@ -45,3 +45,18 @@ test("dn: pali and new name each number after the same sutta as SuttaCentral", (
 test("dn: canonical, hreflang and edition tabs of every page point at the same sutta number", () => {
   assert.deepEqual(auditLinks(eds, dist, "dn"), []);
 });
+
+test("dn20: AI and collected translations use the same 22 paragraph numbers", () => {
+  const root = join(web, "..", "kinh");
+  const paths = [
+    "ban-dich-doc-lap-tu-pali-goc/truong-bo-dighanikaya/mahavagga-dai-pham.typ",
+    "kinh-tieng-viet-suu-tam/kinh-truong-bo-tron-bo-34-kinh.typ",
+  ];
+  const want = Array.from({ length: 22 }, (_, i) => i + 1);
+  for (const path of paths) {
+    const text = readFileSync(join(root, path), "utf8");
+    const section = text.split(/^=== 20\. /m)[1]?.split(/^=== 21\. /m)[0];
+    assert.ok(section, path);
+    assert.deepEqual([...section.matchAll(/#super\[(\d+)\]/g)].map((m) => Number(m[1])), want, path);
+  }
+});

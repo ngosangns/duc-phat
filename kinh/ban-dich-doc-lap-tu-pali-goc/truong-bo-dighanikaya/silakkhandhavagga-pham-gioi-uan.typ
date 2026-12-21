@@ -2743,7 +2743,8 @@ liền gọi người quản gia, hỏi: "Này khanh, vì sao các gia chủ Bà
 ở Khāṇumata lại rời làng, từng đoàn từng đoàn, kéo đến vườn xoài
 Ambalaṭṭhikā như vậy?"
 
-#super[5] "Thưa ngài, có Sa-môn Gotama đã đến Khāṇumata, hiện đang
+#super[5] "Thưa ngài, có Sa-môn Gotama đang du hành trong xứ Magadha
+cùng với đại chúng Tỷ-kheo khoảng năm trăm vị, đã đến Khāṇumata và hiện đang
 trú tại vườn xoài Ambalaṭṭhikā. Tiếng đồn tốt đẹp về Tôn giả Gotama
 ấy đã vang khắp nơi. Họ đang đến đó để yết kiến Tôn giả Gotama."
 

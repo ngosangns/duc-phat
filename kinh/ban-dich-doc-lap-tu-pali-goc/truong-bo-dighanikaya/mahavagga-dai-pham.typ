@@ -1539,7 +1539,7 @@ thọ lời Thế Tôn dạy.
 === 17. KINH ĐẠI THIỆN KIẾN VƯƠNG (Mahāsudassanasuttaṃ)
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú tại Câu-thi-na (Kusinārā), trong
-khu rừng sālā của dòng họ Mạt- la (Malla), giữa hai cây sālā song thọ, vào lúc
+khu rừng sālā của dòng họ Mạt- la (Malla) ở Upavattana, giữa hai cây sālā song thọ, vào lúc
 sắp nhập Niết-bàn. Bấy giờ, tôn giả A-nan (Ānanda) đi đến chỗ Thế Tôn, đảnh
 lễ Thế Tôn, rồi ngồi xuống một bên. Ngồi xuống một bên rồi, tôn giả
 Ānanda bạch Thế Tôn: "Bạch Thế Tôn, xin Thế Tôn đừng nhập Niết-bàn
@@ -1548,7 +1548,7 @@ Thế Tôn, còn có những đại thành khác như Chiêm-bà (Campā), Vươ
 Sa-kỳ (Sāketa), Kiều-thưởng-di (Kosambī), Ba-la-nại (Bārāṇasī); xin Thế Tôn hãy nhập Niết-bàn tại một
 trong những nơi ấy. Ở những nơi đó có nhiều vị Sát-đế-lỵ đại phú,
 Bà-la-môn đại phú, gia chủ đại phú có lòng tin sâu xa nơi Như Lai,
-họ sẽ cúng dường xá-lợi của Như Lai."
+họ sẽ làm lễ cúng dường nhục thân của Như Lai."
 
 #super[2] "Này Ānanda, chớ nói vậy! Này Ānanda, chớ nói vậy — 'thành
 nhỏ bé, thành hoang vu, thành ở nơi hẻo lánh'!"
@@ -1565,8 +1565,8 @@ kinh đô Kusāvatī phồn vinh, sung túc, dân cư đông đúc, chen chúc,
 vinh, sung túc, đông đúc dạ-xoa, được mùa no đủ. Này Ānanda, kinh đô
 Kusāvatī ngày đêm không ngớt vang lên mười thứ âm thanh: tiếng voi
 rống, tiếng ngựa hí, tiếng xe chạy, tiếng trống lớn, tiếng trống
-nhỏ, tiếng đàn tỳ-bà, tiếng ca hát, tiếng tù và, tiếng chũm chọe, và
-âm thanh thứ mười là tiếng người vỗ tay mời gọi: "Mời ăn, mời uống,
+nhỏ, tiếng đàn tỳ-bà, tiếng ca hát, tiếng tù và, tiếng chũm chọe, tiếng
+vỗ tay, cùng tiếng mời gọi: "Mời ăn, mời uống,
 mời dùng!"
 
 Này Ānanda, kinh đô Kusāvatī được bao quanh bởi bảy lớp thành — một
@@ -1607,11 +1607,11 @@ vậy, thì vị ấy sẽ trở thành vị Chuyển Luân Thánh Vương. Vậ
 đã trở thành vị Chuyển Luân Thánh Vương chăng?"
 
 #super[4] "Rồi, này Ānanda, vua Mahāsudassana từ chỗ ngồi đứng dậy,
-đắp y vai trái, tay trái cầm bình nước bằng vàng, tay phải rưới nước
+đắp y một bên vai, tay trái cầm bình nước bằng vàng, tay phải rưới nước
 lên xe báu mà nói: "Hãy chuyển vận, xe báu tôn quý! Hãy chinh phục,
 xe báu tôn quý!" Xe báu liền lăn về hướng đông, vua Mahāsudassana
 cùng bốn binh chủng theo sau. Xe báu dừng lại ở đâu, vua liền đóng
-quân nơi đó. Các vua chư hầu ở phương đông đến gặp vua Mahāsudassana,
+quân nơi đó. Các vua đối địch ở phương đông đến gặp vua Mahāsudassana,
 tâu rằng: "Tâu đại vương, xin mời ngài đến đây, xin kính chào đón
 đại vương, đây là lãnh thổ của ngài, xin đại vương hãy dạy bảo chúng
 thần." Vua Mahāsudassana đáp: "Chớ sát sinh; chớ lấy của không cho;
@@ -1622,7 +1622,7 @@ rồi trồi lên, chuyển hướng xuống phương nam — cũng lặn xuốn
 nam rồi trồi lên như vậy, chuyển hướng sang phương tây — cũng lặn
 xuống biển tây rồi trồi lên như vậy — rồi chuyển hướng lên phương
 bắc, vua Mahāsudassana cùng bốn binh chủng theo sau. Xe báu dừng lại
-ở đâu, vua liền đóng quân nơi đó. Các vua chư hầu ở phương bắc cũng
+ở đâu, vua liền đóng quân nơi đó. Các vua đối địch ở phương bắc cũng
 đến gặp vua, tâu và được vua dạy bảo y như trên, rồi thần phục vua
 Mahāsudassana.
 
@@ -1907,7 +1907,7 @@ lên vua mỗi sáng mỗi chiều.
 
 #super[24] "Này Ānanda, bấy giờ, cả tám mươi bốn ngàn con voi đều
 đến chầu vua mỗi sáng mỗi chiều. Vua Mahāsudassana nghĩ: "Tám mươi
-bốn ngàn con voi này cứ sáng chiều đến chầu ta như vậy, vất vả quá;
+bốn ngàn con voi này cứ sáng chiều đến chầu ta như vậy;
 vậy cứ mỗi một trăm năm mới cho bốn mươi hai ngàn con đến chầu một
 lần." Vua liền bảo tướng quân báu: "Này khanh, tám mươi bốn ngàn
 con voi này cứ sáng chiều đến chầu trẫm; vậy từ nay cứ mỗi một trăm
@@ -2842,14 +2842,15 @@ phải, rồi biến mất ngay tại đó.
 Ca-tỳ-la-vệ (Kapilavatthu), trong Đại Rừng (Mahāvana), cùng với đại chúng Tỷ-kheo
 khoảng năm trăm vị, tất cả đều là A-la-hán; và chư thiên từ mười thế
 giới hầu hết đều đã tụ hội để chiêm ngưỡng Thế Tôn và chúng Tỷ-kheo.
-Bấy giờ, bốn vị chư thiên thuộc chúng Tịnh Cư (Suddhāvāsa) suy nghĩ:
+
+#super[2] Bấy giờ, bốn vị chư thiên thuộc chúng Tịnh Cư (Suddhāvāsa) suy nghĩ:
 "Thế Tôn hiện đang trú như vậy giữa đại chúng Tỷ-kheo, và chư thiên
 mười thế giới cũng đang tụ hội đông đảo để chiêm ngưỡng. Sao chúng ta
 không đến chỗ Thế Tôn; đến rồi, mỗi vị chúng ta hãy nói lên một bài kệ
 trước Thế Tôn."
 
-#super[2] Rồi các vị chư thiên ấy, nhanh như một người mạnh khỏe co
-tay đang co lại hay duỗi tay đang duỗi ra, biến mất khỏi cõi Tịnh Cư,
+#super[3] Rồi các vị chư thiên ấy, nhanh như một người mạnh khỏe duỗi
+tay đang co lại hay co tay đang duỗi ra, biến mất khỏi cõi Tịnh Cư,
 hiện ra trước Thế Tôn. Các vị chư thiên ấy đảnh lễ Thế Tôn rồi đứng
 một bên. Một vị chư thiên đứng đó nói lên bài kệ trước Thế Tôn:
 
@@ -2863,9 +2864,9 @@ người đánh xe khéo nắm cương, các bậc trí hộ trì các căn."
 
 Một vị chư thiên khác nữa nói lên bài kệ:
 
-"Chặt đứt then cài, chặt đứt hào rào, nhổ bật cột trụ mà không hề lay
-động; các vị ấy sống thanh tịnh, không cấu nhiễm, là những con rồng
-đã thuần phục trước mắt Đấng Có Mắt."
+"Chặt đứt cọc và then cửa, nhổ bật trụ cửa mà không hề lay
+động; các vị ấy sống thanh tịnh, không cấu nhiễm, như những con voi
+đã được Đấng Có Mắt khéo điều phục."
 
 Một vị chư thiên khác nữa nói lên bài kệ:
 
@@ -2874,7 +2875,7 @@ khổ; sau khi bỏ thân người, sẽ làm cho cõi chư thiên được đ�
 
 #strong[Chư Thiên Tụ Hội]
 
-#super[3] Rồi Thế Tôn bảo các Tỷ-kheo: "Này các Tỷ-kheo, chư thiên từ
+#super[4] Rồi Thế Tôn bảo các Tỷ-kheo: "Này các Tỷ-kheo, chư thiên từ
 mười thế giới hầu hết đã tụ hội để chiêm ngưỡng Như Lai và chúng
 Tỷ-kheo. Này các Tỷ-kheo, các vị A-la-hán, Chánh Đẳng Giác trong thời
 quá khứ cũng đã từng được chư thiên tụ hội đến đông đảo như vậy, như
@@ -2885,37 +2886,41 @@ lên, sẽ công bố, sẽ giảng giải tên các nhóm chư thiên. Hãy l�
 khéo tác ý, Ta sẽ nói." — "Xin vâng, bạch Thế Tôn" — các Tỷ-kheo ấy
 đáp lời Thế Tôn.
 
-#super[4] Thế Tôn nói:
+#super[5] Thế Tôn nói:
 
-"Ta xin ứng khẩu nói lên bài kệ, về những vị đang tựa nương nơi đất
-này, những vị đang trú nơi hang núi, kiên định và an tịnh; như đàn sư
+"Ta xin ứng khẩu nói lên bài kệ: nơi các địa thần nương trú,
+có những vị trú nơi hang núi, kiên định và an tịnh; như đàn sư
 tử quy tụ, đã vượt qua sự rợn tóc gáy, tâm trong sáng, thanh tịnh,
 sáng suốt, không vướng bận.
 
 "Sau khi biết rõ hơn năm trăm vị Tỷ-kheo đang ở trong khu rừng tại
 Kapilavatthu, Đức Đạo Sư liền bảo các đệ tử đang an trú trong giáo
 pháp: 'Này các Tỷ-kheo, các đoàn chư thiên đã đến, hãy nhận biết họ.'
-Nghe lời Phật dạy, các vị ấy liền tinh tấn quán sát. Nhờ đó, trí thấy
+Nghe lời Phật dạy, các vị ấy liền tinh tấn quán sát.
+
+#super[6] Nhờ đó, trí thấy
 các loài phi nhân sinh khởi trong họ: có vị thấy một trăm, có vị thấy
-một ngàn không trăm bảy mươi, có vị thấy đến một trăm ngàn loài phi
+một ngàn, có vị thấy bảy mươi ngàn, có vị thấy một trăm ngàn loài phi
 nhân, có vị thấy vô số lượng, tràn ngập khắp các phương. Biết rõ tất
 cả điều ấy, Đấng Có Mắt xem xét kỹ càng, Đức Đạo Sư lại bảo các đệ tử
 đang an trú trong giáo pháp: 'Này các Tỷ-kheo, các đoàn chư thiên đã
 đến, hãy nhận biết họ; Ta sẽ lần lượt xướng danh họ cho các thầy.'
 
-"Có bảy ngàn Dạ-xoa (Yakkha) thuộc địa phương Kapilavatthu, đầy đủ
+#super[7] "Có bảy ngàn Dạ-xoa (Yakkha) thuộc địa phương Kapilavatthu, đầy đủ
 thần thông, uy đức, dung sắc, danh tiếng lẫy lừng, hoan hỷ tiến đến
 khu rừng nơi chúng Tỷ-kheo đang họp. Có sáu ngàn Dạ-xoa vùng
 Hemavata, với đủ mọi dung sắc khác nhau, cũng đầy đủ thần thông, uy
 đức, danh tiếng như vậy, hoan hỷ tiến đến. Có ba ngàn Dạ-xoa vùng
 Sa-tà-ghi-ra (Sātāgira), cũng đầy đủ như vậy, hoan hỷ tiến đến — như thế, gộp cả ba
 nhóm là mười sáu ngàn Dạ-xoa, tất cả đều đầy đủ thần thông, uy đức,
-dung sắc, danh tiếng, hoan hỷ tiến đến khu rừng họp chúng. Lại có năm
+dung sắc, danh tiếng, hoan hỷ tiến đến khu rừng họp chúng.
+
+#super[8] Lại có năm
 trăm Dạ-xoa vùng Tì-bà-thẩm-sá (Vessāmitta) cũng như vậy mà đến. Dạ-xoa Kumbhīra ở
 Vương Xá (Rājagaha), ngụ tại núi Quảng Phổ (Vepulla), có hơn một trăm ngàn Dạ-xoa hầu cận,
 Dạ-xoa Kumbhīra ở Rājagaha ấy cũng đã đến khu rừng họp chúng.
 
-"Bốn vị Đại vương cai quản bốn phương: phương đông có vua Trì Quốc Thiên vương (Dhataraṭṭha)
+#super[9] "Bốn vị Đại vương cai quản bốn phương: phương đông có vua Trì Quốc Thiên vương (Dhataraṭṭha)
 thống lãnh, làm chúa tể chư Càn-thát-bà (Gandhabba), làm Đại vương danh tiếng; các
 con trai của vua ấy rất đông, đều mang tên Inda, đại lực, đầy đủ thần
 thông, uy đức, dung sắc, danh tiếng, hoan hỷ tiến đến khu rừng họp
@@ -2933,15 +2938,15 @@ Virūpakkha, phương bắc thuộc vua Kuvera — bốn vị Đại vương ấ
 cai quản một phương, đứng sáng chói khắp bốn phương trong khu rừng
 Kapilavatthu.
 
-"Các tôi tớ biến hóa của bốn vua ấy — dối trá, gian manh, xảo trá —
-gồm: Kuṭeṇḍu, Veṭeṇḍu, Viṭu và Viṭuṭa, Candana, Kāmaseṭṭha,
-Kinnighaṇḍu và Nighaṇḍu, Panāda, Opamañña, Devasūta và Ma-đá-lợi (Mātali) cũng
-đến; các vị Gandhabba là Cittasena, Naḷorāja Janesabha, Ngũ Kế (Pañcasikha),
+#super[10] "Các tôi tớ biến hóa của bốn vua ấy — dối trá, gian manh, xảo trá —
+gồm: Māyā, Kuṭeṇḍu, Viṭeṇḍu, Viṭucca và Viṭuṭa, Candana, Kāmaseṭṭha,
+Kinnighaṇḍu và Nighaṇḍu, Panāda, Opamañña và Ma-đá-lợi (Mātali), người đánh xe
+của chư thiên, cũng đến; Gandhabba Cittasena, hai vị vua Naḷa và Janesabha, Ngũ Kế (Pañcasikha),
 Timbarū và Sūriyavaccasā cũng đến — các vị vua ấy cùng những vị
 khác, cùng chư Gandhabba, tất cả cùng các vua của mình, đều hoan hỷ
 tiến đến khu rừng họp chúng.
 
-"Kế đến, các Nāga từ Nāgasā, từ Tỳ-xá-ly (Vesāli) cùng dòng Tacchaka, các Nāga
+#super[11] "Kế đến, các Nāga từ Nāgasā, từ Tỳ-xá-ly (Vesāli) cùng dòng Tacchaka, các Nāga
 dòng Kambala và Assatara, dòng Ba-da-ga (Pāyāga) cùng thân quyến cũng đến; các
 Nāga dòng Diệm-mâu- na (Yāmuna) và Dhataraṭṭha danh tiếng cũng đến; Nāga vương
 Erāvaṇa vĩ đại cũng đã đến khu rừng họp chúng. Những loài chim thần
@@ -2951,85 +2956,78 @@ Nhưng trước đó Đức Phật đã ban sự an toàn cho các Nāga vương
 loài Supaṇṇa; nhờ đó, bằng lời lẽ hòa nhã mời gọi nhau, cả Nāga và
 Supaṇṇa đều cùng quy y Đức Phật.
 
-"Các A-tu-la (Asura), từng bị đấng cầm chày kim cang (Sakka) chinh
-phục, bị đánh bại ngay trong biển cả, là những người anh em của
+#super[12] "Các A-tu-la (Asura), từng bị đấng cầm chày kim cang (Sakka) chinh
+phục, nay sống trong biển cả, là những người anh em của
 Vāsava (Sakka), đầy đủ thần thông, danh tiếng — gồm: các A-tu-la
 Kālakañca đáng khiếp sợ, các A-tu-la Dānaveghasa; Vepacitti, Sucitti,
 Ba-ha-la-đa (Pahārāda) và Namucī cùng đến; trăm con trai của Bali, tất cả đều mang
-tên Verocana, sau khi trang bị đội quân của Bali, cùng tiến đến dưới
-sự bảo hộ của La-hầu (Rāhu) tốt lành: 'Nay đã đến giờ, các bạn, hãy đến khu
-rừng họp chúng.'
+tên Verocana. Đội quân của Bali trang bị vũ khí, đến gặp La-hầu (Rāhu)
+tốt lành và nói: 'Thưa ngài, nay đã đến giờ đi đến khu rừng họp chúng.'
 
-"Các chư thiên thuộc nhóm Nước, Đất, Lửa, Gió cũng đến; các chư thiên
-Ba-lâu-na (Varuṇa), Ba-la-na (Vāraṇa), và Tô-ma (Soma) cùng đến với oai lực của mình; các chư thiên
+#super[13] "Các chư thiên thuộc nhóm Nước, Đất, Lửa, Gió cũng đến; các chư thiên
+Ba-lâu-na (Varuṇa), Ba-la-na (Vāraṇa), và Tô-ma (Soma) cùng với Yasa cũng đến; các chư thiên
 nhóm Từ và nhóm Bi thuộc thân chúng (kāyika) cũng đến, đầy danh tiếng
-— cả mười nhóm ấy, mỗi nhóm lại chia thành mười, tất cả đều đủ mọi
+— cả mười nhóm ấy, tất cả đều đủ mọi
 dung sắc khác nhau, đầy đủ thần thông, uy đức, dung sắc, danh tiếng
 lẫy lừng, hoan hỷ tiến đến khu rừng họp chúng.
 
-"Lại có chư thiên Bên-đu (Veṇḍu) và Sahali, hai vị Dạ-ma (Yama) không đồng đẳng, các
+#super[14] "Lại có chư thiên Bên-đu (Veṇḍu) và Sahali, hai vị Dạ-ma (Yama) không đồng đẳng, các
 chư thiên tùy thuộc mặt trăng đến, đưa mặt trăng đi trước; các chư
 thiên tùy thuộc mặt trời đến, đưa mặt trời đi trước; các chư thiên
 tùy thuộc các vì tinh tú đến, đưa các vì tinh tú đi trước; chư thiên
 Mandavalāhaka cũng đến; trong các chư thiên Vasu, vị cao nhất là
-Vāsava — Sakka Purindada cũng đã đến — cả mười nhóm ấy, mỗi nhóm lại
-chia thành mười, tất cả đều đủ mọi dung sắc khác nhau, đầy đủ thần
+Vāsava — Sakka Purindada cũng đã đến — cả mười nhóm ấy, tất cả đều đủ mọi dung sắc khác nhau, đầy đủ thần
 thông, uy đức, dung sắc, danh tiếng lẫy lừng, hoan hỷ tiến đến khu
 rừng họp chúng.
 
-"Lại có chư thiên Sahabhū đến, sáng như ánh lửa cháy; các chư thiên
+#super[15] "Lại có chư thiên Sahabhū đến, sáng như ánh lửa cháy; các chư thiên
 Ariṭṭhaka và Rojā, sáng như hoa Umā; các chư thiên Varuṇa, Sahadhamma,
-Accuta và Anejaka; các chư thiên Sūleyya và Rucira cũng đến, tìm đến
-Vāsava — cả mười nhóm ấy, mỗi nhóm lại chia thành mười, tất cả đều đủ
+Accuta và Anejaka; các chư thiên Sūleyya, Rucira và Vāsavanesi cũng đến — cả mười nhóm ấy, tất cả đều đủ
 mọi dung sắc khác nhau, đầy đủ thần thông, uy đức, dung sắc, danh
 tiếng lẫy lừng, hoan hỷ tiến đến khu rừng họp chúng.
 
-"Lại có chư thiên Samāna và Mahāsamana, các vị trời mang hình người
+#super[16] "Lại có chư thiên Samāna và Mahāsamana, các vị trời mang hình người
 và hơn cả người, các chư thiên Khiḍḍāpadosikā và Manopadosikā cũng
 đến; lại có chư thiên Harayo, và những vị mang sắc phục đỏ, các chư
-thiên Pāraga và Mahāpāraga danh tiếng cũng đến — cả mười nhóm ấy, mỗi
-nhóm lại chia thành mười, tất cả đều đủ mọi dung sắc khác nhau, đầy
+thiên Pāraga và Mahāpāraga danh tiếng cũng đến — cả mười nhóm ấy, tất cả đều đủ mọi dung sắc khác nhau, đầy
 đủ thần thông, uy đức, dung sắc, danh tiếng lẫy lừng, hoan hỷ tiến
 đến khu rừng họp chúng.
 
-"Lại có chư thiên Su-ca (Sukkā), Karambhā, Minh Tướng (Aruṇā) cùng với Veghanasa đến; chư
+#super[17] "Lại có chư thiên Su-ca (Sukkā), Karambhā, Minh Tướng (Aruṇā) cùng với Veghanasa đến; chư
 thiên Odātagayha đứng đầu, sáng suốt, cũng đến; chư thiên Sadāmatta,
 Hāragaja, Missaka danh tiếng cũng đến; thần sấm Pajjunna, vị làm mưa
-khắp các phương, cũng đến — cả mười nhóm ấy, mỗi nhóm lại chia thành
-mười, tất cả đều đủ mọi dung sắc khác nhau, đầy đủ thần thông, uy
+khắp các phương, cũng đến — cả mười nhóm ấy, tất cả đều đủ mọi dung sắc khác nhau, đầy đủ thần thông, uy
 đức, dung sắc, danh tiếng lẫy lừng, hoan hỷ tiến đến khu rừng họp
 chúng.
 
-"Lại có chư thiên Khemiya, Đâu-suất (Tusita), Yāma, Kaṭṭhaka danh tiếng; chư
+#super[18] "Lại có chư thiên Khemiya, Đâu-suất (Tusita), Yāma, Kaṭṭhaka danh tiếng; chư
 thiên Lambītaka, Lāmaseṭṭha, Jotināma và Āsava; chư thiên Hóa lạc thiên (Nimmānaratī)
-và chư thiên Paranimmita cũng đến — cả mười nhóm ấy, mỗi nhóm lại
-chia thành mười, tất cả đều đủ mọi dung sắc khác nhau, đầy đủ thần
+và chư thiên Paranimmita cũng đến — cả mười nhóm ấy, tất cả đều đủ mọi dung sắc khác nhau, đầy đủ thần
 thông, uy đức, dung sắc, danh tiếng lẫy lừng, hoan hỷ tiến đến khu
 rừng họp chúng.
 
-"Sáu mươi nhóm chư thiên ấy, tất cả đều đủ mọi dung sắc khác nhau,
+#super[19] "Sáu mươi nhóm chư thiên ấy, tất cả đều đủ mọi dung sắc khác nhau,
 đều đến theo đúng tên của mình, cùng với những vị khác tương tự như
-họ — 'Đã vượt qua mọi sự sinh, không còn chướng ngại, đã vượt dòng
-nước lũ, không còn lậu hoặc; kính nhìn con voi lớn đã vượt dòng nước
-lũ, sáng như vầng trăng đã ra khỏi cơn thực.'
+họ — 'Hãy chiêm ngưỡng những vị từ ái đã dứt tái sinh, không còn cấu
+nhiễm, đã vượt dòng nước lũ, cùng bậc đại tượng đã đưa các vị ấy vượt
+qua, sáng như vầng trăng thoát khỏi bóng tối.'
 
-"Các vị Sup-la-ma (Subrahmā) và Paramatta cùng các con của vị đại thần thông
-(Mahābrahmā); Thường Đồng Tử (Sanaṅkumāra) và Đề-xá (Tissa) cũng đã đến khu rừng họp chúng.
+#super[20] "Các vị Sup-la-ma (Subrahmā) và Paramatta cùng các con của những vị đại thần thông; Thường Đồng Tử (Sanaṅkumāra) và Đề-xá (Tissa) cũng đã đến khu rừng họp chúng.
 Một ngàn cõi Phạm thiên (Brahmaloka), Đại Phạm thiên (Mahābrahmā) làm
 chủ, đầy đủ thần thông, uy đức, sinh ra ở đó, thân sáng chói, danh
 tiếng lẫy lừng. Mười vị chúa tể đến đây, mỗi vị tự tại riêng biệt; và
 giữa họ, Hārita cũng đến, có quyến thuộc vây quanh.
 
-"Khi tất cả các vị ấy đã đến — chư thiên cùng Sakka, cùng chư Phạm
+#super[21] "Khi tất cả các vị ấy đã đến — chư thiên cùng Sakka, cùng chư Phạm
 thiên — thì đạo binh của Ác ma cũng tiến đến; hãy xem sự khốn cùng
 của Can-ha (Kaṇha), Kẻ Đen Tối! Ác ma ra lệnh: 'Hãy đến, hãy bắt, hãy trói
 chúng lại! Hãy trói chặt chúng bằng dây tham dục! Hãy vây kín chúng
 khắp bốn phía! Đừng để một ai thoát khỏi!' Như vậy, Kaṇha, vị đại
-tướng ở đó, đã cho quân xuất trận, vỗ tay xuống đất, phát ra âm thanh
+tướng ở đó, đã cho quân xuất trận, đập tay xuống đất, phát ra âm thanh
 đáng sợ, như đám mây mùa mưa gầm vang cùng chớp giật. Nhưng rồi hắn
 phải quay lui, giận dữ, không còn tự chủ được mình."
 
-#super[5] Biết rõ tất cả điều ấy, Đấng Có Mắt xem xét kỹ càng, Đức
+#super[22] Biết rõ tất cả điều ấy, Đấng Có Mắt xem xét kỹ càng, Đức
 Đạo Sư lại bảo các đệ tử đang an trú trong giáo pháp: "Này các
 Tỷ-kheo, đạo binh của Ác ma đã tiến đến, hãy nhận biết nó." Nghe lời
 Phật dạy, các vị ấy liền tinh tấn quán sát; đạo binh ấy phải rút lui

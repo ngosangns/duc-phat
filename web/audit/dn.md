@@ -107,8 +107,13 @@ Giữ nguyên: ký hiệu `Ð` (thay cho Đ) và dấu Pali kiểu `à` của b�
 
 Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không trùng), câu cuối đoạn, trùng lặp đoạn, ký tự lạ, cú pháp Typst. Đối chiếu ngữ nghĩa 132 đoạn (đợt một 9,7%, thêm đợt hai 62 đoạn: tổng 194/1.360 = 14%; 3 đến 4 đoạn mỗi bài, đủ 34 bài, đủ ba phẩm) với Pali (VRI, SuttaCentral) và bản Anh của Bhikkhu Sujato (https://suttacentral.net/dn1/en/sujato …). Mô hình ngôn ngữ chọn 22 đoạn nghi ngờ, tôi đọc lại từng đoạn với Pali và Sujato.
 
+Đợt tiếp theo kiểm lại DN 17 đoạn 1–5, 24; DN 20 đoạn 3, 5, 6, 8, 10–22 (theo số mới); và DN 30 đoạn 16 với Pali và Sujato. Các đoạn này có thể trùng mẫu cũ, chưa cộng vào tỷ lệ bao phủ; phần còn lại chưa được đối chiếu đầy đủ.
+
+Đợt rà theo bài: đã đọc quét 33 đoạn DN 31 với bản Sujato, đối chiếu Pali tại các chỗ được sửa dưới đây. Công cụ `web/scripts/dump-dn-review.py` xuất các đoạn AI và các đoạn Pali/Sujato theo khoảng số do người đọc chọn; số đoạn của hai bản không được giả định là tương ứng. Chưa cộng 33 đoạn này vào tỷ lệ bao phủ cũ vì có thể trùng mẫu; các bài khác vẫn cần đối chiếu đầy đủ từng đoạn.
+
 | Vị trí | Vấn đề | Nguồn | Xử lý |
 |---|---|---|---|
+| DN 5 đoạn 5 | Thiếu cuộc du hành ở Magadha cùng khoảng năm trăm Tỷ-kheo | https://suttacentral.net/dn5/pli/ms , https://suttacentral.net/dn5/en/sujato | Bổ sung hai chi tiết theo Pali |
 | DN 3 đoạn 43 | "vào ngày mai" (Pali `ajjatanāya`: hôm nay) | https://suttacentral.net/dn3/en/sujato ("today’s meal") | `vào hôm nay` |
 | DN 3 đoạn 29 | "không đi theo cả bốn cửa ngõ" (nghĩa: còn thua kém cả bốn cửa ngõ); câu của Pokkharasāti gán cho Ambaṭṭha | Sujato DN 3 §2.5 | Sửa đoạn: ông và thầy còn thua kém bốn cửa ngõ, thầy ông (Pokkharasāti) đã nói câu đó |
 | DN 2 đoạn 7 | Tên Nigaṇṭha Nāṭaputta chép lặp "Ni kiền tử (Nigaṇṭha) Ni-kiền-tử (Nāṭaputta)" | Pali `nigaṇṭho nāṭaputto` | Sửa gọn |
@@ -116,15 +121,23 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 18 đoạn 9 | Câu hỏi "Thật kỳ diệu thay…" gán cho Ānanda; Pali là lời Thế Tôn (nhân vật kể) | Pali dn18:10.11, Sujato | `[Ta hỏi:]` |
 | DN 30 | 10 đoạn tiêu đề tướng bị đánh số riêng (54 đoạn thay vì 44) | VRI 44 đoạn | Bỏ số, đánh lại 1–44 |
 | DN 14, 16 | Đoạn rút gọn công thức lặp (DN 14 đoạn 49–52, DN 16 đoạn 50–52) | docs/independent-translation-guide.md mục 4 | Giữ nguyên: đúng quy ước peyyāla |
-| DN 20 | Chỉ 5 đoạn trong khi VRI 13 (các kệ gộp thành một đoạn) | VRI s0102m.mul6 | Giữ nguyên (ghi cho người xem) |
+| DN 17 đoạn 24 | Thêm ý “vất vả quá” không có trong Pali | https://suttacentral.net/dn17/pli/ms , https://suttacentral.net/dn17/en/sujato | Bỏ cụm diễn giải thêm |
+| DN 17 đoạn 1 | Thiếu địa danh Upavattana; nhầm lễ cúng dường nhục thân thành cúng dường xá-lợi | https://suttacentral.net/dn17/pli/ms , https://suttacentral.net/dn17/en/sujato | Bổ sung địa danh, sửa đối tượng cúng dường |
+| DN 17 đoạn 2, 4 | Tiếng vỗ tay bị gộp vào tiếng mời; bên vai được thêm cụ thể và các vua đối địch bị gọi là chư hầu trước khi thần phục | https://suttacentral.net/dn17/pli/ms , https://suttacentral.net/dn17/en/sujato | Tách tiếng vỗ tay, bỏ bên vai thêm vào và sửa danh xưng |
+| DN 20 đoạn 1–22 | Năm đoạn gộp không khớp phân đoạn SuttaCentral và bản vn | https://suttacentral.net/dn20/pli/ms , https://suttacentral.net/dn20/en/sujato , https://www.budsas.org/uni/u-kinh-truongbo/truong20.htm | Tách thành 22 đoạn theo SuttaCentral và bản vn |
+| DN 20 đoạn 3, 5, 6 | Động tác co duỗi bị đảo; thiếu địa thần trong kệ; “một ngàn không trăm bảy mươi” không đúng | https://suttacentral.net/dn20/pli/ms , https://suttacentral.net/dn20/en/sujato | Sửa động tác, bổ sung địa thần và sửa số lượng theo Sujato |
+| DN 20 đoạn 10, 13 | Thiếu Māyā và Yasa; nhầm chức người đánh xe của Mātali thành tên riêng, gộp tên hai vua | https://suttacentral.net/dn20/pli/ms , https://suttacentral.net/dn20/en/sujato | Bổ sung và sửa danh xưng |
+| DN 20 đoạn 3, 12–21 | Diễn giải thiếu chính xác: voi do bậc Có Mắt điều phục; A-tu-la sống trong biển; quân Bali gặp Rāhu; sáu lần thêm ý mỗi nhóm chia thành mười; một số chi tiết kệ khác | https://suttacentral.net/dn20/pli/ms , https://suttacentral.net/dn20/en/sujato | Sửa các chi tiết trên và lời kệ ở đoạn 19–21 theo nguồn |
+| DN 30 đoạn 16 | Thêm gân xương, khớp chân và đầu gối thay cho thịt máu, da và phía trên bàn chân | https://suttacentral.net/dn30/pli/ms , https://suttacentral.net/dn30/en/sujato | Sửa theo Pali |
+| DN 31 đoạn 12, 14, 20, 21, 24, 28 | Kệ nợ nần và ngủ ngày sai nghĩa; lặp câu; thiếu tài sản, việc gia đình; đại từ bí mật không rõ; sai vai trò quản lý người giúp việc | https://suttacentral.net/dn31/pli/ms , https://suttacentral.net/dn31/en/sujato | Sửa và bỏ câu lặp |
 
 Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 3 đoạn 38; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52.
 
 ## Còn nghi vấn, cần người xem
 
-- Đợt mẫu thứ hai (62 đoạn khác, tổng 194 đoạn, 14%): 6 đoạn bị đánh dấu. Sau khi đọc lại, chỉ DN 5 đoạn 5 bỏ cụm "ở Magadha" và "cùng năm trăm Tỷ-kheo" so với Pali (lược ngắn, chưa sửa). Các đoạn DN 4 đoạn 9, DN 10 đoạn 7, DN 12 đoạn 8, DN 26 đoạn 18, DN 32 đoạn 14 là rút gọn công thức hoặc kệ dịch ý, không sai nghĩa.
+- Đợt mẫu thứ hai (62 đoạn khác, tổng 194 đoạn, 14%): 6 đoạn bị đánh dấu. Sau khi đọc lại, DN 5 đoạn 5 bỏ cụm "ở Magadha" và "cùng năm trăm Tỷ-kheo" so với Pali (đã bổ sung). Các đoạn DN 4 đoạn 9, DN 10 đoạn 7, DN 12 đoạn 8, DN 26 đoạn 18, DN 32 đoạn 14 là rút gọn công thức hoặc kệ dịch ý, không sai nghĩa.
 
-- DN 17 đoạn 24 ("vất vả quá"), DN 20 đoạn 5 và DN 30 đoạn 16 (kệ): bản AI diễn giải khá tự do so với Pali.
+- DN 20 đoạn 5 và các đoạn kệ diễn giải tự do khác vẫn cần đối chiếu toàn văn. DN 17 đoạn 24 và DN 30 đoạn 16 đã sửa các chi tiết nêu trên.
 - DN 19 và DN 33 và DN 34: tôi chỉ đối chiếu 3 đến 4 đoạn mỗi bài với Pali. 90% đoạn của bản AI chưa đọc từng câu với Pali. Cần người đọc Pali kiểm nếu muốn độ tin cậy cao.
 - vn: DN 34 còn một đoạn đầu lệch nhãn "1" của budsas; giữ nguyên.
 - Sau khi push cần build và deploy lại (không làm trong lượt này). URL pali cũ đã có 301.

@@ -3162,10 +3162,9 @@ dẫn đầu, tối thượng, hơn hẳn trong tất cả chúng sinh. Đó là
 người ấy đã nói lời gắn liền với lợi ích và Chánh pháp, chỉ dạy nhiều
 người, mang lại lợi ích an lạc cho chúng sinh, hiến tế bằng Chánh
 pháp, không bỏn xẻn; nhờ hạnh lành ấy, người ấy đi đến cõi lành, an
-vui nơi đó; nay trở lại đây, có được hai tướng này nhờ vị thế đứng
-đầu, dẫn đầu ấy. Mắt cá chân nổi cao, lông mọc thẳng lên, các đường
-gân xương khớp chân sắp đặt tốt đẹp, thịt da bao bọc đều đặn, phía
-trên đầu gối rất đẹp. Nếu sống đời gia chủ như vậy, sẽ đứng đầu trong
+vui nơi đó; nay trở lại đây, có được hai tướng biểu hiện sự tối thắng,
+dẫn đầu. Lông mọc thẳng lên, mắt cá chân cân đối, có thịt và máu đầy đặn, da bao bọc, làm đẹp
+phía trên bàn chân. Nếu sống đời gia chủ như vậy, sẽ đứng đầu trong
 số những người hưởng thụ dục lạc, không ai hơn được, trị vì khắp cả
 xứ Diêm-phủ-đề (Jambudīpa). Nếu xuất gia, với sự nỗ lực không gì sánh được, sẽ đứng
 đầu tất cả chúng sinh, không ai hơn được, sống bao trùm khắp cả thế
@@ -3760,11 +3759,11 @@ Ai chơi cờ bạc, uống rượu, lui tới với những người đàn bà 
 mạng sống của kẻ khác, chỉ thân cận kẻ thấp hèn mà không thân cận
 người đáng kính, sẽ suy tàn như mặt trăng đêm hạ huyền.
 
-Ai nghiện rượu, không của cải, khát mà cứ uống, sa vào quán rượu, như
-hòn đá chìm trong nước, sẽ nhanh chóng phá tan cả gia đình mình.
+Ai nghiện rượu, không của cải, khát mà cứ uống nơi quán rượu, ngập
+trong nợ nần như ngập trong nước, sẽ nhanh chóng phá tan gia đình mình.
 
-Ai không có tật ngủ ngày, ban đêm không lười dậy, luôn giữ mức độ,
-không nghiện ngập, thì có thể giữ vững được nhà cửa.
+Người quen ngủ ngày, coi đêm là lúc thức dậy, luôn say sưa nghiện
+ngập thì không thể giữ vững được nhà cửa.
 
 'Lạnh quá, nóng quá, chiều rồi' — cứ than vãn như vậy mà bỏ bê công
 việc, thì bao nhiêu lợi ích cũng trôi qua mất.
@@ -3785,9 +3784,6 @@ phải biết rõ.
 #super[14] "Này gia chủ tử, do bốn điều mà biết kẻ chỉ biết vơ vét là
 loại không phải bạn nhưng giả danh bạn: chỉ biết vơ vét về mình, cho
 ít mà muốn nhiều, giúp việc chỉ vì sợ, giao du chỉ vì lợi cho mình.
-
-"Chỉ biết vơ vét về mình, cho ít mà muốn nhiều; giúp việc chỉ vì sợ,
-giao du chỉ vì lợi ích riêng."
 
 Này gia chủ tử, do bốn điều này mà biết kẻ chỉ biết vơ vét là loại
 không phải bạn nhưng giả danh bạn.
@@ -3829,12 +3825,12 @@ là bạn chân thật, cần phải biết rõ.
 
 #super[20] "Này gia chủ tử, do bốn điều mà biết bạn biết giúp đỡ là
 bạn chân thật: che chở mình khi mình vô ý, che chở tài sản mình khi
-mình vô ý, là nơi nương tựa khi mình sợ hãi, và khi có việc cần, giúp
-đỡ gấp đôi phần cần thiết. Này gia chủ tử, do bốn điều này mà biết
+mình vô ý, là nơi nương tựa khi mình sợ hãi, và khi có việc cần, cho
+mình tài sản gấp đôi phần cần thiết. Này gia chủ tử, do bốn điều này mà biết
 bạn biết giúp đỡ là bạn chân thật.
 
 #super[21] "Này gia chủ tử, do bốn điều mà biết bạn cùng chung vui
-buồn là bạn chân thật: kể cho mình nghe điều bí mật của mình, giữ kín
+buồn là bạn chân thật: kể cho mình nghe điều bí mật của bạn, giữ kín
 điều bí mật của mình, không bỏ mình lúc hoạn nạn, thậm chí có thể hy
 sinh cả mạng sống vì mình. Này gia chủ tử, do bốn điều này mà biết bạn
 cùng chung vui buồn là bạn chân thật.
@@ -3862,8 +3858,8 @@ Người trí có đủ giới hạnh, sáng chói như ngọn lửa đang cháy
 Như con ong cần cù thu góp mật, tài sản người ấy thu góp dần cũng
 chất thành đống, như gò mối vun cao.
 
-Người tại gia có đủ khả năng như vậy, sau khi thu góp tài sản, nên
-chia làm bốn phần, mới có thể kết chặt được tình bạn: một phần dùng
+Người tại gia thu góp tài sản như vậy, làm tròn việc gia đình, nên
+chia tài sản làm bốn phần, để có thể kết chặt tình bạn: một phần dùng
 để hưởng thụ, hai phần dùng để kinh doanh sinh lời, và phần thứ tư
 nên để dành, phòng khi có hoạn nạn xảy đến."
 
@@ -3903,7 +3899,7 @@ vợ, xem như phương tây: tôn trọng vợ, không khinh thường vợ, kh
 ngoại tình, giao quyền quản lý gia đình cho vợ, sắm đồ trang sức cho
 vợ. Này gia chủ tử, khi được chồng đối xử như năm cách ấy, người vợ,
 xem như phương tây, cũng thương yêu chồng bằng năm cách: khéo tổ chức
-công việc nhà, khéo tiếp đón người giúp việc, không ngoại tình, giữ
+công việc nhà, khéo quản lý người giúp việc, không ngoại tình, giữ
 gìn tài sản đã có, khéo léo và siêng năng trong mọi việc. Này gia chủ
 tử, như vậy phương tây được che chở, được an toàn, không có gì phải
 sợ hãi.
