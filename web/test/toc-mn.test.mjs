@@ -39,6 +39,13 @@ test("mn: all editions read in the same order", () => {
   for (const ed of ["pali", "vn", "new"]) assert.deepEqual(readingOrder(eds[ed]), want, ed);
 });
 
+test("mn: collected MN 98 keeps the verse paragraphs lost in #pad export", () => {
+  const page = readFileSync(join(dist, "vn/mn/nam-muoi-kinh-trung-phan-majjhimapannasa/pham-5-brahmanavagga/98.html"), "utf8");
+  assert.match(page, /Chúng con cả hai người/);
+  assert.match(page, /Pokkharasati/);
+  assert.ok((page.match(/<sup class="pn">/g) ?? []).length >= 70);
+});
+
 test("mn: audit detects swapped suttas within a vagga", () => {
   const altered = structuredClone(catalog);
   const volume = altered.collections.find((c) => c.id === "pali").volumes.find((v) => v.id === "mn");

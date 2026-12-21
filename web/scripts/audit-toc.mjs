@@ -221,7 +221,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   if (dist) issues.push(...auditLinks(eds, resolve(root, dist), nikaya));
   if (args.includes("--json")) console.log(JSON.stringify({ nikaya, counts: Object.fromEntries(Object.entries(eds).map(([k, v]) => [k, v.length])), editions: eds, issues }, null, 2));
   else console.log(markdown(nikaya, eds, issues));
-  process.exit(issues.some((i) => i.severity === "error") ? 1 : 0);
+  process.exitCode = issues.some((i) => i.severity === "error") ? 1 : 0;
 }
 
 // Cross-edition outline audit for one nikāya.

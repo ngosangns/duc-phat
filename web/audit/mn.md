@@ -7,9 +7,19 @@ Nguồn số hiệu và phẩm: [SuttaCentral, Trung Bộ](https://suttacentral.
 | Số bài mỗi nhánh Pāli, Việt sưu tầm, Việt độc lập | 152 / 152 / 152 | 152 / 152 / 152 | Không phát hiện thiếu, trùng, hoặc gộp tách theo số hiệu. |
 | Số hiệu Pāli | Lặp từ 1 ở từng phẩm | 1–152 | Số liên tục theo SuttaCentral; nguồn VRI vẫn đánh số riêng từng phẩm. Các địa chỉ cũ có chuyển hướng. |
 | Cấu trúc phẩm bản sưu tầm | 3 tập, không có nhóm phẩm | 3 tập, 15 phẩm | Nhóm theo SuttaCentral; phẩm 14 có 12 bài (131–142). Giữ nội dung và các tiểu mục của từng bài. Các địa chỉ Việt và ghi chú cũ có chuyển hướng. |
-| Liên kết canonical, hreflang, tab | Chưa kiểm hết | Kiểm tự động | Xem kết quả test sau build; đường dẫn ghi chú cũ dùng chuyển hướng trong worker. |
+| Liên kết canonical, hreflang, tab | Chưa kiểm hết | Kiểm tự động | Xem kết quả kiểm sau build dưới đây; đường dẫn ghi chú cũ dùng chuyển hướng trong worker. |
 
 Danh sách đủ 152 tự sinh bằng `node web/scripts/audit-toc.mjs mn --dist web/dist`. Chạy `--json` để lấy tên đầy đủ, vị trí và vấn đề máy đọc. Số lượng issue tên sau build gồm các tên gọi khác hoặc lối ghi cũ, không tự động kết luận là sai nghĩa.
+
+## Kết quả kiểm mục lục và liên kết sau build
+
+| Nhánh | Trước | Sau |
+|---|---|---|
+| Pāli | 152 heading, số lặp 1–12 theo 15 phẩm | 152 số 1–152, 15 phẩm |
+| Việt sưu tầm | 152 số 1–152, 3 tập không nhóm phẩm | 152 số 1–152, 15 phẩm trong 3 tập |
+| Việt độc lập | 152 số 1–152, 15 phẩm | 152 số 1–152, 15 phẩm |
+
+`node web/scripts/audit-toc.mjs mn --dist web/dist`: 0 lỗi cấu trúc; còn 16 issue mức info vì tên Việt sưu tầm khác tên Pāli chuẩn, đã ghi ở bảng dưới. `auditLinks`: 0 lỗi trên 456 trang. Mỗi trang có canonical tự trỏ, tab ba bản đọc và ghi chú cùng số bài; `pali`/`new` có hreflang `pi`, `vi`, `x-default` trỏ đúng số; `vn` không nằm trong nhóm hreflang vì là bản dịch khác nguồn. Worker trả 200 cho cả 456 đường `/note/...`; 142 chuyển hướng `/pali/mn` và `/note/pali/mn`, 152 chuyển hướng `/vn/mn` và `/note/vn/mn` trỏ đúng bài.
 
 ## Hai mươi khác biệt tên Việt ban đầu
 
@@ -122,6 +132,10 @@ Danh sách đủ 152 tự sinh bằng `node web/scripts/audit-toc.mjs mn --dist 
 | 93, 105, 109 | Thuận thế luận và tên gỗ; vết thương không còn gây hại; ai trả lời câu hỏi. | [93](https://suttacentral.net/mn93/en/sujato), [105](https://suttacentral.net/mn105/en/sujato), [109](https://suttacentral.net/mn109/en/sujato) |
 | 113, 114, 128, 132 | Hạnh không nằm và ăn một lần ngồi; người được luật bảo vệ; lu nước nhà vệ sinh và cùng nâng; Thần Chết có đại quân. | [113](https://suttacentral.net/mn113/en/sujato), [114](https://suttacentral.net/mn114/en/sujato), [128](https://suttacentral.net/mn128/en/sujato), [132](https://suttacentral.net/mn132/en/sujato) |
 
+## Sửa pipeline xuất HTML bản sưu tầm
+
+Typst 0.15 bỏ phần nội dung nằm trong `#pad(...)[...]` khi xuất HTML. Bản sưu tầm có 221 khối như vậy (220 khối chứa đoạn `#super`), làm mất nội dung ở 20 bài MN (7, 12, 53, 56, 75, 82, 85, 86, 91, 92, 98, 116, 128, 130–134, 142, 143). `scripts/build-web.py` đổi `#pad(...)[` thành `#block[` trước khi compile; sau khi build lại, MN 98 có 77 số đoạn so với 11 trước sửa, và các bài 7, 12, 56, 105, 122 giữ đủ nội dung. `web/test/toc-mn.test.mjs` kiểm nội dung kệ của MN 98 sau build.
+
 ## Phạm vi và phần còn nghi vấn
 
-Dữ liệu phân tích cũ có mẫu 30 bài (2, 10, 12, 19, 25, 27, 35, 39, 44, 46, 51, 60, 63, 70, 71, 79, 84, 85, 93, 98, 105, 109, 113, 114, 122, 128, 132, 134, 146, 151), bao trùm 15 phẩm, cùng kết quả so khớp Pāli/VRI và bản Việt/Minh Châu. Phân tích tự động và ghi chú do AI tạo chỉ là đầu mối, không phải chứng nhận đã đọc đối chiếu trọn vẹn từng bài. Các sửa nghĩa liệt kê trên đã được kiểm nguồn, nhưng còn nhận xét của bộ phân tích chưa kiểm từng dòng; chưa đủ căn cứ tuyên bố hoàn tất kiểm nội dung toàn bộ các bài lệch hoặc toàn văn mẫu. MN 10 có sai khác cấu trúc giữa bản VRI trong kho và SuttaCentral; MN 128 câu `yamāmase` có cách hiểu khác giữa các bản dịch, tạm giữ bản hiện tại. Không tính các nghi vấn chưa xác nhận là lỗi.
+Dữ liệu phân tích cũ có mẫu 30 bài (2, 10, 12, 19, 25, 27, 35, 39, 44, 46, 51, 60, 63, 70, 71, 79, 84, 85, 93, 98, 105, 109, 113, 114, 122, 128, 132, 134, 146, 151), bao trùm 15 phẩm (2 bài mỗi phẩm; phẩm 14 có 12 bài, lấy 2 bài), cùng kết quả so khớp Pāli/VRI và bản Việt/Minh Châu. Đã đọc lại 30 bài mẫu với Pāli Mahāsaṅgīti và Sujato; bản Minh Châu lấy từ tệp `vn` trong repo vì API `vi/minh_chau` của SuttaCentral trả 404 trong lượt kiểm này. Không phát hiện lỗi rõ ràng mới ngoài các sửa đã ghi. Còn giới hạn: bản AI và bản sưu tầm chưa đối chiếu từng câu toàn bộ 152 bài; MN 10 có sai khác cấu trúc giữa VRI và SuttaCentral; MN 128 câu `yamāmase` có cách hiểu khác giữa các bản dịch, tạm giữ bản hiện tại. Phân tích tự động và ghi chú do AI tạo chỉ là đầu mối, không phải chứng nhận đã đọc đối chiếu trọn vẹn từng bài. Các sửa nghĩa liệt kê trên đã được kiểm nguồn, nhưng còn nhận xét của bộ phân tích chưa kiểm từng dòng; chưa đủ căn cứ tuyên bố hoàn tất kiểm nội dung toàn bộ các bài lệch hoặc toàn văn mẫu. Không tính các nghi vấn chưa xác nhận là lỗi.

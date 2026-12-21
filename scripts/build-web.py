@@ -476,7 +476,12 @@ def emit_units(node: Node, index: int, used: set[str]) -> Unit | None:
 
 
 def sanitize_for_html_export(text: str) -> str:
-    """Drop C0/C1 controls Typst HTML export cannot encode (e.g. U+0080)."""
+    """Drop C0/C1 controls Typst HTML export cannot encode (e.g. U+0080).
+
+    Typst 0.15 HTML export ignores `#pad(...)[...]` blocks and drops their
+    content. Turn them into `#block[...]` so the text survives the export.
+    """
+    text = re.sub(r"^#pad\([^\n]*\)\[", "#block[", text, flags=re.M)
     out = []
     for ch in text:
         o = ord(ch)
