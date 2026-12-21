@@ -1,4 +1,4 @@
-import { createEffect, createMemo, createSignal, on, onCleanup, onMount, Show } from "solid-js";
+import { createEffect, createMemo, createSignal, For, on, onCleanup, onMount, Show } from "solid-js";
 import { useNavigate } from "@solidjs/router";
 import { displayTitle } from "../catalog";
 import { parallelEdition, type Edition } from "../editions";
@@ -6,7 +6,7 @@ import { useApp } from "../app-state";
 import { arm, inFrames, motionOk, navDir, outFrames, type Dir } from "../nav";
 import { dataUrl, pathOf, SUTTA_CLOSE, SUTTA_OPEN } from "../paths";
 import { readingFrame, type Hop } from "../reading";
-import type { ReaderView } from "../resolve";
+import { asEdition, type ReaderView } from "../resolve";
 import { flushSession, setSession, takePlace } from "../session";
 import {
   bookmarksFor,
@@ -31,6 +31,12 @@ const EDITIONS = [
 
 const NOTE_HTML =
   "<h1>Giải nghĩa</h1><p>Thư viện chưa có bản giải nghĩa riêng cho bài này.</p>";
+
+type TabId = Edition | "note";
+
+const tabId = (id: TabId): string => `edition-tab-${id}`;
+const selectedTab = (view: ReaderView): TabId =>
+  view.commentary ? "note" : asEdition(view.col.id);
 
 function escapeHtml(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -130,9 +136,12 @@ export function Reader(props: { view: ReaderView }) {
       }, 180);
     };
     const onKey = (event: KeyboardEvent) => {
-      const tag = (event.target as HTMLElement | null)?.tagName;
+      const target = event.target as HTMLElement | null;
+      const tag = target?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA") return;
       if (event.metaKey || event.ctrlKey || event.altKey) return;
+      // Arrow keys inside the edition tablist move focus between tabs.
+      if (target?.closest?.(".edition-tabs")) return;
       const current = frame();
       if (event.key === "ArrowLeft" && current.prev) {
         event.preventDefault();
@@ -182,6 +191,23 @@ export function Reader(props: { view: ReaderView }) {
         scroller.scrollTop += row.top - pane.top - scroller.clientHeight / 2 + row.height / 2;
       });
     }),
+  );
+
+  createEffect(
+    on(
+      app.tocOpen,
+      (open, wasOpen) => {
+        if (open || !wasOpen) return;
+        if (!window.matchMedia("(max-width: 860px)").matches) return;
+        const focused = document.activeElement;
+        const drawer = document.getElementById("reader-toc");
+        if (!focused || !drawer?.contains(focused)) return;
+        // The mobile drawer just closed (navigation or toggle). Keep keyboard
+        // focus on the visible drawer button instead of dropping it to body.
+        document.querySelector<HTMLElement>(".toc-drawer")?.focus({ preventScroll: true });
+      },
+      { defer: true },
+    ),
   );
 
   async function present(job: number, view: ReaderView, dir: Dir) {
@@ -266,7 +292,12 @@ export function Reader(props: { view: ReaderView }) {
         />
         <aside class="reader-toc" classList={{ open: app.tocOpen() }} id="reader-toc">
           <p class="rtoc-kicker">Mục lục</p>
-          <ReaderToc outline={frame().outline} active={() => frame().here} hrefOf={frame().hrefOf} />
+          <ReaderToc
+            outline={frame().outline}
+            active={() => frame().here}
+            hrefOf={frame().hrefOf}
+            current={() => frame().current}
+          />
         </aside>
         <div class="reader-main">
           <div class="reading-row">
@@ -275,6 +306,9 @@ export function Reader(props: { view: ReaderView }) {
               class="paper sutta"
               classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
               id="sutta"
+              role="tabpanel"
+              tabindex={0}
+              aria-labelledby={tabId(selectedTab(props.view))}
               ref={article}
               onClick={onArticleClick}
             >
@@ -307,7 +341,9 @@ export function Reader(props: { view: ReaderView }) {
 
 function EditionTabs(props: { view: ReaderView }) {
   const app = useApp();
-  const hrefFor = (id: Edition | "note"): string | null => {
+  const [focused, setFocused] = createSignal<TabId | null>(null);
+  let nav!: HTMLElement;
+  const hrefFor = (id: TabId): string | null => {
     const view = props.view;
     if (id === "note") return `note/${view.node.route}`;
     // The commentary is hosted on whichever edition was open. That edition's
@@ -315,29 +351,78 @@ function EditionTabs(props: { view: ReaderView }) {
     if (id === view.col.id) return view.node.route;
     return parallelEdition(app.catalog, view.node, view.vol.id, id);
   };
-  const selected = (id: Edition | "note") => (props.view.commentary ? id === "note" : id === props.view.col.id);
+  const selected = (id: TabId) => selectedTab(props.view) === id;
+  const tabbable = (id: TabId) => (focused() ?? selectedTab(props.view)) === id;
+  const moveFocus = (from: TabId, to: "next" | "prev" | "first" | "last") => {
+    const list = [...nav.querySelectorAll<HTMLAnchorElement>('a[role="tab"]:not([aria-disabled="true"])')];
+    const at = list.findIndex((el) => el.id === tabId(from));
+    if (at < 0 || !list.length) return;
+    const index =
+      to === "first" ? 0 : to === "last" ? list.length - 1 : (at + (to === "next" ? 1 : -1) + list.length) % list.length;
+    list[index].focus();
+  };
+  const onTabKey = (event: KeyboardEvent & { currentTarget: HTMLAnchorElement }, id: TabId) => {
+    const keys: Record<string, "next" | "prev" | "first" | "last"> = {
+      ArrowRight: "next",
+      ArrowDown: "next",
+      ArrowLeft: "prev",
+      ArrowUp: "prev",
+      Home: "first",
+      End: "last",
+    };
+    if (event.key in keys) {
+      event.preventDefault();
+      moveFocus(id, keys[event.key]);
+    } else if (event.key === " ") {
+      event.preventDefault();
+      event.currentTarget.click();
+    }
+  };
   return (
-    <nav class="edition-tabs" role="tablist">
-      {EDITIONS.map(([id, label]) => {
-        const href = hrefFor(id);
-        if (!href) {
+    <nav
+      class="edition-tabs"
+      role="tablist"
+      aria-label="Phiên bản"
+      ref={nav}
+      onFocusOut={(event) => {
+        if (!nav.contains(event.relatedTarget as Node | null)) setFocused(null);
+      }}
+    >
+      <For each={EDITIONS}>
+        {([id, label]) => {
+          const href = () => hrefFor(id);
           return (
-            <span class="is-missing" role="tab" aria-disabled="true">
-              {label}
-            </span>
+            <Show
+              when={href()}
+              fallback={
+                <span class="is-missing" role="tab" aria-selected="false" aria-disabled="true" tabindex={-1}>
+                  {label}
+                </span>
+              }
+            >
+              {(dest) => (
+                <a
+                  id={tabId(id)}
+                  href={pathOf(dest())}
+                  role="tab"
+                  aria-selected={selected(id) ? "true" : "false"}
+                  aria-controls="sutta"
+                  tabindex={tabbable(id) ? 0 : -1}
+                  ref={(el) => el.setAttribute("noscroll", "")}
+                  onClick={(event) => {
+                    event.currentTarget.focus({ preventScroll: true });
+                    arm("fade");
+                  }}
+                  onFocus={() => setFocused(id)}
+                  onKeyDown={(event) => onTabKey(event, id)}
+                >
+                  {label}
+                </a>
+              )}
+            </Show>
           );
-        }
-        return (
-          <AppLink
-            href={pathOf(href)}
-            role="tab"
-            aria-selected={selected(id) ? "true" : "false"}
-            onClick={() => arm("fade")}
-          >
-            {label}
-          </AppLink>
-        );
-      })}
+        }}
+      </For>
     </nav>
   );
 }

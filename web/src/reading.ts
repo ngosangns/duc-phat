@@ -32,6 +32,11 @@ export function readingFrame(
   let prev: Hop | undefined;
   let next: Hop | undefined;
   let pos: string;
+  // Several canon suttas can share one collected/Pali page. Mark only the
+  // first outline leaf that links to the current page, so one sidebar row is current.
+  const currentHref = commentary ? `note/${node.route}` : node.route;
+  const linked = reading.filter((leaf) => hrefOf(leaf) === currentHref);
+  const current = (linked.find((leaf) => here.has(leaf.route)) ?? linked[0])?.route ?? null;
   if (matched.length) {
     const lo = matched[0];
     const hi = matched[matched.length - 1];
@@ -56,5 +61,5 @@ export function readingFrame(
     prev = hop(idx > 0 ? all[idx - 1] : undefined);
     next = hop(idx >= 0 && idx < all.length - 1 ? all[idx + 1] : undefined);
   }
-  return { edition, outline, here, pos, prev, next, hrefOf };
+  return { edition, outline, here, pos, prev, next, hrefOf, current };
 }

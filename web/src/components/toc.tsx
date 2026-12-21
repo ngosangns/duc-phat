@@ -158,6 +158,7 @@ function ReaderGroup(props: {
   node: CatNode;
   active: () => Set<string>;
   hrefOf: (leaf: CatNode) => string | null;
+  current: () => string | null;
 }) {
   let details: HTMLDetailsElement | undefined;
   createEffect(() => {
@@ -174,7 +175,9 @@ function ReaderGroup(props: {
       </summary>
       <div class="rtoc-kids">
         <For each={props.node.children ?? []}>
-          {(child) => <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} />}
+          {(child) => (
+            <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} current={props.current} />
+          )}
         </For>
       </div>
     </details>
@@ -185,16 +188,20 @@ function ReaderNode(props: {
   node: CatNode;
   active: () => Set<string>;
   hrefOf: (leaf: CatNode) => string | null;
+  current: () => string | null;
 }) {
   const group = () => Boolean(props.node.children?.length) && !props.node.path;
   return (
-    <Show when={group() ? props.node : undefined} fallback={<ReaderLeaf node={props.node} href={props.hrefOf(props.node)} />}>
-      <ReaderGroup node={props.node} active={props.active} hrefOf={props.hrefOf} />
+    <Show
+      when={group() ? props.node : undefined}
+      fallback={<ReaderLeaf node={props.node} href={props.hrefOf(props.node)} current={props.current} />}
+    >
+      <ReaderGroup node={props.node} active={props.active} hrefOf={props.hrefOf} current={props.current} />
     </Show>
   );
 }
 
-function ReaderLeaf(props: { node: CatNode; href: string | null }) {
+function ReaderLeaf(props: { node: CatNode; href: string | null; current: () => string | null }) {
   const num = () => tocNum(props.node.id);
   const inner = () => (
     <>
@@ -202,12 +209,20 @@ function ReaderLeaf(props: { node: CatNode; href: string | null }) {
       <span class="rtoc-title">{displayTitle(props.node)}</span>
     </>
   );
+  const active = () => props.current() === props.node.route;
   return (
     <Show when={props.href} fallback={<span class="rtoc-link is-missing">{inner()}</span>}>
       {(href) => (
-        <AppLink class="rtoc-link" href={pathOf(href())} end activeClass="active" onClick={() => arm("fade")}>
+        <a
+          class="rtoc-link"
+          classList={{ active: active() }}
+          href={pathOf(href())}
+          aria-current={active() ? "page" : undefined}
+          ref={(el) => el.setAttribute("noscroll", "")}
+          onClick={() => arm("fade")}
+        >
           {inner()}
-        </AppLink>
+        </a>
       )}
     </Show>
   );
@@ -217,11 +232,14 @@ export function ReaderToc(props: {
   outline: CatNode;
   active: () => Set<string>;
   hrefOf: (leaf: CatNode) => string | null;
+  current: () => string | null;
 }) {
   return (
     <nav class="rtoc" aria-label="Mục lục">
       <For each={props.outline.children ?? []}>
-        {(child) => <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} />}
+        {(child) => (
+          <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} current={props.current} />
+        )}
       </For>
     </nav>
   );

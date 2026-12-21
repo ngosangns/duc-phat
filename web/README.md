@@ -21,7 +21,7 @@ python3 scripts/build-web.py --only new/dn
 cd web && npm install && npm run dev
 ```
 
-Bản production: `task web` → `web/dist/`. Đẩy Cloudflare Pages: `task web:deploy`. Kiểm thử SEO sau khi build: `cd web && npm test`.
+Bản production: `task web` → `web/dist/`. Đẩy Cloudflare Pages: `task web:deploy`. Kiểm thử SEO sau khi build: `cd web && npm test`. Kiểm thử focus/tab/sidebar bằng Chrome thật sau khi build: `cd web && npm run test:e2e` (dùng `playwright-core`, cần Google Chrome trên máy).
 
 ## SEO và prerender
 
