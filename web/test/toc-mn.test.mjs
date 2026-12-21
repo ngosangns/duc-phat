@@ -7,6 +7,7 @@ import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
+import { spawnSync } from "node:child_process";
 import { audit, auditLinks } from "../scripts/audit-toc.mjs";
 
 const web = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -14,6 +15,12 @@ const dist = join(web, "dist");
 const catalog = JSON.parse(readFileSync(join(dist, "data/catalog.json"), "utf8"));
 const canon = JSON.parse(readFileSync(join(web, "audit/canon-mn.json"), "utf8"));
 const { eds, issues } = audit(catalog, "mn", canon);
+
+test("mn: shared audit CLI selects the MN report", () => {
+  const result = spawnSync(process.execPath, [join(web, "scripts/audit-toc.mjs"), "mn", "--json", "--catalog", join(dist, "data/catalog.json")], { encoding: "utf8" });
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(JSON.parse(result.stdout).nikaya, "mn");
+});
 const readingOrder = (list) => {
   const rank = (l) => {
     const i = canon.vaggaOrder.indexOf(l.vagga);
@@ -96,8 +103,13 @@ test("mn: old note URLs redirect to the current sutta", async () => {
   assert.ok(redirects.length >= 152);
   const worker = (await import("../dist/_worker.js")).default;
   const valid = new Set([...eds.pali, ...eds.vn].map((l) => `/note/${l.route}`));
+  const numbers = new Map([...eds.pali, ...eds.vn].map((l) => [`/note/${l.route}`, l.n]));
   for (const [from, to] of redirects) {
     assert.ok(valid.has(to), `${from} points to missing ${to}`);
+    const parts = from.split("/");
+    const oldNumber = Number(parts.at(-1));
+    const expected = parts[2] === "vn" ? oldNumber : canon.suttas.filter((s) => s.vagga === `${parts[4]}/${Number(parts[5])}`)[oldNumber - 1]?.n;
+    assert.equal(numbers.get(to), expected, from);
     const response = await worker.fetch(new Request(`https://example.org${from}?x=1`));
     assert.equal(response.status, 301, from);
     assert.equal(response.headers.get("location"), `https://example.org${to}?x=1`);

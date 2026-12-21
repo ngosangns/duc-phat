@@ -5,7 +5,7 @@ Nguồn số hiệu và phẩm: [SuttaCentral, Trung Bộ](https://suttacentral.
 | Hạng mục | Trước | Sau | Xử lý và giới hạn |
 |---|---:|---:|---|
 | Số bài mỗi nhánh Pāli, Việt sưu tầm, Việt độc lập | 152 / 152 / 152 | 152 / 152 / 152 | Không phát hiện thiếu, trùng, hoặc gộp tách theo số hiệu. |
-| Số hiệu Pāli | Lặp từ 1 ở từng phẩm | 1–152 | Số liên tục theo SuttaCentral; nguồn VRI vẫn đánh số riêng từng phẩm. Các địa chỉ cũ có chuyển hướng. |
+| Số hiệu Pāli | Lặp từ 1 ở từng phẩm | 1–152 | Đổi 142 heading sang số liên tục theo SuttaCentral; nguồn VRI vẫn đánh số riêng từng phẩm. Các địa chỉ cũ có chuyển hướng. |
 | Cấu trúc phẩm bản sưu tầm | 3 tập, không có nhóm phẩm | 3 tập, 15 phẩm | Nhóm theo SuttaCentral; phẩm 14 có 12 bài (131–142). Giữ nội dung và các tiểu mục của từng bài. Các địa chỉ Việt và ghi chú cũ có chuyển hướng. |
 | Liên kết canonical, hreflang, tab | Chưa kiểm hết | Kiểm tự động | Xem kết quả kiểm sau build dưới đây; đường dẫn ghi chú cũ dùng chuyển hướng trong worker. |
 
@@ -23,7 +23,7 @@ Danh sách đủ 152 tự sinh bằng `node web/scripts/audit-toc.mjs mn --dist 
 
 ## Hai mươi khác biệt tên Việt ban đầu
 
-Đối chiếu nhan đề bản Minh Châu và tên chuẩn SuttaCentral theo từng URL. Một số bản sưu tầm dùng lối ghi dấu cũ (à, ù), giữ để tránh sửa văn phong; tên thay thế không nhất thiết đồng dạng với tên Pāli chuẩn.
+Đối chiếu 20 nhan đề bản Minh Châu được máy báo khác tên chuẩn SuttaCentral theo từng URL: sửa bốn nhan đề 13, 14, 20, 29; giữ 16 dị danh hoặc lối ghi khác. Một số bản sưu tầm dùng lối ghi dấu cũ (à, ù), giữ để tránh sửa văn phong; tên thay thế không nhất thiết đồng dạng với tên Pāli chuẩn.
 
 | MN | Bản Việt so với SuttaCentral | Kết luận |
 |---|---|---|
@@ -118,6 +118,8 @@ Danh sách đủ 152 tự sinh bằng `node web/scripts/audit-toc.mjs mn --dist 
 
 ## Các sửa nghĩa của bản dịch độc lập
 
+So với `origin/main`, ba tập bản dịch độc lập có 94 khối khác biệt theo diff dòng (37, 42 và 15); đây là số khối sửa, không phải số lỗi độc lập vì một lỗi có thể lặp nhiều lần hoặc một khối chứa nhiều sửa. Bảng Pāli ở trên ghi 61 lượt thay thế chữ. Chưa có số lỗi ngữ nghĩa độc lập đáng tin cậy cho toàn bộ mẫu. Năm sửa trong worktree ở MN 70, 93, 98, 105, 122 đã kiểm lại với Pāli Mahāsaṅgīti, Sujato và bản Minh Châu trong repo; giữ cả năm. MN 98 sửa thêm câu chữ "không phải là Bà-la-môn" thành "thành người không phải Bà-la-môn" cho rõ nghĩa theo Pāli `abrāhmaṇo` và Sujato.
+
 | MN | Vấn đề và cách sửa | Nguồn |
 |---|---|---|
 | 6 | Bổ sung chịu đựng cả hoan hỷ và không hoan hỷ; làm rõ không trở lại từ cõi ấy. | [Pāli](https://suttacentral.net/mn6/pli/ms), [Sujato](https://suttacentral.net/mn6/en/sujato) |
@@ -129,7 +131,7 @@ Danh sách đủ 152 tự sinh bằng `node web/scripts/audit-toc.mjs mn --dist 
 | 25, 27, 35, 39 | Bỏ một vế vượt dính mắc thêm vào sơ thiền; sửa người nói, khe núi và phạm hạnh; chiếc sàng, cây chuối; sen chìm và việc duy trì sự sống. | [MN 25](https://suttacentral.net/mn25/en/sujato), [27](https://suttacentral.net/mn27/en/sujato), [35](https://suttacentral.net/mn35/en/sujato), [39](https://suttacentral.net/mn39/en/sujato) |
 | 51, 60, 63, 70 | Bổ sung cá, thịt và chó; cánh chim; ba giả định phủ định; câu hỏi ngươi là ai; bỏ ý ăn một bữa khỏi lời không ăn đêm. | [51](https://suttacentral.net/mn51/en/sujato), [60](https://suttacentral.net/mn60/en/sujato), [63](https://suttacentral.net/mn63/en/sujato), [70](https://suttacentral.net/mn70/en/sujato) |
 | 78, 79, 84, 85 | Sửa ngang bằng trẻ sơ sinh; khôi phục câu hỏi và phủ định của Udāyī; thêm xác nhận của vua cho bốn giai cấp; sửa nghĩa tường, Phật và lỗi lầm đời sau. | [78](https://suttacentral.net/mn78/en/sujato), [79](https://suttacentral.net/mn79/en/sujato), [84](https://suttacentral.net/mn84/en/sujato), [85](https://suttacentral.net/mn85/en/sujato) |
-| 93, 105, 109 | Thuận thế luận và tên gỗ; vết thương không còn gây hại; ai trả lời câu hỏi. | [93](https://suttacentral.net/mn93/en/sujato), [105](https://suttacentral.net/mn105/en/sujato), [109](https://suttacentral.net/mn109/en/sujato) |
+| 93, 98, 105, 109, 122 | Thuận thế luận, tên gỗ và lời không thuyết phục được người nghe; không phải Bà-la-môn; vết thương còn hoặc không còn gây hại; ai trả lời câu hỏi; vị Tỷ-kheo không rạng rỡ. | [93](https://suttacentral.net/mn93/en/sujato), [98](https://suttacentral.net/mn98/en/sujato), [105](https://suttacentral.net/mn105/en/sujato), [109](https://suttacentral.net/mn109/en/sujato), [122](https://suttacentral.net/mn122/en/sujato) |
 | 113, 114, 128, 132 | Hạnh không nằm và ăn một lần ngồi; người được luật bảo vệ; lu nước nhà vệ sinh và cùng nâng; Thần Chết có đại quân. | [113](https://suttacentral.net/mn113/en/sujato), [114](https://suttacentral.net/mn114/en/sujato), [128](https://suttacentral.net/mn128/en/sujato), [132](https://suttacentral.net/mn132/en/sujato) |
 
 ## Sửa pipeline xuất HTML bản sưu tầm

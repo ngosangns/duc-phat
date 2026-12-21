@@ -4211,11 +4211,11 @@ suy xét ý nghĩa; suy xét ý nghĩa thì các pháp được chấp nhận qu
 có sự chấp nhận pháp qua suy tư thì ước muốn sinh khởi; có ước muốn thì nỗ
 lực; nỗ lực rồi thì cân nhắc; cân nhắc rồi thì tinh tấn; với tâm đã tinh tấn,
 vị ấy chứng ngộ ngay nơi thân cái chân lý tối thượng, và thấy xuyên qua bằng
-trí tuệ. Này các Tỷ-kheo, nếu không có lòng tin ấy, không có sự đến gần ấy,
+trí tuệ. Này các Tỷ-kheo, đã không có lòng tin ấy, không có sự đến gần ấy,
 không có sự thân cận ấy, không có sự lắng tai ấy, không có sự nghe Pháp ấy,
 không có sự ghi nhớ Pháp ấy, không có sự suy xét ý nghĩa ấy, không có sự chấp
 nhận pháp qua suy tư ấy, không có ước muốn ấy, không có nỗ lực ấy, không có sự
-cân nhắc ấy, không có sự tinh tấn ấy — thì các thầy đã đi sai đường, này các
+cân nhắc ấy, không có sự tinh tấn ấy — các thầy đã đi sai đường, này các
 Tỷ-kheo, đã hành sai đường, này các Tỷ-kheo. Những kẻ ngu si ấy đã lìa xa Pháp
 và Luật này đến mức nào!"
 
@@ -10373,8 +10373,7 @@ Bà-la-môn ấy nói với thanh niên Assalāyana: "Này Tôn giả Assalāyan
 Gotama này tuyên bố sự thanh tịnh của bốn giai cấp. Xin Tôn giả Assalāyana
 hãy đến đối đáp lại Sa-môn Gotama trong vấn đề này. Tôn giả Assalāyana đã
 từng sống đời du sĩ. Xin Tôn giả Assalāyana chớ để bị bại trận mà không giao
-chiến!" Nghe vậy, thanh niên Assalāyana nói với các Bà-la-môn ấy: "Thưa các
-Tôn giả, thật vậy, con không thể thắng nổi. Sa-môn Gotama quả thật là bậc
+chiến!" Nghe vậy, thanh niên Assalāyana nói với các Bà-la-môn ấy: "Thưa các Tôn giả, thật vậy, con không thể thuyết phục các vị. Sa-môn Gotama quả thật là bậc
 nói đúng pháp; mà những bậc nói đúng pháp thì thật khó đối đáp lại. Con
 không thể đối đáp lại Sa-môn Gotama trong vấn đề này. Nhưng con sẽ đi vì lời
 nói của các Tôn giả."
@@ -11928,9 +11927,10 @@ Bà-la-môn. Ai biết được đời sống quá khứ, thấy được thiên
 #super[7] "Đây chỉ là những tên gọi trong thế gian, những tục danh được đặt
 ra; chúng được thừa nhận theo quy ước, và được đặt ra ở chỗ này chỗ kia. Những
 kẻ không hiểu biết, đã lâu ngày bị tà kiến ngủ ngầm chi phối, lại nói rằng do
-sinh ra mà thành Bà-la-môn. Không phải do sinh ra mà thành Bà-la-môn, không
-phải do sinh ra mà thành kẻ tiện dân; do hành động mà thành Bà-la-môn, do hành
-động mà thành kẻ tiện dân. Do hành động mà thành người nông dân, do hành động
+sinh ra mà thành Bà-la-môn. Không phải do sinh ra mà thành Bà-la-môn, cũng
+không phải do sinh ra mà thành người không phải Bà-la-môn; do hành động mà
+thành Bà-la-môn, do hành động mà thành người không phải Bà-la-môn. Do hành
+động mà thành người nông dân, do hành động
 mà thành người thợ thủ công; do hành động mà thành thương nhân, do hành động
 mà thành người ở. Kẻ trộm cũng do hành động mà thành, người lính cũng do hành
 động mà thành; người tế tự cũng do hành động mà thành, vua cũng do hành động

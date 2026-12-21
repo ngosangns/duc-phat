@@ -1374,8 +1374,7 @@ một thầy thuốc, một người giải phẫu. Vị thầy thuốc, ngườ
 thương, ông dò tìm mũi tên bằng que dò. Sau khi dò tìm mũi tên bằng
 que dò, ông rút mũi tên ra, trừ bỏ chất độc, nhưng còn dư tàn. Biết
 rằng còn dư tàn, ông nói như vầy: 'Này người kia, mũi tên của ngươi
-đã được rút ra, chất độc đã được trừ bỏ, nhưng còn dư tàn. Chừng ấy
-chưa đủ để ngươi yên ổn. Ngươi hãy ăn những món ăn thích hợp, chớ để
+đã được rút ra, chất độc đã được trừ bỏ, nhưng còn dư tàn. Vết thương ấy vẫn có thể gây hại cho ngươi. Ngươi hãy ăn những món ăn thích hợp, chớ để
 vì ăn những món ăn không thích hợp mà vết thương của ngươi rỉ nước.
 Ngươi hãy rửa vết thương đúng lúc, thoa miệng vết thương đúng lúc,
 chớ để vì không rửa vết thương đúng lúc, không thoa miệng vết thương
@@ -4657,7 +4656,7 @@ Tôn, trong tinh xá của người Sakya Kāḷakhemaka có nhiều chỗ ngồ
 sắp đặt sẵn. Nhiều Tỷ-kheo đang trú ở đây. Bạch Thế Tôn, nay là thời chúng con
 may y." "Này Ānanda, một Tỷ-kheo ưa thích tụ hội, hoan hỷ tụ hội, chuyên tâm
 vào sự vui thú tụ hội, ưa thích đám đông, hoan hỷ đám đông, vui thích với đám
-đông thì thật không xứng đáng. Này Ānanda, một Tỷ-kheo ưa thích tụ hội, hoan
+đông thì không rạng rỡ. Này Ānanda, một Tỷ-kheo ưa thích tụ hội, hoan
 hỷ tụ hội, chuyên tâm vào sự vui thú tụ hội, ưa thích đám đông, hoan hỷ đám
 đông, vui thích với đám đông mà có thể chứng đắc như ý, không khó khăn, không
 mệt nhọc lạc xuất ly, lạc viễn ly, lạc an tịnh, lạc giác ngộ — điều ấy không

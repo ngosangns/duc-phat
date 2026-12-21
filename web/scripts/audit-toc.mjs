@@ -205,7 +205,7 @@ function markdown(nikaya, eds, issues) {
   return lines.join("\n");
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url) && (!process.argv[2] || process.argv[2] === "dn")) {
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url) && (!process.argv[2] || ["dn", "mn"].includes(process.argv[2]))) {
   const args = process.argv.slice(2);
   const nikaya = args.find((a) => !a.startsWith("--")) ?? "dn";
   const flag = (name) => {
@@ -556,4 +556,4 @@ async function main() {
   if (args.includes("--check") && report.issues.some((i) => !["link-missing"].includes(i.kind) || i.where !== "vn")) process.exit(1);
 }
 
-if (process.argv[1] && process.argv[2] && process.argv[2] !== "dn" && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+if (process.argv[1] && process.argv[2] && !["dn", "mn"].includes(process.argv[2]) && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
