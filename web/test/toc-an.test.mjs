@@ -256,3 +256,14 @@ test("AN 6 reviewed passages keep corrected wording", async () => {
   assert.ok(six62.includes("một người sẽ nhập Niết-bàn"));
   assert.ok(!six62.includes("một người có pháp nhập Niết-bàn"));
 });
+
+test("AN 4 and 7 anupadaya passages use instrumental phrasing", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const four = read("catukkanipata-bon-phap.typ");
+  const seven = read("sattakanipata-bay-phap.typ");
+  assert.ok(four.includes("giải thoát khỏi các lậu hoặc nhờ không chấp thủ"));
+  assert.ok(!four.includes("lậu hoặc, không còn chấp thủ"));
+  assert.ok(seven.includes("giải thoát khỏi các lậu hoặc nhờ không chấp thủ"));
+  assert.ok(!seven.includes("lậu hoặc, không còn chấp thủ"));
+});

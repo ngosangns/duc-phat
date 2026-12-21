@@ -151,3 +151,13 @@ Nghi vấn chưa sửa: 6.60 có tên nhân vật `Citta Hatthisāriputta` đư�
 | 6.62 | `eko parinibbānadhamma` dịch sát là “một người có pháp nhập Niết-bàn”, tối nghĩa | Pāli `an6.62:13.2`, Sujato “one is bound to become extinguished” | Sửa thành “một người sẽ nhập Niết-bàn” |
 
 Nghi vấn chưa sửa: 7.49, 7.52, 7.55, 10.172, 10.176–177, 10.216–217 đối chiếu Pali/Sujato chưa thấy lỗi nghĩa chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 5)
+
+Đối chiếu thêm các đơn vị: 4.167–168, 7.71–72; 8.30; 9.36, 9.41. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an`.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.167–168, 7.71–72 | Công thức `anupādāya āsavehi cittaṃ vimuccati` dịch “giải thoát khỏi các lậu hoặc, không còn chấp thủ”, biến “không chấp thủ” thành kết quả thay vì phương cách; 13 chỗ | Pāli `an4.167:2.8`, `3.5`, `an4.168:2.8`, `3.5`, `an7.71`, `an7.72:18.5`, Sujato “freed from defilements by not grasping”; quy ước đã sửa ở AN 3.130 | Sửa thành “giải thoát khỏi các lậu hoặc nhờ không chấp thủ” (13 chỗ) |
+
+Nghi vấn chưa sửa: 8.30, 9.36, 9.41 đối chiếu Pali/Sujato chưa thấy lỗi nghĩa chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
