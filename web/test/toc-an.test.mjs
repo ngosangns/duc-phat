@@ -224,3 +224,24 @@ test("AN 5 reviewed passages keep corrected wording", async () => {
   assert.ok(five.includes("Người cấp y tắm: biết y tắm đã cấp và chưa cấp."));
   assert.ok(!five.includes("Người cấp y nội"));
 });
+
+test("AN 4 and 5 reviewed passages keep corrected wording", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const four = read("catukkanipata-bon-phap.typ");
+  const five = read("pancakanipata-nam-phap.typ");
+  const four63 = four.slice(four.indexOf("=== AN 4.63."), four.indexOf("=== AN 4.64."));
+  assert.ok(four63.includes("bậc thầy thuở trước"));
+  assert.ok(four63.includes("thiên thần thuở trước"));
+  assert.ok(!four63.includes("đầu tiên"));
+  const four121 = four.slice(four.indexOf("=== AN 4.121."), four.indexOf("=== AN 4.122."));
+  assert.ok(four121.includes("Sợ tự trách, sợ người khác trách, sợ hình phạt, sợ đọa xứ"));
+  assert.ok(four121.includes("thế nào là sợ đọa xứ"));
+  assert.ok(!four121.includes("sợ ác thú"));
+  const four131 = four.slice(four.indexOf("=== AN 4.131."), four.indexOf("=== AN 4.132."));
+  assert.ok(four131.includes("Bậc Trung Bát-niết-bàn"));
+  assert.ok(!four131.includes("Bậc nhập Niết-bàn giữa chừng"));
+  const five143 = five.slice(five.indexOf("=== AN 5.143."), five.indexOf("=== AN 5.144."));
+  assert.ok(five143.includes("câu chuyện khởi lên như vầy"));
+  assert.ok(!five143.includes("câu chuyện phụ"));
+});

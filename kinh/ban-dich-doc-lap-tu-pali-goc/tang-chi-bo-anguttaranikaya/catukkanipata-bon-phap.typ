@@ -1303,11 +1303,11 @@ Không bằng một phần mười sáu."
 
 === AN 4.63. Phạm Thiên (Brahmasuttaṃ)
 
-#super[1] "Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có Phạm thiên. Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có bậc thầy đầu tiên. Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có thiên thần đầu tiên. Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có bậc đáng cúng dường.
+#super[1] "Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có Phạm thiên. Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có bậc thầy thuở trước. Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có thiên thần thuở trước. Này các thầy, những gia đình nào mẹ cha được con cái tôn kính ở nhà, những gia đình ấy có bậc đáng cúng dường.
 
-Này các thầy, 'Phạm thiên' là tên gọi của mẹ cha. Này các thầy, 'bậc thầy đầu tiên' là tên gọi của mẹ cha. Này các thầy, 'thiên thần đầu tiên' là tên gọi của mẹ cha. Này các thầy, 'bậc đáng cúng dường' là tên gọi của mẹ cha. Vì sao? Này các thầy, mẹ cha có ân lớn, nuôi dưỡng con cái, dưỡng dục, chỉ bày thế gian này."
+Này các thầy, 'Phạm thiên' là tên gọi của mẹ cha. Này các thầy, 'bậc thầy thuở trước' là tên gọi của mẹ cha. Này các thầy, 'thiên thần thuở trước' là tên gọi của mẹ cha. Này các thầy, 'bậc đáng cúng dường' là tên gọi của mẹ cha. Vì sao? Này các thầy, mẹ cha có ân lớn, nuôi dưỡng con cái, dưỡng dục, chỉ bày thế gian này."
 "Mẹ cha được gọi là Phạm thiên, \
-Được gọi là bậc thầy đầu tiên; \
+Được gọi là bậc thầy thuở trước; \
 Đáng cúng dường đối với con cái, \
 Thương xót đàn con. \
 Vì vậy bậc trí hãy đảnh lễ, \
@@ -1964,7 +1964,7 @@ Này các thầy, khi Tỷ-kheo, vì đã ly tham, tâm không nhiễm nơi các
 
 === AN 4.121. Tự Trách (Attānuvādasuttaṃ)
 
-#super[1] Này các thầy, có bốn sự sợ hãi này. Những gì là bốn? Sợ tự trách, sợ người khác trách, sợ hình phạt, sợ ác thú.
+#super[1] Này các thầy, có bốn sự sợ hãi này. Những gì là bốn? Sợ tự trách, sợ người khác trách, sợ hình phạt, sợ đọa xứ.
 
 Này các thầy, thế nào là sợ tự trách? Ở đây, này các thầy, có người suy xét: “Nếu ta làm ác hạnh về thân, về lời nói, về ý, thì làm sao bản thân ta không trách ta về giới?” Người ấy vì sợ tự trách nên từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ tự trách.
 
@@ -1974,7 +1974,7 @@ Này các thầy, thế nào là sợ hình phạt? Ở đây, này các thầy,
 
 Người ấy nghĩ: “Do những nghiệp ác như vậy mà vua chúa bắt kẻ trộm cướp, kẻ gây tội ác rồi áp dụng nhiều hình phạt khác nhau: đánh bằng roi, đánh bằng gậy, đánh bằng côn; chặt tay, chặt chân, chặt cả tay lẫn chân; cắt tai, cắt mũi, cắt cả tai lẫn mũi; nấu trong vạc, cạo đầu sáng loáng như vỏ sò, banh miệng nhét lửa như miệng quỷ La-hầu, đốt tay như ngọn đuốc, lột da từ cổ xuống thành dải như áo tơi cỏ, trói vào cọc như dê, móc thịt bằng lưỡi câu, khoét từng miếng thịt tròn như đồng tiền, rạch da tẩm nước muối cho ăn mòn, xoay trên chốt cối đến gãy xương, trải nằm trên đệm rơm rồi đốt, tưới dầu sôi lên người, cho chó dữ cắn xé, đóng cọc nhọn xuyên người khi còn sống, dùng gươm chặt đầu. Nếu ta cũng làm một nghiệp ác như vậy, vua chúa cũng sẽ bắt ta rồi áp dụng những hình phạt tương tự.” Người ấy vì sợ hình phạt nên không đi cướp đoạt tài sản của người khác. Từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ hình phạt.
 
-Này các thầy, thế nào là sợ ác thú? Ở đây, này các thầy, có người suy xét: “Thân ác hạnh có quả báo xấu ác trong đời sau; khẩu ác hạnh có quả báo xấu ác trong đời sau; ý ác hạnh có quả báo xấu ác trong đời sau. Nếu ta làm ác hạnh về thân, về lời nói, về ý, thì làm sao ta tránh khỏi, sau khi thân hoại mạng chung, sinh vào cõi dữ, ác thú, đọa xứ, địa ngục?” Người ấy vì sợ ác thú nên từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ ác thú. Này các thầy, đó là bốn sự sợ hãi.
+Này các thầy, thế nào là sợ đọa xứ? Ở đây, này các thầy, có người suy xét: “Thân ác hạnh có quả báo xấu ác trong đời sau; khẩu ác hạnh có quả báo xấu ác trong đời sau; ý ác hạnh có quả báo xấu ác trong đời sau. Nếu ta làm ác hạnh về thân, về lời nói, về ý, thì làm sao ta tránh khỏi, sau khi thân hoại mạng chung, sinh vào cõi dữ, ác thú, đọa xứ, địa ngục?” Người ấy vì sợ đọa xứ nên từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ đọa xứ. Này các thầy, đó là bốn sự sợ hãi.
 
 === AN 4.122. Sợ Sóng (Ūmibhayasuttaṃ)
 
@@ -2096,7 +2096,7 @@ Này các thầy, người nào chưa đoạn hạ phần kiết sử, chưa đo
 
 Này các thầy, người nào đã đoạn hạ phần kiết sử, chưa đoạn kiết sử đưa đến tái sinh, chưa đoạn kiết sử đưa đến hữu? Bậc thượng lưu đi đến Sắc Cứu Kính thiên (Akaniṭṭha). Này các thầy, người này đã đoạn hạ phần kiết sử, chưa đoạn kiết sử đưa đến tái sinh, chưa đoạn kiết sử đưa đến hữu.
 
-Này các thầy, người nào đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, chưa đoạn kiết sử đưa đến hữu? Bậc nhập Niết-bàn giữa chừng. Này các thầy, người này đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, chưa đoạn kiết sử đưa đến hữu.
+Này các thầy, người nào đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, chưa đoạn kiết sử đưa đến hữu? Bậc Trung Bát-niết-bàn. Này các thầy, người này đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, chưa đoạn kiết sử đưa đến hữu.
 
 Này các thầy, người nào đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, đã đoạn kiết sử đưa đến hữu? Bậc A-la-hán. Này các thầy, người này đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, đã đoạn kiết sử đưa đến hữu. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 

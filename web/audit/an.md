@@ -127,3 +127,16 @@ Ghi chú: các chỗ khác như “Ly- xa”, “Mạt- la”, “Diệm-mâu- n
 Nghi vấn chưa sửa: 4.114 và 5.139 dịch `bheripaṇavasaṅkhatiṇavaninnādasadda` thành nhiều âm thanh (“tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ, tiếng reo hò” / “tiếng trống, chập chõa, tù và, tiếng reo hò vang dội”), trong khi Sujato ghi “drums, kettledrums, horns, and cymbals”. Cần thống nhất cách dịch `tiṇava` trước khi sửa; ghi nhận, chưa sửa. Các bài 5.176, 5.196, 4.131, 4.136, 4.138, 4.203, 4.205, 4.237–238, 5.49, 5.57–58, 5.68, 5.75, 5.155–156, 5.192–195 đã đối chiếu, không thấy lỗi nghĩa đủ chắc chắn để sửa.
 
 Còn lại cần đọc thủ công từng câu phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 3)
+
+Đối chiếu thêm các đơn vị chương 4–11: 4.57, 4.63, 4.85, 4.121, 4.131, 4.147; 5.143, 5.251, 5.253; 6.55–56, 6.58, 6.60, 6.62–63; 7.96–7.614; 8.20, 8.51. Nguồn: `root/pli/ms/sutta/an` và `translation/en/sujato/sutta/an`; đối chiếu chéo các bài cùng công thức trong AN và Itivuttaka 106.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.63 | `pubbācariyā` và `pubbadevatā` dịch thành “bậc thầy đầu tiên / thiên thần đầu tiên”; `pubba` ở đây là “thuở trước”, không phải “đầu tiên” | Pāli `an4.63:1.2–1.3`, `2.2–2.3`, Sujato “first tutors / elder gods”; Itivuttaka 106 dùng “bậc thầy thuở trước / thiên thần thuở trước” | Sửa thành “bậc thầy thuở trước” và “thiên thần thuở trước” (5 chỗ) |
+| 4.121 | `duggatibhaya` dịch thành “sợ ác thú”; nghĩa là sợ đọa xứ, không chỉ sợ thú dữ | Pāli `an4.121:1.3`, `6.1`, Sujato “fear of rebirth in a bad place”; AN 9.5 dùng “sợ đọa xứ” cho cùng từ | Sửa thành “sợ đọa xứ” (4 chỗ) |
+| 4.131 | `antarāparinibbāyī` dịch thành “Bậc nhập Niết-bàn giữa chừng”, lệch thuật ngữ đã thống nhất AN 7.16–7.19 và 9.12 | Pāli `an4.131:7.2`, Sujato “one extinguished between one life and the next”; đối chiếu AN 7.16–7.19 | Sửa thành “Bậc Trung Bát-niết-bàn” |
+| 5.143 | `antarākathā` dịch thành “câu chuyện phụ” (chuyện phụ), sai nghĩa “câu chuyện đang dở/còn dang dở” | Pāli `an5.143:1.3`, `4.4–4.5`, Sujato “what conversation was left unfinished?” | Sửa thành “câu chuyện” (3 chỗ) |
+
+Nghi vấn chưa sửa: 6.60 có tên nhân vật `Citta Hatthisāriputta` được Việt hóa “Citta Hat-hi-sa-li-bu-đa (Hatthisāriputta)” lần đầu, sau đó giữ Pali; các tên khác trong repo (DN 9, MN 50) cũng dùng biến thể này, nên chưa đổi. 8.20 và 8.51 đối chiếu Pali/Sujato không thấy lỗi chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
