@@ -168,9 +168,8 @@ Thế Tôn đáp: \
 "Họ không sầu muộn về quá khứ, \
 không mong cầu về tương lai; \
 Họ sống với hiện tại, \
-do đó dung sắc của họ sáng đẹp." \
-Chư thiên nói tiếp: \
-"Do sự mong cầu về tương lai \
+do đó dung sắc của họ sáng đẹp. \
+Do sự mong cầu về tương lai \
 và sầu muộn về quá khứ, \
 nên kẻ ngu khô héo dần — \
 như cây lau xanh bị cắt đứt."
@@ -266,12 +265,12 @@ niềm vui ấy hiện đến với tôi."
 ==== Kinh 1.16. Ngủ Nghê Và Lười Nhác (Niddātandīsuttaṃ)
 
 #super[1] Chư thiên nói: \
-"Ngủ nghê, lười nhác, uể oải, \
+"Ngủ nghê, lười nhác, ngáp dài, \
 bất mãn, buồn ngủ sau bữa ăn — \
 Do những điều ấy, con đường Thánh \
 không hiển lộ cho con người ở đây." \
 Thế Tôn đáp: \
-"Ngủ nghê, lười nhác, uể oải, \
+"Ngủ nghê, lười nhác, ngáp dài, \
 bất mãn, buồn ngủ sau bữa ăn — \
 Lấy tinh tấn xua đuổi chúng đi, \
 con đường Thánh mới được thanh tịnh."
@@ -285,8 +284,8 @@ con đường Thánh mới được thanh tịnh."
 nơi mà kẻ ngu bị chùn bước." \
 Thế Tôn đáp: \
 "Nếu không chế ngự được tâm, \
-thì dù chỉ đi trong hạnh Sa-môn bao lâu, \
-người ta cũng chùn bước từng bước một, \
+người ta có thể sống hạnh Sa-môn được bao nhiêu ngày? \
+Người ta sẽ chùn bước từng bước một, \
 làm nô lệ cho các tư duy của mình." \
 "Ai thu tâm lại như con rùa thu các chi vào trong mai, \
 là Tỷ-kheo đã thu nhiếp các tư tưởng; \
@@ -301,7 +300,7 @@ là người biết xấu hổ mà tự chế? \
 Ai tỉnh biết tránh sự chê bai, \
 như con ngựa lành tránh roi vọt?" \
 Thế Tôn đáp: \
-"Những người luôn nhờ lòng xấu hổ tự chế ngự, \
+"Ít người nhờ lòng xấu hổ tự chế ngự, \
 hằng sống tỉnh giác; \
 Đã đạt đến tận cùng của khổ, \
 họ sống thanh thản giữa chốn không bằng phẳng."
@@ -336,8 +335,8 @@ lành thay, Ngài đã thoát khỏi trói buộc."
 
 ==== Kinh 1.20. Sa-mi-đi (Samiddhisuttaṃ)
 
-#super[1] Tôi nghe như vầy: một thuở, Thế Tôn ngụ tại Vương Xá (Rājagaha), trong khu
-rừng Suối nước nóng (Tapodā). Khi ấy, Tôn giả Samiddhi đứng dậy lúc rạng đông, đi đến suối
+#super[1] Tôi nghe như vầy: một thuở, Thế Tôn ngụ tại Vương Xá (Rājagaha), tại
+tịnh xá Suối nước nóng (Tapodā). Khi ấy, Tôn giả Samiddhi đứng dậy lúc rạng đông, đi đến suối
 Tapodā để tắm rửa thân thể. Sau khi tắm rửa thân thể ở suối Tapodā, ngài
 lên bờ, đứng với một y trên người, để cho thân thể khô lại. Khi đêm đã về
 khuya, một chư thiên với dung sắc thù thắng, chiếu sáng khắp cả suối
@@ -370,8 +369,8 @@ gian, đến để mà thấy, có khả năng hướng thượng, được ngư
 giác hiểu?" \
 Tôn giả Samiddhi đáp: "Này hiền giả, ta mới xuất gia không bao lâu, mới
 đến với pháp và luật này. Ta không có thể trình bày rộng rãi được. Đức
-Thế Tôn ấy — bậc A-la-hán, Chánh Đẳng Giác — đang ngụ tại Rājagaha, trong
-khu rừng Tapodā. Hãy đến hỏi Thế Tôn ấy về ý nghĩa này. Thế Tôn trả lời
+Thế Tôn ấy — bậc A-la-hán, Chánh Đẳng Giác — đang ngụ tại Rājagaha, tại
+tịnh xá Tapodā. Hãy đến hỏi Thế Tôn ấy về ý nghĩa này. Thế Tôn trả lời
 thế nào, hãy ghi nhớ như vậy." \
 Chư thiên nói: "Này Tỷ-kheo, không dễ gì để chúng ta đến gặp Thế Tôn ấy,
 vì Ngài được các chư thiên đại thần lực khác vây quanh. Nếu Ngài đến gặp
@@ -414,7 +413,7 @@ hướng thượng, được người trí tự mình giác hiểu?" \
 Bạch Thế Tôn, được nói vậy, con nói với chư thiên ấy: "Này hiền giả, ta
 mới xuất gia không bao lâu, mới đến với pháp và luật này. Ta không có thể
 trình bày rộng rãi được. Đức Thế Tôn ấy — bậc A-la-hán, Chánh Đẳng Giác —
-đang ngụ tại Rājagaha, trong khu rừng Tapodā. Hãy đến hỏi Thế Tôn ấy về ý
+đang ngụ tại Rājagaha, tại tịnh xá Tapodā. Hãy đến hỏi Thế Tôn ấy về ý
 nghĩa này. Thế Tôn trả lời thế nào, hãy ghi nhớ như vậy." \
 Bạch Thế Tôn, được nói vậy, chư thiên ấy nói với con: "Này Tỷ-kheo, không
 dễ gì để chúng ta đến gặp Thế Tôn ấy, vì Ngài được các chư thiên đại thần
@@ -423,7 +422,7 @@ chúng ta cũng sẽ đi đến để nghe pháp." \
 Bạch Thế Tôn, nếu lời nói của chư thiên ấy là chân thật, thì chư thiên ấy
 ở ngay đây, không xa. \
 Được nói vậy, chư thiên ấy nói với Tôn giả Samiddhi: "Hỏi đi, này
-Tỷ-kheo; hỏi đi, này Tỷ-kheo, điều mà ta đã đến đây." \
+Tỷ-kheo; hỏi đi, này Tỷ-kheo, vì ta đã đến rồi." \
 Khi ấy, Thế Tôn nói với chư thiên ấy bằng các bài kệ: \
 "Chúng sanh có tưởng về sự có thể diễn đạt, \
 an trú trong sự có thể diễn đạt; \
@@ -490,10 +489,10 @@ Tỷ-kheo hãy sống với niệm, \
 
 ==== Kinh 1.22. Xúc Chạm (Phusatisuttaṃ)
 
-#super[1] "Chạm đến người không chạm đến mình, \
-rồi lại chạm vào từ chỗ ấy; \
-Nên kẻ chạm đến người vô tội \
-sẽ tự chạm vào chính mình." \
+#super[1] "Người không xúc phạm ai thì không bị xúc phạm, \
+nhưng kẻ xúc phạm người khác thì bị xúc phạm trở lại; \
+Vì thế kẻ xúc phạm người vô tội \
+sẽ tự nhận lấy điều ấy." \
 "Ai xúc phạm người không xúc phạm, \
 người trong sạch, không chút nhiễm ô; \
 Điều ác ấy quay lại kẻ ngu, \
@@ -770,7 +769,7 @@ Rồi một vị chư thiên khác bạch Thế Tôn: "Bạch Thế Tôn, lời 
 chúng con là khéo nói?" "Lời của tất cả các ngươi đều khéo nói theo cách
 riêng; nhưng cũng hãy nghe lời của Ta:" \
 "Lòng tin khi bố thí được ca ngợi theo nhiều cách, \
-nhưng pháp cú còn hơn cả bố thí; \
+nhưng lời dạy Chánh pháp còn hơn cả bố thí; \
 Những người hiền thời xưa và thời xưa hơn nữa, \
 đều nhờ trí tuệ mà đạt đến Niết-bàn."
 
@@ -870,19 +869,17 @@ Ai là người không có gì cần loại bỏ? \
 Ai không rơi vào si mê? \
 Ai là bậc trí luôn giữ niệm?" \
 
-Rồi có lời đáp: \
+Thế Tôn đáp: \
 "Đối với Như Lai, vị Phật, \
 đấng thương xót tất cả chúng sanh — \
 Nơi Ngài không có lỗi lầm, không có gì cần loại bỏ; \
 Ngài không rơi vào si mê, \
-chính Ngài là bậc trí luôn giữ niệm." \
-
-Vị chư thiên đầu tiên liền nói: \
-"'Nếu ai không chấp nhận lời xin lỗi của người đã nhận lỗi, \
+chính Ngài là bậc trí luôn giữ niệm. \
+'Nếu ai không chấp nhận lời xin lỗi của người đã nhận lỗi, \
 người ấy còn ôm giữ sân hận trong lòng, nặng về oán ghét, \
 thì chính người ấy tự mang lấy oán thù' — \
-Con không hoan hỷ với oán thù đó; \
-con xin nhận lời xin lỗi của Ngài."
+Ta không hoan hỷ với oán thù đó; \
+Ta nhận lời xin lỗi của các ngươi."
 
 ==== Kinh 1.36. Lòng Tin (Saddhāsuttaṃ)
 
@@ -960,7 +957,7 @@ thương. Những cảm giác đau đớn nơi thân thể sanh lên nơi Thế 
 mạnh mẽ — đau nhức, nhọn, gay gắt, cay đắng, không dễ chịu, không thích
 ý; Thế Tôn chịu đựng những cảm giác ấy với niệm và tỉnh giác, không hề
 phiền não. Rồi Thế Tôn cho trải tấm y bốn lớp, nằm xuống theo thế nằm sư
-tử, nghiêng về phía tay phải, hai chân duỗi thẳng lên nhau, với niệm và
+tử, nghiêng về phía tay phải, chân đặt lên chân, với niệm và
 tỉnh giác.
 
 Khi ấy, bảy trăm vị chư thiên thuộc nhóm Satullapakāyikā, khi đêm đã về
@@ -1147,7 +1144,7 @@ làm sao có thể đi qua được?" \
 phương hướng ấy tên là Không Sợ Hãi, \
 chiếc xe ấy tên là Không Ồn Ào, \
 được ráp bằng những bánh xe Chánh pháp. \
-Lòng hổ ngươi là tay vịn của xe ấy, \
+Lòng hổ thẹn là tay vịn của xe ấy, \
 niệm là tấm màn che chắn; \
 Ta gọi Chánh pháp là người đánh xe, \
 với chánh kiến dẫn đường phía trước. \
@@ -1218,7 +1215,7 @@ Nếu họ được sanh làm người, họ sẽ sanh vào gia đình giàu có
 Áo mặc, cơm ăn, niềm vui, thú tiêu khiển — \
 những thứ ấy họ đạt được không khó khăn. \
 Đối với tài sản do người khác tích lũy, \
-họ hưởng dụng một cách tự tại như vị vua; \
+họ hưởng dụng một cách tự tại như chư thiên Tự tại; \
 Quả báo ấy ngay trong đời này, và đời sau là cõi lành."
 
 ==== Kinh 1.50. Người Thợ Gốm Gha-thi-ca-la (Ghaṭīkārasuttaṃ)
@@ -1550,7 +1547,7 @@ khói là dấu hiệu của lửa. \
 Vua là dấu hiệu của quốc độ, \
 chồng là dấu hiệu của người nữ."
 
-==== Kinh 1.73. Tâm (Vittasuttaṃ)
+==== Kinh 1.73. Tài Sản (Vittasuttaṃ)
 
 #super[1] "Cái gì là tài sản quý nhất của người, \
 cái gì khéo tu tập đem lại an vui? \
@@ -1579,7 +1576,7 @@ Tăng chúng là tốt nhất trong những loài đi lại, \
 ==== Kinh 1.75. Sợ Hãi (Bhītāsuttaṃ)
 
 #super[1] "Vì đâu muôn người ở đây sợ hãi, \
-con đường tới bao cảnh giới đã được nói ra? \
+khi con đường đã được dạy qua nhiều phương diện? \
 Con hỏi Ngài, Cù-đàm (Gotama), bậc trí tuệ rộng lớn: \
 an trú nơi đâu thì không sợ đời sau?" \
 "Khéo hướng lời nói và tâm ý cho đúng, \
@@ -1638,7 +1635,7 @@ Bậc Sa-môn ấy, khi trở lại nhiều lần, \
 
 ==== Kinh 1.78. Dục (Kāmasuttaṃ)
 
-#super[1] "Vì mong cầu điều gì mà chớ cho đi, \
+#super[1] "Người mong cầu điều tốt lành chớ cho đi điều gì, \
 điều gì phàm nhân chớ buông bỏ? \
 Điều gì tốt thì nên nói ra, \
 điều gì xấu thì chớ nói ra?" \
@@ -1666,7 +1663,7 @@ như chim mắc vào lưới."
 
 #super[1] "Cái gì là ánh sáng ở đời, \
 cái gì là kẻ thức giấc ở đời? \
-Cái gì là sinh kế của người sống bằng nghề, \
+Ai là bạn đồng lao của người sống bằng nghề, \
 cái gì là lối đi của họ? \
 Cái gì nuôi dưỡng cả người lười và người siêng, \
 như mẹ nuôi con? \
@@ -1674,7 +1671,7 @@ Chúng sanh nương tựa đất \
 sống nhờ nơi cái gì?" \
 "Tuệ là ánh sáng ở đời, \
 niệm là kẻ thức giấc ở đời. \
-Bò là sinh kế của người sống bằng nghề, \
+Bò là bạn đồng lao của người sống bằng nghề, \
 việc cày ruộng là lối đi của họ. \
 Mưa nuôi dưỡng cả người lười và người siêng, \
 như mẹ nuôi con. \
@@ -1686,7 +1683,7 @@ sống nhờ nơi mưa."
 #super[1] "Ai ở đời sống không tranh chấp, \
 đời sống của ai không hư hoại? \
 Ai ở đây hiểu rõ ước muốn, \
-ai luôn xứng đáng được cúng dường? \
+ai luôn sống làm chủ chính mình? \
 Ai mà mẹ, cha và anh em \
 đảnh lễ khi người ấy đã an lập? \
 Ai đây, dù sanh thấp kém, \
@@ -1694,7 +1691,7 @@ Ai đây, dù sanh thấp kém, \
 "Các Sa-môn ở đời sống không tranh chấp, \
 đời sống của các Sa-môn không hư hoại. \
 Các Sa-môn hiểu rõ ước muốn, \
-các Sa-môn luôn xứng đáng được cúng dường. \
+các Sa-môn luôn sống làm chủ chính mình. \
 Bậc Sa-môn, khi đã an lập, \
 được mẹ, cha và anh em đảnh lễ. \
 Bậc Sa-môn đây, dù sanh thấp kém, \

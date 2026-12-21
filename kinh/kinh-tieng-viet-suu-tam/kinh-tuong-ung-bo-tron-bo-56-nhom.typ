@@ -171,7 +171,7 @@ thương con, Của nào bằng bò nhà, Sáng nào bằng mặt trời, Nướ
 biển cả.
 
 \(Thế Tôn): Thương ai bằng thương mình, Của nào bằng lúa gạo, Sáng nào
-bằng trí tuệ, Nước nào hơn mưa rào .
+bằng trí tuệ, Nước nào hơn mưa rào.
 
 === IV. Giai Cấp Sát Ðế Lỵ (Tạp 36.15 Sát-lỵ, Ðại 2,263b) (S.i,6)
 Giữa các hàng hai chân, Sát-lỵ là tối thắng, Giữa các loài bốn chân, Bò
@@ -275,7 +275,7 @@ khả năng hướng thượng, chỉ người trí mới tự mình giác hiể
 #super[7] -- Này Hiền giả, tôi là người mới xuất gia, mới đến đây không bao lâu.
   Tôi không thể giải thích rộng rãi cho Ông pháp và luật này. Nhưng Thế
   Tôn, bậc A-la-hán, Chánh Ðẳng Giác nay ở Ràjagaha (Vương Xá) tại tịnh
-  xá Tapoda (Suối nước nóng) hãy đi đến
+  xá Tapoda (Suối nước nóng). Hãy đi đến
 
 Thế Tôn và hỏi ý nghĩa này. Thế Tôn trả lời cho Ông như thế nào, hãy như
 vậy thọ trì.
@@ -347,7 +347,7 @@ bao nhiêu.
 
 #super[17] Khi được nói vậy, vị Thiên ấy nói với Tôn giả Samiddhi như sau:
 
--- Hãy hỏi đi, Tỷ-kheo! Hãy hỏi đi, Tỷ- kheo! Tôi đã đến rồi.
+-- Hãy hỏi đi, Tỷ-kheo! Hãy hỏi đi, Tỷ-kheo! Tôi đã đến rồi.
 
 #super[18] Rồi Thế Tôn nói lên bài kệ với vị Thiên ấy: Chúng sanh được hiểu biết,
   Những điều được nói lên, Và chấp trước thái độ, Trên những điều được
@@ -532,7 +532,7 @@ dạy.
 === II. Xan Tham
 \(Tạp, Ðại 2,354c) (Biệt Tạp, Ðại 2,473b) (S.i,18)
 
-#super[1] Một thời Thế Tôn trú ơ ủ Sà vatthi, Jetavana, tại vườn ông
+#super[1] Một thời Thế Tôn trú ở Sàvatthi, Jetavana, tại vườn ông
   Anàthapindika.
 
 #super[2] Rồi rất nhiều quần tiên Satullapa, sau khi đêm đã gần mãn, với dung
@@ -599,7 +599,7 @@ lễ Thế Tôn rồi đứng một bên.
   Lành thay sự bố thí! Kính thưa bậc Tôn giả. Vì xan tham, phóng dật,
   Như vậy không bố thí, Ai ước mong công đức, Có trí nên bố thí.
 
-#super[4] Rồi một vị Thiên khác nói lên lời cảm ứng này trước mặt Thế Tôn: Lành
+#super[4] Rồi một vị Thiên khác nói lên lời cảm hứng này trước mặt Thế Tôn: Lành
   thay sự bố thí, Kính thưa bậc Tôn giả! Nhưng thật tốt lành thay,
 
 Bố thí trong thiếu thốn! Kẻ ít, vui san sẻ, Kẻ nhiều khó, đem cho, Bố
@@ -689,7 +689,7 @@ như vậy. Này Tỷ-kheo khất sĩ, Nếu họ biết Chánh pháp, Ðoạn t
 hoặc, Họ trở thành giải thoát.
 
 === V. Hiềm Trách Thiên (S.i,23)
-#super[1] Một thời Thế Tôn ở Sàvatthi (Xá- vệ), Jetavana (Thắng Lâm), tại vườn
+#super[1] Một thời Thế Tôn ở Sàvatthi (Xá-vệ), Jetavana (Thắng Lâm), tại vườn
   ông Anàthapindika (Cấp Cô Ðộc).
 
 #super[2] Rồi rất nhiều quần tiên Ujjhànasannà (Hiềm trách thiên), sau khi đêm
@@ -726,7 +726,7 @@ lỗi lầm là lỗi lầm để gìn giữ trong tương lai.
   nhận, Tội lỗi được phát lộ, Nội phẫn, ưa sân hận, Hận thù càng kiên
   chặt. Nếu không có tội lỗi, Ở đây không lầm lạc, Hận thù không thể
   tiêu. Do gì xem là thiện? Với ai không tội lỗi? Với ai không lầm lạc?
-  Ai không bị si mê? Ai kẻ tri thường niệm?
+  Ai không bị si mê? Ai kẻ trí thường niệm?
 
 \(Thế Tôn): Như Lai, bậc Giác Ngộ, Thương xót mọi hữu tình,
 
@@ -756,7 +756,7 @@ thắng lạc.
 
 === VII. Tụ Hội (S.i,26) - (Tạp, Ðại 2.323a) (Biệt Tạp, Ðại 2.411a) (S.i,26) (D. 20 Mahàsamaya, Trường, Ðại 1,79b - 81b)
 #super[1] Như vầy tôi nghe. Một thời Thế Tôn ở giữa dòng họ Sakka (Thích-ca),
-  tại Kapilavatthu (Ca- tỳ-la-vệ), ở rừng Ðại Lâm, cùng với đại chúng
+  tại Kapilavatthu (Ca-tỳ-la-vệ), ở rừng Ðại Lâm, cùng với đại chúng
   Tỷ-kheo khoảng 500 vị, tất cả là bậc A-la-hán. Và chư Thiên ở mười
   phương thế giới phần lớn cũng thường tập hội để chiêm ngưỡng Thế Tôn
   và chúng Tỷ-kheo.
@@ -1088,7 +1088,7 @@ luân hồi, Ðau khổ, người sợ hãi.
 -- Cái gì sanh thành người? Cái gì luôn dong ruỗi? Cái gì chịu luân hồi?
 Vì đâu, không giải thoát?
 
--- Ái dục sanh thành người, Chính tâm luôn rong ruỗi, Chúng sanh chịu
+-- Ái dục sanh thành người, Chính tâm luôn dong ruỗi, Chúng sanh chịu
 luân hồi, Vì khổ, không giải thoát.
 
 === VII. Sanh Nhân
@@ -1205,7 +1205,7 @@ Sát vật gì được lạc? Sát vật gì không sầu? Có một pháp lo�
 Ngài tán đồng sát hại, Tôn giả Gotama? (Thế Tôn): Sát phẫn nộ được lạc,
 Sát phẫn nộ không sầu, Phẫn nộ với độc căn, Với vị ngọt tối thượng, Pháp
 ấy, bậc Thánh Hiền, Tán đồng sự sát hại. Sát pháp ấy không sầu, Này
-(Hiền giả) Thiên nhân .
+(Hiền giả) Thiên nhân.
 
 === II. Cỗ Xe (S.i,41)
 -- Cỗ xe hiện tướng gì? Ngọn lửa hiện tướng gì? Vương quốc hiện tướng
