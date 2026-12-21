@@ -295,13 +295,13 @@ Rồi Tôn giả Sāriputta khất thực ở Sāvatthī xong, sau buổi ăn, t
 
 Này Sāriputta, có chín hạng người này còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc. Chín hạng nào?
 
-Ở đây, này Sāriputta, có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Trung gian Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ nhất còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Ở đây, này Sāriputta, có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Trung Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ nhất còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Tổn hại Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ hai còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Sinh Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ hai còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Vô hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ ba còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Vô Hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ ba còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Hữu hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ tư còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Hữu Hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ tư còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
 
 Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Thượng lưu, đi đến Sắc Cứu Kính thiên (Akaniṭṭha). Này Sāriputta, đây là hạng người thứ năm còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
 

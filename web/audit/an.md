@@ -97,3 +97,18 @@ Ghi chú: các khác biệt như tên Việt hóa, cách viết `Saṃ`/`Saṅ`,
 | 7.95, 7.96–7.614 | Bốn hạng Bát-niết-bàn bị dịch sai: `antarāparinibbāyī` → “Trung gian Niết-bàn”, `upahaccaparinibbāyī` → “Tổn hại Niết-bàn”, `asaṅkhāraparinibbāyī` → “Vô hành Niết-bàn”, `sasaṅkhāraparinibbāyī` → “Hữu hành Niết-bàn” | Pāli `an7.95`, `an7.96–7.614`; Sujato “between one life and the next / upon landing / without extra effort / with extra effort”; đối chiếu AN 7.16–7.19 | Sửa theo thuật ngữ AN 7.16–7.19: “Trung Bát-niết-bàn”, “Sinh Bát-niết-bàn”, “Vô Hành Bát-niết-bàn”, “Hữu Hành Bát-niết-bàn” |
 
 Ghi chú: đã giữ cách diễn đạt cứng nhưng không đảo nghĩa, ví dụ “vốn có tánh chết” (AN 4.184). Chưa ghi nhận nghi vấn cần sửa thêm ở mức chắc chắn. Còn lại cần đọc thủ công từng câu các chương 4–11 (1.199 đơn vị), nhất là các bài dài 3.60, 3.65, 3.70, 3.91, 3.100, 3.102, 4.238, 5.49, 5.68, 5.139, 5.196, 7.16–7.19, 7.35, 8.20, 9.36, 10.172, 10.217–10.218, 10.223–10.224; chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp)
+
+Tiếp tục đối chiếu `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an` và bản Việt cho các đơn vị chương 4–11 còn lại. Lượt này đọc thủ công từng câu các nhóm chính: Bốn Pháp 4.17–74, 4.85–100, 4.124–140, 4.151–171, 4.184–258, 4.263–273; Năm Pháp 5.49, 5.58, 5.68, 5.139, 5.181–196; Sáu Pháp 6.30, 6.57, 6.92–94; Bảy Pháp 7.16–21, 7.28–35, 7.61, 7.74, 7.86–91; Tám Pháp 8.19–20, 8.46–47, 8.52, 8.57–60; Chín Pháp 9.12, 9.36, 9.44, 9.48; Mười Pháp 10.20, 10.106, 10.108, 10.120, 10.172, 10.174, 10.217–218, 10.223–224; Mười Một Pháp 11.502–981. Các đơn vị còn lại vẫn được quét tự động nhưng chưa đọc thủ công từng câu.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.234 | Trong bài Đức Phật nói với Bà-la-môn Sikhāmoggallāna, bản Việt đổi cách xưng hô trong bốn đoạn định nghĩa nghiệp thành “này các thầy” (5 chỗ), trái với Pāli dùng `brāhmaṇa` | Pāli `an4.234:4.2`, `5.2`, `6.2`, `7.2`, `7.3`; Sujato “Brahmin” | Sửa thành “này Bà-la-môn” |
+| 5.192 | Giai cấp thứ ba ghi “Vesya”, trong khi Pāli `vessī / vessa` và AN 5.196, 8.19, 8.20 dùng “Vessa” | Pāli `an5.192` `vessiṁ`, `vessimpi`; Sujato “peasant” | Sửa thành “Vessa” (2 chỗ), đồng bộ AN 5.196 |
+| 6.94 | `aññaṁ satthāraṁ uddisituṁ` dịch thành “chỉ một đạo sư khác” (sai nghĩa chỉ định) | Pāli `an6.94`, Sujato “dedicate themselves to another teacher”; đối chiếu AN 1.276 | Sửa thành “tôn xưng một bậc đạo sư khác” |
+| 7.61 | “Ta cũng không không tán thán” trùng phủ định, khó hiểu; Pāli `na panāhaṁ … na vaṇṇayāmi` nghĩa “không phải không tán thán” | Pāli `an7.61:11.6`, Sujato “Nor do I criticize all kinds of closeness” | Sửa thành “Ta cũng không phải không tán thán” |
+| 9.12 | Bốn hạng Bát-niết-bàn dùng thuật ngữ cũ “Trung gian / Tổn hại / Vô hành / Hữu hành Bát-niết-bàn” | Pāli `an9.12` `antarāparinibbāyī`, `upahaccaparinibbāyī`, `asaṅkhāraparinibbāyī`, `sasaṅkhāraparinibbāyī`; đối chiếu AN 7.16–7.19 | Sửa theo thuật ngữ AN 7.16–7.19: “Trung / Sinh / Vô Hành / Hữu Hành Bát-niết-bàn” |
+| 10.20, 10.93, 10.95, 10.96 | “Như Lai không tồn tại cũng không không tồn tại sau khi chết” (10 chỗ) trùng phủ định, khó hiểu cho `neva hoti na na hoti tathāgato paraṁ maraṇā` | Pāli `an10.20`, `an10.93`, `an10.95`, `an10.96`; Sujato “A Realized One neither still exists nor no longer exists after death” | Sửa thành “cũng không phải không tồn tại sau khi chết” |
+
+Ghi chú: các chỗ khác như “Ly- xa”, “Mạt- la”, “Diệm-mâu- na”, “Ni kiền tử” là biến thể tên phiên âm đã có trong toàn repo; không sửa tự ý theo quy ước giữ tên hiện có. Còn lại cần đọc thủ công từng câu phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.

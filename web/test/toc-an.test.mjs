@@ -183,3 +183,31 @@ test("AN 3-10 reviewed passages keep corrected wording", async () => {
   assert.ok(ten.includes("Ma-ha Ca-chiên-diên"));
   assert.ok(!ten.includes("Ma- ha"));
 });
+
+test("AN 4-10 reviewed passages keep corrected wording", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const four = read("catukkanipata-bon-phap.typ");
+  const five = read("pancakanipata-nam-phap.typ");
+  const six = read("chakkanipata-sau-phap.typ");
+  const seven = read("sattakanipata-bay-phap.typ");
+  const nine = read("navakanipata-chin-phap.typ");
+  const ten = read("dasakanipata-muoi-phap.typ");
+  const four234 = four.slice(four.indexOf("=== AN 4.234."), four.indexOf("=== AN 4.235."));
+  assert.ok(four234.includes("nghiệp đen, quả đen? Ở đây, này Bà-la-môn"));
+  assert.ok(!four234.includes("này các thầy"));
+  assert.ok(four234.includes("— này Bà-la-môn, đây được gọi là nghiệp không đen không trắng"));
+  assert.ok(five.includes("Sát-đế-lỵ, Vessa, Thủ-đà"));
+  assert.ok(!five.includes("Vesya"));
+  assert.ok(six.includes("tôn xưng một bậc đạo sư khác"));
+  assert.ok(!six.includes("chỉ một đạo sư khác"));
+  assert.ok(seven.includes("không phải không tán thán"));
+  assert.ok(!seven.includes("không không tán thán"));
+  assert.ok(nine.includes("bậc Trung Bát-niết-bàn"));
+  assert.ok(nine.includes("bậc Sinh Bát-niết-bàn"));
+  assert.ok(nine.includes("bậc Vô Hành Bát-niết-bàn"));
+  assert.ok(nine.includes("bậc Hữu Hành Bát-niết-bàn"));
+  assert.ok(!nine.includes("Tổn hại Bát-niết-bàn"));
+  assert.ok(ten.includes("không tồn tại cũng không phải không tồn tại sau khi chết"));
+  assert.ok(!ten.includes("không không tồn tại"));
+});

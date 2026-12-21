@@ -1942,7 +1942,7 @@ Này các thầy, đoạn trừ sáu pháp thì có thể chứng ngộ sự th�
 
 === AN 6.94. Chỗ Không Thể (3) (Tatiyaabhabbaṭṭhānasuttaṃ)
 
-#super[1] "Này các thầy, có sáu chỗ không thể này. Sáu chỗ nào? Người thành tựu kiến không thể đoạt mạng mẹ, không thể đoạt mạng cha, không thể đoạt mạng A-la-hán, không thể với tâm độc ác làm Như Lai chảy máu, không thể phá Tăng, không thể chỉ một đạo sư khác. Này các thầy, đó là sáu chỗ không thể."
+#super[1] "Này các thầy, có sáu chỗ không thể này. Sáu chỗ nào? Người thành tựu kiến không thể đoạt mạng mẹ, không thể đoạt mạng cha, không thể đoạt mạng A-la-hán, không thể với tâm độc ác làm Như Lai chảy máu, không thể phá Tăng, không thể tôn xưng một bậc đạo sư khác. Này các thầy, đó là sáu chỗ không thể."
 
 === AN 6.95. Chỗ Không Thể (4) (Catutthaabhabbaṭṭhānasuttaṃ)
 

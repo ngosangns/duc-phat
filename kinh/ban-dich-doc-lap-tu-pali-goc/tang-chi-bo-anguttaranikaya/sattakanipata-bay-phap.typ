@@ -1191,7 +1191,7 @@ Vậy này Moggallāna, cần tu học như vầy: 'Ta sẽ không ngẩng mũi 
 
 Vậy này Moggallāna, cần tu học như vầy: 'Ta sẽ không nói lời tranh cãi.' Này Moggallāna, ngươi cần tu học như vậy. Này Moggallāna, khi có lời tranh cãi, có thể chờ đợi sự nói nhiều; khi nói nhiều thì trạo cử; trạo cử nên không chế ngự; không chế ngự thì tâm xa lìa định.
 
-Này Moggallāna, Ta không tán thán sự thân cận với tất cả. Này Moggallāna, Ta cũng không không tán thán sự thân cận với tất cả. Này Moggallāna, Ta không tán thán sự thân cận với cả cư sĩ lẫn người xuất gia. Còn những trú xứ ít tiếng động, ít ồn ào, không có gió người, thích hợp cho sự ẩn dật của loài người, thích hợp cho độc cư — với những trú xứ như vậy, Ta tán thán sự thân cận."
+Này Moggallāna, Ta không tán thán sự thân cận với tất cả. Này Moggallāna, Ta cũng không phải không tán thán sự thân cận với tất cả. Này Moggallāna, Ta không tán thán sự thân cận với cả cư sĩ lẫn người xuất gia. Còn những trú xứ ít tiếng động, ít ồn ào, không có gió người, thích hợp cho sự ẩn dật của loài người, thích hợp cho độc cư — với những trú xứ như vậy, Ta tán thán sự thân cận."
 
 Được nói vậy, Tôn giả Mahāmoggallāna bạch Thế Tôn: "Bạch Thế Tôn, cho đến mức nào thì vị Tỷ-kheo được gọi là giải thoát do ái diệt tận một cách tóm tắt, là bậc cứu cánh tuyệt đối, an ổn tuyệt đối khỏi các ách phược, Phạm hạnh tuyệt đối, cứu cánh tuyệt đối, tối thắng giữa chư thiên và loài người?"
 
