@@ -161,3 +161,13 @@ Nghi vấn chưa sửa: 7.49, 7.52, 7.55, 10.172, 10.176–177, 10.216–217 đ�
 | 4.167–168, 7.71–72 | Công thức `anupādāya āsavehi cittaṃ vimuccati` dịch “giải thoát khỏi các lậu hoặc, không còn chấp thủ”, biến “không chấp thủ” thành kết quả thay vì phương cách; 13 chỗ | Pāli `an4.167:2.8`, `3.5`, `an4.168:2.8`, `3.5`, `an7.71`, `an7.72:18.5`, Sujato “freed from defilements by not grasping”; quy ước đã sửa ở AN 3.130 | Sửa thành “giải thoát khỏi các lậu hoặc nhờ không chấp thủ” (13 chỗ) |
 
 Nghi vấn chưa sửa: 8.30, 9.36, 9.41 đối chiếu Pali/Sujato chưa thấy lỗi nghĩa chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 6)
+
+Đối chiếu thêm các đơn vị: 3.31; 8.11–8.12, 8.19; 10.27, 10.29–10.30, 10.106, 10.217–10.218, 10.223–10.224. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an`; đối chiếu chéo AN 4.63 cho `pubbācariya`.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 3.31 | `pubbācariyā` dịch thành “bậc thầy đầu tiên” (3 chỗ), lệch quy ước `pubba` = “thuở trước” đã sửa ở AN 4.63 | Pāli `an3.31:1.2`, `1.5`, `2.2`, Sujato “first tutors”; AN 4.63 dùng “bậc thầy thuở trước” | Sửa thành “bậc thầy thuở trước” (3 chỗ) |
+
+Nghi vấn chưa sửa: 10.217–10.218, 10.223–10.224 có bản dịch rút gọn mục lặp theo quy ước `docs/independent-translation-guide.md` mục 4, nội dung liệt kê vẫn đủ; 8.11–8.12, 8.19, 10.27, 10.29–10.30, 10.106 không thấy lỗi nghĩa chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.

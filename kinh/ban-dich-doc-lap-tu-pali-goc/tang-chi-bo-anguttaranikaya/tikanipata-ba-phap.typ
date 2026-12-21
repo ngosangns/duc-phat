@@ -499,12 +499,12 @@ người mù và trí úp ngược.
 
 === AN 3.31. Có Phạm Thiên (Sabrahmakasuttaṃ)
 
-#super[1] "Này các thầy, những gia đình nào mà cha mẹ được các con tôn kính trong nhà, những gia đình ấy có Phạm thiên. Này các thầy, những gia đình nào mà cha mẹ được các con tôn kính trong nhà, những gia đình ấy có các bậc thầy đầu tiên. Này các thầy, những gia đình nào mà cha mẹ được các con tôn kính trong nhà, những gia đình ấy có các vị đáng cúng dường.
+#super[1] "Này các thầy, những gia đình nào mà cha mẹ được các con tôn kính trong nhà, những gia đình ấy có Phạm thiên. Này các thầy, những gia đình nào mà cha mẹ được các con tôn kính trong nhà, những gia đình ấy có các bậc thầy thuở trước. Này các thầy, những gia đình nào mà cha mẹ được các con tôn kính trong nhà, những gia đình ấy có các vị đáng cúng dường.
 
-Này các thầy, 'Phạm thiên' là tên gọi của cha mẹ. Này các thầy, 'các bậc thầy đầu tiên' là tên gọi của cha mẹ. Này các thầy, 'các vị đáng cúng dường' là tên gọi của cha mẹ. Vì sao? Này các thầy, cha mẹ làm nhiều lợi ích cho con cái, nuôi nấng, dưỡng dục, chỉ bày thế gian này.
+Này các thầy, 'Phạm thiên' là tên gọi của cha mẹ. Này các thầy, 'các bậc thầy thuở trước' là tên gọi của cha mẹ. Này các thầy, 'các vị đáng cúng dường' là tên gọi của cha mẹ. Vì sao? Này các thầy, cha mẹ làm nhiều lợi ích cho con cái, nuôi nấng, dưỡng dục, chỉ bày thế gian này.
 
 Cha mẹ được gọi là Phạm thiên, \
-là các bậc thầy đầu tiên; \
+là các bậc thầy thuở trước; \
 đáng được con cái cúng dường, \
 vì thương xót dòng dõi.
 

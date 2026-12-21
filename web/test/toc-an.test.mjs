@@ -267,3 +267,11 @@ test("AN 4 and 7 anupadaya passages use instrumental phrasing", async () => {
   assert.ok(seven.includes("giải thoát khỏi các lậu hoặc nhờ không chấp thủ"));
   assert.ok(!seven.includes("lậu hoặc, không còn chấp thủ"));
 });
+
+test("AN 3.31 uses pubbacariya wording aligned with AN 4.63", async () => {
+  const { readFileSync } = await import("node:fs");
+  const three = readFileSync(new URL("../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/tikanipata-ba-phap.typ", import.meta.url), "utf8");
+  const three31 = three.slice(three.indexOf("=== AN 3.31."), three.indexOf("=== AN 3.32."));
+  assert.ok(three31.includes("bậc thầy thuở trước"));
+  assert.ok(!three31.includes("bậc thầy đầu tiên"));
+});
