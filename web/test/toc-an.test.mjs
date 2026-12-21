@@ -123,3 +123,26 @@ test("AN 1, 2 and 3 use SuttaCentral vagga and unit ranges", async () => {
     assert.ok(items.some((item) => item.chapter === chapter && item.start === start && item.end === end), `AN ${chapter}.${start}–${end}`);
   }
 });
+
+test("AN 1 and 2 reviewed passages keep corrected wording", async () => {
+  const { readFileSync } = await import("node:fs");
+  const one = readFileSync(new URL("../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/ekakanipata-mot-phap.typ", import.meta.url), "utf8");
+  const two = readFileSync(new URL("../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/dukanipata-hai-phap.typ", import.meta.url), "utf8");
+  assert.ok(one.includes("như tướng đẹp"));
+  assert.ok(one.includes("như tướng bất tịnh"));
+  assert.ok(one.includes("yếu tố phát khởi, yếu tố ra sức"));
+  assert.ok(one.includes("chỉ hướng tâm đến cái đẹp — đó là giải thoát thứ ba"));
+  assert.ok(one.includes("Diệt thọ tưởng định — đó là giải thoát thứ tám"));
+  assert.ok(one.includes("hư không biến xứ"));
+  assert.ok(one.includes("Sūra Ambaṭṭha"));
+  assert.ok(one.includes("lòng tin do truyền khẩu"));
+  assert.ok(one.includes("vị của ý nghĩa"));
+  assert.ok(two.includes("loài cừu"));
+  assert.ok(two.includes("sống chung với người xấu"));
+  assert.ok(two.includes("sống chung với người tốt"));
+  assert.ok(two.includes("bằng lời hoa mỹ, không phải bằng cách chất vấn"));
+  assert.ok(two.includes("Không biết hổ thẹn, và không biết sợ hãi tội lỗi"));
+  assert.ok(two.includes("Thành tựu về tài vật, và thành tựu về Pháp"));
+  assert.ok(two.includes("bên bờ hồ Ca-đa-ma-đa-ha"));
+  assert.ok(!two.includes("Ma- ha"));
+});

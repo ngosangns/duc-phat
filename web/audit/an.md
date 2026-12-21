@@ -51,3 +51,32 @@ Các khác biệt tên gọi như `Saṃkhitta`/`Saṅkhitta` trước đây và
 - `web/test/toc-an.test.mjs`: xác nhận phủ đủ canon-an, thứ tự, phạm vi và các nhãn đã sửa.
 - Nhánh pali đã thêm đủ 31 heading phẩm của chương 1 theo SuttaCentral; các chương còn lại vẫn giữ trang theo phẩm hoặc gộp bài theo nguồn CST. Nhánh vn giữ trang theo phẩm của bản sưu tầm; chưa tách từng bài. Các khác biệt này được ghi nhận, không làm hỏng liên kết ba bản.
 - Bản Pāli chưa được rà toàn văn; mẫu 191 trang trước đây chỉ xác nhận đoạn ngắn trùng VRI, không chứng minh toàn bộ bài đúng. Chưa đối chiếu toàn bộ 1.874 bài của nhánh new.
+
+## Rà soát theo lô: chương 1 và 2 (lượt 2026-12-22)
+
+Đối chiếu 517 đơn vị của hai nhịp đầu: Một Pháp 323 đơn vị (bài 1.1–1.627, gồm 279 nhóm viết tắt) và Hai Pháp 194 đơn vị (bài 2.1–2.479), với `root/pli/ms/sutta/an` (Mahāsaṅgīti) và `translation/en/sujato/sutta/an` của `bilara-data`. Nguồn: https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms/sutta/an và https://suttacentral.net/an.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 1.11 | “tịnh tướng” cho `subhanimitta`; quy ước mục 5 của `docs/independent-translation-guide.md` chọn “tướng đẹp” | Pāli `an1.11` `subhanimittaṃ`, Sujato “feature of beauty” | Sửa thành “tướng đẹp” |
+| 1.16 | “bất tịnh tướng” cho `asubhanimitta`; làm theo quy ước “tịnh tướng” đã sửa | Pāli `an1.16` `asubhanimittaṃ`, Sujato “feature of ugliness” | Sửa thành “tướng bất tịnh” |
+| 1.18 | “yếu tố tinh cần, yếu tố xuất ly” dịch sai `ārambhadhātu nikkamadhātu`; `nikkama` không phải `nekkhamma` | Pāli `an1.18` `ārambhadhātu nikkamadhātu`, Sujato “initiative, persistence” | Sửa thành “yếu tố phát khởi, yếu tố ra sức” |
+| 1.255 | Tên bị tách đôi `Sūra A-MA-TRÚ (Ambaṭṭha)` cho một nhân vật `sūrambaṭṭha` | Pāli `an1.255` `sūrambaṭṭho`, Sujato “Sūra Ambaṭṭha” | Sửa thành “Sūra Ambaṭṭha” |
+| 1.267 | “khởi lòng tin qua nghe danh tiếng” sai nghĩa `anussavappasannānaṃ`; “Kulaghara” sai `Kuraraghara` | Pāli `an1.267` `anussavappasannānaṃ` `kuraragharikā`, Sujato “whose confidence is based on oral transmission” | Sửa thành “lòng tin do truyền khẩu” và “Cu-la-la-gha-la (Kuraraghara)” |
+| 1.347 | “vị của lợi ích” cho `attharasa` (`attha` = ý nghĩa, không phải lợi ích) | Pāli `an1.347` `attharasassa`, Sujato “taste of the meaning” | Sửa thành “vị của ý nghĩa” (3 chỗ) |
+| 1.447–1.454 | Thiếu giải thoát thứ hai (chỉ hướng đến cái đẹp), đánh số diệt thọ tưởng định thành thứ bảy; thêm đoạn “hướng tâm về sắc bất tịnh” không có trong Pāli | Pāli `an1.447–454` (8 giải thoát: `Rūpī rūpāni passati`, `ajjhattaṃ arūpasaññī`, `subhanteva adhimutto`, …), Sujato 8 items | Sửa đủ 8 giải thoát |
+| 1.455–1.464 | “không biến xứ” dịch sai `ākāsakasiṇa`; `dasakanipata` dùng “hư không biến xứ” | Pāli `an1.463` `ākāsakasiṇaṃ`, Sujato “universal space”; đối chiếu AN 10.26 | Sửa thành “hư không biến xứ” |
+| 2.9 | Danh sách thiếu “loài cừu” (`ajeḷakā` = dê và cừu) | Pāli `an2.9` `ajeḷakā`, Sujato “goats and sheep” | Thêm “loài cừu” |
+| 2.12, 2.13 | Thêm ngoặc vuông `[…]` trong bản dịch (không có trong nguồn) | `docs/independent-translation-guide.md` mục 1–5; Pāli `an2.12`, `an2.13` không có đoạn tương đương | Bỏ ngoặc, giữ câu gọn |
+| 2.37 | “bên bờ sông Ca-đa-ma-đa-ha” — `bhaddasāritīre` (bờ hồ Bhaddasāri), `kaddamadaha` là hồ Kaddama theo Sujato; Pali chính là `bhaddasāritīre` | Pāli `an2.37` `varaṇāyaṃ viharati bhaddasāritīre`, Sujato “on the bank of the Kaddama Lake” | Sửa thành “bên bờ hồ Ca-đa-ma-đa-ha” |
+| 2.37, 2.38 | “Ma- ha Ca-chiên-diên” có khoảng trắng thừa trong tên phiên âm | Quy ước tên phiên âm trong repo; Pāli `mahākaccāna` | Sửa thành “Ma-ha Ca-chiên-diên” |
+| 2.47 | “huấn luyện bằng cách áp đặt” cho `okkācitavinītā` (Sujato “educated in fancy talk”), đối nghĩa `paṭipucchāvinītā` (“bằng cách chất vấn”) | Pāli `an2.47` `okkācitavinītā … nopaṭipucchāvinītā`, Sujato “fancy talk, not questioning” | Sửa thành “bằng lời hoa mỹ, không phải bằng cách chất vấn” |
+| 2.50 | Chèn câu giải thích tiếng Việt trong ngoặc vuông `[Theo đúng khuôn mẫu như kinh trước.]` không có trong nguồn | Pāli `an2.50` `Adhammikā ca parisā dhammikā ca parisā …pe…` | Bỏ ngoặc, thay bằng “với định nghĩa như kinh trước” |
+| 2.62 | “cách sống không an lạc / cách sống an lạc” dịch sai `asantasannivāsa / santasannivāsa` (sống chung với người xấu / người tốt) | Pāli `an2.62` `Asantasannivāsañca … santasannivāsañca` | Sửa toàn bài sang “sống chung với người xấu / người tốt” |
+| 2.92, 2.93 | “Không biết hổ, và không biết thẹn” tách sai `ahirikañca anottappañca` (không biết hổ thẹn, và không biết sợ hãi tội lỗi) | Pāli `an2.92`, `an2.93` `ahirikañca anottappañca` / `hirī ca ottappañca` | Sửa theo mẫu 2.7–2.9 |
+| 2.129 | “Tội còn có thể chữa / không thể chữa” thêm nghĩa không có trong `sāvasesā / anavasesā` (còn dư sót / không còn dư sót) | Pāli `an2.129` `sāvasesā ca āpatti, anavasesā ca āpatti`; Sujato “curable / incurable” nhưng Pāli giải nghĩa literal | Sửa thành “tội còn dư sót / không còn dư sót” (thống nhất 1.152–1.159) |
+| 2.158 | “thần thông” dịch sai `iddhi` (Sujato “successes”) trong ngữ cảnh thành tựu vật chất và Pháp | Pāli `an2.158` `āmisiddhi ca dhammiddhi ca`, Sujato “success in things of the flesh and success in the teaching” | Sửa thành “thành tựu về tài vật / thành tựu về Pháp” |
+
+Ghi chú: các khác biệt như tên Việt hóa, cách viết `Saṃ`/`Saṅ`, các câu kết phẩm, và các đoạn tóm tắt trùng tụng theo mẫu được giữ nguyên. Một số câu văn Pali ngắn hơn bản dịch do giải thích thêm từ ngữ nhưng không làm đảo nghĩa.
+
+Còn lại cần rà: chương 3–11 (1.357 đơn vị), ưu tiên các bài dài thuộc các phẩm có nội dung pháp nghĩa phức tạp (trùng tụng đã phủ phần lớn ở các nhóm viết tắt chưa đọc từng câu). Chưa rà Pali gốc toàn văn.

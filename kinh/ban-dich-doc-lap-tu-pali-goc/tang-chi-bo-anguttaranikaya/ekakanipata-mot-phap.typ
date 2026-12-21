@@ -64,7 +64,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.11
 
-#super[1] "Này các thầy, Ta không thấy một pháp nào khác khiến dục tham chưa sinh thì sinh, đã sinh thì tăng trưởng rộng thêm, như tịnh tướng. Này các thầy, do tác ý không khéo léo với tịnh tướng, dục tham chưa sinh thì sinh, đã sinh thì tăng trưởng rộng thêm."
+#super[1] "Này các thầy, Ta không thấy một pháp nào khác khiến dục tham chưa sinh thì sinh, đã sinh thì tăng trưởng rộng thêm, như tướng đẹp. Này các thầy, do tác ý không khéo léo với tướng đẹp, dục tham chưa sinh thì sinh, đã sinh thì tăng trưởng rộng thêm."
 
 === AN 1.12
 
@@ -84,7 +84,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.16
 
-#super[1] "Này các thầy, Ta không thấy một pháp nào khác khiến dục tham chưa sinh thì không sinh, đã sinh thì được đoạn trừ, như bất tịnh tướng. Này các thầy, do tác ý khéo léo với bất tịnh tướng, dục tham chưa sinh thì không sinh, đã sinh thì được đoạn trừ."
+#super[1] "Này các thầy, Ta không thấy một pháp nào khác khiến dục tham chưa sinh thì không sinh, đã sinh thì được đoạn trừ, như tướng bất tịnh. Này các thầy, do tác ý khéo léo với tướng bất tịnh, dục tham chưa sinh thì không sinh, đã sinh thì được đoạn trừ."
 
 === AN 1.17
 
@@ -92,7 +92,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.18
 
-#super[1] "Này các thầy, Ta không thấy một pháp nào khác khiến hôn trầm thụy miên chưa sinh thì không sinh, đã sinh thì được đoạn trừ, như yếu tố tinh cần, yếu tố xuất ly, yếu tố dũng mãnh. Này các thầy, với người tinh tấn dốc lòng, hôn trầm thụy miên chưa sinh thì không sinh, đã sinh thì được đoạn trừ."
+#super[1] "Này các thầy, Ta không thấy một pháp nào khác khiến hôn trầm thụy miên chưa sinh thì không sinh, đã sinh thì được đoạn trừ, như yếu tố phát khởi, yếu tố ra sức, yếu tố dũng mãnh. Này các thầy, với người tinh tấn dốc lòng, hôn trầm thụy miên chưa sinh thì không sinh, đã sinh thì được đoạn trừ."
 
 === AN 1.19
 
@@ -850,7 +850,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.255
 
-#super[1] "Này các thầy, vị hạng nhất về lòng tin bất động chính là Sūra A-MA-TRÚ (Ambaṭṭha)."
+#super[1] "Này các thầy, vị hạng nhất về lòng tin bất động chính là Sūra Ambaṭṭha."
 
 === AN 1.256
 
@@ -900,7 +900,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.267
 
-#super[1] "Này các thầy, vị hạng nhất về khởi lòng tin qua nghe danh tiếng chính là cận sự nữ Ca-lê (Kāḷī), người ở Kulaghara." (Hết phẩm thứ bảy — hết phẩm Đệ Nhất.)
+#super[1] "Này các thầy, vị hạng nhất về lòng tin do truyền khẩu chính là cận sự nữ Ca-lê (Kāḷī), người ở Cu-la-la-gha-la (Kuraraghara)." (Hết phẩm thứ bảy — hết phẩm Đệ Nhất.)
 
 == 21. Bất Khả (1) (Paṭhamavagga)
 
@@ -1162,7 +1162,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.347
 
-#super[1] "Cũng theo ví dụ như trên, này các thầy, số chúng sinh nếm được vị của lợi ích, vị của Pháp, vị của giải thoát chỉ là số ít, còn số chúng sinh không nếm được vị của lợi ích, vị của Pháp, vị của giải thoát lại nhiều hơn. Vì vậy, này các thầy, các thầy cần tu học như vầy: 'Chúng ta sẽ là người nếm được vị của lợi ích, vị của Pháp, vị của giải thoát.' Này các thầy, các thầy cần tu học như vậy."
+#super[1] "Cũng theo ví dụ như trên, này các thầy, số chúng sinh nếm được vị của ý nghĩa, vị của Pháp, vị của giải thoát chỉ là số ít, còn số chúng sinh không nếm được vị của ý nghĩa, vị của Pháp, vị của giải thoát lại nhiều hơn. Vì vậy, này các thầy, các thầy cần tu học như vầy: 'Chúng ta sẽ là người nếm được vị của ý nghĩa, vị của Pháp, vị của giải thoát.' Này các thầy, các thầy cần tu học như vậy."
 
 === AN 1.348–1.350 (nhóm kinh viết tắt trùng tụng)
 
@@ -1254,11 +1254,11 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.447–1.454 (nhóm kinh viết tắt trùng tụng)
 
-#super[1] "Có sắc, thấy các sắc — đó là giải thoát thứ nhất; không có tưởng về sắc ở nội tâm, hướng tâm về sắc bất tịnh ở ngoại vi — đó là giải thoát thứ hai; vượt qua hoàn toàn các tưởng về sắc, do sự diệt trừ các tưởng đối ngại, không tác ý đến các tưởng sai khác, với ý nghĩ 'hư không là vô biên', chứng đạt và an trú Không vô biên xứ — đó là giải thoát thứ ba; vượt qua hoàn toàn Không vô biên xứ, với ý nghĩ 'thức là vô biên', chứng đạt và an trú Thức vô biên xứ — đó là giải thoát thứ tư; vượt qua hoàn toàn Thức vô biên xứ, với ý nghĩ 'không có gì cả', chứng đạt và an trú Vô sở hữu xứ — đó là giải thoát thứ năm; vượt qua hoàn toàn Vô sở hữu xứ, chứng đạt và an trú Phi tưởng phi phi tưởng xứ — đó là giải thoát thứ sáu; vượt qua hoàn toàn Phi tưởng phi phi tưởng xứ, chứng đạt và an trú Diệt thọ tưởng định — đó là giải thoát thứ bảy."
+#super[1] "Có sắc, thấy các sắc — đó là giải thoát thứ nhất; không có tưởng về sắc ở nội tâm, thấy các sắc ở ngoại vi — đó là giải thoát thứ hai; chỉ hướng tâm đến cái đẹp — đó là giải thoát thứ ba; vượt qua hoàn toàn các tưởng về sắc, do sự diệt trừ các tưởng đối ngại, không tác ý đến các tưởng sai khác, với ý nghĩ 'hư không là vô biên', chứng đạt và an trú Không vô biên xứ — đó là giải thoát thứ tư; vượt qua hoàn toàn Không vô biên xứ, với ý nghĩ 'thức là vô biên', chứng đạt và an trú Thức vô biên xứ — đó là giải thoát thứ năm; vượt qua hoàn toàn Thức vô biên xứ, với ý nghĩ 'không có gì cả', chứng đạt và an trú Vô sở hữu xứ — đó là giải thoát thứ sáu; vượt qua hoàn toàn Vô sở hữu xứ, chứng đạt và an trú Phi tưởng phi phi tưởng xứ — đó là giải thoát thứ bảy; vượt qua hoàn toàn Phi tưởng phi phi tưởng xứ, chứng đạt và an trú Diệt thọ tưởng định — đó là giải thoát thứ tám."
 
 === AN 1.455–1.464 (nhóm kinh viết tắt trùng tụng)
 
-#super[1] "Này các thầy, theo đúng khuôn mẫu như trên, nếu một Tỷ-kheo, dù chỉ trong khoảnh khắc búng ngón tay, tu tập địa biến xứ, thủy biến xứ, hỏa biến xứ, phong biến xứ, biến xứ xanh, biến xứ vàng, biến xứ đỏ, biến xứ trắng, không biến xứ, hay thức biến xứ, vị ấy cũng được gọi như vậy."
+#super[1] "Này các thầy, theo đúng khuôn mẫu như trên, nếu một Tỷ-kheo, dù chỉ trong khoảnh khắc búng ngón tay, tu tập địa biến xứ, thủy biến xứ, hỏa biến xứ, phong biến xứ, biến xứ xanh, biến xứ vàng, biến xứ đỏ, biến xứ trắng, hư không biến xứ, hay thức biến xứ, vị ấy cũng được gọi như vậy."
 
 === AN 1.465–1.474 (nhóm kinh viết tắt trùng tụng)
 
