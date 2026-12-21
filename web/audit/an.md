@@ -140,3 +140,14 @@ Còn lại cần đọc thủ công từng câu phần lớn chương 4–11 (c�
 | 5.143 | `antarākathā` dịch thành “câu chuyện phụ” (chuyện phụ), sai nghĩa “câu chuyện đang dở/còn dang dở” | Pāli `an5.143:1.3`, `4.4–4.5`, Sujato “what conversation was left unfinished?” | Sửa thành “câu chuyện” (3 chỗ) |
 
 Nghi vấn chưa sửa: 6.60 có tên nhân vật `Citta Hatthisāriputta` được Việt hóa “Citta Hat-hi-sa-li-bu-đa (Hatthisāriputta)” lần đầu, sau đó giữ Pali; các tên khác trong repo (DN 9, MN 50) cũng dùng biến thể này, nên chưa đổi. 8.20 và 8.51 đối chiếu Pali/Sujato không thấy lỗi chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 4)
+
+Đối chiếu thêm các đơn vị: 6.55, 6.62; 7.35, 7.49, 7.52, 7.55; 10.172, 10.176–177, 10.216–217. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an`; đối chiếu chéo AN 4.167–168, 7.71 cho công thức `anupādāya`.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 6.55 | `na anupādāya āsavehi cittaṃ vimuccati` dịch thành “tâm chưa giải thoát khỏi các lậu hoặc, không còn chấp thủ”, làm “không còn chấp thủ” thành kết quả thay vì phương cách; 2 chỗ | Pāli `an6.55:1.6`, `3.1`, Sujato “not freed from defilements by not grasping”; AN 4.167–168, 7.71 | Sửa thành “chưa giải thoát khỏi các lậu hoặc nhờ không chấp thủ” (2 chỗ) |
+| 6.62 | `eko parinibbānadhamma` dịch sát là “một người có pháp nhập Niết-bàn”, tối nghĩa | Pāli `an6.62:13.2`, Sujato “one is bound to become extinguished” | Sửa thành “một người sẽ nhập Niết-bàn” |
+
+Nghi vấn chưa sửa: 7.49, 7.52, 7.55, 10.172, 10.176–177, 10.216–217 đối chiếu Pali/Sujato chưa thấy lỗi nghĩa chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.

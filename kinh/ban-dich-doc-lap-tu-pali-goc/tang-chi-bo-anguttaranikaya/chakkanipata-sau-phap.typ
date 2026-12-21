@@ -1230,11 +1230,11 @@ Sát-đế-lỵ, không phóng dật, Dhammika.
 
 #strong[Năm mươi kinh giữa]
 
-#super[1] Tôi nghe như vầy: một thời Thế Tôn trú ở Vương Xá (Rājagaha), trên núi Linh Thứu (Gijjhakūṭa). Lúc bấy giờ Tôn giả Tô-na (Soṇa) trú ở Rājagaha, tại rừng Hàn Lâm (Sītavana). Tôn giả Soṇa đang độc cư thiền tịnh, tâm khởi lên suy nghĩ: "Những đệ tử nào của Thế Tôn sống tinh tấn, ta là một trong những vị ấy. Thế mà tâm ta chưa giải thoát khỏi các lậu hoặc, không còn chấp thủ. Trong gia đình ta có tài sản; có thể thọ hưởng tài sản và làm các việc phước. Chi bằng ta xả giới, trở về đời thấp kém, thọ hưởng tài sản và làm các việc phước."
+#super[1] Tôi nghe như vầy: một thời Thế Tôn trú ở Vương Xá (Rājagaha), trên núi Linh Thứu (Gijjhakūṭa). Lúc bấy giờ Tôn giả Tô-na (Soṇa) trú ở Rājagaha, tại rừng Hàn Lâm (Sītavana). Tôn giả Soṇa đang độc cư thiền tịnh, tâm khởi lên suy nghĩ: "Những đệ tử nào của Thế Tôn sống tinh tấn, ta là một trong những vị ấy. Thế mà tâm ta chưa giải thoát khỏi các lậu hoặc nhờ không chấp thủ. Trong gia đình ta có tài sản; có thể thọ hưởng tài sản và làm các việc phước. Chi bằng ta xả giới, trở về đời thấp kém, thọ hưởng tài sản và làm các việc phước."
 
 Thế Tôn biết tâm tư của Tôn giả Soṇa bằng tâm của mình. Như người lực sĩ duỗi cánh tay đang co, hay co cánh tay đang duỗi, Thế Tôn biến mất trên núi Gijjhakūṭa, hiện ra trước Tôn giả Soṇa tại rừng Sītavana. Thế Tôn ngồi trên chỗ đã soạn. Tôn giả Soṇa đảnh lễ Thế Tôn, ngồi xuống một bên. Thế Tôn nói với Tôn giả Soṇa đang ngồi một bên:
 
-"Này Soṇa, có phải khi độc cư thiền tịnh, tâm ông khởi lên suy nghĩ: 'Những đệ tử nào của Thế Tôn sống tinh tấn, ta là một trong những vị ấy. Thế mà tâm ta chưa giải thoát khỏi các lậu hoặc, không còn chấp thủ. Trong gia đình ta có tài sản; có thể thọ hưởng tài sản và làm các việc phước. Chi bằng ta xả giới, trở về đời thấp kém, thọ hưởng tài sản và làm các việc phước'?"
+"Này Soṇa, có phải khi độc cư thiền tịnh, tâm ông khởi lên suy nghĩ: 'Những đệ tử nào của Thế Tôn sống tinh tấn, ta là một trong những vị ấy. Thế mà tâm ta chưa giải thoát khỏi các lậu hoặc nhờ không chấp thủ. Trong gia đình ta có tài sản; có thể thọ hưởng tài sản và làm các việc phước. Chi bằng ta xả giới, trở về đời thấp kém, thọ hưởng tài sản và làm các việc phước'?"
 
 "Bạch Thế Tôn, đúng vậy."
 
@@ -1611,7 +1611,7 @@ Tôn giả Ānanda đến gặp Thế Tôn, đảnh lễ, ngồi xuống một b
 
 "Cũng vậy, này Ānanda, Ta dùng tâm biết tâm một người: nơi người ấy không còn pháp bất thiện dù nhỏ như đầu sợi lông; người ấy thành tựu những pháp trắng hoàn toàn, không lỗi; ngay trong hiện tại sẽ nhập Niết-bàn. Như vậy, này Ānanda, Như Lai dùng tâm biết tâm người, biết trí về căn của người, biết sự sinh khởi pháp về sau."
 
-"Ở đây, này Ānanda, trong ba người trước, một người không thối đọa, một người thối đọa, một người phải vào đọa xứ, địa ngục. Ở đây, này Ānanda, trong ba người sau, một người thối đọa, một người không thối đọa, một người có pháp nhập Niết-bàn."
+"Ở đây, này Ānanda, trong ba người trước, một người không thối đọa, một người thối đọa, một người phải vào đọa xứ, địa ngục. Ở đây, này Ānanda, trong ba người sau, một người thối đọa, một người không thối đọa, một người sẽ nhập Niết-bàn."
 
 === AN 6.63. Thấu Triệt (Nibbedhikasuttaṃ)
 

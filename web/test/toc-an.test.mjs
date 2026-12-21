@@ -245,3 +245,14 @@ test("AN 4 and 5 reviewed passages keep corrected wording", async () => {
   assert.ok(five143.includes("câu chuyện khởi lên như vầy"));
   assert.ok(!five143.includes("câu chuyện phụ"));
 });
+
+test("AN 6 reviewed passages keep corrected wording", async () => {
+  const { readFileSync } = await import("node:fs");
+  const six = readFileSync(new URL("../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/chakkanipata-sau-phap.typ", import.meta.url), "utf8");
+  const six55 = six.slice(six.indexOf("=== AN 6.55."), six.indexOf("=== AN 6.56."));
+  assert.ok(six55.includes("chưa giải thoát khỏi các lậu hoặc nhờ không chấp thủ"));
+  assert.ok(!six55.includes("lậu hoặc, không còn chấp thủ"));
+  const six62 = six.slice(six.indexOf("=== AN 6.62."), six.indexOf("=== AN 6.63."));
+  assert.ok(six62.includes("một người sẽ nhập Niết-bàn"));
+  assert.ok(!six62.includes("một người có pháp nhập Niết-bàn"));
+});
