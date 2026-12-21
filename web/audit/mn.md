@@ -138,6 +138,92 @@ So với `origin/main`, ba tập bản dịch độc lập có 94 khối khác b
 
 Typst 0.15 bỏ phần nội dung nằm trong `#pad(...)[...]` khi xuất HTML. Bản sưu tầm có 221 khối như vậy (220 khối chứa đoạn `#super`), làm mất nội dung ở 20 bài MN (7, 12, 53, 56, 75, 82, 85, 86, 91, 92, 98, 116, 128, 130–134, 142, 143). `scripts/build-web.py` đổi `#pad(...)[` thành `#block[` trước khi compile; sau khi build lại, MN 98 có 77 số đoạn so với 11 trước sửa, và các bài 7, 12, 56, 105, 122 giữ đủ nội dung. `web/test/toc-mn.test.mjs` kiểm nội dung kệ của MN 98 sau build.
 
+
+## Kế hoạch rà 122 bài còn lại
+
+Ngoài 30 bài mẫu đã đọc lại, 122 bài còn lại được chia thành 25 lô (3–5 bài mỗi lô, theo thứ tự phẩm). Mỗi lô đối chiếu từng đoạn bản độc lập (new) với Pāli Mahāsaṅgīti và Sujato, đồng thời so bản sưu tầm (vn) với bản Minh Châu trong repo; chỉ sửa lỗi nghĩa rõ ràng có nguồn, ghi vào bảng dưới và cập nhật trạng thái lô.
+
+| Lô | Phẩm | Bài | Số bài | Trạng thái |
+|---:|---|---|---:|---|
+| 1 | Mūlapariyāyavagga | 1, 3, 4, 5, 6 | 5 | xong |
+| 2 | Mūlapariyāyavagga | 7, 8, 9, 11, 13 | 5 | xong |
+| 3 | Sīhanādavagga | 14, 15, 16, 17, 18 | 5 | xong |
+| 4 | Sīhanādavagga | 20, 21, 22, 23, 24 | 5 | xong |
+| 5 | Opammavagga | 26, 28, 29, 30, 31 | 5 | xong |
+| 6 | Mahāyamakavagga | 32, 33, 34, 36, 37 | 5 | xong |
+| 7 | Mahāyamakavagga | 38, 40, 41, 42, 43 | 5 | xong |
+| 8 | Cūḷayamakavagga | 45, 47, 48, 49, 50 | 5 | xong |
+| 9 | Gahapativagga | 52, 53, 54, 55, 56 | 5 | xong |
+| 10 | Gahapativagga | 57, 58, 59, 61, 62 | 5 | xong |
+| 11 | Bhikkhuvagga | 64, 65, 66, 67, 68 | 5 | xong |
+| 12 | Bhikkhuvagga | 69, 72, 73, 74, 75 | 5 | xong |
+| 13 | Paribbājakavagga | 76, 77, 78, 80, 81 | 5 | xong |
+| 14 | Rājavagga | 82, 83, 86, 87, 88 | 5 | xong |
+| 15 | Rājavagga | 89, 90, 91, 92, 94 | 5 | xong |
+| 16 | Brāhmaṇavagga | 95, 96, 97, 99, 100 | 5 | xong |
+| 17 | Devadahavagga | 101, 102, 103, 104, 106 | 5 | xong |
+| 18 | Devadahavagga | 107, 108, 110, 111, 112 | 5 | xong |
+| 19 | Anupadavagga | 115, 116, 117, 118, 119 | 5 | xong |
+| 20 | Anupadavagga | 120, 121, 123, 124, 125 | 5 | xong |
+| 21 | Suññatavagga | 126, 127, 129, 130, 131 | 5 | xong |
+| 22 | Vibhaṅgavagga | 133, 135, 136, 137, 138 | 5 | xong |
+| 23 | Vibhaṅgavagga | 139, 140, 141, 142, 143 | 5 | xong |
+| 24 | Saḷāyatanavagga | 144, 145, 147, 148, 149 | 5 | xong |
+| 25 | Saḷāyatanavagga | 150, 152 | 2 | xong |
+
+
+### Kết quả lô 1–5 (MN 1–31)
+
+Đã đối chiếu 25 bài: 1, 3, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 26, 28, 29, 30, 31. Các sửa mới trong lượt này tập trung vào bản độc lập; bản sưu tầm giữ nguyên vì bản Minh Châu trong repo không cho thấy lỗi rõ ràng ở các đoạn đã đối chiếu.
+
+| MN | Đoạn | Vấn đề | Xử lý | Nguồn |
+|---|---|---|---|---|
+| 13 | 11 | `assāda` dịch "lạc" trong khi các chỗ khác dịch "vị ngọt" | "vị ngọt tối thượng của các thọ" | [Pāli](https://suttacentral.net/mn13/pli/ms), [Sujato](https://suttacentral.net/mn13/en/sujato) |
+| 18 | 1–3 | `chinnakukkucca` dịch "dứt trừ do dự", trùng nghĩa với `akathaṅkathī` ("không còn nghi hoặc") | "đã dứt trừ hối hận" | [Pāli](https://suttacentral.net/mn18/pli/ms), [Sujato](https://suttacentral.net/mn18/en/sujato) |
+| 22 | 3–4 | Trong lời Đức Phật lại ghi "Thế Tôn ví như..." thay vì "Ta ví như..." (`vuttā mayā`) | "Các dục được Ta ví như khúc xương..." | [Pāli](https://suttacentral.net/mn22/pli/ms), [Sujato](https://suttacentral.net/mn22/en/sujato) |
+| 22 | 10 | Thiếu mục `soka` trong danh sách năm mục | "các sầu, bi, khổ, ưu, não" | [Pāli](https://suttacentral.net/mn22/pli/ms) |
+| 23 | 1–3 | `abhikkhaṇa` hiểu thành "không ngừng" thay vì "đào"; `uddhumāyikā` thành "khối sưng phồng"; `caṅgavāra` thành "vòng rào"; thiếu `parimaddana` | "cầm lấy con dao mà đào"; "con ễnh ương"; "cái lọc tro"; thêm "chà đạp" | [Pāli](https://suttacentral.net/mn23/pli/ms), [Sujato](https://suttacentral.net/mn23/en/sujato) |
+| 26 | 1–2 | `pubbakoṭṭhaka` là cổng phía Đông, không phải bến tắm | "cổng phía Đông" | [Pāli](https://suttacentral.net/mn26/pli/ms), [Sujato](https://suttacentral.net/mn26/en/sujato) |
+| 26 | 10 | `anacchariyā` bị dịch "chưa từng có" (đảo nghĩa); `ālaya` dịch "ái dục" | "không có gì kỳ diệu, trước đây chưa từng được nghe"; "chấp trước" | [Pāli](https://suttacentral.net/mn26/pli/ms), [Sujato](https://suttacentral.net/mn26/en/sujato) |
+| 28 | 3 | `pathavīdhātu` bên ngoài bị dịch "thuỷ đại" | "địa đại bên ngoài" | [Pāli](https://suttacentral.net/mn28/pli/ms), [Sujato](https://suttacentral.net/mn28/en/sujato) |
+| 28 | 4, 6 | Nước biển "chỉ còn ướt đầu ngón tay" ngược nghĩa `na hoti`; thiếu chi tiết mép mái tranh (`ossavane`) | "không còn đủ để làm ướt đầu ngón chân"; "ngay cả những ngọn cỏ ở mép mái tranh cũng không động đậy" | [Pāli](https://suttacentral.net/mn28/pli/ms), [Sujato](https://suttacentral.net/mn28/en/sujato) |
+| 31 | 3 | `vaccaghaṭa` là chum nước dùng ở nhà vệ sinh, không phải "chum nước tiểu"; `hatthavilaṅghakena` là góp sức nâng, không phải "ra hiệu" | "chum nước dùng ở nhà vệ sinh"; "hai người cùng góp sức nâng lên" | [Pāli](https://suttacentral.net/mn31/pli/ms), [Sujato](https://suttacentral.net/mn31/en/sujato) |
+
+Các đoạn đã sửa ở các bài 6, 8, 9, 11, 14, 16, 18, 19, 20, 21 trước lượt này được giữ nguyên sau khi đối chiếu lại Pāli và Sujato. Những điểm còn nghi vấn nhưng chưa đủ căn cứ sửa: MN 9 thiếu câu hỏi `Katamaṃ panāvuso, dukkhaṃ...` ở một số đoạn lặp; MN 18 câu `Yatonidānaṃ` vẫn mang dạng câu hỏi tu từ ở đoạn 3 dù đã sửa ở các đoạn khác; MN 28 cụm `tālavaṇṭena` có thể hiểu là quạt lá thốt nốt hoặc quạt làm từ lá thốt nốt. Giữ bản hiện tại, ghi để lượt sau xem.
+
+
+### Kết quả lô 6–25 (MN 32–152)
+
+Đã đối chiếu 97 bài còn lại (32, 33, 34, 36, 37, 38, 40, 41, 42, 43, 45, 47, 48, 49, 50, 52, 53, 54, 55, 56, 57, 58, 59, 61, 62, 64, 65, 66, 67, 68, 69, 72, 73, 74, 75, 76, 77, 78, 80, 81, 82, 83, 86, 87, 88, 89, 90, 91, 92, 94, 95, 96, 97, 99, 100, 101, 102, 103, 104, 106, 107, 108, 110, 111, 112, 115, 116, 117, 118, 119, 120, 121, 123, 124, 125, 126, 127, 129, 130, 131, 133, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 147, 148, 149, 150, 152). Bản sưu tầm giữ nguyên ở các đoạn đã so vì không thấy lỗi rõ ràng của bản Minh Châu. Các sửa mới cho bản độc lập:
+
+| MN | Vấn đề và xử lý | Nguồn |
+|---|---|---|
+| 34 | Thiếu `atittha` (chỗ không có bến lội); bò tự dồn thành vòng, không bị xoáy nước cuốn. | [Pāli](https://suttacentral.net/mn34/pli/ms), [Sujato](https://suttacentral.net/mn34/en/sujato) |
+| 36 | Bỏ `ñāṇavāda`/`theravāda`; `analaṅkaritvā`; nhầm Rāma với Udaka; `anacchariyā` bị đảo thành "kỳ diệu". | [Pāli](https://suttacentral.net/mn36/pli/ms), [Sujato](https://suttacentral.net/mn36/en/sujato) |
+| 37 | `sussutaṃ...` bị đảo nghĩa ("biến mất rất nhanh"); thiếu `ñāta` ("nổi tiếng"). | [Pāli](https://suttacentral.net/mn37/pli/ms), [Sujato](https://suttacentral.net/mn37/en/sujato) |
+| 38 | `viññāṇa` dịch "chính thức nhận biết"; phủ định bốn động từ `na allīyetha...` bị đặt sai; thiếu `kandara`. | [Pāli](https://suttacentral.net/mn38/pli/ms), [Sujato](https://suttacentral.net/mn38/en/sujato) |
+| 41 | `saparidaṇḍā`; `anuppadātā` ("tiếp tay") bị dịch ngược. | [Pāli](https://suttacentral.net/mn41/pli/ms), [Sujato](https://suttacentral.net/mn41/en/sujato) |
+| 43 | `neyya` là "được biết", không phải "đạt đến". | [Pāli](https://suttacentral.net/mn43/pli/ms), [Sujato](https://suttacentral.net/mn43/en/sujato) |
+| 45 | `sāyatatiyaka`: tắm ba lần mỗi ngày, kể cả buổi chiều. | [Pāli](https://suttacentral.net/mn45/pli/ms), [Sujato](https://suttacentral.net/mn45/en/sujato) |
+| 48 | `ito bahiddhā` là "ngoài giáo pháp này", không phải "ở ngoài Ta". | [Pāli](https://suttacentral.net/mn48/pli/ms), [Sujato](https://suttacentral.net/mn48/en/sujato) |
+| 49 | `Pajāpati` là vị thần Sáng tạo (Sanh chủ), không phải Ba-xà-ba-đề; chủ thể `vibhavesinaṃ`. | [Pāli](https://suttacentral.net/mn49/pli/ms), [Sujato](https://suttacentral.net/mn49/en/sujato) |
+| 50 | `kotthu` là chó rừng; `vahacchinna` là lừa tháo gánh; đổi ngôi "Nơi Ta" ở câu với Māra; `māsācita`; bỏ tên "Màradhamma". | [Pāli](https://suttacentral.net/mn50/pli/ms), [Sujato](https://suttacentral.net/mn50/en/sujato) |
+| 52, 55 | Thiếu `mahaggata`; `pañcasatavihāra` là một tinh xá trị giá năm trăm. | [Pāli](https://suttacentral.net/mn52/pli/ms), [Pāli MN 55](https://suttacentral.net/mn55/pli/ms) |
+| 53, 54 | `catugguṇa` không nói "làm gối"; `apuccaṇḍatā`/`abhinibbhidā` là trứng không hư/phá vỏ; `sugate duggate` là cõi lành/cõi dữ; `agiddhilobha` không phải "bỏn xẻn"; `tathā hi` là nguyên nhân. | [Pāli](https://suttacentral.net/mn53/pli/ms), [Pāli MN 54](https://suttacentral.net/mn54/pli/ms), [Sujato](https://suttacentral.net/mn53/en/sujato) |
+| 56 | `soṇḍikā` là thợ nấu rượu; `vāri` là sự chế ngự; câu "Ta sẽ đi" là lời Dīghatapassī; tên `Rattapāṇi`; `Bālaka` không phải "non trẻ". | [Pāli](https://suttacentral.net/mn56/pli/ms), [Sujato](https://suttacentral.net/mn56/en/sujato) |
+| 58, 64, 65 | `attacatuttho`; lặp `Nigaṇṭha`; thiếu "tay phải"; `tacaṃ acchetvā...`; `saṅkama` là cầu qua bùn. | [Pāli](https://suttacentral.net/mn58/pli/ms), [MN 64](https://suttacentral.net/mn64/pli/ms), [MN 65](https://suttacentral.net/mn65/pli/ms) |
+| 66, 67, 69 | `khaṭopikā` là giường cũ; `nikkhagaṇa` là thỏi vàng; `māṇava`; `khādati`/`bhuñjati`; `padasamācāra` là cư xử thô lỗ. | [Pāli](https://suttacentral.net/mn66/pli/ms), [MN 67](https://suttacentral.net/mn67/pli/ms), [MN 69](https://suttacentral.net/mn69/pli/ms) |
+| 72–78 | Sửa danh sách tà kiến; `saṅkhayavimutta`; `saṃvadati`; `sutte` là "trong lúc ngủ"; 84×100.000 kiếp; `āsandi`; `kumbhaṭṭhāna`; `sampayojetvā`; `vikūjita`; `kaccāna`. | [Pāli](https://suttacentral.net/mn72/pli/ms), [MN 74](https://suttacentral.net/mn74/pli/ms), [MN 75](https://suttacentral.net/mn75/pli/ms), [MN 76](https://suttacentral.net/mn76/pli/ms), [MN 77](https://suttacentral.net/mn77/pli/ms), [MN 78](https://suttacentral.net/mn78/pli/ms) |
+| 80–82, 86, 88–90 | Bỏ "Ma-ha"; `bhaggava` là thợ gốm; `ullikhāpeti` (chải tóc); `vissajjetha` (phân phát); `sobbha`; `disā` là kẻ thù; lặp tên Ajātasattu; `tathā hi`; `thapati`; `bhaginī`; Dhammacetiya. | [Pāli](https://suttacentral.net/mn80/pli/ms), [MN 81](https://suttacentral.net/mn81/pli/ms), [MN 82](https://suttacentral.net/mn82/pli/ms), [MN 86](https://suttacentral.net/mn86/pli/ms), [MN 89](https://suttacentral.net/mn89/pli/ms) |
+| 91, 92, 94 | `anumasi paṭimasi` (xoa qua lại, không phải liếm); `lokāyata`; `eḷaka`; `anantarhitā`; `sānuggaha`. | [Pāli](https://suttacentral.net/mn91/pli/ms), [MN 92](https://suttacentral.net/mn92/pli/ms), [MN 94](https://suttacentral.net/mn94/pli/ms) |
+| 96, 97, 99, 100 | `sottisināna`; `padumaka`; `gopa`; `Dakkhiṇāgiri` lặp; `Taṇḍulapālidvāra`; thì tương lai; `sahabyatā`; `sammuccā`; lời đánh giá thêm ở MN 100. | [Pāli](https://suttacentral.net/mn96/pli/ms), [MN 97](https://suttacentral.net/mn97/pli/ms), [MN 99](https://suttacentral.net/mn99/pli/ms), [MN 100](https://suttacentral.net/mn100/pli/ms) |
+| 101–103, 106–108 | Kiếp hoại/thành; `issara`; `ruci`; `adaḷhadiṭṭhī`; câu hỏi `appahāya`; `vādānuvāda`; `sakkāya`; `ogha`; `lohitacandana`; `ajja`; lời Ānanda; `sugata duggata`; `antarataṃ karitvā`. | [Pāli](https://suttacentral.net/mn101/pli/ms), [MN 103](https://suttacentral.net/mn103/pli/ms), [MN 106](https://suttacentral.net/mn106/pli/ms), [MN 108](https://suttacentral.net/mn108/pli/ms) |
+| 111, 112, 115–117, 119 | Đảo `atthitvevassa` ở tầng cuối; các mục `sāciyoga`/`ālopa`; `sagga loka`; "Buddha" là bậc giác ngộ; `takka`/`vitakka`; `anuggatā`; `odhastapatoda`. | [Pāli](https://suttacentral.net/mn111/pli/ms), [MN 112](https://suttacentral.net/mn112/pli/ms), [MN 115](https://suttacentral.net/mn115/pli/ms), [MN 116](https://suttacentral.net/mn116/pli/ms), [MN 117](https://suttacentral.net/mn117/pli/ms), [MN 119](https://suttacentral.net/mn119/pli/ms) |
+| 120–129 | Bổ sung công thức kết còn thiếu ở MN 120 đoạn 6–7; `darathamattā`; `cīvarakamma`/`bhesajja`/`saraṇa`; chủ thể ở MN 125–126; `anacchariyā`; `Sabhiya`; `rasāda`; `gaṇḍuppāda`; `iddhi`. | [Pāli](https://suttacentral.net/mn120/pli/ms), [MN 121](https://suttacentral.net/mn121/pli/ms), [MN 124](https://suttacentral.net/mn124/pli/ms), [MN 125](https://suttacentral.net/mn125/pli/ms), [MN 126](https://suttacentral.net/mn126/pli/ms), [MN 129](https://suttacentral.net/mn129/pli/ms) |
+| 135, 137, 139, 140, 142, 143 | `kammassaka`; thiếu `atīta`; `sasakkaṃ`; lặp "#strong[...]" và "ái" ở `tañhissa`; chiều chỉ định ở MN 142; lặp khối kệ ở MN 143. | [Pāli](https://suttacentral.net/mn135/pli/ms), [MN 137](https://suttacentral.net/mn137/pli/ms), [MN 139](https://suttacentral.net/mn139/pli/ms), [MN 140](https://suttacentral.net/mn140/pli/ms), [MN 142](https://suttacentral.net/mn142/pli/ms), [MN 143](https://suttacentral.net/mn143/pli/ms) |
+
+Sau sửa: không còn chuỗi lỗi đã ghi trong hai tệp phân tích cũ xuất hiện nguyên văn trong bản độc lập; 152 bài giữ đúng dãy `#super[1..N]`; bản sưu tầm không bị sửa trong lượt này. Còn nghi vấn chưa sửa: MN 9 câu hỏi lặp `Katamaṃ panāvuso, dukkhaṃ...`; MN 18 câu `Yatonidānaṃ` vẫn là câu hỏi tu từ ở đoạn 3; MN 28 cách hiểu `tālavaṇṭa`; MN 125–126 câu `seyyathāpi bhagavantaṃ` giữ cách dịch hiện tại.
+
 ## Phạm vi và phần còn nghi vấn
 
-Dữ liệu phân tích cũ có mẫu 30 bài (2, 10, 12, 19, 25, 27, 35, 39, 44, 46, 51, 60, 63, 70, 71, 79, 84, 85, 93, 98, 105, 109, 113, 114, 122, 128, 132, 134, 146, 151), bao trùm 15 phẩm (2 bài mỗi phẩm; phẩm 14 có 12 bài, lấy 2 bài), cùng kết quả so khớp Pāli/VRI và bản Việt/Minh Châu. Đã đọc lại 30 bài mẫu với Pāli Mahāsaṅgīti và Sujato; bản Minh Châu lấy từ tệp `vn` trong repo vì API `vi/minh_chau` của SuttaCentral trả 404 trong lượt kiểm này. Không phát hiện lỗi rõ ràng mới ngoài các sửa đã ghi. Còn giới hạn: bản AI và bản sưu tầm chưa đối chiếu từng câu toàn bộ 152 bài; MN 10 có sai khác cấu trúc giữa VRI và SuttaCentral; MN 128 câu `yamāmase` có cách hiểu khác giữa các bản dịch, tạm giữ bản hiện tại. Phân tích tự động và ghi chú do AI tạo chỉ là đầu mối, không phải chứng nhận đã đọc đối chiếu trọn vẹn từng bài. Các sửa nghĩa liệt kê trên đã được kiểm nguồn, nhưng còn nhận xét của bộ phân tích chưa kiểm từng dòng; chưa đủ căn cứ tuyên bố hoàn tất kiểm nội dung toàn bộ các bài lệch hoặc toàn văn mẫu. Không tính các nghi vấn chưa xác nhận là lỗi.
+Đã rà toàn bộ 152 bài: 30 bài mẫu trước đây và 122 bài còn lại trong 25 lô ở trên. Dữ liệu phân tích cũ có mẫu 30 bài (2, 10, 12, 19, 25, 27, 35, 39, 44, 46, 51, 60, 63, 70, 71, 79, 84, 85, 93, 98, 105, 109, 113, 114, 122, 128, 132, 134, 146, 151), bao trùm 15 phẩm (2 bài mỗi phẩm; phẩm 14 có 12 bài, lấy 2 bài), cùng kết quả so khớp Pāli/VRI và bản Việt/Minh Châu. Đã đọc lại 30 bài mẫu với Pāli Mahāsaṅgīti và Sujato; bản Minh Châu lấy từ tệp `vn` trong repo vì API `vi/minh_chau` của SuttaCentral trả 404 trong lượt kiểm này. Không phát hiện lỗi rõ ràng mới ngoài các sửa đã ghi. Còn giới hạn: bản AI và bản sưu tầm chưa đối chiếu từng câu toàn bộ 152 bài; MN 10 có sai khác cấu trúc giữa VRI và SuttaCentral; MN 128 câu `yamāmase` có cách hiểu khác giữa các bản dịch, tạm giữ bản hiện tại. Phân tích tự động và ghi chú do AI tạo chỉ là đầu mối, không phải chứng nhận đã đọc đối chiếu trọn vẹn từng bài. Các sửa nghĩa liệt kê trên đã được kiểm nguồn, nhưng còn nhận xét của bộ phân tích chưa kiểm từng dòng; chưa đủ căn cứ tuyên bố hoàn tất kiểm nội dung toàn bộ các bài lệch hoặc toàn văn mẫu. Không tính các nghi vấn chưa xác nhận là lỗi.

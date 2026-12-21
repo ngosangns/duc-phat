@@ -386,15 +386,14 @@ và trú thiền thứ tư. Vị ấy suy xét như vầy: 'Thiền thứ tư n�
 hữu tư tác… chứng đắc vô thượng an ổn khỏi các khổ ách.' Lại nữa, này gia chủ,
 Tỷ-kheo với tâm câu hữu với từ, biến mãn một phương, rồi phương thứ hai,
 phương thứ ba, phương thứ tư; như vậy trên, dưới, ngang, khắp mọi nơi, với mọi
-cách, biến mãn toàn thể thế giới với tâm câu hữu với từ, quảng đại, vô biên,
-không oán, không sân, và an trú. Vị ấy suy xét như vầy: 'Từ tâm giải thoát này
+cách, biến mãn toàn thể thế giới với tâm câu hữu với từ, quảng đại, đại hành, vô biên, không oán, không sân, và an trú. Vị ấy suy xét như vầy: 'Từ tâm giải thoát này
 cũng là hữu tác, hữu tư tác. Phàm điều gì hữu tác, hữu tư tác thì điều ấy là
 vô thường, có tính hoại diệt.' Vị ấy tuệ tri như vậy. Vị ấy an trú ở đó… chứng
 đắc vô thượng an ổn khỏi các khổ ách. Lại nữa, này gia chủ, Tỷ-kheo với tâm
 câu hữu với bi… với tâm câu hữu với hỷ… với tâm câu hữu với xả, biến mãn một
 phương, rồi phương thứ hai, phương thứ ba, phương thứ tư. Như vậy trên, dưới,
 ngang, khắp mọi nơi, với mọi cách, biến mãn toàn thể thế giới với tâm câu hữu
-với xả, quảng đại, vô biên, không oán, không sân, và an trú. Vị ấy suy xét như
+với xả, quảng đại, đại hành, vô biên, không oán, không sân, và an trú. Vị ấy suy xét như
 vầy: 'Xả tâm giải thoát này cũng là hữu tác, hữu tư tác. Phàm điều gì hữu tác,
 hữu tư tác thì điều ấy là vô thường, có tính hoại diệt.' Vị ấy tuệ tri như
 vậy. Vị ấy an trú ở đó… chứng đắc vô thượng an ổn khỏi các khổ ách. Lại nữa,
@@ -430,7 +429,7 @@ vật của thầy cho thầy của họ, huống gì con lại không cúng dư
 A-nan!" Rồi gia chủ Dasama ở Aṭṭhakanāgara cho triệu tập chúng Tỷ-kheo ở Hoa
 Thị Thành và ở Tỳ-xá-li, tự tay dâng hiến và làm cho thỏa mãn các món ăn cứng
 và mềm thượng hạng; y phục từng đôi cho mỗi Tỷ-kheo, dâng tam y cho Tôn giả
-A-nan, và cho xây năm trăm tinh xá cho Tôn giả A-nan.
+A-nan, và cho xây một tinh xá trị giá năm trăm cho Tôn giả A-nan.
 
 #strong[(Hết Kinh Aṭṭhakanāgara, thứ hai.)]
 
@@ -463,7 +462,7 @@ dân Sakka ở Kapilavatthu, khai thị, khuyến khích, sách tấn và làm c
 hỷ; sau đó gọi Tôn giả A-nan (Ānanda): "Này A-nan, thầy hãy thuyết pháp hành
 của bậc hữu học (sekha) cho dân Sakka ở Kapilavatthu. Lưng Ta mỏi; Ta sẽ nằm
 nghỉ." "Bạch Thế Tôn, xin vâng," Tôn giả A-nan vâng lời Thế Tôn. Rồi Thế Tôn
-gấp bốn lớp y làm gối, nằm theo phía hữu như con sư tử, chân này gác lên chân
+gấp bốn lớp y, nằm theo phía hữu như con sư tử, chân này gác lên chân
 kia, chánh niệm tỉnh giác, tác ý đến việc thức dậy.
 
 #super[2] Rồi Tôn giả A-nan gọi Ma-ha-nam (Mahānāma) dòng Sakka: "Ở đây, này Mahānāma, vị
@@ -513,8 +512,7 @@ trung thiện, hậu thiện, có nghĩa, có văn, tuyên bố Phạm hạnh ho
 mãn, thanh tịnh — những pháp như vậy, vị ấy đã nghe nhiều, đã gìn giữ, đã ghi
 nhớ bằng lời, đã suy xét bằng ý, đã thông hiểu bằng tri kiến. Vị ấy sống tinh
 cần, đoạn trừ các bất thiện pháp, thành tựu các thiện pháp, kiên trì, cương
-quyết, không bỏ gánh nặng trong các thiện pháp. Vị ấy có niệm, thành tựu niệm
-tối thắng, nhớ và hồi tưởng điều đã làm lâu ngày, điều đã nói lâu ngày. Vị ấy
+quyết, không bỏ gánh nặng trong các thiện pháp. Vị ấy có niệm, thành tựu niệm tối thắng, tỉnh giác sắc sảo, nhớ và hồi tưởng điều đã làm lâu ngày, điều đã nói lâu ngày. Vị ấy
 có tuệ, thành tựu tuệ đi đến sinh diệt, tuệ thánh, thể nhập, chân chính đưa
 đến sự đoạn tận khổ đau. Như vậy, này Mahānāma, vị Thánh đệ tử thành tựu bảy
 pháp tốt đẹp.
@@ -534,8 +532,7 @@ vậy hộ trì các căn, như vậy biết tiết độ trong ăn uống, như
 cảnh giác, như vậy thành tựu bảy pháp tốt đẹp, như vậy tùy ý đạt được, dễ dàng
 đạt được, không khó nhọc đạt được bốn thiền thuộc tăng thượng tâm, hiện tại an
 lạc trú — thì này Mahānāma, vị ấy được gọi là vị Thánh đệ tử bậc hữu học, đang
-hành đạo, đã thành tựu sự không bị thối thất, có khả năng đạt được sự thể
-nhập, có khả năng đạt được giác ngộ, có khả năng chứng đắc vô thượng an ổn
+hành đạo, đã thành tựu trứng không bị hư, có khả năng phá vỡ vỏ trứng, có khả năng đạt được giác ngộ, có khả năng chứng đắc vô thượng an ổn
 khỏi các khổ ách. Ví như, này Mahānāma, trứng của gà mái — tám, mười hay mười
 hai quả — được gà mái ấp đúng cách, sưởi đúng cách, nuôi dưỡng đúng cách. Dù
 cho gà mái ấy không khởi lên mong muốn: 'Ước gì các gà con này dùng móng chân
@@ -545,21 +542,19 @@ này Mahānāma, khi vị Thánh đệ tử như vậy có giới đầy đủ, 
 căn, như vậy biết tiết độ trong ăn uống, như vậy chuyên cần cảnh giác, như vậy
 thành tựu bảy pháp tốt đẹp, như vậy tùy ý đạt được, dễ dàng đạt được, không
 khó nhọc đạt được bốn thiền thuộc tăng thượng tâm, hiện tại an lạc trú — thì
-này Mahānāma, vị ấy được gọi là vị Thánh đệ tử bậc hữu học, đang hành đạo, đã
-thành tựu sự không bị thối thất, có khả năng đạt được sự thể nhập, có khả năng
+này Mahānāma, vị ấy được gọi là vị Thánh đệ tử bậc hữu học, đang hành đạo, đã thành tựu trứng không bị hư, có khả năng phá vỡ vỏ trứng, có khả năng
 đạt được giác ngộ, có khả năng chứng đắc vô thượng an ổn khỏi các khổ ách.
 
 #super[7] Vị Thánh đệ tử ấy, này Mahānāma, do y chỉ sự xả niệm thanh tịnh vô
 thượng này, nhớ lại nhiều đời sống quá khứ, như là: một đời, hai đời… như vậy,
-nhớ lại nhiều đời sống quá khứ với các hành tướng và chi tiết. Đây là sự thể
-nhập thứ nhất của vị ấy, như gà con mổ vỡ vỏ trứng. Vị Thánh đệ tử ấy, này
+nhớ lại nhiều đời sống quá khứ với các hành tướng và chi tiết. Đây là sự phá vỡ vỏ trứng thứ nhất của vị ấy, như gà con mổ vỡ vỏ trứng. Vị Thánh đệ tử ấy, này
 Mahānāma, do y chỉ sự xả niệm thanh tịnh vô thượng này, với thiên nhãn thanh
 tịnh, siêu phàm, thấy các chúng sinh đang chết, đang sinh, hạ liệt hay cao
-quý, đẹp hay xấu, khổ hay vui… tuệ tri các chúng sinh tùy theo nghiệp. Đây là
-sự thể nhập thứ hai của vị ấy, như gà con mổ vỡ vỏ trứng. Vị Thánh đệ tử ấy,
+quý, đẹp hay xấu, cõi lành hay cõi dữ… tuệ tri các chúng sinh tùy theo nghiệp. Đây là
+sự phá vỡ vỏ trứng thứ hai của vị ấy, như gà con mổ vỡ vỏ trứng. Vị Thánh đệ tử ấy,
 này Mahānāma, do y chỉ sự xả niệm thanh tịnh vô thượng này, do đoạn tận các
 lậu hoặc, tự mình chứng tri, chứng đắc và an trú ngay trong hiện tại tâm giải
-thoát vô lậu và tuệ giải thoát. Đây là sự thể nhập thứ ba của vị ấy, như gà
+thoát vô lậu và tuệ giải thoát. Đây là sự phá vỡ vỏ trứng thứ ba của vị ấy, như gà
 con mổ vỡ vỏ trứng.
 
 #super[8] Và này Mahānāma, sự kiện vị Thánh đệ tử có giới đầy đủ — điều ấy
@@ -613,8 +608,7 @@ Tôn… lần thứ ba, Thế Tôn nói với gia chủ Potaliya: "Này gia ch�
 Gotama gọi ta là 'gia chủ'", nên bực tức, không hoan hỷ, nói với Thế Tôn:
 "Thưa Gotama, điều ấy thật không thích hợp, thật không xứng đáng, khi ông gọi
 tôi là 'gia chủ'!" "Này gia chủ, chính ông có những tướng ấy, những dấu hiệu
-ấy, những biểu hiện ấy của một gia chủ." "Thưa Gotama, dù vậy, mọi công việc
-làm ăn của tôi đều đã chấm dứt, mọi sự giao dịch của tôi đều đã đoạn tuyệt."
+ấy, những biểu hiện ấy của một gia chủ." "Thưa Gotama, bởi vì mọi công việc làm ăn của tôi đều đã chấm dứt, mọi sự giao dịch của tôi đều đã đoạn tuyệt."
 "Thế nào, này gia chủ, mọi công việc làm ăn của ông đã chấm dứt, mọi sự giao
 dịch của ông đã đoạn tuyệt?" "Ở đây, thưa Gotama, tài sản, lúa gạo, bạc hay
 vàng nào của tôi có, tôi đã giao hết cho các con làm tài sản thừa kế; và tôi
@@ -632,8 +626,7 @@ vâng," gia chủ Potaliya vâng lời Thế Tôn.
 giao dịch trong giới luật của bậc Thánh. Thế nào là tám? Nương vào sự không
 sát sinh, sát sinh phải được đoạn trừ; nương vào vật đã cho, lấy vật không cho
 phải được đoạn trừ; nương vào lời chân thật, nói dối phải được đoạn trừ; nương
-vào lời không ly gián, nói lời ly gián phải được đoạn trừ; nương vào sự không
-tham lam bỏn xẻn, tham lam bỏn xẻn phải được đoạn trừ; nương vào sự không chê
+vào lời không ly gián, nói lời ly gián phải được đoạn trừ; nương vào sự không tham lam bủn xỉn, tham lam bủn xỉn phải được đoạn trừ; nương vào sự không chê
 bai oán hận, chê bai oán hận phải được đoạn trừ; nương vào sự không sân hận
 bực bội, sân hận bực bội phải được đoạn trừ; nương vào sự không kiêu mạn, kiêu
 mạn phải được đoạn trừ. Này gia chủ, tám pháp này được nói vắn tắt, chưa được
@@ -695,7 +688,7 @@ nói lời ly gián — với người từ bỏ nói lời ly gián, những l�
 sự thiêu đốt ấy không có.' Rằng 'Nương vào lời không ly gián, nói lời ly gián
 phải được đoạn trừ' — điều ấy được nói là do duyên này.
 
-#super[7] Rằng 'Nương vào sự không tham lam bỏn xẻn, tham lam bỏn xẻn phải
+#super[7] Rằng 'Nương vào sự không tham lam bủn xỉn, tham lam bủn xỉn phải
 được đoạn trừ' — điều ấy đã được nói, nhưng do duyên gì mà được nói? Ở đây,
 này gia chủ, vị Thánh đệ tử suy xét như vầy: 'Vì những kiết sử nào mà ta có
 thể là kẻ tham lam bỏn xẻn, ta đang thực hành sự đoạn trừ, sự cắt đứt những
@@ -706,7 +699,7 @@ nhân tham lam bỏn xẻn; sau khi thân hoại mạng chung, sau khi chết, �
 ngại ấy, tức là tham lam bỏn xẻn. Và những lậu hoặc, sự bực bội, sự thiêu đốt
 nào khởi lên vì nhân tham lam bỏn xẻn — với người từ bỏ tham lam bỏn xẻn,
 những lậu hoặc, sự bực bội, sự thiêu đốt ấy không có.' Rằng 'Nương vào sự
-không tham lam bỏn xẻn, tham lam bỏn xẻn phải được đoạn trừ' — điều ấy được
+không tham lam bủn xỉn, tham lam bủn xỉn phải được đoạn trừ' — điều ấy được
 nói là do duyên này.
 
 #super[8] Rằng 'Nương vào sự không chê bai oán hận, chê bai oán hận phải được
@@ -850,7 +843,7 @@ thượng này, nhớ lại nhiều đời sống quá khứ, như là: một đ
 nhớ lại nhiều đời sống quá khứ với các hành tướng và chi tiết. Vị Thánh đệ tử
 ấy, này gia chủ, do y chỉ sự xả niệm thanh tịnh vô thượng này, với thiên nhãn
 thanh tịnh, siêu phàm, thấy các chúng sinh đang chết, đang sinh, hạ liệt hay
-cao quý, đẹp hay xấu, khổ hay vui… tuệ tri các chúng sinh tùy theo nghiệp. Vị
+cao quý, đẹp hay xấu, cõi lành hay cõi dữ… tuệ tri các chúng sinh tùy theo nghiệp. Vị
 Thánh đệ tử ấy, này gia chủ, do y chỉ sự xả niệm thanh tịnh vô thượng này, do
 đoạn tận các lậu hoặc, tự mình chứng tri, chứng đắc và an trú ngay trong hiện
 tại tâm giải thoát vô lậu và tuệ giải thoát. Cho đến đây, này gia chủ, trong
@@ -913,8 +906,7 @@ thọ dụng trong ba trường hợp ấy.
 #super[3] Ở đây, này Jīvaka, Tỷ-kheo sống nương tựa vào một làng hay một thị
 trấn nọ. Vị ấy với tâm câu hữu với từ, biến mãn một phương, rồi phương thứ
 hai, phương thứ ba, phương thứ tư; như vậy trên, dưới, ngang, khắp mọi nơi,
-với mọi cách, biến mãn toàn thể thế giới với tâm câu hữu với từ, quảng đại, vô
-biên, không oán, không sân, và an trú. Rồi một gia chủ hay con của một gia chủ
+với mọi cách, biến mãn toàn thể thế giới với tâm câu hữu với từ, quảng đại, đại hành, vô biên, không oán, không sân, và an trú. Rồi một gia chủ hay con của một gia chủ
 đi đến thỉnh vị ấy thọ thực ngày mai. Này Jīvaka, nếu muốn, Tỷ-kheo nhận lời.
 Sau khi đêm ấy qua, vào buổi sáng, vị ấy đắp y, mang y bát, đi đến nhà của gia
 chủ hay con của gia chủ ấy; đến rồi, ngồi xuống chỗ đã sắp đặt. Gia chủ hay
@@ -939,7 +931,7 @@ phép ông điều ấy." "Bạch Thế Tôn, chính vì ý ấy mà con đã n�
 trấn nọ. Vị ấy với tâm câu hữu với bi… với tâm câu hữu với hỷ… với tâm câu hữu
 với xả, biến mãn một phương, rồi phương thứ hai, phương thứ ba, phương thứ tư;
 như vậy trên, dưới, ngang, khắp mọi nơi, với mọi cách, biến mãn toàn thể thế
-giới với tâm câu hữu với xả, quảng đại, vô biên, không oán, không sân, và an
+giới với tâm câu hữu với xả, quảng đại, đại hành, vô biên, không oán, không sân, và an
 trú. Rồi một gia chủ hay con của một gia chủ đi đến thỉnh vị ấy thọ thực ngày
 mai. Này Jīvaka, nếu muốn, Tỷ-kheo nhận lời. Sau khi đêm ấy qua, vào buổi
 sáng, vị ấy đắp y, mang y bát, đi đến nhà của gia chủ hay con của gia chủ ấy;
@@ -1036,8 +1028,7 @@ nói ý nghiệp." Như vậy, Dīghatapassī đã khiến Thế Tôn phải xá
 thứ ba trong vấn đề này, rồi từ chỗ ngồi đứng dậy, đi đến chỗ Nigaṇṭha
 Nāṭaputta."
 
-#super[3] Bấy giờ, Nigaṇṭha Nāṭaputta đang ngồi với đại chúng gia chủ, một hội
-chúng non trẻ do Ưu-ba-ly (Upāli) đứng đầu. Nigaṇṭha Nāṭaputta thấy Dīghatapassī từ xa đi
+#super[3] Bấy giờ, Nigaṇṭha Nāṭaputta đang ngồi với đại chúng gia chủ, một hội chúng thuộc dòng Bālaka do Ưu-ba-ly (Upāli) đứng đầu. Nigaṇṭha Nāṭaputta thấy Dīghatapassī từ xa đi
 đến; thấy vậy, ông nói với Dīghatapassī: "Này Tapassi, ông từ đâu đến giữa ban
 ngày thế này?" "Bạch Tôn giả, con từ chỗ Sa-môn Gotama đến." "Này Tapassi, ông
 có cuộc đàm luận nào với Sa-môn Gotama không?" "Bạch Tôn giả, con có cuộc đàm
@@ -1059,11 +1050,9 @@ nghiệp, không phải khẩu gậy, không phải ý gậy. Vậy bạch Tôn 
 đến Sa-môn Gotama để đả phá lập luận của ông ấy trong vấn đề này. Nếu Sa-môn
 Gotama xác lập đúng như điều Tôn giả Tapassi đã xác lập, thì như một người lực
 lĩnh nắm lông cừu dài mà kéo, lôi, lôi mạnh; cũng vậy, con sẽ dùng lập luận mà
-kéo, lôi, lôi mạnh lập luận của Sa-môn Gotama. Ví như một người thợ nhuộm lực
-lĩnh nhấn chìm một cái chậu nhuộm lớn xuống hồ nước sâu rồi nắm tai mà kéo,
+kéo, lôi, lôi mạnh lập luận của Sa-môn Gotama. Ví như một người thợ nấu rượu lực lĩnh nhấn chìm một cái sàng lớn của thợ nấu rượu xuống hồ nước sâu rồi nắm góc mà kéo,
 lôi, lôi mạnh; cũng vậy, con sẽ dùng lập luận mà kéo, lôi, lôi mạnh lập luận
-của Sa-môn Gotama. Ví như một người đánh bạc lực lĩnh nắm tai một con thú mà
-lắc, lắc mạnh, đập mạnh; cũng vậy, con sẽ dùng lập luận mà lắc, lắc mạnh, đập
+của Sa-môn Gotama. Ví như một người trộn rượu lực lĩnh nắm góc cái lọc rượu mà lắc, lắc mạnh, đập mạnh; cũng vậy, con sẽ dùng lập luận mà lắc, lắc mạnh, đập
 mạnh lập luận của Sa-môn Gotama. Ví như một con voi sáu mươi tuổi xuống hồ sen
 sâu và chơi trò chơi gọi là tắm vải; cũng vậy, con nghĩ mình sẽ chơi trò tắm
 vải với Sa-môn Gotama. Vậy bạch Tôn giả, con xin đi đến Sa-môn Gotama để đả
@@ -1120,8 +1109,7 @@ gậy mới là nặng tội nhất cho sự tạo tác ác nghiệp, cho sự p
 không phải khẩu gậy, không phải ý gậy."
 
 #super[8] Này gia chủ, ông nghĩ thế nào: ở đây có Nigaṇṭha Nāṭaputta, được hộ
-trì bằng bốn sự hộ trì, ngăn chặn mọi nước, trói buộc mọi nước, loại trừ mọi
-nước, thấm nhuần mọi nước. Người ấy khi bước tới bước lui đã giết hại nhiều
+trì bằng bốn sự hộ trì, ngăn chặn mọi sự, trói buộc mọi sự, loại trừ mọi sự, thấm nhuần mọi sự. Người ấy khi bước tới bước lui đã giết hại nhiều
 sinh mạng nhỏ. Này gia chủ, Nigaṇṭha Nāṭaputta chế định quả báo gì cho người
 ấy?" "Bạch Thế Tôn, Nigaṇṭha Nāṭaputta chế định việc không cố ý thì không phải
 nặng tội." "Nếu người ấy cố ý thì sao, này gia chủ?" "Bạch Thế Tôn, thì nặng
@@ -1242,8 +1230,7 @@ có cơ sở, rằng gia chủ Upāli lại đi theo làm đệ tử của Sa-m�
 này Tapassi, có cơ sở rằng Sa-môn Gotama đi theo làm đệ tử của gia chủ Upāli."
 Lần thứ hai, Dīghatapassī… lần thứ ba, Dīghatapassī nói với Nigaṇṭha
 Nāṭaputta: "Bạch Tôn giả, con nghe rằng… rằng Sa-môn Gotama lại đi theo làm đệ
-tử của gia chủ Upāli." "Vậy này Tapassi, Ta sẽ đi để biết rõ gia chủ Upāli đã
-trở thành đệ tử của Sa-môn Gotama hay chưa." "Này Tapassi, hãy đi và biết rõ
+tử của gia chủ Upāli." "Bạch Tôn giả, vậy con sẽ đi để biết rõ gia chủ Upāli đã trở thành đệ tử của Sa-môn Gotama hay chưa." "Này Tapassi, hãy đi và biết rõ
 gia chủ Upāli đã trở thành đệ tử của Sa-môn Gotama hay chưa."
 
 #super[17] Rồi Dīghatapassī đi đến nhà của gia chủ Upāli. Người giữ cửa thấy
@@ -1337,24 +1324,24 @@ say đắm người phụ nữ trẻ, tâm bị trói buộc, nên đã đi ch�
 mang về và nói với người phụ nữ trẻ ấy: "Này bà, ta đã đi chợ mua con khỉ con
 này mang về cho bà, để nó làm đồ chơi cho đứa con của bà." Khi được nói vậy,
 bạch Tôn giả, người phụ nữ trẻ ấy nói với Bà-la-môn ấy: "Này Bà-la-môn, hãy
-đem con khỉ con này đến chỗ người thợ nhuộm tên Rattaññu (người tay đỏ), con
-trai của người thợ nhuộm; đến rồi, hãy nói với người thợ nhuộm Rattaññu như
-vầy: 'Này Rattaññu thân mến, tôi muốn con khỉ con này được nhuộm bằng loại
+đem con khỉ con này đến chỗ người thợ nhuộm tên Rattapāṇi (người tay đỏ), con
+trai của người thợ nhuộm; đến rồi, hãy nói với người thợ nhuộm Rattapāṇi như
+vầy: 'Này Rattapāṇi thân mến, tôi muốn con khỉ con này được nhuộm bằng loại
 thuốc nhuộm gọi là vàng sắc, được đập đi đập lại, được chà nhẵn cả hai mặt.'"
 Rồi bạch Tôn giả, Bà-la-môn ấy vì say đắm người phụ nữ trẻ, tâm bị trói buộc,
-nên đã đem con khỉ con ấy đến chỗ người thợ nhuộm Rattaññu; đến rồi, nói với
-người thợ nhuộm Rattaññu: "Này Rattaññu thân mến, tôi muốn con khỉ con này
+nên đã đem con khỉ con ấy đến chỗ người thợ nhuộm Rattapāṇi; đến rồi, nói với
+người thợ nhuộm Rattapāṇi: "Này Rattapāṇi thân mến, tôi muốn con khỉ con này
 được nhuộm bằng loại thuốc nhuộm gọi là vàng sắc, được đập đi đập lại, được
-chà nhẵn cả hai mặt." Khi được nói vậy, bạch Tôn giả, người thợ nhuộm Rattaññu
+chà nhẵn cả hai mặt." Khi được nói vậy, bạch Tôn giả, người thợ nhuộm Rattapāṇi
 nói với Bà-la-môn ấy: "Con khỉ con này của ông thì chịu được thuốc nhuộm,
 nhưng không chịu được sự đập, không chịu được sự chà nhẵn." Cũng vậy, bạch Tôn
 giả, lời dạy của các Nigaṇṭha ngu si thì chịu được thuốc nhuộm đối với kẻ ngu,
 không đối với người trí; không chịu được sự tra vấn, không chịu được sự chà
 xát. Rồi bạch Tôn giả, sau đó ít lâu, Bà-la-môn ấy lấy một đôi vải mới đem đến
-chỗ người thợ nhuộm Rattaññu; đến rồi, nói với người thợ nhuộm Rattaññu: "Này
-Rattaññu thân mến, tôi muốn đôi vải mới này được nhuộm bằng loại thuốc nhuộm
+chỗ người thợ nhuộm Rattapāṇi; đến rồi, nói với người thợ nhuộm Rattapāṇi: "Này
+Rattapāṇi thân mến, tôi muốn đôi vải mới này được nhuộm bằng loại thuốc nhuộm
 gọi là vàng sắc, được đập đi đập lại, được chà nhẵn cả hai mặt." Khi được nói
-vậy, bạch Tôn giả, người thợ nhuộm Rattaññu nói với Bà-la-môn ấy: "Đôi vải mới
+vậy, bạch Tôn giả, người thợ nhuộm Rattapāṇi nói với Bà-la-môn ấy: "Đôi vải mới
 này của Tôn giả thì chịu được thuốc nhuộm, chịu được sự đập, chịu được sự chà
 nhẵn." Cũng vậy, bạch Tôn giả, lời dạy của Thế Tôn ấy, bậc A-la-hán, bậc Chánh
 Đẳng Giác, thì chịu được thuốc nhuộm đối với người trí, không đối với kẻ ngu;
@@ -1558,7 +1545,7 @@ thái này nữa." Tôn giả Seniya trở thành một vị A-la-hán.
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn ngự tại Vương Xá (Rājagaha),
 trong Trúc Lâm (Veḷuvana), tại chỗ nuôi dưỡng sóc (Kalandakanivāpa). Rồi
-vương tử Vô Úy (Abhaya) đi đến chỗ Ni-kiền-tử Ni-kiền-tử (Nāṭaputta), đảnh lễ rồi ngồi
+vương tử Vô Úy (Abhaya) đi đến chỗ Ni-kiền-tử (Nāṭaputta), đảnh lễ rồi ngồi
 xuống một bên. Ni-kiền-tử Nāṭaputta bảo vương tử Vô Úy đang ngồi một bên:
 "Này vương tử, hãy đến và đặt vấn đề tranh luận với Sa-môn Cù-đàm (Gotama). Như vậy
 tiếng lành sẽ đồn khắp về ngươi: 'Vương tử Vô Úy đã đặt vấn đề tranh luận
@@ -1588,8 +1575,7 @@ nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên.
 #super[2] Vương tử Vô Úy ngồi một bên, nhìn mặt trời rồi suy nghĩ: "Hôm nay
 chưa phải lúc để đặt vấn đề tranh luận với Thế Tôn. Ngày mai, tại nhà
 mình, ta sẽ đặt vấn đề tranh luận với Thế Tôn." Rồi vương tử bạch Thế Tôn:
-"Bạch Thế Tôn, mong Thế Tôn nhận lời thọ trai ngày mai tại nhà con, kể cả
-con là bốn vị." Thế Tôn nhận lời bằng sự im lặng. Rồi vương tử Vô Úy biết
+"Bạch Thế Tôn, mong Thế Tôn nhận lời thọ trai ngày mai tại nhà con, kể cả Thế Tôn là vị thứ tư." Thế Tôn nhận lời bằng sự im lặng. Rồi vương tử Vô Úy biết
 Thế Tôn đã nhận lời, từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, đi nhiễu bên
 phải rồi ra về. Rồi Thế Tôn, sau khi đêm ấy qua, vào buổi sáng đắp y,
 mang bát và y đi đến nhà vương tử Vô Úy. Đến nơi, Thế Tôn ngồi xuống chỗ
@@ -1633,7 +1619,7 @@ không thể nuốt vào.'"
 ngươi nghĩ thế nào? Nếu đứa bé này, do ngươi không để ý, hoặc do người vú
 không để ý, ngậm cây gậy hay hòn sỏi vào miệng, ngươi sẽ làm gì nó?" "Bạch
 Thế Tôn, con sẽ lấy ra. Nếu, bạch Thế Tôn, con không thể lấy ra ngay được,
-thì con sẽ lấy tay trái giữ đầu, dùng ngón tay cong lại mà lấy ra, dù
+thì con sẽ lấy tay trái giữ đầu, dùng tay phải với ngón tay cong lại mà lấy ra, dù
 chảy máu. Vì sao vậy? Bạch Thế Tôn, vì con có lòng thương xót đứa bé."
 "Cũng vậy, này vương tử, lời nào Như Lai biết là không thật, không đúng,
 không lợi ích, và lời ấy khiến người khác không ưa, không thích — Như Lai
@@ -2853,8 +2839,7 @@ cùng với tuỳ miên của nó.
 #super[4] "Này Ānanda, con đường nào, đạo lộ nào đưa đến sự đoạn trừ năm
 hạ phần kiết sử, mà không nương theo con đường ấy, đạo lộ ấy, lại có thể
 biết, thấy hay đoạn trừ năm hạ phần kiết sử — điều ấy không thể xảy ra.
-Này Ānanda, ví như với một cây lớn đang đứng, có lõi cứng, mà người ta
-chặt vỏ mà không chặt giác, mà lại lấy được lõi — điều ấy không thể xảy
+Này Ānanda, ví như với một cây lớn đang đứng, có lõi cứng, mà không cắt qua vỏ và giác mà lại lấy được lõi — điều ấy không thể xảy
 ra; cũng vậy, này Ānanda, con đường nào, đạo lộ nào đưa đến sự đoạn trừ
 năm hạ phần kiết sử, mà không nương theo con đường ấy, đạo lộ ấy, lại có
 thể biết, thấy hay đoạn trừ năm hạ phần kiết sử — điều ấy không thể xảy
@@ -2998,12 +2983,11 @@ kham nhẫn.
 
 #super[3] "Này Bhaddāli, ngươi nghĩ thế nào? Ở đây, có Tỷ-kheo đã được
 giải thoát cả hai phần (ubhatobhāgavimutta). Ta có thể nói với vị ấy:
-'Này Tỷ-kheo, hãy đến, hãy lún vào bùn cho Ta' chăng? Vị ấy có lún vào,
+'Này Tỷ-kheo, hãy đến, hãy làm cầu cho Ta bước qua bùn' chăng? Vị ấy có lún vào,
 hay nghiêng mình theo cách khác, hay nói 'không' chăng?" "Bạch Thế Tôn,
 không." "Này Bhaddāli, ngươi nghĩ thế nào? Ở đây, có Tỷ-kheo tuệ giải
 thoát … thân chứng … kiến đắc … tín giải thoát … pháp tuỳ hành … tín tuỳ
-hành. Ta có thể nói với vị ấy: 'Này Tỷ-kheo, hãy đến, hãy lún vào bùn
-cho Ta' chăng? Vị ấy có lún vào, hay nghiêng mình theo cách khác, hay nói
+hành. Ta có thể nói với vị ấy: 'Này Tỷ-kheo, hãy đến, hãy làm cầu cho Ta bước qua bùn' chăng? Vị ấy có lún vào, hay nghiêng mình theo cách khác, hay nói
 'không' chăng?" "Bạch Thế Tôn, không." "Này Bhaddāli, ngươi nghĩ thế
 nào? Vào thời ấy, ngươi có phải là bậc giải thoát cả hai phần, hay tuệ
 giải thoát, hay thân chứng, hay kiến đắc, hay tín giải thoát, hay pháp
@@ -3295,8 +3279,7 @@ Bạch Thế Tôn, nhưng chúng con, vì thấy lòng thương, sự kính tr�
 hổ thẹn và sự sợ hãi nơi Thế Tôn, nên đã từ bỏ việc ăn ban đêm và phi
 thời ấy. Bạch Thế Tôn, thuở xưa các Tỷ-kheo đi khất thực trong đêm tối
 dày đặc, đã bước vào cả cống rãnh, đã rơi xuống cả hố phân, đã trèo qua
-cả hàng rào gai, đã leo lên cả bò đang ngủ, đã gặp cả những kẻ cướp làm
-nghề cướp và những kẻ chưa làm nghề ấy, và cả đàn bà cũng dùng cách phi
+cả hàng rào gai, đã leo lên cả bò đang ngủ, đã gặp cả những thanh niên đã làm việc ác và chưa làm việc ác, và cả đàn bà cũng dùng cách phi
 pháp để mời mọc vị ấy. Bạch Thế Tôn, thuở xưa con đi khất thực trong đêm
 tối dày đặc. Bạch Thế Tôn, một người đàn bà nọ đang rửa chén trong ánh
 chớp đã thấy con. Thấy con, bà hoảng sợ thét lên: 'Ôi, ma quỷ đến với
@@ -3364,31 +3347,27 @@ tâm như con nai rừng. Đối với chúng, này Udāyī, điều ấy là tr
 
 #super[5] "Này Udāyī, ví như một người nghèo khổ, không có gì, thiếu
 thốn, có một căn nhà xiêu vẹo, đổ nát, dột đến nỗi quạ bay qua được,
-chẳng còn ra hình thù gì; một cái nồi đất xiêu vẹo, đổ nát, chẳng còn ra
-hình thù gì; một ít lúa giống để trong một cái chum, chẳng còn ra hình
+chẳng còn ra hình thù gì; một cái giường cũ nát, xiêu vẹo, chẳng còn ra hình thù gì; một ít lúa giống để trong một cái chum, chẳng còn ra hình
 thù gì; một người vợ chẳng ra gì. Người ấy thấy một Tỷ-kheo đi vào khu
 vườn, tay chân đã rửa sạch, đã ăn món ăn ngon lành, đang ngồi trong bóng
 mát mẻ, chuyên tâm vào việc tăng thượng tâm. Người ấy nghĩ: 'Hạnh Sa-môn
 thật là an lạc, hạnh Sa-môn thật là khoẻ mạnh! Ước gì ta cũng cạo bỏ râu
 tóc, đắp y vàng, xuất gia từ bỏ gia đình, sống không gia đình.' Nhưng
 người ấy không thể từ bỏ một căn nhà xiêu vẹo, đổ nát, dột đến nỗi quạ
-bay qua được, chẳng còn ra hình thù gì; không thể từ bỏ một cái nồi đất
-xiêu vẹo, đổ nát, chẳng còn ra hình thù gì; không thể từ bỏ một ít lúa
+bay qua được, chẳng còn ra hình thù gì; không thể từ bỏ một cái giường cũ nát, xiêu vẹo, chẳng còn ra hình thù gì; không thể từ bỏ một ít lúa
 giống để trong một cái chum, chẳng còn ra hình thù gì; không thể từ bỏ
 một người vợ chẳng ra gì, mà cạo bỏ râu tóc, đắp y vàng, xuất gia từ bỏ
 gia đình, sống không gia đình. Này Udāyī, nếu có ai nói như vầy: 'Những
 trói buộc đã trói người ấy, khiến người ấy không thể từ bỏ một căn nhà
 xiêu vẹo, đổ nát, dột đến nỗi quạ bay qua được, chẳng còn ra hình thù gì;
-không thể từ bỏ một cái nồi đất xiêu vẹo, đổ nát, chẳng còn ra hình thù
-gì; không thể từ bỏ một ít lúa giống để trong một cái chum, chẳng còn ra
+không thể từ bỏ một cái giường cũ nát, xiêu vẹo, chẳng còn ra hình thù gì; không thể từ bỏ một ít lúa giống để trong một cái chum, chẳng còn ra
 hình thù gì; không thể từ bỏ một người vợ chẳng ra gì, mà cạo bỏ râu
 tóc, đắp y vàng, xuất gia từ bỏ gia đình, sống không gia đình — những
 trói buộc ấy đối với người ấy là yếu ớt, yếu mềm, mục nát, không vững
 chắc', thì người ấy nói có đúng chăng?" "Bạch Thế Tôn, không. Bạch Thế
 Tôn, những trói buộc đã trói người ấy, khiến người ấy không thể từ bỏ
 một căn nhà xiêu vẹo, đổ nát, dột đến nỗi quạ bay qua được, chẳng còn ra
-hình thù gì; không thể từ bỏ một cái nồi đất xiêu vẹo, đổ nát, chẳng còn
-ra hình thù gì; không thể từ bỏ một ít lúa giống để trong một cái chum,
+hình thù gì; không thể từ bỏ một cái giường cũ nát, xiêu vẹo, chẳng còn ra hình thù gì; không thể từ bỏ một ít lúa giống để trong một cái chum,
 chẳng còn ra hình thù gì; không thể từ bỏ một người vợ chẳng ra gì, mà
 cạo bỏ râu tóc, đắp y vàng, xuất gia từ bỏ gia đình, sống không gia đình
 — những trói buộc ấy đối với người ấy là mạnh mẽ, chắc chắn, kiên cố,
@@ -3400,25 +3379,23 @@ những Tỷ-kheo mong muốn tu học, điều ấy là sự trói buộc mạn
 buộc chắc chắn, trói buộc kiên cố, trói buộc không mục, dày và rắn chắc.
 
 #super[6] "Này Udāyī, ví như một gia chủ hay con trai một gia chủ, giàu
-có, nhiều tài sản, nhiều của cải, có nhiều đàn gia súc, nhiều đống lúa,
+có, nhiều tài sản, nhiều của cải, có nhiều thỏi vàng, nhiều đống lúa,
 nhiều ruộng đất, nhiều nhà cửa, nhiều vợ, nhiều nô bộc nam, nhiều nô bộc
 nữ. Người ấy thấy một Tỷ-kheo đi vào khu vườn, tay chân đã rửa sạch, đã
 ăn món ăn ngon lành, đang ngồi trong bóng mát mẻ, chuyên tâm vào việc
 tăng thượng tâm. Người ấy nghĩ: 'Hạnh Sa-môn thật là an lạc, hạnh Sa-môn
 thật là khoẻ mạnh! Ước gì ta cũng cạo bỏ râu tóc, đắp y vàng, xuất gia
-từ bỏ gia đình, sống không gia đình.' Người ấy có thể từ bỏ nhiều đàn gia
-súc, từ bỏ nhiều đống lúa, từ bỏ nhiều ruộng đất, từ bỏ nhiều nhà cửa,
+từ bỏ gia đình, sống không gia đình.' Người ấy có thể từ bỏ nhiều thỏi vàng, từ bỏ nhiều đống lúa, từ bỏ nhiều ruộng đất, từ bỏ nhiều nhà cửa,
 từ bỏ nhiều vợ, từ bỏ nhiều nô bộc nam, từ bỏ nhiều nô bộc nữ, mà cạo bỏ
 râu tóc, đắp y vàng, xuất gia từ bỏ gia đình, sống không gia đình. Này
 Udāyī, nếu có ai nói như vầy: 'Những trói buộc đã trói gia chủ hay con
-trai gia chủ ấy, khiến người ấy có thể từ bỏ nhiều đàn gia súc, từ bỏ
-nhiều đống lúa, từ bỏ nhiều ruộng đất, từ bỏ nhiều nhà cửa, từ bỏ nhiều
+trai gia chủ ấy, khiến người ấy có thể từ bỏ nhiều thỏi vàng, từ bỏ nhiều đống lúa, từ bỏ nhiều ruộng đất, từ bỏ nhiều nhà cửa, từ bỏ nhiều
 vợ, từ bỏ nhiều nô bộc nam, từ bỏ nhiều nô bộc nữ, mà cạo bỏ râu tóc,
 đắp y vàng, xuất gia từ bỏ gia đình, sống không gia đình — những trói
 buộc ấy đối với người ấy là mạnh mẽ, chắc chắn, kiên cố, không mục, dày
 và rắn chắc', thì người ấy nói có đúng chăng?" "Bạch Thế Tôn, không. Bạch
 Thế Tôn, những trói buộc đã trói gia chủ hay con trai gia chủ ấy, khiến
-người ấy có thể từ bỏ nhiều đàn gia súc, từ bỏ nhiều đống lúa, từ bỏ
+người ấy có thể từ bỏ nhiều thỏi vàng, từ bỏ nhiều đống lúa, từ bỏ
 nhiều ruộng đất, từ bỏ nhiều nhà cửa, từ bỏ nhiều vợ, từ bỏ nhiều nô bộc
 nam, từ bỏ nhiều nô bộc nữ, mà cạo bỏ râu tóc, đắp y vàng, xuất gia từ bỏ
 gia đình, sống không gia đình — những trói buộc ấy đối với người ấy là
@@ -3652,8 +3629,7 @@ thầy được ăn, thứ không hợp pháp thì thầy không được ăn; t
 nhai, phi thời thầy không được nhai; đúng thời thầy được ăn, phi thời thầy
 không được ăn; đúng thời thầy được nếm, phi thời thầy không được nếm; đúng
 thời thầy được uống, phi thời thầy không được uống.' Người ấy nghĩ: 'Trước
-kia, khi còn là người thế tục, ta muốn gì thì ăn cái đó, không muốn thì không
-ăn cái đó; muốn gì thì ăn cái đó, không muốn thì không ăn cái đó; muốn gì thì
+kia, khi còn là người thế tục, ta muốn gì thì nhai cái đó, không muốn thì không nhai cái đó; muốn gì thì ăn cái đó, không muốn thì không ăn cái đó; muốn gì thì
 nếm cái đó, không muốn thì không nếm cái đó; muốn gì thì uống cái đó, không
 muốn thì không uống cái đó; hợp pháp thì cũng ăn, không hợp pháp thì cũng ăn;
 hợp pháp thì cũng ăn, không hợp pháp thì cũng ăn; hợp pháp thì cũng nếm, không
@@ -3898,7 +3874,7 @@ cho họ." Thế Tôn nói như vậy. Tôn giả Anuruddha hoan hỷ tín thọ
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn ngự tại Vương Xá (Rājagaha),
 trong rừng Trúc (Veḷuvana), tại chỗ nuôi sóc (Kalandakanivāpa). Lúc bấy giờ,
-một Tỷ-kheo tên Goliyāni, vị ở rừng, theo hạnh đi lại trong rừng, vì một công
+một Tỷ-kheo tên Goliyāni, vị ở rừng, cư xử thô lỗ, vì một công
 việc gì đó mà đi vào giữa Tăng. Tại đó, Tôn giả Xá-lợi-phất (Sāriputta) nhân Tỷ-kheo
 Goliyāni mà gọi các Tỷ-kheo: "Này các hiền giả, Tỷ-kheo ở rừng khi đến giữa
 Tăng, khi sống trong Tăng, phải có lòng tôn kính và sự cung kính đối với các
@@ -6271,7 +6247,7 @@ tiếng, bàn đủ thứ chuyện tầm phào — như chuyện vua, chuyện g
 lớn, chuyện quân đội, chuyện sợ hãi, chuyện chiến trận, chuyện ăn uống, chuyện
 y phục, chuyện giường nằm, chuyện vòng hoa, chuyện hương liệu, chuyện thân
 tộc, chuyện xe cộ, chuyện làng, chuyện thị trấn, chuyện thành phố, chuyện xứ
-sở, chuyện đàn bà, chuyện dũng sĩ, chuyện đường phố, chuyện ngã ba đường,
+sở, chuyện đàn bà, chuyện dũng sĩ, chuyện đường phố, chuyện nơi lấy nước,
 chuyện người đã khuất, chuyện tạp nhạp, chuyện thế gian, chuyện biển khơi,
 chuyện hữu và phi hữu như vậy. Du sĩ Uggāhamāna, con của Samaṇamuṇḍikā, thấy
 thợ mộc Pañcakaṅga từ xa đi đến. Thấy vậy, ông giữ hội chúng của mình yên
@@ -6308,7 +6284,7 @@ còn nằm ngửa, ngây ngô, thì thân còn chưa có, huống nữa là nó 
 về thân, ngoài sự co duỗi mà thôi! Này thợ mộc, đứa trẻ nhỏ còn nằm ngửa, ngây
 ngô, thì lời nói còn chưa có, huống nữa là nó sẽ nói lời ác, ngoài sự khóc la
 mà thôi! Này thợ mộc, đứa trẻ nhỏ còn nằm ngửa, ngây ngô, thì ý còn chưa có,
-huống nữa là nó sẽ suy nghĩ ác ý, ngoài sự vùng vẫy mà thôi! Này thợ mộc, đứa
+huống nữa là nó sẽ suy nghĩ ác ý, ngoài tiếng ê a mà thôi! Này thợ mộc, đứa
 trẻ nhỏ còn nằm ngửa, ngây ngô, thì nghề sống còn chưa có, huống nữa là nó sẽ
 sống bằng nghề ác, ngoài việc bú mẹ mà thôi! Này thợ mộc, nếu vậy thì theo lời
 của du sĩ Uggāhamāna, con của Samaṇamuṇḍikā, một đứa trẻ nhỏ còn nằm ngửa,
@@ -6701,7 +6677,7 @@ vườn Kỳ Viên (Jetavana), tại tinh xá của ông Cấp Cô Độc (Anāt
 du sĩ Vekhanasa đi đến chỗ Thế Tôn; đến nơi, ông chào hỏi thăm hỏi Thế Tôn. Sau
 khi nói những lời chào hỏi thân thiện đáng ghi nhớ, ông đứng sang một bên. Đứng
 sang một bên, du sĩ Vekhanasa cất lên lời cảm hứng trước Thế Tôn: "Đây là màu
-sắc tối thượng, đây là màu sắc tối thượng." Thế Tôn hỏi: "Này Ma- ha Ca-chiên-diên (Kaccāna), sao ông
+sắc tối thượng, đây là màu sắc tối thượng." Thế Tôn hỏi: "Này Ca-chiên-diên (Kaccāna), sao ông
 lại nói như vậy: 'Đây là màu sắc tối thượng, đây là màu sắc tối thượng'? Này
 Kaccāna, màu sắc tối thượng ấy là gì?" Vekhanasa thưa: "Bạch Cù-đàm (Gotama), vì không
 có màu sắc nào khác cao hơn hay thù thắng hơn màu sắc ấy, nên đó là màu sắc tối
@@ -6997,7 +6973,7 @@ trở lại cõi này nữa."
 
 #super[8] "Này đại vương, một thời Ta trú tại thị trấn tên Vegaḷiṅga. Này đại
 vương, buổi sáng Ta đắp y, mang bát và y đi đến cha mẹ của thợ gốm Ghaṭikāra;
-đến nơi, Ta hỏi cha mẹ của thợ gốm Ghaṭikāra: 'Vị Sa-môn ấy đã đi đâu rồi?' —
+đến nơi, Ta hỏi cha mẹ của thợ gốm Ghaṭikāra: 'Thợ gốm Bhaggava đã đi đâu rồi?' —
 'Bạch Thế Tôn, người hầu cận của Ngài đã đi ra ngoài; xin Ngài tự lấy cơm trong
 nồi và canh trong chén mà dùng.' Này đại vương, Ta lấy cơm trong nồi, lấy canh
 trong chén, dùng xong rồi từ chỗ ngồi đứng dậy ra đi. Rồi này đại vương, thợ
@@ -7012,8 +6988,7 @@ tháng, và không rời khỏi cha mẹ anh trong bảy ngày.
 
 #super[9] "Này đại vương, một thời Ta trú tại chính thị trấn tên Vegaḷiṅga ấy.
 Này đại vương, buổi sáng Ta đắp y, mang bát và y đi đến cha mẹ của thợ gốm
-Ghaṭikāra; đến nơi, Ta hỏi cha mẹ của thợ gốm Ghaṭikāra: 'Vị Sa-môn ấy đã đi
-đâu rồi?' — 'Bạch Thế Tôn, người hầu cận của Ngài đã đi ra ngoài; xin Ngài tự
+Ghaṭikāra; đến nơi, Ta hỏi cha mẹ của thợ gốm Ghaṭikāra: 'Thợ gốm Bhaggava đã đi đâu rồi?' — 'Bạch Thế Tôn, người hầu cận của Ngài đã đi ra ngoài; xin Ngài tự
 lấy bánh trong chậu và canh trong chén mà dùng.' Này đại vương, Ta lấy bánh
 trong chậu, lấy canh trong chén, dùng xong rồi từ chỗ ngồi đứng dậy ra đi. Rồi
 này đại vương, thợ gốm Ghaṭikāra đi đến cha mẹ; đến nơi, anh hỏi cha mẹ: 'Ai đã
@@ -7225,8 +7200,7 @@ Thullakoṭṭhika. Du hành dần dần, Ngài đến Thullakoṭṭhika. Tại
 Raṭṭhapāla trú tại Thullakoṭṭhika, trong vườn nai của vua Korabya. Rồi Tôn giả
 Raṭṭhapāla vào buổi sáng đắp y, mang bát và y đi vào Thullakoṭṭhika để khất
 thực. Đi khất thực từng nhà một ở Thullakoṭṭhika, Ngài đi đến nhà của cha
-mình. Lúc bấy giờ, cha của Tôn giả Raṭṭhapāla đang cho người nạo sàn ở nhà giữa
-cổng. Cha của Tôn giả Raṭṭhapāla thấy Tôn giả Raṭṭhapāla từ xa đi lại. Thấy
+mình. Lúc bấy giờ, cha của Tôn giả Raṭṭhapāla đang cho người chải tóc ở nhà giữa cổng. Cha của Tôn giả Raṭṭhapāla thấy Tôn giả Raṭṭhapāla từ xa đi lại. Thấy
 vậy, ông nói: "Chính những gã Sa-môn trọc đầu này đã khiến đứa con duy nhất
 yêu quý, vừa ý của ta phải xuất gia." Rồi Tôn giả Raṭṭhapāla tại nhà của cha
 mình không nhận được vật bố thí, cũng không nhận được lời từ chối; mà chỉ nhận
@@ -7305,8 +7279,7 @@ vườn nai đã được dọn sạch. Và ở đây có thiện nam tử Raṭ
 gia đình trưởng giả ngay tại Thullakoṭṭhika này, người mà Đại vương thường nhắc
 đến — đang ngồi nghỉ ban ngày dưới một gốc cây." — "Vậy thì, này Migava thân
 mến, hôm nay ta không cần đến khu vườn nữa. Nay ta sẽ đến hầu thăm Tôn giả
-Raṭṭhapāla." Rồi vua Korabya nói: "Hãy bỏ hết những món ăn cứng và mềm đã sửa
-soạn ở đó đi", rồi cho thắng những cỗ xe tốt đẹp, lên một cỗ xe tốt đẹp, và cùng
+Raṭṭhapāla." Rồi vua Korabya nói: "Hãy phân phát hết những món ăn cứng và mềm đã sửa soạn ở đó đi", rồi cho thắng những cỗ xe tốt đẹp, lên một cỗ xe tốt đẹp, và cùng
 với những cỗ xe tốt đẹp khởi hành từ Thullakoṭṭhika với uy nghi lớn lao của bậc
 đại vương, để yết kiến Tôn giả Raṭṭhapāla. Đi xe đến chỗ nào còn có thể đi được,
 vua xuống xe và cùng với đoàn tuỳ tùng đông đảo đi bộ đến chỗ Tôn giả
@@ -8916,7 +8889,7 @@ mạng. Vì vậy Ta đứng, còn ngươi không đứng."
 đến khu rừng lớn. Sau khi nghe bài kệ đúng Pháp của Ngài, ta sẽ từ
 bỏ điều ác mà hành đạo."
 
-Nói xong, tên cướp ném gươm và vũ khí xuống vực sâu ở Sobbha. Tên
+Nói xong, tên cướp ném gươm và vũ khí xuống vực sâu, hố thẳm. Tên
 cướp đảnh lễ dưới chân bậc Thiện Thệ và ngay tại đó cầu xin được
 xuất gia. Bậc Đại Tiên có lòng từ bi, là bậc Đạo Sư của thế gian
 cùng chư thiên, khi ấy dạy: "Hãy đến, này Tỷ-kheo!" Và chính đó là
@@ -9084,12 +9057,11 @@ thế gian này như vầng trăng thoát khỏi mây.
 "Tỷ-kheo trẻ tuổi nào siêng năng trong lời dạy của Phật, người ấy
 soi sáng thế gian này như vầng trăng thoát khỏi mây.
 
-"Mong mọi người từ các phương hãy nghe pháp thoại của ta; mong họ
+"Mong cả những kẻ thù hãy nghe pháp thoại của ta; mong họ
 tinh tấn trong lời dạy của Phật; mong những người hiền thiện, những
-ai chỉ khuyên người ta làm theo Chánh pháp, hãy gần gũi ta từ các
-phương.
+ai chỉ khuyên người ta làm theo Chánh pháp, hãy gần gũi ta, cả những kẻ thù.
 
-"Mong mọi người từ các phương hãy đúng lúc nghe Pháp từ ta, kẻ thuộc
+"Mong cả những kẻ thù hãy đúng lúc nghe Pháp từ ta, kẻ thuộc
 dòng những bậc tuyên thuyết hạnh nhẫn nhục, tán thán sự không oán
 đối; và mong họ làm theo Pháp ấy.
 
@@ -9402,8 +9374,7 @@ xin dâng bảo vật voi cho Tôn giả Ānanda. Nếu Tôn giả Ānanda xứn
 vật ngựa, chúng con cũng xin dâng bảo vật ngựa cho Tôn giả Ānanda. Nếu Tôn giả
 Ānanda xứng đáng được làng tốt, chúng con cũng xin dâng làng tốt cho Tôn giả
 Ānanda. Nhưng bạch Tôn giả, chúng con biết rằng điều ấy không thích hợp cho
-Tôn giả Ānanda. Bạch Tôn giả, tấm áo choàng Bāhitika này do vua A-xà-thế (Ajātasattu)
-(A-xà-thế) nước Ma-kiệt-đà (Māgadha), con bà Vi-đề-ha (Videhi), gói trong ống vải rồi gửi
+Tôn giả Ānanda. Bạch Tôn giả, tấm áo choàng Bāhitika này do vua A-xà-thế (Ajātasattu) nước Ma-kiệt-đà (Māgadha), con bà Vi-đề-ha (Videhi), gói trong ống vải rồi gửi
 đến: dài mười sáu samā, rộng tám samā. Xin Tôn giả Ānanda vì lòng thương mà
 nhận lấy tấm áo choàng Bāhitika ấy." "Thôi, tâu Đại vương, tôi đã đủ ba y."
 "Bạch Tôn giả, con sông Aciravatī này đã được Tôn giả Ānanda và chúng con cùng
@@ -9511,16 +9482,14 @@ khéo hành trì.'"
 từ công viên này sang công viên khác. Ở đó con thấy một số Sa-môn, Bà-la-môn
 gầy gò, tiều tụy, xấu xí, vàng vọt, gân cốt nổi đầy thân, trông không đẹp mắt
 người ta. Bạch Thế Tôn, con nghĩ: 'Hẳn các Tôn giả này hành trì Phạm hạnh mà
-không hoan hỷ, hoặc họ đã làm và che giấu một ác nghiệp nào đó; vì sao các Tôn
-giả này gầy gò, tiều tụy, xấu xí, vàng vọt, gân cốt nổi đầy thân, trông không
+không hoan hỷ, hoặc họ đã làm và che giấu một ác nghiệp nào đó; bởi vậy các Tôn giả này gầy gò, tiều tụy, xấu xí, vàng vọt, gân cốt nổi đầy thân, trông không
 đẹp mắt người ta?' Con đi đến hỏi họ: 'Vì sao chư Tôn giả gầy gò, tiều tụy,
 xấu xí, vàng vọt, gân cốt nổi đầy thân, trông không đẹp mắt người ta?' Họ đáp:
 'Tâu Đại vương, chúng con bị bệnh vàng da.' Nhưng bạch Thế Tôn, ở đây con thấy
 các Tỷ-kheo hoan hỷ, phấn khởi, vui vẻ, với các căn tươi sáng, không bận rộn,
 lông tóc thư thái, sống nhờ vật của người khác, với tâm như tâm của loài nai.
 Bạch Thế Tôn, con nghĩ: 'Hẳn các Tôn giả này biết được sự thù thắng đặc biệt,
-trước và sau, trong giáo pháp của Thế Tôn ấy; vì sao các Tôn giả này hoan hỷ,
-phấn khởi, vui vẻ, với các căn tươi sáng, không bận rộn, lông tóc thư thái,
+trước và sau, trong giáo pháp của Thế Tôn ấy; bởi vậy các Tôn giả này hoan hỷ, phấn khởi, vui vẻ, với các căn tươi sáng, không bận rộn, lông tóc thư thái,
 sống nhờ vật của người khác, với tâm như tâm của loài nai?' Đó là sự suy xét
 hợp với Pháp của con đối với Thế Tôn: 'Thế Tôn là bậc Chánh Đẳng Giác, Pháp
 được Thế Tôn khéo thuyết, chúng đệ tử của Thế Tôn khéo hành trì.'"
@@ -9582,13 +9551,12 @@ ta là Sa-môn, nay chúng ta là Bà-la-môn, nay chúng ta là A-la-hán.' Đ�
 suy xét hợp với Pháp của con đối với Thế Tôn: 'Thế Tôn là bậc Chánh Đẳng Giác,
 Pháp được Thế Tôn khéo thuyết, chúng đệ tử của Thế Tôn khéo hành trì.'"
 
-#super[10] "Hơn nữa, bạch Thế Tôn, các tướng quân Isidatta và Phú-lan-na (Purāṇa) này là
+#super[10] "Hơn nữa, bạch Thế Tôn, các quan hầu cận Isidatta và Phú-lan-na (Purāṇa) này là
 người ăn lộc của con, đi xe của con; con là người ban cho họ đời sống, là
 người đem lại danh vọng cho họ. Nhưng họ không cung kính con như họ cung kính
-Thế Tôn. Bạch Thế Tôn, thuở xưa, khi con xuất binh, con muốn thử các tướng
-quân Isidatta và Purāṇa này nên đã vào trú trong một chỗ ở chật hẹp. Rồi bạch
-Thế Tôn, các tướng quân Isidatta và Purāṇa ấy dùng phần lớn đêm để nói pháp
-thoại về Pháp; họ nghe nơi Thế Tôn đang ở, rồi đặt đầu về phía ấy và để con ở
+Thế Tôn. Bạch Thế Tôn, thuở xưa, khi con xuất binh, con muốn thử các quan hầu cận Isidatta và Purāṇa này nên đã vào trú trong một chỗ ở chật hẹp. Rồi bạch
+Thế Tôn, các quan hầu cận Isidatta và Purāṇa ấy dùng phần lớn đêm để nói pháp
+thoại về Pháp; họ đặt đầu về phía Thế Tôn đang ở và để con ở
 phía chân. Bạch Thế Tôn, con nghĩ: 'Kỳ diệu thay! Phi thường thay! Các tướng
 quân Isidatta và Purāṇa này là người ăn lộc của con, đi xe của con; con là
 người ban cho họ đời sống, là người đem lại danh vọng cho họ. Nhưng họ không
@@ -9632,7 +9600,7 @@ xuống một bên. Ngồi một bên, người ấy bạch Thế Tôn: "Bạch 
 Pasenadi nước Kosala cúi đầu đảnh lễ chân Thế Tôn, hỏi thăm Thế Tôn có ít
 bệnh, ít não, khinh khoái, sung sức, an lạc không; và thưa như vầy: 'Bạch Thế
 Tôn, hôm nay sau bữa ăn, vua Pasenadi nước Kosala đã dùng xong bữa sáng sẽ đến
-yết kiến Thế Tôn.'" Hai vị Tỷ-kheo-ni Tô-ma (Somā) và Sakulā nghe được: "Hôm nay sau
+yết kiến Thế Tôn.'" Hai người chị em Tô-ma (Somā) và Sakulā nghe được: "Hôm nay sau
 bữa ăn, vua Pasenadi nước Kosala đã dùng xong bữa sáng sẽ đến yết kiến Thế
 Tôn." Rồi hai vị Tỷ-kheo-ni Somā và Sakulā đi đến chỗ vua Pasenadi nước Kosala
 trong lúc vua đang dùng bữa và thưa: "Tâu Đại vương, vậy xin Đại vương nhân
@@ -9822,7 +9790,7 @@ Thế Tôn, đứng dậy khỏi chỗ ngồi, đảnh lễ Thế Tôn, đi nhi�
 #strong[Tổng kết phẩm]
 
 Gha-thi-ca-la (Ghaṭikāra), La-tha-ba-la (Raṭṭhapāla), Maghadeva, Madhura; Bodhi và Ang-gu-li-ma-la (Aṅgulimāla), Piyajātika và
-Bāhitika; Kinh Pháp Tượng, và kinh thứ mười là Kaṇṇakatthala.
+Bāhitika; Kinh Tháp Pháp, và kinh thứ mười là Kaṇṇakatthala.
 
 == Phẩm 5. Bà-la-môn (Brāhmaṇavaggo)
 
@@ -9885,7 +9853,7 @@ tướng của bậc đại nhân, phần lớn đều đủ, chỉ trừ hai t�
 bậc đại nhân, người ấy còn nghi ngờ, do dự, không quyết đoán, không tin tưởng
 — đó là tướng nam căn ẩn kín trong bao và tướng lưỡi rộng dài." Rồi Thế Tôn
 tác thành thần lực như vậy để Uttara thấy được tướng nam căn ẩn kín trong bao
-của Thế Tôn. Rồi Thế Tôn thè lưỡi ra, liếm cả hai lỗ tai, liếm cả hai lỗ mũi,
+của Thế Tôn. Rồi Thế Tôn thè lưỡi ra, xoa qua lại cả hai lỗ tai, xoa qua lại cả hai lỗ mũi,
 và dùng lưỡi che khắp toàn bộ vùng trán. Rồi Uttara nghĩ: "Sa-môn Gotama thành
 tựu đầy đủ ba mươi hai tướng của bậc đại nhân. Vậy ta hãy theo dõi Sa-môn
 Gotama để xem oai nghi của Ngài." Rồi Uttara theo dõi Thế Tôn trong bảy tháng,
@@ -10086,8 +10054,7 @@ hai tướng của bậc đại nhân, phần lớn đều đủ, chỉ trừ ha
 của bậc đại nhân, ông còn nghi ngờ, do dự, không quyết đoán, không tin tưởng —
 đó là tướng nam căn ẩn kín trong bao và tướng lưỡi rộng dài." Rồi Thế Tôn tác
 thành thần lực như vậy để Bà-la-môn Brahmāyu thấy được tướng nam căn ẩn kín
-trong bao của Thế Tôn. Rồi Thế Tôn thè lưỡi ra, liếm cả hai lỗ tai, liếm cả
-hai lỗ mũi, và dùng lưỡi che khắp toàn bộ vùng trán. Rồi Thế Tôn nói với
+trong bao của Thế Tôn. Rồi Thế Tôn thè lưỡi ra, xoa qua lại cả hai lỗ tai, xoa qua lại cả hai lỗ mũi, và dùng lưỡi che khắp toàn bộ vùng trán. Rồi Thế Tôn nói với
 Bà-la-môn Brahmāyu bằng những bài kệ: "Những tướng ba mươi hai của bậc đại
 nhân mà Ngài đã nghe nói — tất cả đều có trên thân Ta; này Bà-la-môn, chớ có
 nghi ngờ. Điều cần thắng tri thì Ta đã thắng tri; điều cần tu tập thì Ta đã tu
@@ -10205,8 +10172,7 @@ chỗ ngồi; còn Keṇiya thì tự mình sửa soạn ngôi nhà hình tròn.
 
 #super[2] Bấy giờ, Bà-la-môn Sela (Sela) đang trú tại Āpaṇa. Ông thông đạt
 ba Vệ-đà cùng với ngữ pháp, nghi thức tế tự, âm vận, từ nguyên và sử thi là
-thứ năm; ông tinh thông văn cú và văn phạm, không hề thua kém về khoa chiêm
-tinh và tướng mạo của bậc đại nhân; và ông dạy chú thuật cho ba trăm thanh
+thứ năm; ông tinh thông văn cú và văn phạm, không hề thua kém về thuận thế luận và tướng mạo của bậc đại nhân; và ông dạy chú thuật cho ba trăm thanh
 niên học trò. Lúc bấy giờ Keṇiya, vị tu sĩ bện tóc, rất mến mộ Bà-la-môn
 Sela. Rồi Bà-la-môn Sela, được ba trăm thanh niên học trò vây quanh, vừa đi
 bộ dạo chơi vừa đi đến am của Keṇiya, vị tu sĩ bện tóc. Bà-la-môn Sela thấy
@@ -10260,7 +10226,7 @@ Về hai tướng ấy, ông còn nghi ngờ, phân vân, không quyết đoán,
 tín, đó là tướng nam căn ẩn kín trong bao và tướng lưỡi rộng dài. Rồi Thế
 Tôn hiện ra một loại thần biến tạo tác như thế, khiến Bà-la-môn Sela thấy
 được tướng nam căn ẩn kín trong bao của Thế Tôn. Rồi Thế Tôn duỗi lưỡi ra,
-liếm cả hai lỗ tai, liếm cả hai lỗ mũi, và dùng lưỡi che phủ toàn bộ vùng
+xoa qua lại cả hai lỗ tai, xoa qua lại cả hai lỗ mũi, và dùng lưỡi che phủ toàn bộ vùng
 trán. Rồi Bà-la-môn Sela suy nghĩ: Sa-môn Gotama đầy đủ ba mươi hai tướng
 của bậc đại nhân một cách viên mãn, không phải không viên mãn; nhưng ta vẫn
 chưa biết Ngài có phải là Phật hay không. Ta có nghe các Bà-la-môn trưởng
@@ -10740,8 +10706,7 @@ con, từ bỏ tôi trai tớ gái, từ bỏ ruộng đất, từ bỏ vàng b�
 gia đình, sống không nhà." "Này Bà-la-môn, lời ông vừa nói đây là: 'Chúng
 tôi hiểu như vầy — này Sa-môn, không có hạnh du hành đúng pháp, đó là điều
 tôi nghĩ ở đây. Đó là vì không được thấy những bậc như Tôn giả, hoặc vì pháp
-ở đây là như thế nào đó.'" "Thưa Tôn giả Udena, lời ấy của tôi quả thật đã
-được nói ra có ý nghĩa khác. Nay tôi nghĩ rằng: có hạnh du hành đúng pháp,
+ở đây là như thế nào đó.'" "Thưa Tôn giả Udena, lời ấy của tôi quả thật đã được nói ra có lý do. Nay tôi nghĩ rằng: có hạnh du hành đúng pháp,
 đó là điều tôi nghĩ ở đây. Xin Tôn giả Udena hãy ghi nhận tôi như vậy. Và
 bốn hạng người mà Tôn giả Udena đã nói vắn tắt mà không giải thích rộng,
 lành thay, xin Tôn giả Udena vì lòng thương xót hãy giải thích rộng bốn hạng
@@ -10754,8 +10719,7 @@ vào việc tự hành hạ mình? Ở đây, này Bà-la-môn, có một hạng
 thể, buông thả trong cách sống, liếm tay, không nhận lời mời 'hãy đến, Tôn
 giả', không nhận lời mời 'hãy đứng lại, Tôn giả', không nhận đồ ăn mang đến,
 không nhận đồ ăn làm riêng cho mình, không nhận lời mời thọ thực. Người ấy
-không nhận từ miệng nồi, không nhận từ miệng chảo, không nhận ở khoảng giữa
-hai người, không nhận ở khoảng giữa hai cây gậy, không nhận ở khoảng giữa
+không nhận từ miệng nồi, không nhận từ miệng chảo, không nhận qua con cừu đứng chắn giữa, không nhận ở khoảng giữa hai cây gậy, không nhận ở khoảng giữa
 hai chày, không nhận từ hai người đang ăn, không nhận từ người đàn bà có
 thai, không nhận từ người đàn bà đang cho con bú, không nhận từ người đàn bà
 đang ở với đàn ông, không nhận ở nơi có tin đồn, không nhận nơi có con chó
@@ -10793,8 +10757,7 @@ hành hạ người khác? Ở đây, này Bà-la-môn, có một hạng ngườ
 Sát-đế-lợi đã làm lễ quán đảnh, hoặc là một Bà-la-môn đại phú. Vị ấy cho xây
 một nhà tế lễ mới ở phía đông thành phố; sau khi cạo bỏ râu tóc, mặc áo da
 thú, xoa dầu bơ lên thân, dùng sừng nai cào lưng, vị ấy đi vào nhà tế lễ mới
-cùng với vị hoàng hậu chánh và vị tế sư Bà-la-môn. Ở đó, vị ấy nằm xuống
-trên nền đất không rải cát, đã rắc cỏ xanh. Với một con bò cái có bê con
+cùng với vị hoàng hậu chánh và vị tế sư Bà-la-môn. Ở đó, vị ấy nằm xuống trên nền đất trần, không có gì lót ở giữa, nền đất phủ cỏ xanh. Với một con bò cái có bê con
 cùng loại, sữa ở vú thứ nhất thì vua dùng, sữa ở vú thứ hai thì hoàng hậu
 dùng, sữa ở vú thứ ba thì tế sư Bà-la-môn dùng, sữa ở vú thứ tư thì vị ấy
 dâng vào lửa, còn lại thì con bê dùng. Vị ấy nói như vầy: 'Hãy giết bấy
@@ -11468,20 +11431,16 @@ Gotama, các Bà-la-môn chế định bốn loại tài sản — họ chế đ
 Bà-la-môn, chế định tài sản cho Sát-đế-lợi, chế định tài sản cho Phệ-xá, chế
 định tài sản cho Thủ-đà. Ở đây, thưa Tôn giả Gotama, các Bà-la-môn chế định
 tài sản cho Bà-la-môn là việc đi khất thực; nếu Bà-la-môn khinh thường việc đi
-khất thực là tài sản của mình, thì kẻ ấy là người làm điều không nên làm, như
-kẻ trộm lấy của không cho. Thưa Tôn giả Gotama, đó là tài sản cho Bà-la-môn mà
+khất thực là tài sản của mình, thì kẻ ấy là người làm điều không nên làm, như người chăn giữ lấy của không cho. Thưa Tôn giả Gotama, đó là tài sản cho Bà-la-môn mà
 các Bà-la-môn chế định. Ở đây, thưa Tôn giả Gotama, các Bà-la-môn chế định tài
 sản cho Sát-đế-lợi là cung tên; nếu Sát-đế-lợi khinh thường cung tên là tài
-sản của mình, thì kẻ ấy là người làm điều không nên làm, như kẻ trộm lấy của
-không cho. Thưa Tôn giả Gotama, đó là tài sản cho Sát-đế-lợi mà các Bà-la-môn
+sản của mình, thì kẻ ấy là người làm điều không nên làm, như người chăn giữ lấy của không cho. Thưa Tôn giả Gotama, đó là tài sản cho Sát-đế-lợi mà các Bà-la-môn
 chế định. Ở đây, thưa Tôn giả Gotama, các Bà-la-môn chế định tài sản cho
 Phệ-xá là việc cày cấy và chăn nuôi; nếu Phệ-xá khinh thường việc cày cấy và
-chăn nuôi là tài sản của mình, thì kẻ ấy là người làm điều không nên làm, như
-kẻ trộm lấy của không cho. Thưa Tôn giả Gotama, đó là tài sản cho Phệ-xá mà
+chăn nuôi là tài sản của mình, thì kẻ ấy là người làm điều không nên làm, như người chăn giữ lấy của không cho. Thưa Tôn giả Gotama, đó là tài sản cho Phệ-xá mà
 các Bà-la-môn chế định. Ở đây, thưa Tôn giả Gotama, các Bà-la-môn chế định tài
 sản cho Thủ-đà là liềm và đòn gánh; nếu Thủ-đà khinh thường liềm và đòn gánh
-là tài sản của mình, thì kẻ ấy là người làm điều không nên làm, như kẻ trộm
-lấy của không cho. Thưa Tôn giả Gotama, đó là tài sản cho Thủ-đà mà các
+là tài sản của mình, thì kẻ ấy là người làm điều không nên làm, như người chăn giữ lấy của không cho. Thưa Tôn giả Gotama, đó là tài sản cho Thủ-đà mà các
 Bà-la-môn chế định. Thưa Tôn giả Gotama, các Bà-la-môn chế định bốn loại tài
 sản này. Ở đây, Tôn giả Gotama nói thế nào?"
 
@@ -11537,11 +11496,11 @@ nương vào Pháp và Luật do Như Lai tuyên thuyết mà từ bỏ sát sin
 kiến, thành tựu được pháp đúng đắn, thiện lành."
 
 #super[8] "Này Bà-la-môn, ngươi nghĩ thế nào — có phải chỉ Bà-la-môn mới có
-thể lấy khăn và chậu đi xuống sông để gột rửa bụi bặm, mà Sát-đế-lợi, Phệ-xá,
+thể lấy chất tẩy rửa đi xuống sông để gột rửa bụi bặm, mà Sát-đế-lợi, Phệ-xá,
 Thủ-đà thì không?" "Thưa Tôn giả Gotama, không phải vậy. Thưa Tôn giả Gotama,
-Sát-đế-lợi cũng có thể lấy khăn và chậu đi xuống sông để gột rửa bụi bặm;
+Sát-đế-lợi cũng có thể lấy chất tẩy rửa đi xuống sông để gột rửa bụi bặm;
 Bà-la-môn cũng vậy… Phệ-xá cũng vậy… Thủ-đà cũng vậy… Thưa Tôn giả Gotama, cả
-bốn giai cấp đều có thể lấy khăn và chậu đi xuống sông để gột rửa bụi bặm."
+bốn giai cấp đều có thể lấy chất tẩy rửa đi xuống sông để gột rửa bụi bặm."
 "Cũng vậy, này Bà-la-môn, nếu người từ gia đình Sát-đế-lợi xuất gia, sống
 không nhà, thì người ấy nương vào Pháp và Luật do Như Lai tuyên thuyết mà từ
 bỏ sát sinh… có chánh kiến, thành tựu được pháp đúng đắn, thiện lành. Này
@@ -11554,14 +11513,14 @@ và Luật do Như Lai tuyên thuyết mà từ bỏ sát sinh… có chánh ki�
 quán đảnh có thể tập hợp một trăm người thuộc đủ mọi dòng họ lại và bảo: 'Hãy
 đến đây, quý vị! Những ai sinh trong gia đình Sát-đế-lợi, gia đình Bà-la-môn,
 gia đình vương tộc, hãy lấy cây cọ lửa bằng gỗ cây sāka, gỗ cây sāla, gỗ cây
-salaḷa, gỗ cây chiên-đàn (candana), gỗ cây sen (padumaka) mà cọ ra lửa, làm
+salaḷa, gỗ cây chiên-đàn (candana), gỗ cây anh đào (padumaka) mà cọ ra lửa, làm
 cho lửa phát cháy; còn những ai sinh trong gia đình Chiên-đà-la (caṇḍāla), gia
 đình thợ săn, gia đình thợ đan, gia đình thợ làm xe, gia đình người hốt phân,
 hãy lấy cây cọ lửa từ máng chó ăn, máng heo ăn, máng thợ giặt, hay từ gỗ cây
 dầu (eraṇḍa) mà cọ ra lửa, làm cho lửa phát cháy!' Này Bà-la-môn, ngươi nghĩ
 thế nào — lửa được cọ ra, làm cho phát cháy bởi những người sinh trong gia
 đình Sát-đế-lợi, gia đình Bà-la-môn, gia đình vương tộc, bằng cây cọ lửa làm
-từ gỗ cây sāka, gỗ cây sāla, gỗ cây salaḷa, gỗ cây chiên-đàn, gỗ cây sen —
+từ gỗ cây sāka, gỗ cây sāla, gỗ cây salaḷa, gỗ cây chiên-đàn, gỗ cây anh đào —
 phải chăng chỉ ngọn lửa ấy mới có ngọn, có màu sắc, có ánh sáng, và chỉ với
 ngọn lửa ấy mới có thể làm được việc cần dùng đến lửa; còn lửa được cọ ra, làm
 cho phát cháy bởi những người sinh trong gia đình Chiên-đà-la, gia đình thợ
@@ -11572,7 +11531,7 @@ thể dùng ngọn lửa ấy để làm việc cần dùng đến lửa?" "Thư
 không phải vậy. Thưa Tôn giả Gotama, lửa được cọ ra, làm cho phát cháy bởi
 những người sinh trong gia đình Sát-đế-lợi, gia đình Bà-la-môn, gia đình vương
 tộc, bằng cây cọ lửa làm từ gỗ cây sāka, gỗ cây sāla, gỗ cây salaḷa, gỗ cây
-chiên-đàn, gỗ cây sen — ngọn lửa ấy có ngọn, có màu sắc, có ánh sáng, và có
+chiên-đàn, gỗ cây anh đào — ngọn lửa ấy có ngọn, có màu sắc, có ánh sáng, và có
 thể dùng ngọn lửa ấy để làm việc cần dùng đến lửa; còn lửa được cọ ra, làm cho
 phát cháy bởi những người sinh trong gia đình Chiên-đà-la, gia đình thợ săn,
 gia đình thợ đan, gia đình thợ làm xe, gia đình người hốt phân, bằng cây cọ
@@ -11599,15 +11558,14 @@ trọn đời."
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn ngự tại Vương Xá (Rājagaha),
 trong Trúc Lâm (Veḷuvana), tại chỗ nuôi dưỡng sóc (Kalandakanivāpa). Lúc bấy
-giờ, Tôn giả Xá-lợi-phất (Sāriputta) đang du hành ở vùng Nam Sơn (Dakkhiṇāgiri)
-(Dakkhiṇāgiri) cùng với đại chúng Tỷ-kheo. Rồi một Tỷ-kheo đã an cư suốt mùa
+giờ, Tôn giả Xá-lợi-phất (Sāriputta) đang du hành ở vùng Nam Sơn (Dakkhiṇāgiri) cùng với đại chúng Tỷ-kheo. Rồi một Tỷ-kheo đã an cư suốt mùa
 mưa tại Vương Xá đi đến chỗ Tôn giả Xá-lợi-phất ở Dakkhiṇāgiri; đến rồi, vị ấy
 chào hỏi thân thiện với Tôn giả Xá-lợi-phất. Sau khi trao đổi những lời chào
 hỏi thân thiện, đáng ghi nhớ, vị ấy ngồi xuống một bên. Tôn giả Xá-lợi-phất
 hỏi vị Tỷ-kheo ấy: "Này Hiền giả, Thế Tôn có được an lạc và khoẻ mạnh không?"
 "Này Hiền giả, Thế Tôn an lạc và khoẻ mạnh." "Này Hiền giả, chúng Tỷ-kheo có
 được an lạc và khoẻ mạnh không?" "Này Hiền giả, chúng Tỷ-kheo cũng an lạc và
-khoẻ mạnh." "Này Hiền giả, ở đây, nơi cửa làng Đan-đu-la-ba-li (Taṇḍulapāli), có một Bà-la-môn
+khoẻ mạnh." "Này Hiền giả, ở đây, nơi cổng kiểm soát gạo Đan-đu-la-ba-li (Taṇḍulapāli), có một Bà-la-môn
 tên là Đa-nanh-xa-ni (Dhanañjāni). Này Hiền giả, Bà-la-môn Dhanañjāni có được an lạc và khoẻ
 mạnh không?" "Này Hiền giả, Bà-la-môn Dhanañjāni cũng an lạc và khoẻ mạnh."
 "Này Hiền giả, Bà-la-môn Dhanañjāni có sống không phóng dật không?" "Này Hiền
@@ -11629,8 +11587,7 @@ khất thực. Lúc bấy giờ, Bà-la-môn Dhanañjāni đang cho vắt sữa 
 ở ngoại thành. Rồi Tôn giả Xá-lợi-phất sau khi khất thực ở Vương Xá, ăn xong,
 trên đường trở về, đi đến chỗ Bà-la-môn Dhanañjāni. Bà-la-môn Dhanañjāni thấy
 Tôn giả Xá-lợi-phất từ xa đi đến. Thấy vậy, ông đi đến chỗ Tôn giả Xá-lợi-phất
-và nói: "Thưa Tôn giả Xá-lợi-phất, sữa đây, xin Tôn giả uống trước, đã đến giờ
-ăn rồi." "Thôi đủ rồi, này Bà-la-môn. Hôm nay tôi đã làm xong việc ăn. Nơi gốc
+và nói: "Thưa Tôn giả Xá-lợi-phất, sữa đây, xin Tôn giả uống trước, giờ ăn sắp đến rồi." "Thôi đủ rồi, này Bà-la-môn. Hôm nay tôi đã làm xong việc ăn. Nơi gốc
 cây kia, tôi sẽ nghỉ ngơi ban ngày. Xin Bà-la-môn đến đó." "Vâng, thưa Tôn
 giả", Bà-la-môn Dhanañjāni vâng lời Tôn giả Xá-lợi-phất. Rồi Bà-la-môn
 Dhanañjāni sau khi ăn xong bữa sáng, đi đến chỗ Tôn giả Xá-lợi-phất; đến rồi,
@@ -11754,23 +11711,21 @@ Dhanañjāni, ngươi nghĩ thế nào — cái nào tốt hơn: chư thiên cõ
 hay cõi Phạm thiên?" "Tôn giả Xá-lợi-phất nói 'cõi Phạm thiên'; Tôn giả
 Xá-lợi-phất nói 'cõi Phạm thiên'." Rồi Tôn giả Xá-lợi-phất nghĩ: "Những
 Bà-la-môn này hướng về cõi Phạm thiên. Vậy ta hãy giảng cho Bà-la-môn
-Dhanañjāni con đường đi đến cõi Phạm thiên." "Này Dhanañjāni, Ta sẽ giảng cho
-ngươi con đường đi đến cõi Phạm thiên. Hãy nghe và khéo tác ý, Ta sẽ nói."
+Dhanañjāni con đường đi đến sự cộng trú với Phạm thiên." "Này Dhanañjāni, Ta sẽ giảng cho
+ngươi con đường đi đến sự cộng trú với Phạm thiên. Hãy nghe và khéo tác ý, Ta sẽ nói."
 "Vâng, thưa Tôn giả", Bà-la-môn Dhanañjāni vâng lời Tôn giả Xá-lợi-phất. Tôn
-giả Xá-lợi-phất nói: "Này Dhanañjāni, thế nào là con đường đi đến cõi Phạm
-thiên? Ở đây, này Dhanañjāni, một Tỷ-kheo với tâm câu hữu với từ, trải khắp
+giả Xá-lợi-phất nói: "Này Dhanañjāni, thế nào là con đường đi đến sự cộng trú với Phạm thiên? Ở đây, này Dhanañjāni, một Tỷ-kheo với tâm câu hữu với từ, trải khắp
 một phương và an trú; cũng vậy phương thứ hai, phương thứ ba, phương thứ tư.
 Như trên, dưới, ngang, khắp mọi nơi, khắp mọi chốn, đối với tất cả chúng sinh,
 vị ấy trải khắp toàn thể thế gian với tâm câu hữu với từ, rộng lớn, bao la, vô
-lượng, không hận, không hại, và an trú. Này Dhanañjāni, đó là con đường đi đến
-cõi Phạm thiên."
+lượng, không hận, không hại, và an trú. Này Dhanañjāni, đó là con đường đi đến sự cộng trú với Phạm thiên."
 
 #super[8] "Hơn nữa, này Dhanañjāni, một Tỷ-kheo với tâm câu hữu với bi… với
 tâm câu hữu với hỷ… với tâm câu hữu với xả, trải khắp một phương và an trú;
 cũng vậy phương thứ hai, phương thứ ba, phương thứ tư. Như trên, dưới, ngang,
 khắp mọi nơi, khắp mọi chốn, đối với tất cả chúng sinh, vị ấy trải khắp toàn
 thể thế gian với tâm câu hữu với xả, rộng lớn, bao la, vô lượng, không hận,
-không hại, và an trú. Này Dhanañjāni, đó là con đường đi đến cõi Phạm thiên."
+không hại, và an trú. Này Dhanañjāni, đó là con đường đi đến sự cộng trú với Phạm thiên."
 "Vậy thì, thưa Tôn giả Xá-lợi-phất, xin Tôn giả nhân danh tôi cúi đầu đảnh lễ
 chân Thế Tôn: 'Bạch Thế Tôn, Bà-la-môn Dhanañjāni bị bệnh, đau đớn, bệnh nặng.
 Ông ấy cúi đầu đảnh lễ chân Thế Tôn.'" Rồi Tôn giả Xá-lợi-phất, sau khi đặt
@@ -11787,7 +11742,7 @@ giả Xá-lợi-phất bạch Thế Tôn: "Bạch Thế Tôn, Bà-la-môn Dhana�
 ngươi lại đặt Bà-la-môn Dhanañjāni — dù còn có việc cao hơn cần làm — vào cõi
 Phạm thiên thấp kém, rồi từ chỗ ngồi đứng dậy và ra về?" "Bạch Thế Tôn, con
 nghĩ như vầy: 'Những Bà-la-môn này hướng về cõi Phạm thiên. Vậy ta hãy giảng
-cho Bà-la-môn Dhanañjāni con đường đi đến cõi Phạm thiên.'" "Này Xá-lợi-phất,
+cho Bà-la-môn Dhanañjāni con đường đi đến sự cộng trú với Phạm thiên.'" "Này Xá-lợi-phất,
 Bà-la-môn Dhanañjāni đã qua đời và được sinh lên cõi Phạm thiên."
 
 #strong[(Hết Kinh Dhanañjāni, thứ bảy.)]
@@ -12102,15 +12057,13 @@ chứng ngộ được pháp thượng nhân, tri kiến thù thắng xứng đ�
 #super[6] "Này thanh niên, ngươi nghĩ thế nào — các vị Bà-la-môn đại phú xứ
 Câu-tát-la (Kosala), như Bà-la-môn Thường- già (Caṅkī), Bà-la-môn Đa-lê-xa (Tārukkha), Bà-la-môn Pokkharasāti,
 Bà-la-môn Sanh Lậu (Jāṇussoṇi), và cha của ngươi là Todeyya — đối với họ, cái nào tốt
-hơn: nói lời chân thật hay nói lời không chân thật?" "Thưa Tôn giả Gotama, nói
-lời chân thật." "Đối với họ, cái nào tốt hơn: nói lời có suy nghĩ hay nói lời
+hơn: nói lời hợp với mọi người hay nói lời không hợp với mọi người?" "Thưa Tôn giả Gotama, nói lời hợp với mọi người." "Đối với họ, cái nào tốt hơn: nói lời có suy nghĩ hay nói lời
 không suy nghĩ?" "Thưa Tôn giả Gotama, nói lời có suy nghĩ." "Đối với họ, cái
 nào tốt hơn: nói lời sau khi đã quán xét hay nói lời không quán xét?" "Thưa
 Tôn giả Gotama, nói lời sau khi đã quán xét." "Đối với họ, cái nào tốt hơn:
 nói lời có lợi ích hay nói lời không có lợi ích?" "Thưa Tôn giả Gotama, nói
 lời có lợi ích." "Này thanh niên, ngươi nghĩ thế nào — nếu vậy thì Bà-la-môn
-Pokkharasāti, dòng Opamañña, trú xứ Subhagavana, đã nói lời chân thật hay lời
-không chân thật?" "Thưa Tôn giả Gotama, lời không chân thật." "Đã nói lời có
+Pokkharasāti, dòng Opamañña, trú xứ Subhagavana, đã nói lời hợp với mọi người hay lời không hợp với mọi người?" "Thưa Tôn giả Gotama, lời không chân thật." "Đã nói lời có
 suy nghĩ hay lời không suy nghĩ?" "Thưa Tôn giả Gotama, lời không suy nghĩ."
 "Đã nói lời sau khi quán xét hay lời không quán xét?" "Thưa Tôn giả Gotama,
 lời không quán xét." "Đã nói lời có lợi ích hay lời không có lợi ích?" "Thưa
@@ -12173,10 +12126,8 @@ ngươi thấy chúng có nhiều ở đâu: nơi người tại gia hay nơi ng
 "Thưa Tôn giả Gotama, năm pháp mà các Bà-la-môn chế định để tạo phước, để
 thành tựu điều thiện ấy, con thấy chúng có nhiều nơi người xuất gia, ít nơi
 người tại gia. Thưa Tôn giả Gotama, người tại gia thì lớn lao, nhiều công
-việc, nhiều bận rộn, nhiều toan tính, nên không thường xuyên, không liên tục
-nói lời chân thật; còn người xuất gia, thưa Tôn giả Gotama, thì nhỏ bé, ít
-công việc, ít bận rộn, ít toan tính, nên thường xuyên, liên tục nói lời chân
-thật. Thưa Tôn giả Gotama, người tại gia thì lớn lao, nhiều công việc, nhiều
+việc, nhiều bận rộn, nhiều toan tính, nên không thường xuyên, không liên tục nói lời chân thật; còn người xuất gia, thưa Tôn giả Gotama, thì nhỏ bé, ít
+công việc, ít bận rộn, ít toan tính, nên thường xuyên, liên tục nói lời chân thật. Thưa Tôn giả Gotama, người tại gia thì lớn lao, nhiều công việc, nhiều
 bận rộn, nhiều toan tính, nên không thường xuyên, không liên tục sống khổ
 hạnh… không thường xuyên, không liên tục sống Phạm hạnh… không thường xuyên,
 không liên tục chuyên tâm tụng đọc… không thường xuyên, không liên tục bố thí
@@ -12187,8 +12138,7 @@ các Bà-la-môn chế định để tạo phước, để thành tựu điều 
 chúng có nhiều nơi người xuất gia, ít nơi người tại gia." "Này thanh niên, năm
 pháp mà các Bà-la-môn chế định để tạo phước, để thành tựu điều thiện ấy, Ta
 nói chúng là những vật dụng của tâm — tức là để tu tập tâm không hận, không
-hại. Này thanh niên, ở đây, một Tỷ-kheo nói lời chân thật. Vị ấy nhờ 'ta nói
-lời chân thật' mà đạt được ý vị của mục đích, đạt được ý vị của Pháp, đạt được
+hại. Này thanh niên, ở đây, một Tỷ-kheo nói lời chân thật. Vị ấy nhờ 'ta nói lời chân thật' mà đạt được ý vị của mục đích, đạt được ý vị của Pháp, đạt được
 niềm vui liên hệ đến Pháp. Niềm vui liên hệ đến điều thiện ấy, Ta nói đó là
 vật dụng của tâm — tức là để tu tập tâm không hận, không hại. Này thanh niên,
 ở đây, một Tỷ-kheo sống khổ hạnh… sống Phạm hạnh… chuyên tâm tụng đọc… bố thí
@@ -12644,8 +12594,7 @@ có chư thiên không?" — "Này Bhāradvāja, Ta biết một cách xác th�
 thiên." — "Bạch Gotama, khi được hỏi "có chư thiên không" mà Ngài trả lời "Này
 Bhāradvāja, Ta biết một cách xác thực rằng có chư thiên", như vậy chẳng phải
 là lời trống rỗng, là lời nói dối sao?" — "Này Bhāradvāja, khi được hỏi "có
-chư thiên không", người nói "có chư thiên" là nói đúng; người nói "Ta biết một
-cách xác thực" cũng là nói đúng. Ở đây, một người có trí phải đi đến kết luận
+chư thiên không", nếu có ai trả lời "có chư thiên" và nói "Ta biết ngay tại chỗ", thì người có trí. Ở đây, một người có trí phải đi đến kết luận
 dứt khoát rằng: "Có chư thiên." — "Vì sao bậc Gotama không giải đáp ngay từ
 đầu?" — "Này Bhāradvāja, vì trong thế gian, điều này đã được mọi người công
 nhận là đúng, rằng có chư thiên."
