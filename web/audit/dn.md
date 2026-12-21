@@ -119,6 +119,8 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 
 Đợt kế tiếp đọc toàn bộ 196 đoạn của DN 10 (37), DN 13 (42), DN 19 (38), DN 21 (26), DN 25 (31), DN 32 (21) và DN 2 đoạn 93 với Pali và Sujato. Sau đợt này còn khoảng 560/1.367 đoạn chưa đọc từng câu: DN 1 (phần còn lại), 2, 3, 5, 6, 7, 15, 16, 24, 26, 29, 30, 33, 34.
 
+Đợt kế tiếp đọc toàn bộ 233 đoạn của DN 15 (36), DN 24 (48), DN 26 (31), DN 29 (34), DN 30 (44), thêm DN 15 đoạn 18 và DN 30 đoạn 16 đã có trong đợt trước, với Pali và Sujato. Sau đợt này còn khoảng 327/1.367 đoạn chưa đọc từng câu: DN 1 (phần còn lại), 2, 3, 5, 6, 7, 16, 33, 34.
+
 | Vị trí | Vấn đề | Nguồn | Xử lý |
 |---|---|---|---|
 | DN 5 đoạn 5 | Thiếu cuộc du hành ở Magadha cùng khoảng năm trăm Tỷ-kheo | https://suttacentral.net/dn5/pli/ms , https://suttacentral.net/dn5/en/sujato | Bổ sung hai chi tiết theo Pali |
@@ -193,14 +195,31 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 21 đoạn 25 | `disvāna ... vītabhayo` và kệ Sakka bị thêm “người bạn của ánh mặt trời” cho `ādiccabandhu`; `itthittaṁ virājetvā purisattaṁ bhāvetvā` dịch “tâm tính nữ nhân/nam nhân” | `dn21:2.8.20`, `2.11.?` (`ādiccabandhunaṁ` = Kinsman of the Sun); `dn21:1.11.6`; Sujato “Losing her attachment to femininity, she developed masculinity” | Sửa “bậc thân quyến của mặt trời” và “tính nữ/tính nam”; “con của chúng con” giữ nguyên |
 | DN 25 đoạn 5, 27 | `suññāgārahatā ... paññā` dịch “chỉ quen với nhà trống” (hiểu sai: nhập định trong nhà trống làm mất trí tuệ) | `dn25:5.3`, `20.6`; Sujato “Staying in empty huts has destroyed the ascetic Gotama’s wisdom” | Sửa thành “Sống trong nhà trống đã làm hư trí tuệ của Sa-môn Gotama” |
 | DN 32 đoạn 7, 17 | `Navanavutiyo ambaraambaravatiyo` bị gộp thành “chín mươi chín ngàn thành (Ambara-ambaravatī)” | `dn32:7.38`–`7.39`; Sujato “Navanavutiya, Ambara-ambaravatiya, and the royal capital named Āḷakamandā” | Sửa thành “thành Navanavutiyā, thành Ambara-ambaravatī” |
+| DN 15 đoạn 18 | “cùng hội tụ tại một điểm là thọ” cho `dvayena vedanāya ekasamosaraṇā` (cùng gặp nhau ở hai mặt của thọ) | `dn15:18.6`; Sujato “meet at the two aspects of feeling” | Sửa thành “cùng gặp nhau ở hai mặt của thọ” |
+| DN 15 đoạn 32 | `tad akallaṁ` dịch “điều đó không đúng” thành phán đoán về quan điểm; `tad abhiññāvimuttaṁ ... na jānāti na passati` bị đổi thành “không biết, không thấy” | `dn15:32.5`–`32.11`; Sujato “it wouldn’t be appropriate to say … holds the following views”, “holds the view: ‘There is no such thing as knowing and seeing’” | Sửa thành “không thích hợp để nói rằng … đó là quan điểm của vị ấy” và “không biết, không thấy” là quan điểm của vị ấy |
+| DN 24 đoạn 3–5 | `ko santo kaṁ paccācikkhasi` dịch “ông là ai mà từ bỏ ai” (hỏi đối tượng bị từ bỏ, không phải người) | `dn24:1.3.15`, `1.4.12`, `1.5.12`; Sujato “who are you and what do you disavow?” | Sửa thành “ông là ai mà từ bỏ cái gì?” |
+| DN 24 đoạn 8 | `ekadvīhikāya sattarattindivāni gaṇesi` dịch “đếm từng ngày một hoặc hai ngày một suốt bảy ngày đêm” | `dn24:1.8.8`; Sujato “counted up the days until the seventh day” | Sửa thành “đếm từng ngày cho đến ngày thứ bảy” |
+| DN 24 đoạn 11, 13 | `odanakummāsaṁ` dịch “cơm và bánh” (cháo đậu, không phải bánh) | `dn24:1.11.4`, `1.13.17`, `1.13.18`; Sujato “rice and porridge” | Sửa thành “cơm và cháo” |
+| DN 24 đoạn 28–29 | `sugatāpadānesu jīvamāno` dịch “sống nhờ di sản của các vị Thiện Thệ” | `dn24:2.7.3`, `2.8.7`, `2.9.9`, `2.10.9`; Sujato “living off the leavings of the Holy One” | Sửa thành “sống nhờ đồ thừa của các vị Thiện Thệ” |
+| DN 24 đoạn 30 | `aññaṁ anucaṅkamanaṁ, attānaṁ vighāse samekkhiya, yāva attānaṁ na passati` dịch “đi lang thang một mình, tự nhìn lại thân mình giữa đám tàn thực; chưa từng thấy rõ chính mình” | `dn24:2.9.3`–`2.9.6`; Sujato “Following in the steps of another, seeing himself grown fat on scraps, until he doesn’t even see himself” | Sửa thành “đi theo bước chân người khác, tự thấy mình béo lên nhờ đồ thừa; cho đến khi không còn thấy chính mình” |
+| DN 24 đoạn 44 | `aññamaññaṁ upanijjhāyanti` dịch “nhìn nhau quá lâu với lòng ganh tị” (thêm “ganh tị”) | `dn24:2.19.9`, `2.19.14`, `2.19.16`; Sujato “gazing at each other” | Sửa thành “nhìn chằm chằm nhau quá lâu” |
+| DN 26 đoạn 24 | `kudrūsaka` dịch “hạt kê dại” (kê trồng, không phải kê dại) | `dn26:19.5`; Sujato “finger millet” | Sửa thành “một loại hạt kê” |
+| DN 26 đoạn 26 | `ñātikkhayaṁ pattā` dịch “lâm vào cảnh diệt vong người thân kéo dài như vậy” | `dn26:21.12`; Sujato “suffered such an extensive loss of our relatives” | Sửa thành “gánh chịu sự mất mát người thân nghiêm trọng đến như vậy” |
+| DN 26 đoạn 27 | `avīci maññe phuṭo` dịch “đông đúc như địa ngục Vô gián hay A-tỳ (Avīci)” (Avīci ở đây nghĩa “không có kẽ hở”) | `dn26:23.7`; Sujato “so full of humans you’d think they were squashed together” | Sửa thành “đông đúc đến mức như bị ép chặt vào nhau” |
+| DN 29 đoạn 19 | `hirikopīnapaṭicchādanatthaṁ` dịch “che thân cho có sự khiêm tốn” | `dn29:22.6`; Sujato “covering up the private parts” | Sửa thành “che thân kín đáo” |
+| DN 30 đoạn 3, 23 | “che kín kín đáo” lặp từ; “hai tay, hai chân, hai vai và phần cổ” | `dn30:1.2.15`–`1.2.16`, `1.31.6`; Sujato “private parts are sheathed”, “seven places: hands, feet, shoulders, and chest” | Sửa “che kín đáo”; “phần ngực” |
+| DN 30 đoạn 18 | “nếu không xuất gia.” cụt ý cho `yaṁ gihissapi tadatthajotakaṁ` | `dn30:1.15.10`; Sujato “as a householder, that’s what that means” | Sửa thành “đó là ý nghĩa của tướng này đối với người tại gia” |
+| DN 30 đoạn 36 | “có được da mịn màng đẹp đẽ” thêm ý không có trong kệ; “tự nhận giữ lời chân thật” cho `saccappaṭiñño` | `dn30:2.18.2`–`2.18.9`; Sujato “true to his promise”, “A tuft so very white” | Bỏ “da mịn màng đẹp đẽ”; sửa “giữ đúng lời hứa của mình” |
+| DN 30 đoạn 44 | “như hàm chim thước (loài chim có răng đều tăm tắp)” cho `susukkadāṭho` (răng trắng sáng đều) | `dn30:2.28.5`, `2.31.13`; Sujato “teeth are even and perfectly white” | Sửa thành “răng đều đặn, trong sạch, trắng sáng, đẹp đẽ” |
 
-Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 3 đoạn 38; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52.
+Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 3 đoạn 38; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52; DN 24 đoạn 33 (`kāmabhogīn`); DN 29 đoạn 29–32 (đã sửa trước, nay đọc lại xác nhận); DN 30 đoạn 10–15, 20, 22, 25–30, 33–35, 37–43 (kệ tóm tắt, đối chiếu Pali khớp).
 
 ## Còn nghi vấn, cần người xem
 
 - Đợt mẫu thứ hai (62 đoạn khác, tổng 194 đoạn, 14%): 6 đoạn bị đánh dấu. Sau khi đọc lại, DN 5 đoạn 5 bỏ cụm "ở Magadha" và "cùng năm trăm Tỷ-kheo" so với Pali (đã bổ sung). Các đoạn DN 4 đoạn 9, DN 10 đoạn 7, DN 12 đoạn 8, DN 26 đoạn 18, DN 32 đoạn 14 là rút gọn công thức hoặc kệ dịch ý, không sai nghĩa.
 
 - DN 20 đoạn 5 và các đoạn kệ diễn giải tự do khác vẫn cần đối chiếu toàn văn. DN 17 đoạn 24 và DN 30 đoạn 16 đã sửa các chi tiết nêu trên.
+- DN 1 (phần còn lại), 2, 3, 5, 6, 7, 16, 33, 34: khoảng 327 đoạn chưa đọc từng câu với Pali; cần soát tiếp trước khi coi toàn bộ Trường Bộ đã đối chiếu.
 - DN 19 và DN 33 và DN 34: tôi chỉ đối chiếu 3 đến 4 đoạn mỗi bài với Pali. 90% đoạn của bản AI chưa đọc từng câu với Pali. Cần người đọc Pali kiểm nếu muốn độ tin cậy cao.
 - Sau khi build, `web/lastmod.json` không đổi; không cần tạo lại.
 - vn: DN 34 còn một đoạn đầu lệch nhãn "1" của budsas; giữ nguyên.

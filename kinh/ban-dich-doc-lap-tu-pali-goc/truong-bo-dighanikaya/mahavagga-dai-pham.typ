@@ -1008,7 +1008,7 @@ theo cách này: nếu hoàn toàn không có ái dưới bất cứ hình thứ
 thể có mặt được không?" — "Bạch Thế Tôn, không thể." — "Vậy nên,
 chính đây là nhân, là nguồn gốc, là tập khởi, là duyên của tìm cầu,
 tức là ái. Này Ānanda, như vậy hai pháp này — ái và thọ — tuy có vẻ
-khác nhau, nhưng cùng hội tụ tại một điểm là thọ.
+khác nhau, nhưng cùng gặp nhau ở hai mặt của thọ.
 
 #super[19] "Này Ānanda, khi nói 'do duyên xúc có thọ', nên hiểu
 theo cách này: nếu hoàn toàn không có xúc dưới bất cứ hình thức
@@ -1151,17 +1151,18 @@ không xem xét như vậy, không còn chấp thủ bất cứ điều gì ở 
 không chấp thủ thì không còn sợ hãi; không sợ hãi thì tự mình chứng
 đạt Niết-bàn, biết rõ: "Sinh đã tận, Phạm hạnh đã thành, việc cần
 làm đã làm xong, không còn trở lui trạng thái này nữa." Này Ānanda,
-đối với vị Tỷ-kheo có tâm giải thoát như vậy, nếu có ai nói: "Như
-Lai có tồn tại sau khi chết, đó là quan điểm của vị ấy" — điều đó
-không đúng; "Như Lai không tồn tại sau khi chết" — cũng không
-đúng; "Như Lai vừa tồn tại vừa không tồn tại sau khi chết" — cũng
-không đúng; "Như Lai chẳng tồn tại chẳng không tồn tại sau khi
-chết" — cũng không đúng. Vì sao vậy? Này Ānanda, vì đối với vị
-Tỷ-kheo ấy, đã vượt qua bằng thắng trí tất cả những gì thuộc phạm
-vi ngôn từ, phạm vi ngữ nghĩa, phạm vi khái niệm, phạm vi trí tuệ,
-phạm vi vòng luân hồi — nên nói rằng vị Tỷ-kheo đã giải thoát bằng
-thắng trí như vậy "không biết, không thấy" cũng là điều không
-đúng.
+đối với vị Tỷ-kheo có tâm giải thoát như vậy, sẽ không thích hợp để
+nói rằng: "Như Lai có tồn tại sau khi chết, đó là quan điểm của vị
+ấy"; cũng không thích hợp để nói: "Như Lai không tồn tại sau khi
+chết, đó là quan điểm của vị ấy"; cũng không thích hợp để nói: "Như
+Lai vừa tồn tại vừa không tồn tại sau khi chết, đó là quan điểm của
+vị ấy"; cũng không thích hợp để nói: "Như Lai chẳng tồn tại chẳng
+không tồn tại sau khi chết, đó là quan điểm của vị ấy". Vì sao vậy?
+Này Ānanda, vì đối với vị Tỷ-kheo ấy, tất cả những gì thuộc phạm vi
+ngôn từ, phạm vi ngữ nghĩa, phạm vi khái niệm, phạm vi trí tuệ, phạm
+vi vòng luân hồi đều đã được thắng tri và vượt qua — nên không thích
+hợp để nói rằng vị Tỷ-kheo đã giải thoát bằng thắng trí như vậy lại
+"không biết, không thấy".
 
 #strong[Bảy Trú Xứ Của Thức]
 

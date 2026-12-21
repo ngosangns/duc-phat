@@ -50,7 +50,7 @@ phải Ta đã từng nói với ông — hãy đến, sống hướng về Ta?'
 bạch Thế Tôn.' — 'Hay chính ông đã nói với Ta — con sẽ sống hướng về
 Thế Tôn?' — 'Không, bạch Thế Tôn.' — 'Như vậy, này Sunakkhatta, Ta
 chưa từng nói lời ấy, ông cũng chưa từng nói lời ấy. Đã như vậy, này
-kẻ ngu si, ông là ai mà từ bỏ ai? Hãy xem, này kẻ ngu si, ông đã sai
+kẻ ngu si, ông là ai mà từ bỏ cái gì? Hãy xem, này kẻ ngu si, ông đã sai
 lầm đến mức nào.'"
 
 #super[4] "'Bạch Thế Tôn, con từ bỏ vì Thế Tôn không thị hiện cho
@@ -61,7 +61,7 @@ Thế Tôn.' — 'Hay ông đã nói với Ta — con sẽ sống hướng về 
 mong Thế Tôn thị hiện cho con thần thông vượt trên pháp người
 thường?' — 'Không, bạch Thế Tôn.' — 'Như vậy, này Sunakkhatta, Ta
 chưa từng nói lời ấy, ông cũng chưa từng nói lời ấy. Đã như vậy, này
-kẻ ngu si, ông là ai mà từ bỏ ai? Này Sunakkhatta, ông nghĩ thế nào —
+kẻ ngu si, ông là ai mà từ bỏ cái gì? Này Sunakkhatta, ông nghĩ thế nào —
 dù có thị hiện thần thông vượt trên pháp người thường hay không,
 mục đích mà Ta thuyết pháp, pháp ấy có đưa người thực hành đến đoạn
 tận khổ đau một cách chân chính không?' — 'Bạch Thế Tôn, dù có thị
@@ -81,7 +81,7 @@ con về nguồn gốc tối sơ (aggañña).' — 'Này Sunakkhatta, có phải
 với Ta — con sẽ sống hướng về Thế Tôn, mong Thế Tôn tuyên bố cho con
 về nguồn gốc tối sơ?' — 'Không, bạch Thế Tôn.' — 'Như vậy, này
 Sunakkhatta, Ta chưa từng nói lời ấy, ông cũng chưa từng nói lời ấy.
-Đã như vậy, này kẻ ngu si, ông là ai mà từ bỏ ai? Này Sunakkhatta,
+Đã như vậy, này kẻ ngu si, ông là ai mà từ bỏ cái gì? Này Sunakkhatta,
 ông nghĩ thế nào — dù có tuyên bố hay không tuyên bố về nguồn gốc
 tối sơ, mục đích mà Ta thuyết pháp, pháp ấy có đưa người thực hành
 đến đoạn tận khổ đau một cách chân chính không?' — 'Bạch Thế Tôn, dù
@@ -149,7 +149,7 @@ Bīraṇatthambaka. Vậy hiền giả hãy ăn uống chừng mực, để lờ
 Sa-môn Gotama trở thành sai.'"
 
 #super[8] "Này Bhaggava, Sunakkhatta, vì không tin tưởng Như Lai, đã
-đếm từng ngày một hoặc hai ngày một suốt bảy ngày đêm. Này Bhaggava,
+đếm từng ngày cho đến ngày thứ bảy. Này Bhaggava,
 đến ngày thứ bảy, đạo sĩ lõa thể Korakkhattiya chết vì bệnh alasaka.
 Chết rồi, sinh vào hàng A-tu-la Kālakañcika, hạng thấp kém nhất. Xác
 bị vứt ở bãi tha ma Bīraṇatthambaka.
@@ -186,7 +186,7 @@ Kaḷāramaṭṭaka đang ở Vesāli, đạt được sự cung kính tối th
 tiếng tối thượng giữa dân chúng Vajji. Vị ấy đã thọ trì đầy đủ bảy
 điều khổ hạnh: 'Suốt đời ta sẽ sống lõa thể, không mặc y phục; suốt
 đời ta sẽ sống phạm hạnh, không hành dục sự; suốt đời ta sẽ chỉ sống
-bằng rượu và thịt, không ăn cơm và bánh; ta sẽ không đi quá phía
+bằng rượu và thịt, không ăn cơm và cháo; ta sẽ không đi quá phía
 đông Vesāli, nơi có tháp miếu U-đê-na (Udena); sẽ không đi quá phía nam
 Vesāli, nơi có tháp miếu Gô-đa-ma-ca (Gotamaka); sẽ không đi quá phía tây Vesāli,
 nơi có tháp miếu Sát-tam-ba (Sattamba); sẽ không đi quá phía bắc Vesāli, nơi có
@@ -214,11 +214,11 @@ ganh tị với sự chứng đắc A-la-hán. Nhưng chính ông đã nảy sin
 kiến xấu ác này, hãy từ bỏ nó đi, đừng để nó gây bất lợi, khổ đau
 cho ông lâu dài. Này Sunakkhatta, ông nghĩ đạo sĩ lõa thể
 Kaḷāramaṭṭaka này là tốt đẹp, đáng kính như A-la-hán — không lâu
-nữa, vị ấy sẽ mặc y phục trở lại, có vợ con đi theo, ăn cơm và bánh,
+nữa, vị ấy sẽ mặc y phục trở lại, có vợ con đi theo, ăn cơm và cháo,
 vượt qua tất cả các tháp miếu ở Vesāli mà không giữ giới hạn, rồi
 chết trong sự mất hết danh tiếng.'" Này Bhaggava, không lâu sau đó,
 đạo sĩ lõa thể Kaḷāramaṭṭaka quả thật đã mặc y phục trở lại, có vợ
-con đi theo, ăn cơm và bánh, vượt qua tất cả các tháp miếu ở Vesāli,
+con đi theo, ăn cơm và cháo, vượt qua tất cả các tháp miếu ở Vesāli,
 rồi chết trong sự mất hết danh tiếng.
 
 #super[14] "Này Bhaggava, Sunakkhatta nghe được tin ấy. Này
@@ -438,7 +438,7 @@ tử. Nó làm nơi ở trong một khu rừng, đến chiều ra khỏi nơi �
 mình, nhìn khắp bốn phương, rồi định rống lên ba tiếng rống sư tử —
 nhưng lại chỉ tru lên tiếng chó rừng, tiếng rú của loài thấp kém.
 Chó rừng thấp hèn thì làm sao có thể sánh với tiếng rống sư tử được?
-Này hiền giả Pāthikaputta, hiền giả cũng như vậy — sống nhờ di sản
+Này hiền giả Pāthikaputta, hiền giả cũng như vậy — sống nhờ đồ thừa
 của các vị Thiện Thệ, ăn những gì các vị Thiện Thệ để lại, mà lại
 nghĩ mình có thể xúc phạm đến các vị Như Lai, A-la-hán, Chánh Đẳng
 Giác. Chó rừng thấp hèn thì làm sao có thể sánh với các vị Như Lai,
@@ -449,16 +449,16 @@ làm đạo sĩ lõa thể Pāthikaputta rời khỏi chỗ ngồi được, li�
 thêm: 'Tự cho mình là sư tử, chó rừng lại tưởng mình là vua thú;
 nhưng khi tru lên, nó chỉ tru được tiếng chó rừng — chó rừng thấp
 hèn thì làm sao có thể sánh với tiếng rống sư tử được? Này hiền giả
-Pāthikaputta, hiền giả cũng như vậy — sống nhờ di sản của các vị
+Pāthikaputta, hiền giả cũng như vậy — sống nhờ đồ thừa của các vị
 Thiện Thệ, mà lại nghĩ mình có thể xúc phạm đến các vị Như Lai,
 A-la-hán, Chánh Đẳng Giác. Chó rừng thấp hèn thì làm sao có thể sánh
 với các vị Như Lai, A-la-hán, Chánh Đẳng Giác được?'"
 
 #super[30] "Này Bhaggava, khi Jāliya dùng ví dụ này cũng không thể
 làm đạo sĩ lõa thể Pāthikaputta rời khỏi chỗ ngồi được, liền nói
-thêm: 'Đi lang thang một mình, tự nhìn lại thân mình giữa đám tàn
-thực; chưa từng thấy rõ chính mình, chó rừng vẫn tưởng mình là hổ
-báo — chó rừng thấp hèn thì làm sao có thể sánh với tiếng rống sư tử
+thêm: 'Đi theo bước chân người khác, tự thấy mình béo lên nhờ đồ
+thừa; cho đến khi không còn thấy chính mình, chó rừng lại tưởng mình
+là hổ — chó rừng thấp hèn thì làm sao có thể sánh với tiếng rống sư tử
 được? Này hiền giả Pāthikaputta, hiền giả cũng như vậy...' — và lặp
 lại đúng câu kết như trên.
 
@@ -621,8 +621,8 @@ không thể giải đáp được; không giải đáp được, họ quay lạ
 được hỏi, liền giải đáp:
 
 #super[44] "'Này các hiền giả, có một loại chư thiên gọi là
-Manopadosikā (bị hư hoại vì tâm ý). Các vị ấy nhìn nhau quá lâu với
-lòng ganh tị. Vì nhìn nhau quá lâu như vậy, tâm của các vị ấy trở
+Manopadosikā (bị hư hoại vì tâm ý). Các vị ấy nhìn chằm chằm nhau quá
+lâu. Vì nhìn nhau quá lâu như vậy, tâm của các vị ấy trở
 nên xấu ác đối với nhau. Do tâm xấu ác với nhau, thân các vị ấy mệt
 mỏi, tâm các vị ấy mệt mỏi; các vị ấy mạng chung từ cõi ấy. Này các
 hiền giả, có trường hợp một hữu tình nào đó, từ cõi ấy mạng chung,
@@ -630,13 +630,13 @@ sinh xuống làm người ở đây; xuất gia sống không nhà; nhờ nhi�
 nỗ lực, chuyên chú, không buông lung, chánh tư duy, đạt được định
 tâm; với tâm định tĩnh, vị ấy nhớ lại được đời sống trước của mình,
 nhưng không nhớ được gì xa hơn nữa. Vị ấy nói: Những vị chư thiên
-không bị hư hoại vì tâm ý — các vị ấy không nhìn nhau quá lâu với
-lòng ganh tị; tâm các vị ấy không trở nên xấu ác với nhau; do tâm
+không bị hư hoại vì tâm ý — các vị ấy không nhìn chằm chằm nhau quá lâu;
+tâm các vị ấy không trở nên xấu ác với nhau; do tâm
 không xấu ác, thân và tâm các vị ấy không mệt mỏi; các vị ấy không
 mạng chung từ cõi ấy, mà thường hằng, kiên cố, vĩnh viễn, không biến
 đổi, sẽ tồn tại y như vậy mãi mãi. Còn chúng ta, những kẻ đã từng là
-chư thiên bị hư hoại vì tâm ý, đã nhìn nhau quá lâu với lòng ganh
-tị; tâm chúng ta trở nên xấu ác với nhau; do tâm xấu ác, thân và tâm
+chư thiên bị hư hoại vì tâm ý, đã nhìn chằm chằm nhau quá lâu;
+tâm chúng ta trở nên xấu ác với nhau; do tâm xấu ác, thân và tâm
 chúng ta mệt mỏi; chúng ta đã mạng chung từ cõi ấy, là vô thường,
 không kiên cố, tuổi thọ ngắn, sẽ phải chết, mới sinh đến chỗ này.
 Này các hiền giả, các vị có tuyên bố nguồn gốc tối sơ theo cách như
@@ -1560,7 +1560,7 @@ người ấy chỉ sống đến mười năm. Này các Tỷ-kheo, khi loài n
 sống mười năm, các cô gái mới năm tuổi đã có thể lấy chồng. Này
 các Tỷ-kheo, khi loài người sống mười năm, các vị này sẽ biến mất:
 bơ lỏng, bơ đặc, dầu ăn, mật, đường mía, muối. Này các Tỷ-kheo, khi
-loài người sống mười năm, hạt kudrūsaka — một loại hạt kê dại — sẽ
+loài người sống mười năm, hạt kudrūsaka — một loại hạt kê — sẽ
 trở thành món ăn ngon nhất; cũng như hiện nay cơm gạo thơm với thịt
 là món ăn ngon nhất, thì khi ấy hạt kudrūsaka sẽ là món ăn ngon
 nhất. Này các Tỷ-kheo, khi loài người sống mười năm, mười nghiệp
@@ -1605,8 +1605,8 @@ còn sống!'
 #strong[Chuyện Tuổi Thọ Và Dung Sắc Tăng Trưởng]
 
 #super[26] "Rồi này các Tỷ-kheo, những loài hữu tình ấy sẽ nghĩ:
-'Chính vì đã thọ trì các pháp bất thiện mà chúng ta đã lâm vào cảnh
-diệt vong người thân kéo dài như vậy. Vậy chúng ta hãy làm điều
+'Chính vì đã thọ trì các pháp bất thiện mà chúng ta đã gánh chịu sự
+mất mát người thân nghiêm trọng đến như vậy. Vậy chúng ta hãy làm điều
 thiện. Nên làm điều thiện gì? Chúng ta hãy từ bỏ sát sinh — hãy thọ
 trì và thực hành pháp thiện này.' Họ sẽ từ bỏ sát sinh, thọ trì và
 thực hành pháp thiện ấy. Nhờ thọ trì các pháp thiện, tuổi thọ của
@@ -1642,7 +1642,7 @@ Tỷ-kheo, khi loài người sống tám mươi ngàn năm, cõi Diêm-phủ-đ
 sẽ trở nên giàu có, phồn thịnh, các làng mạc, thị trấn, kinh đô sẽ
 liền kề nhau như tiếng gà gáy vang từ nơi này sang nơi khác. Này
 các Tỷ-kheo, khi loài người sống tám mươi ngàn năm, cõi Jambudīpa
-này sẽ đông đúc như địa ngục Vô gián hay A-tỳ (Avīci) — ví như một khu rừng sậy hay
+này sẽ đông đúc đến mức như bị ép chặt vào nhau, ví như một khu rừng sậy hay
 rừng lau. Này các Tỷ-kheo, khi loài người sống tám mươi ngàn năm,
 thành Ba-la-nại (Bārāṇasī) này sẽ có tên là kinh đô Kê-tu-ma-đi (Ketumatī), giàu có, phồn
 thịnh, dân cư đông đúc, sung túc, đầy đủ vật thực. Này các Tỷ-kheo,
@@ -2609,7 +2609,7 @@ Cunda, Ta thuyết giảng Chánh pháp vừa vì mục đích ngăn chặn các
 hoặc ngay trong đời này, vừa vì mục đích đối trị các lậu hoặc ở đời
 sau. Vì vậy, này Cunda, y áo mà Ta cho phép các thầy dùng, chỉ đủ để
 ngăn lạnh, ngăn nóng, ngăn sự xúc chạm của ruồi muỗi, gió, nắng và
-các loài bò sát, chỉ đủ để che thân cho có sự khiêm tốn. Đồ ăn khất
+các loài bò sát, chỉ đủ để che thân kín đáo. Đồ ăn khất
 thực mà Ta cho phép các thầy dùng, chỉ đủ để duy trì, nuôi dưỡng thân
 này, để tránh gây tổn hại, để hỗ trợ đời sống Phạm hạnh, với ý nghĩ:
 'Ta sẽ trừ bỏ cảm giác khó chịu cũ, không để sinh khởi cảm giác khó
@@ -2930,12 +2930,12 @@ ngón chân dài, thon; có tay chân mềm mại, non mịn; có tay chân vớ
 màng lưới mỏng nối liền các ngón; có mắt cá chân nổi cao; có ống chân
 thon như chân con sơn dương; đứng thẳng, không khom mình, mà hai bàn
 tay có thể sờ, xoa đến đầu gối; có tướng ẩn mật (nam căn) được che
-kín kín đáo; có màu da vàng ánh như sắc vàng, như màu hoàng kim; có
+kín đáo; có màu da vàng ánh như sắc vàng, như màu hoàng kim; có
 da mịn đến nỗi bụi bặm không dính bám vào thân; mỗi lỗ chân lông chỉ
 có một lông mọc lên; lông trên thân mọc hướng lên, có màu xanh thẫm
 như thuốc nhuộm mắt, xoăn tròn theo chiều bên phải; có thân hình ngay
 thẳng như thân Phạm thiên; có bảy chỗ trên thân đầy đặn, nở nang (hai
-tay, hai chân, hai vai và phần cổ); phần trước thân như thân sư tử;
+tay, hai chân, hai vai và phần ngực); phần trước thân như thân sư tử;
 hai vai đầy đặn, không lõm khoảng giữa; thân hình cân đối tròn đầy
 như cây đa: sải tay bằng đúng chiều cao thân, chiều cao thân bằng
 đúng sải tay; hai vai tròn đều, cân đối; có vị giác nhạy bén tuyệt
@@ -3184,11 +3184,11 @@ nghề, các môn học, các nếp sống, các công việc, người ấy mon
 để người khác khổ sở lâu. Làm việc lành ấy đưa đến an lạc, người ấy
 có được ống chân đẹp đẽ, cân đối, thon dần đều đặn, lông mọc hướng
 lên, da mỏng mịn bao bọc — người ta gọi đó là 'chân sơn dương,' báo
-hiệu sẽ nhanh chóng đạt được thành tựu. Những gì thuận theo đời sống
-tại gia, nếu mong muốn, người ấy nhanh chóng đạt được; nếu không xuất
-gia. Còn nếu người như vậy xuất gia, với sự nỗ lực không gì sánh
-được, những gì thích hợp, thuận theo, người ấy cũng nhanh chóng đạt
-được."
+hiệu sẽ nhanh chóng đạt được thành tựu. Những gì thích hợp với đời sống
+tại gia, người ấy nhanh chóng đạt được — đó là ý nghĩa của tướng này
+đối với người tại gia. Còn nếu người như vậy xuất gia, với sự nỗ lực
+không gì sánh được, những gì thích hợp, thuận theo, người ấy cũng
+nhanh chóng đạt được."
 
 #strong[Tướng Da Mịn]
 
@@ -3265,7 +3265,7 @@ anh (em) trai được gắn kết lại với chị (em) gái, chị (em) gái 
 gắn kết lại với anh (em) trai, chị (em) gái được gắn kết lại với chị
 (em) gái — Như Lai đã tạo sự hòa hợp, và vui mừng tán thán khi họ hòa
 hợp. Do nghiệp ấy đã làm... Từ đó mạng chung, trở lại làm người, Như
-Lai có được tướng Đại Nhân này: tướng ẩn mật được che kín kín đáo. Có
+Lai có được tướng Đại Nhân này: tướng ẩn mật được che kín đáo. Có
 tướng ấy, nếu sống đời gia chủ, sẽ trở thành Chuyển Luân Thánh
 Vương... Làm vua, vua được gì? Có nhiều con trai, hơn một ngàn người,
 đều dũng mãnh, có tướng anh hùng, đủ khả năng đánh tan quân địch. Đó
@@ -3459,9 +3459,9 @@ người, A-tu-la, Nāga, Càn-thát-bà đều quy phục Phật. Đó là đi�
 được." Thế Tôn thuyết như vậy.
 
 #super[36] Về ý nghĩa này, có lời được nói lên như sau: "Trong những
-kiếp sống trước, người ấy đã tự nhận giữ lời chân thật, tránh xa
+kiếp sống trước, người ấy đã giữ đúng lời hứa của mình, tránh xa
 điều giả dối, không hề lừa dối ai, luôn nói đúng sự thật, chân thật,
-đúng như vậy. Nhờ đó, làm người, có được da mịn màng đẹp đẽ, có lông
+đúng như vậy. Nhờ đó, làm người, có được tướng lông
 trắng mềm mại như bông gòn mọc đúng chỗ giữa chân mày; mỗi lỗ chân
 lông không mọc hai lông mà chỉ mọc một lông đầy đặn khắp thân. Nhiều
 người am hiểu dấu hiệu tụ hội lại, cùng tuyên bố: nhờ lông và bạch
@@ -3597,10 +3597,10 @@ pháp; đã xua tan điều bất lợi, mang lại lợi ích an lạc cho nhi�
 người. Nhờ đó, hưởng quả báo an lạc nơi cõi trời, được các vị khôn
 khéo, sáng suốt ca ngợi, sánh với cõi trời Tam Thập Tam, hoan hỷ với
 những cuộc vui đùa nơi ấy. Từ cõi người ấy mạng chung, nhờ quả còn
-lại của nghiệp lành, trở lại được thân người, có được răng trong
-sạch, trắng sáng, đều đặn như hàm chim thước (loài chim có răng đều
-tăm tắp), đẹp đẽ. Nhiều người am hiểu tướng mạo, rất tinh thông, đã
-tuyên bố: người ấy sẽ có đông đảo quần thần trong sạch theo về; làm
+lại của nghiệp lành, trở lại được thân người, có được răng đều đặn,
+trong sạch, trắng sáng, đẹp đẽ. Nhiều người am hiểu tướng mạo, rất
+tinh thông, đã tuyên bố: người ấy sẽ có đông đảo quần thần trong sạch
+theo về; làm
 vua, cai quản đất nước rộng lớn, không dùng vũ lực áp bức dân chúng,
 mang lại lợi ích an lạc cho nhiều người. Còn nếu xuất gia, sẽ thành
 vị không còn cấu nhiễm, Sa-môn đã dứt hết bụi trần, đã lật mở màn che
