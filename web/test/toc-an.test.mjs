@@ -1,0 +1,125 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { anInnerHeadings, auditAn, auditAnLinks, collectAn } from "../scripts/audit-toc.mjs";
+
+function catalog(titles) {
+  return { collections: ["pali", "vn", "new"].map((id) => ({ id, volumes: [{ id: "an", children: [{ id: id === "vn" ? "chapter" : "ekakanipata", title: "One", children: [{ title: "Vagga", children: (id === "new" ? titles : ["1. Text"]).map((title, i) => ({ title, route: `${id}/an/one/v/${i}`, path: `${id}/${i}` })) }] }] }] })) };
+}
+
+test("AN inventory keeps chapter-qualified numbers and ranges", () => {
+  const result = collectAn(catalog(["AN 1.1. First", "AN 1.2–1.10 (group)"]));
+  assert.deepEqual(result.new.map(({ chapter, start, end }) => [chapter, start, end]), [[1, 1, 1], [1, 2, 10]]);
+  assert.equal(result.pali[0].start, null);
+  assert.equal(result.vn[0].start, null);
+});
+
+test("AN audit reports overlaps and wrong chapter labels", () => {
+  const { issues } = auditAn(catalog(["AN 1.1–1.3", "AN 1.3", "AN 2.4"]));
+  assert.ok(issues.some((i) => i.kind === "overlap-or-order"));
+  assert.ok(issues.some((i) => i.kind === "chapter"));
+});
+
+test("AN 7 tail uses SuttaCentral numbers after the abbreviated āhuneyya group", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const items = collectAn(catalog).new.filter((item) => item.chapter === 7);
+  for (const [start, end] of [[96, 614], [615, 615], [616, 616], [617, 617], [618, 644], [645, 1124]]) {
+    assert.ok(items.some((item) => item.start === start && item.end === end), `AN 7.${start}–${end}`);
+  }
+});
+
+test("AN 6, 8, 9 and 11 corrected references remain in the catalog", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const items = collectAn(catalog).new;
+  for (const [chapter, start, end] of [[6, 140, 140], [6, 141, 141], [6, 142, 142], [8, 91, 117], [8, 118, 118], [8, 119, 119], [8, 120, 120], [8, 121, 147], [8, 148, 627], [9, 82, 82], [9, 83, 83], [9, 92, 92], [9, 93, 93], [9, 94, 94], [11, 982, 982], [11, 983, 991], [11, 992, 1151]]) {
+    assert.ok(items.some((item) => item.chapter === chapter && item.start === start && item.end === end), `AN ${chapter}.${start}–${end}`);
+  }
+});
+
+test("AN 4 final discourses retain their verified numbering", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const items = collectAn(catalog).new.filter((item) => item.chapter === 4);
+  assert.ok(!items.some((item) => item.start === 106 && item.end === 106), "AN 4.106 is absent in the source edition");
+  for (const [number, name] of [[107, "Mūsika"], [200, "Pema"], [201, "Sikkhāpada"], [249, "Bahukāra"], [250, "Paṭhamavohāra"], [253, "Catutthavohāra"], [264, "Pāṇātipātī"], [273, "Micchādiṭṭhi"], [274, "Satipaṭṭhāna"], [275, "Sammappadhāna"], [276, "Iddhipāda"]]) {
+    assert.ok(items.some((item) => item.start === number && item.title.includes(name)), `AN 4.${number} ${name}`);
+  }
+});
+
+
+test("AN links flag a cross-chapter hreflang without equating same-chapter pages", async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync, rmSync } = await import("node:fs");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const dir = mkdtempSync(join(tmpdir(), "an-links-"));
+  try {
+    mkdirSync(join(dir, "new/an/a"), { recursive: true });
+    mkdirSync(join(dir, "pali/an/b"), { recursive: true });
+    writeFileSync(join(dir, "new/an/a/1.html"), '<link rel="alternate" hreflang="pi" href="https://phat.gnas.dev/pali/an/b/2">');
+    writeFileSync(join(dir, "pali/an/b/2.html"), "");
+    const eds = { new: [{ route: "new/an/a/1", chapter: 1 }], pali: [{ route: "pali/an/b/2", chapter: 2 }], vn: [] };
+    assert.deepEqual(auditAnLinks(eds, dir).map((issue) => issue.kind), ["hreflang-chapter"]);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test("AN 5 final discourses use the verified numbers and omit duplicated summaries", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const items = collectAn(catalog).new.filter((item) => item.chapter === 5);
+  for (const number of [264, 272, 286, 293, 303, 304, 305, 306, 307]) {
+    assert.ok(items.some((item) => item.start === number && item.end === number), `AN 5.${number}`);
+  }
+  for (const [start, end] of [[7, 13], [15, 21], [2, 14], [2, 7], [9, 17]]) {
+    assert.ok(!items.some((item) => item.start === start && item.end === end), `duplicate AN 5.${start}–${end}`);
+  }
+});
+
+test("AN 10 Jāṇussoṇi chapter starts at 167", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const items = collectAn(catalog).new.filter((item) => item.chapter === 10);
+  for (const [n, name] of [[167, "Brāhmaṇapaccorohaṇī"], [168, "Ariyapaccorohaṇī"], [198, "Sacchikātabba"]])
+    assert.ok(items.some((item) => item.start === n && item.title.includes(name)), `AN 10.${n}`);
+  assert.ok(!items.some((item) => item.start === 2 && item.end === 12));
+  for (const [start, end] of [[199, 210], [211, 211], [220, 220], [221, 221], [224, 224], [237, 237], [239, 239]])
+    assert.ok(items.some((item) => item.start === start && item.end === end), `AN 10.${start}–${end}`);
+});
+
+
+test("AN inventory finds sutta headings inside a grouped page", () => {
+  assert.deepEqual(anInnerHeadings('<h1>Vagga</h1><h4 id="loc-1">AN 2.11</h4><h4>AN 2.12–2.20</h4>'), ["AN 2.11", "AN 2.12–2.20"]);
+});
+
+test("AN 4 source keeps the SuttaCentral sequence after the empty AN 4.106", async () => {
+  const { readFileSync } = await import("node:fs");
+  const text = readFileSync(new URL("../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/catukkanipata-bon-phap.typ", import.meta.url), "utf8");
+  const actual = [...text.matchAll(/^=== AN 4\.(\d+)\./gm)].map((m) => Number(m[1])).filter((n) => n >= 107 && n <= 276);
+  assert.deepEqual(actual, Array.from({ length: 170 }, (_, i) => i + 107));
+});
+
+test("AN new branch covers the SuttaCentral canon and uses its vagga structure", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const canon = JSON.parse(readFileSync(new URL("../audit/canon-an.json", import.meta.url), "utf8"));
+  const { issues } = auditAn(catalog, () => "", canon);
+  const toc = issues.filter((i) => i.kind !== "edition-missing");
+  assert.deepEqual(toc, []);
+});
+
+test("AN 1 Pali has the 31 SuttaCentral vaggas after the Etadagga fix", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const canon = JSON.parse(readFileSync(new URL("../audit/canon-an.json", import.meta.url), "utf8"));
+  const { issues } = auditAn(catalog, () => "", canon);
+  assert.deepEqual(issues.filter((i) => i.ed === "pali"), []);
+});
+
+test("AN 1, 2 and 3 use SuttaCentral vagga and unit ranges", async () => {
+  const { readFileSync } = await import("node:fs");
+  const catalog = JSON.parse(readFileSync(new URL("../dist/data/catalog.json", import.meta.url), "utf8"));
+  const items = collectAn(catalog).new;
+  for (const [chapter, start, end] of [[1, 297, 305], [1, 378, 393], [1, 394, 394], [1, 616, 616], [2, 20, 20], [2, 230, 279], [3, 47, 47], [3, 62, 62], [3, 156, 162], [3, 163, 182], [3, 183, 352], [11, 502, 981]]) {
+    assert.ok(items.some((item) => item.chapter === chapter && item.start === start && item.end === end), `AN ${chapter}.${start}–${end}`);
+  }
+});

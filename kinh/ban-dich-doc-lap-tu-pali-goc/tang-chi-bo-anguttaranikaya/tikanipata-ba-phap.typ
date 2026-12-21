@@ -898,15 +898,13 @@ bậc Thánh đầy đủ tri kiến \
 
 #super[1] "Này các thầy, khi các vị xuất gia trì giới nương tựa làng hay thị trấn mà trú, thì ở đó người ta tạo nhiều phước do ba trường hợp. Ba trường hợp nào? Về thân, về lời nói, về ý. Này các thầy, khi các vị xuất gia trì giới nương tựa làng hay thị trấn mà trú, thì ở đó người ta tạo nhiều phước do ba trường hợp ấy."
 
-=== AN 3.47. Tướng Hữu Vi (Saṅkhatalakkhaṇasuttaṃ)
+=== AN 3.47. Tướng Hữu Vi và Vô Vi (Saṅkhatalakkhaṇa–Asaṅkhatalakkhaṇasuttaṃ)
 
 #super[1] "Này các thầy, có ba tướng hữu vi của hữu vi. Ba tướng nào? Sanh được thấy rõ, diệt được thấy rõ, sự biến đổi của cái đang trụ được thấy rõ. Này các thầy, đó là ba tướng hữu vi của hữu vi."
 
-=== AN 3.48. Tướng Vô Vi (Asaṅkhatalakkhaṇasuttaṃ)
+#super[2] "Này các thầy, có ba tướng vô vi của vô vi. Ba tướng nào? Sanh không được thấy rõ, diệt không được thấy rõ, sự biến đổi của cái đang trụ không được thấy rõ. Này các thầy, đó là ba tướng vô vi của vô vi."
 
-#super[1] "Này các thầy, có ba tướng vô vi của vô vi. Ba tướng nào? Sanh không được thấy rõ, diệt không được thấy rõ, sự biến đổi của cái đang trụ không được thấy rõ. Này các thầy, đó là ba tướng vô vi của vô vi."
-
-=== AN 3.49. Núi Chúa (Pabbatarājasuttaṃ)
+=== AN 3.48. Núi Chúa (Pabbatarājasuttaṃ)
 
 #super[1] "Này các thầy, nương núi chúa Tuyết sơn (Himavanta), những cây sal lớn tăng trưởng do ba sự tăng trưởng. Ba sự nào? Tăng trưởng cành, lá, ngọn; tăng trưởng vỏ và lớp vỏ mỏng; tăng trưởng giác và lõi. Này các thầy, nương núi chúa Himavanta, những cây sal lớn tăng trưởng do ba sự tăng trưởng ấy.
 
@@ -934,13 +932,13 @@ con đường đưa đến thiện thú; \
 vui mừng trong thiên giới, \
 hưởng lạc theo ý muốn."
 
-=== AN 3.50. Cần Tinh Cần (Ātappakaraṇīyasuttaṃ)
+=== AN 3.49. Cần Tinh Cần (Ātappakaraṇīyasuttaṃ)
 
 #super[1] "Này các thầy, cần tinh cần trong ba trường hợp. Ba trường hợp nào? Cần tinh cần để các pháp ác, bất thiện chưa sanh không sanh khởi; cần tinh cần để các pháp thiện chưa sanh được sanh khởi; cần tinh cần để kham nhẫn các cảm thọ nơi thân đã sanh, khổ đau, dữ dội, gay gắt, đắng cay, không dễ chịu, không dễ ưa, hại mạng. Này các thầy, cần tinh cần trong ba trường hợp ấy.
 
 Này các thầy, khi nào Tỷ-kheo tinh cần để các pháp ác, bất thiện chưa sanh không sanh khởi, tinh cần để các pháp thiện chưa sanh được sanh khởi, tinh cần để kham nhẫn các cảm thọ nơi thân đã sanh, khổ đau, dữ dội, gay gắt, đắng cay, không dễ chịu, không dễ ưa, hại mạng — này các thầy, vị ấy được gọi là Tỷ-kheo tinh cần, sáng suốt, có niệm, để chánh chấm dứt khổ đau."
 
-=== AN 3.51. Đại Đạo Tặc (Mahācorasuttaṃ)
+=== AN 3.50. Đại Đạo Tặc (Mahācorasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu ba chi phần, đại đạo tặc phá tường, cướp đoạt, cướp nhà, đứng chặn đường. Ba chi phần nào? Ở đây, này các thầy, đại đạo tặc nương chỗ hiểm trở, nương chỗ rậm rạp, nương kẻ có thế lực.
 
@@ -974,7 +972,7 @@ Hữu vi, núi, tinh cần, \
 
 == 6. Bà-la-môn (Brāhmaṇavaggo)
 
-=== AN 3.52. Hai Bà-la-môn (1) (Paṭhamadvebrāhmaṇasuttaṃ)
+=== AN 3.51. Hai Bà-la-môn (1) (Paṭhamadvebrāhmaṇasuttaṃ)
 
 #strong[Năm mươi kinh giữa]
 
@@ -994,7 +992,7 @@ về lời nói hay về ý, \
 điều ấy đưa đến an lạc cho người đã ra đi — \
 phước mà khi còn sống đã tạo."
 
-=== AN 3.53. Hai Bà-la-môn (2) (Dutiyadvebrāhmaṇasuttaṃ)
+=== AN 3.52. Hai Bà-la-môn (2) (Dutiyadvebrāhmaṇasuttaṃ)
 
 #super[1] Rồi hai Bà-la-môn già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi, đi đến Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi một bên, các Bà-la-môn ấy bạch Thế Tôn:
 
@@ -1017,7 +1015,7 @@ về lời nói hay về ý, \
 điều ấy đưa đến an lạc cho người đã ra đi — \
 phước mà khi còn sống đã tạo."
 
-=== AN 3.54. Một Bà-la-môn (Aññatarabrāhmaṇasuttaṃ)
+=== AN 3.53. Một Bà-la-môn (Aññatarabrāhmaṇasuttaṃ)
 
 #super[1] Rồi một Bà-la-môn đi đến Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng nhớ, ông ngồi xuống một bên. Ngồi một bên, Bà-la-môn ấy bạch Thế Tôn:
 
@@ -1031,7 +1029,7 @@ Này Bà-la-môn, người si bị si chi phối, tâm bị chiếm đoạt, ngh
 
 "Thật vi diệu thay, tôn giả Gotama! Thật vi diệu thay, tôn giả Gotama! Ví như có người lật ngửa vật bị úp, mở ra vật bị che, chỉ đường cho kẻ lạc lối, cầm đèn dầu soi vào chỗ tối tăm để những ai có mắt thấy được các sắc — cũng vậy, tôn giả Gotama đã dùng nhiều phương tiện trình bày Pháp. Con nay xin quy y tôn giả Gotama, quy y Pháp và chúng Tỷ-kheo. Xin tôn giả Gotama nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 3.55. Du Sĩ (Paribbājakasuttaṃ)
+=== AN 3.54. Du Sĩ (Paribbājakasuttaṃ)
 
 #super[1] Rồi một du sĩ Bà-la-môn đi đến Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng nhớ, ông ngồi xuống một bên. Ngồi một bên, du sĩ Bà-la-môn ấy bạch Thế Tôn:
 
@@ -1053,7 +1051,7 @@ Này Bà-la-môn, người si bị si chi phối, tâm bị chiếm đoạt, kh�
 
 "Thật vi diệu thay, tôn giả Gotama! Thật vi diệu thay, tôn giả Gotama! Ví như có người lật ngửa vật bị úp, mở ra vật bị che, chỉ đường cho kẻ lạc lối, cầm đèn dầu soi vào chỗ tối tăm để những ai có mắt thấy được các sắc — cũng vậy, tôn giả Gotama đã dùng nhiều phương tiện trình bày Pháp. Con nay xin quy y tôn giả Gotama, quy y Pháp và chúng Tỷ-kheo. Xin tôn giả Gotama nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 3.56. Tịch Diệt (Nibbutasuttaṃ)
+=== AN 3.55. Tịch Diệt (Nibbutasuttaṃ)
 
 #super[1] Rồi Bà-la-môn Sanh Lậu (Jāṇussoṇi) đi đến Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi một bên, Bà-la-môn Jāṇussoṇi bạch Thế Tôn:
 
@@ -1069,7 +1067,7 @@ Này Bà-la-môn, khi nào người ấy cảm nhận sự diệt tận tham kh�
 
 "Thật vi diệu thay, tôn giả Gotama! Thật vi diệu thay, tôn giả Gotama! Ví như có người lật ngửa vật bị úp, mở ra vật bị che, chỉ đường cho kẻ lạc lối, cầm đèn dầu soi vào chỗ tối tăm để những ai có mắt thấy được các sắc — cũng vậy, tôn giả Gotama đã dùng nhiều phương tiện trình bày Pháp. Con nay xin quy y tôn giả Gotama, quy y Pháp và chúng Tỷ-kheo. Xin tôn giả Gotama nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 3.57. Hoại Diệt (Palokasuttaṃ)
+=== AN 3.56. Hoại Diệt (Palokasuttaṃ)
 
 #super[1] Rồi một Bà-la-môn đại phú đi đến Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng nhớ, ông ngồi xuống một bên. Ngồi một bên, Bà-la-môn đại phú ấy bạch Thế Tôn:
 
@@ -1083,7 +1081,7 @@ Lại nữa, này Bà-la-môn, nay loài người say đắm tham dục phi phá
 
 "Thật vi diệu thay, tôn giả Gotama! Thật vi diệu thay, tôn giả Gotama! Ví như có người lật ngửa vật bị úp, mở ra vật bị che, chỉ đường cho kẻ lạc lối, cầm đèn dầu soi vào chỗ tối tăm để những ai có mắt thấy được các sắc — cũng vậy, tôn giả Gotama đã dùng nhiều phương tiện trình bày Pháp. Con nay xin quy y tôn giả Gotama, quy y Pháp và chúng Tỷ-kheo. Xin tôn giả Gotama nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 3.58. Ba-xa-gôt-ta (Vacchagottasuttaṃ)
+=== AN 3.57. Ba-xa-gôt-ta (Vacchagottasuttaṃ)
 
 #super[1] Rồi du sĩ Vacchagotta đi đến Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng nhớ, ông ngồi xuống một bên. Ngồi một bên, du sĩ Vacchagotta bạch Thế Tôn:
 
@@ -1148,7 +1146,7 @@ hoặc sanh vào dòng họ ở đây; \
 tuần tự các bậc trí \
 chứng đạt Niết-bàn."
 
-=== AN 3.59. Đi-ca-na (Tikaṇṇasuttaṃ)
+=== AN 3.58. Đi-ca-na (Tikaṇṇasuttaṃ)
 
 #super[1] Rồi Bà-la-môn Đi-ca-na (Tikaṇṇa) đi đến Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng nhớ, ông ngồi xuống một bên. Ngồi một bên, Bà-la-môn Tikaṇṇa, trước mặt Thế Tôn, tán thán các Bà-la-môn ba minh: "Các Bà-la-môn ba minh là như vầy, các Bà-la-môn ba minh là như kia."
 
@@ -1203,7 +1201,7 @@ không phải kẻ khác chỉ tụng đọc suông.
 
 "Thật vi diệu thay, tôn giả Gotama! Thật vi diệu thay, tôn giả Gotama! Ví như có người lật ngửa vật bị úp, mở ra vật bị che, chỉ đường cho kẻ lạc lối, cầm đèn dầu soi vào chỗ tối tăm để những ai có mắt thấy được các sắc — cũng vậy, tôn giả Gotama đã dùng nhiều phương tiện trình bày Pháp. Con nay xin quy y tôn giả Gotama, quy y Pháp và chúng Tỷ-kheo. Xin tôn giả Gotama nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 3.60. Sanh Lậu (Jāṇussoṇisuttaṃ)
+=== AN 3.59. Sanh Lậu (Jāṇussoṇisuttaṃ)
 
 #super[1] Rồi Bà-la-môn Sanh Lậu (Jāṇussoṇi) đi đến Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng nhớ, ông ngồi xuống một bên. Ngồi một bên, Bà-la-môn Jāṇussoṇi bạch Thế Tôn:
 
@@ -1250,7 +1248,7 @@ không phải kẻ khác chỉ tụng đọc suông.
 
 "Thật vi diệu thay, tôn giả Gotama! Thật vi diệu thay, tôn giả Gotama! Ví như có người lật ngửa vật bị úp, mở ra vật bị che, chỉ đường cho kẻ lạc lối, cầm đèn dầu soi vào chỗ tối tăm để những ai có mắt thấy được các sắc — cũng vậy, tôn giả Gotama đã dùng nhiều phương tiện trình bày Pháp. Con nay xin quy y tôn giả Gotama, quy y Pháp và chúng Tỷ-kheo. Xin tôn giả Gotama nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 3.61. Sang-ga-la-ba (Saṅgāravasuttaṃ)
+=== AN 3.60. Sang-ga-la-ba (Saṅgāravasuttaṃ)
 
 #super[1] Rồi Bà-la-môn Sang-ga-la-ba (Saṅgārava) đi đến chỗ Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng ghi nhớ, ông ngồi xuống một bên. Ngồi một bên, Bà-la-môn Saṅgārava bạch Thế Tôn:
 
@@ -1320,7 +1318,7 @@ Thật vi diệu thay, thưa Tôn giả Gotama! Thật hy hữu thay, thưa Tôn
 
 == 7. Đại (Mahāvaggo)
 
-=== AN 3.62. Căn Cứ Ngoại Đạo (Titthāyatanādisuttaṃ)
+=== AN 3.61. Căn Cứ Ngoại Đạo (Titthāyatanasuttaṃ)
 
 #super[1] "Này các thầy, có ba căn cứ của ngoại đạo này, khi được các bậc trí truy hỏi, chất vấn, luận bàn, cuối cùng đều đi đến chủ trương vô hành. Những gì là ba?
 
@@ -1332,15 +1330,15 @@ Này các thầy, có một số Sa-môn, Bà-la-môn chủ trương như vầy,
 
 Ở đây, này các thầy, những Sa-môn, Bà-la-môn nào chủ trương như vầy, kiến giải như vầy: 'Phàm người này cảm nhận lạc, khổ hay không khổ không lạc, tất cả đều do nhân đã làm từ trước' — Ta đến gặp họ và nói: 'Có thật chăng, các hiền giả chủ trương như vầy, kiến giải như vầy: Phàm người này cảm nhận lạc, khổ hay không khổ không lạc, tất cả đều do nhân đã làm từ trước?' Được Ta hỏi như vậy, họ thừa nhận: 'Đúng vậy.' Ta nói với họ: 'Nếu vậy, các hiền giả sẽ là người sát sinh do nhân đã làm từ trước, sẽ là người lấy của không cho do nhân đã làm từ trước, sẽ là người không Phạm hạnh do nhân đã làm từ trước, sẽ là người nói dối do nhân đã làm từ trước, sẽ là người nói hai lưỡi do nhân đã làm từ trước, sẽ là người nói lời độc ác do nhân đã làm từ trước, sẽ là người nói lời phù phiếm do nhân đã làm từ trước, sẽ là người tham lam do nhân đã làm từ trước, sẽ là người sân tâm do nhân đã làm từ trước, sẽ là người tà kiến do nhân đã làm từ trước.'
 
-Này các thầy, đối với những người lấy điều đã làm từ trước làm cốt yếu mà quay về, thì không có ước muốn hay tinh cần rằng 'đây nên làm, đây không nên làm'. Khi không tìm thấy một cách chân thật, vững chắc điều nên làm và điều không nên làm, thì những người sống thất niệm, không phòng hộ ấy không có chủ trương Sa-môn đúng pháp nơi tự thân. Này các thầy, đó là sự khiển trách đúng pháp thứ nhất của Ta đối với những Sa-môn, Bà-la-môn chủ trương như vậy, kiến giải như vậy.
+Này các thầy, đối với những người lấy điều đã làm từ trước làm cốt yếu mà quay về, thì không có ước muốn hay tinh cần rằng 'đây nên làm, đây không nên làm'. Khi không tìm thấy một cách chân thật, vững chắc điều nên làm và điều không nên làm, thì những người sống thất niệm, không phòng hộ ấy không thể tự gọi mình là Sa-môn đúng pháp. Này các thầy, đó là sự khiển trách đúng pháp thứ nhất của Ta đối với những Sa-môn, Bà-la-môn chủ trương như vậy, kiến giải như vậy.
 
 Ở đây, này các thầy, những Sa-môn, Bà-la-môn nào chủ trương như vầy, kiến giải như vầy: 'Phàm người này cảm nhận lạc, khổ hay không khổ không lạc, tất cả đều do Đấng Tạo Hóa tạo ra' — Ta đến gặp họ và nói: 'Có thật chăng, các hiền giả chủ trương như vầy, kiến giải như vầy: Phàm người này cảm nhận lạc, khổ hay không khổ không lạc, tất cả đều do Đấng Tạo Hóa tạo ra?' Được Ta hỏi như vậy, họ thừa nhận: 'Đúng vậy.' Ta nói với họ: 'Nếu vậy, các hiền giả sẽ là người sát sinh do Đấng Tạo Hóa tạo ra, sẽ là người lấy của không cho do Đấng Tạo Hóa tạo ra, sẽ là người không Phạm hạnh do Đấng Tạo Hóa tạo ra, sẽ là người nói dối do Đấng Tạo Hóa tạo ra, sẽ là người nói hai lưỡi do Đấng Tạo Hóa tạo ra, sẽ là người nói lời độc ác do Đấng Tạo Hóa tạo ra, sẽ là người nói lời phù phiếm do Đấng Tạo Hóa tạo ra, sẽ là người tham lam do Đấng Tạo Hóa tạo ra, sẽ là người sân tâm do Đấng Tạo Hóa tạo ra, sẽ là người tà kiến do Đấng Tạo Hóa tạo ra.'
 
-Này các thầy, đối với những người lấy sự tạo tác của Đấng Tạo Hóa làm cốt yếu mà quay về, thì không có ước muốn hay tinh cần rằng 'đây nên làm, đây không nên làm'. Khi không tìm thấy một cách chân thật, vững chắc điều nên làm và điều không nên làm, thì những người sống thất niệm, không phòng hộ ấy không có chủ trương Sa-môn đúng pháp nơi tự thân. Này các thầy, đó là sự khiển trách đúng pháp thứ hai của Ta đối với những Sa-môn, Bà-la-môn chủ trương như vậy, kiến giải như vậy.
+Này các thầy, đối với những người lấy sự tạo tác của Đấng Tạo Hóa làm cốt yếu mà quay về, thì không có ước muốn hay tinh cần rằng 'đây nên làm, đây không nên làm'. Khi không tìm thấy một cách chân thật, vững chắc điều nên làm và điều không nên làm, thì những người sống thất niệm, không phòng hộ ấy không thể tự gọi mình là Sa-môn đúng pháp. Này các thầy, đó là sự khiển trách đúng pháp thứ hai của Ta đối với những Sa-môn, Bà-la-môn chủ trương như vậy, kiến giải như vậy.
 
 Ở đây, này các thầy, những Sa-môn, Bà-la-môn nào chủ trương như vầy, kiến giải như vầy: 'Phàm người này cảm nhận lạc, khổ hay không khổ không lạc, tất cả đều không nhân không duyên' — Ta đến gặp họ và nói: 'Có thật chăng, các hiền giả chủ trương như vầy, kiến giải như vầy: Phàm người này cảm nhận lạc, khổ hay không khổ không lạc, tất cả đều không nhân không duyên?' Được Ta hỏi như vậy, họ thừa nhận: 'Đúng vậy.' Ta nói với họ: 'Nếu vậy, các hiền giả sẽ là người sát sinh không nhân không duyên, sẽ là người lấy của không cho không nhân không duyên, sẽ là người không Phạm hạnh không nhân không duyên, sẽ là người nói dối không nhân không duyên, sẽ là người nói hai lưỡi không nhân không duyên, sẽ là người nói lời độc ác không nhân không duyên, sẽ là người nói lời phù phiếm không nhân không duyên, sẽ là người tham lam không nhân không duyên, sẽ là người sân tâm không nhân không duyên, sẽ là người tà kiến không nhân không duyên.'
 
-Này các thầy, đối với những người lấy sự không nhân không duyên làm cốt yếu mà quay về, thì không có ước muốn hay tinh cần rằng 'đây nên làm, đây không nên làm'. Khi không tìm thấy một cách chân thật, vững chắc điều nên làm và điều không nên làm, thì những người sống thất niệm, không phòng hộ ấy không có chủ trương Sa-môn đúng pháp nơi tự thân. Này các thầy, đó là sự khiển trách đúng pháp thứ ba của Ta đối với những Sa-môn, Bà-la-môn chủ trương như vậy, kiến giải như vậy.
+Này các thầy, đối với những người lấy sự không nhân không duyên làm cốt yếu mà quay về, thì không có ước muốn hay tinh cần rằng 'đây nên làm, đây không nên làm'. Khi không tìm thấy một cách chân thật, vững chắc điều nên làm và điều không nên làm, thì những người sống thất niệm, không phòng hộ ấy không thể tự gọi mình là Sa-môn đúng pháp. Này các thầy, đó là sự khiển trách đúng pháp thứ ba của Ta đối với những Sa-môn, Bà-la-môn chủ trương như vậy, kiến giải như vậy.
 
 Này các thầy, đó là ba căn cứ của ngoại đạo, khi được các bậc trí truy hỏi, chất vấn, luận bàn, cuối cùng đều đi đến chủ trương vô hành.
 
@@ -1364,27 +1362,29 @@ Này các thầy, thế nào là khổ diệt đạo Thánh đế? Chính là Th
 
 'Bốn Thánh đế này' — này các thầy, đó là Pháp do Ta thuyết giảng, không bị khiển trách, không bị ô nhiễm, không bị chê trách, không bị các Sa-môn, Bà-la-môn có trí bài bác. Điều đã được nói, chính dựa vào đây mà nói."
 
-#super[2] "Này các thầy, kẻ phàm phu không nghe pháp nói: 'Có ba nỗi sợ không còn mẹ con.' Những gì là ba?
+=== AN 3.62. Sợ Hãi (Bhayasuttaṃ)
 
-Này các thầy, có lúc một đám cháy lớn khởi lên. Khi đám cháy lớn đã khởi, do đó các làng bị cháy, các ấp bị cháy, các thành bị cháy. Khi làng, ấp, thành đang cháy, ở đó mẹ không tìm được con, con cũng không tìm được mẹ. Này các thầy, đó là nỗi sợ không còn mẹ con thứ nhất mà kẻ phàm phu không nghe pháp nói.
+#super[1] "Này các thầy, kẻ phàm phu không nghe pháp nói: 'Có ba nỗi sợ chia lìa mẹ con.' Những gì là ba?
 
-Lại nữa, này các thầy, có lúc một cơn mưa lớn khởi lên. Khi cơn mưa lớn đã khởi, một dòng nước lớn sanh ra. Khi dòng nước lớn sanh ra, do đó các làng bị cuốn trôi, các ấp bị cuốn trôi, các thành bị cuốn trôi. Khi làng, ấp, thành đang bị cuốn trôi, ở đó mẹ không tìm được con, con cũng không tìm được mẹ. Này các thầy, đó là nỗi sợ không còn mẹ con thứ hai mà kẻ phàm phu không nghe pháp nói.
+Này các thầy, có lúc một đám cháy lớn khởi lên. Khi đám cháy lớn đã khởi, do đó các làng bị cháy, các ấp bị cháy, các thành bị cháy. Khi làng, ấp, thành đang cháy, ở đó mẹ không tìm được con, con cũng không tìm được mẹ. Này các thầy, đó là nỗi sợ chia lìa mẹ con thứ nhất mà kẻ phàm phu không nghe pháp nói.
 
-Lại nữa, này các thầy, có lúc nỗi sợ khởi lên, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản. Khi nỗi sợ đã có, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản, ở đó mẹ không tìm được con, con cũng không tìm được mẹ. Này các thầy, đó là nỗi sợ không còn mẹ con thứ ba mà kẻ phàm phu không nghe pháp nói.
+Lại nữa, này các thầy, có lúc một cơn mưa lớn khởi lên. Khi cơn mưa lớn đã khởi, một dòng nước lớn sanh ra. Khi dòng nước lớn sanh ra, do đó các làng bị cuốn trôi, các ấp bị cuốn trôi, các thành bị cuốn trôi. Khi làng, ấp, thành đang bị cuốn trôi, ở đó mẹ không tìm được con, con cũng không tìm được mẹ. Này các thầy, đó là nỗi sợ chia lìa mẹ con thứ hai mà kẻ phàm phu không nghe pháp nói.
 
-Này các thầy, đó là ba nỗi sợ không còn mẹ con mà kẻ phàm phu không nghe pháp nói.
+Lại nữa, này các thầy, có lúc nỗi sợ khởi lên, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản. Khi nỗi sợ đã có, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản, ở đó mẹ không tìm được con, con cũng không tìm được mẹ. Này các thầy, đó là nỗi sợ chia lìa mẹ con thứ ba mà kẻ phàm phu không nghe pháp nói.
 
-Này các thầy, nhưng chính ba nỗi sợ vẫn còn mẹ con ấy, kẻ phàm phu không nghe pháp lại gọi là nỗi sợ không còn mẹ con. Những gì là ba?
+Này các thầy, đó là ba nỗi sợ chia lìa mẹ con mà kẻ phàm phu không nghe pháp nói.
 
-Này các thầy, có lúc một đám cháy lớn khởi lên. Khi đám cháy lớn đã khởi, do đó các làng bị cháy, các ấp bị cháy, các thành bị cháy. Khi làng, ấp, thành đang cháy, có lúc thỉnh thoảng mẹ vẫn tìm được con, con cũng tìm được mẹ. Này các thầy, đó là nỗi sợ vẫn còn mẹ con thứ nhất mà kẻ phàm phu không nghe pháp gọi là nỗi sợ không còn mẹ con.
+Này các thầy, nhưng chính ba nỗi sợ vốn không chia lìa mẹ con ấy, kẻ phàm phu không nghe pháp lại gọi là nỗi sợ chia lìa mẹ con. Những gì là ba?
 
-Lại nữa, này các thầy, có lúc một cơn mưa lớn khởi lên. Khi cơn mưa lớn đã khởi, một dòng nước lớn sanh ra. Khi dòng nước lớn sanh ra, do đó các làng bị cuốn trôi, các ấp bị cuốn trôi, các thành bị cuốn trôi. Khi làng, ấp, thành đang bị cuốn trôi, có lúc thỉnh thoảng mẹ vẫn tìm được con, con cũng tìm được mẹ. Này các thầy, đó là nỗi sợ vẫn còn mẹ con thứ hai mà kẻ phàm phu không nghe pháp gọi là nỗi sợ không còn mẹ con.
+Này các thầy, có lúc một đám cháy lớn khởi lên. Khi đám cháy lớn đã khởi, do đó các làng bị cháy, các ấp bị cháy, các thành bị cháy. Khi làng, ấp, thành đang cháy, có lúc thỉnh thoảng mẹ vẫn tìm được con, con cũng tìm được mẹ. Này các thầy, đó là nỗi sợ không chia lìa mẹ con thứ nhất mà kẻ phàm phu không nghe pháp gọi là nỗi sợ chia lìa mẹ con.
 
-Lại nữa, này các thầy, có lúc nỗi sợ khởi lên, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản. Khi nỗi sợ đã có, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản, có lúc thỉnh thoảng mẹ vẫn tìm được con, con cũng tìm được mẹ. Này các thầy, đó là nỗi sợ vẫn còn mẹ con thứ ba mà kẻ phàm phu không nghe pháp gọi là nỗi sợ không còn mẹ con.
+Lại nữa, này các thầy, có lúc một cơn mưa lớn khởi lên. Khi cơn mưa lớn đã khởi, một dòng nước lớn sanh ra. Khi dòng nước lớn sanh ra, do đó các làng bị cuốn trôi, các ấp bị cuốn trôi, các thành bị cuốn trôi. Khi làng, ấp, thành đang bị cuốn trôi, có lúc thỉnh thoảng mẹ vẫn tìm được con, con cũng tìm được mẹ. Này các thầy, đó là nỗi sợ không chia lìa mẹ con thứ hai mà kẻ phàm phu không nghe pháp gọi là nỗi sợ chia lìa mẹ con.
 
-Này các thầy, đó là ba nỗi sợ vẫn còn mẹ con mà kẻ phàm phu không nghe pháp gọi là nỗi sợ không còn mẹ con.
+Lại nữa, này các thầy, có lúc nỗi sợ khởi lên, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản. Khi nỗi sợ đã có, rừng núi nổi loạn, dân chúng lên xe bánh mà chạy tản, có lúc thỉnh thoảng mẹ vẫn tìm được con, con cũng tìm được mẹ. Này các thầy, đó là nỗi sợ không chia lìa mẹ con thứ ba mà kẻ phàm phu không nghe pháp gọi là nỗi sợ chia lìa mẹ con.
 
-Này các thầy, có ba nỗi sợ không còn mẹ con này. Những gì là ba? Nỗi sợ già, nỗi sợ bệnh, nỗi sợ chết.
+Này các thầy, đó là ba nỗi sợ không chia lìa mẹ con mà kẻ phàm phu không nghe pháp gọi là nỗi sợ chia lìa mẹ con.
+
+Này các thầy, có ba nỗi sợ chia lìa mẹ con. Những gì là ba? Nỗi sợ già, nỗi sợ bệnh, nỗi sợ chết.
 
 Này các thầy, mẹ không thể đối với con đang già mà được như vầy: 'Tôi già, đừng để con tôi già'; con cũng không thể đối với mẹ đang già mà được như vầy: 'Tôi già, đừng để mẹ tôi già.'
 
@@ -1392,9 +1392,9 @@ Này các thầy, mẹ không thể đối với con đang bệnh mà được n
 
 Này các thầy, mẹ không thể đối với con đang chết mà được như vầy: 'Tôi chết, đừng để con tôi chết'; con cũng không thể đối với mẹ đang chết mà được như vầy: 'Tôi chết, đừng để mẹ tôi chết.'
 
-Này các thầy, đó là ba nỗi sợ không còn mẹ con.
+Này các thầy, đó là ba nỗi sợ chia lìa mẹ con.
 
-Này các thầy, có con đường, có đạo lộ đưa đến sự đoạn trừ, sự vượt qua ba nỗi sợ vẫn còn mẹ con này và ba nỗi sợ không còn mẹ con này. Này các thầy, con đường nào, đạo lộ nào đưa đến sự đoạn trừ, sự vượt qua ba nỗi sợ vẫn còn mẹ con này và ba nỗi sợ không còn mẹ con này? Chính là Thánh đạo Tám ngành này, tức là chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Này các thầy, đây là con đường, đây là đạo lộ đưa đến sự đoạn trừ, sự vượt qua ba nỗi sợ vẫn còn mẹ con này và ba nỗi sợ không còn mẹ con này."
+Này các thầy, có con đường, có đạo lộ đưa đến sự đoạn trừ, sự vượt qua ba nỗi sợ không chia lìa mẹ con này và ba nỗi sợ chia lìa mẹ con này. Này các thầy, con đường nào, đạo lộ nào đưa đến sự đoạn trừ, sự vượt qua ba nỗi sợ không chia lìa mẹ con này và ba nỗi sợ chia lìa mẹ con này? Chính là Thánh đạo Tám ngành này, tức là chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Này các thầy, đây là con đường, đây là đạo lộ đưa đến sự đoạn trừ, sự vượt qua ba nỗi sợ không chia lìa mẹ con này và ba nỗi sợ chia lìa mẹ con này."
 
 === AN 3.63. Bê-na-ga-bu-la (Venāgapurasuttaṃ)
 
@@ -3134,8 +3134,9 @@ cùng với tất cả quyến thuộc.
 
 #strong[(Hết năm mươi kinh cuối.)]
 
-#super[2]
-#strong[Phẩm Lõa Thể]
+== 16. Phẩm Lõa Thể (Acelakavagga)
+
+=== AN 3.156–3.162 (nhóm kinh viết tắt trùng tụng)
 
 "Này các thầy, có ba con đường này. Những gì là ba? Con đường phóng túng, con đường khổ hạnh thiêu đốt, con đường trung đạo.
 
@@ -3165,8 +3166,9 @@ Này các thầy, đó là ba con đường."
 
 #strong[Tổng thuyết kệ:] Niệm xứ, chánh cần, thần túc cùng căn; lực, giác chi và đạo, được phối với con đường.
 
-#super[3]
-#strong[Trùng tụng về nghiệp đạo]
+== 17. Trùng tụng về nghiệp đạo (Kammapathapeyyāla)
+
+=== AN 3.163–3.182 (nhóm kinh viết tắt trùng tụng)
 
 "Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, rơi vào địa ngục. Những gì là ba? Tự mình sát sanh, xúi người khác sát sanh, và tán thành sát sanh. Này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, rơi vào địa ngục.
 
@@ -3180,10 +3182,11 @@ Này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống,
 
 #strong[Tổng thuyết kệ:] Sát sanh, lấy của không cho và tà hạnh, nói dối và nói hai lưỡi; lời độc ác, lời phù phiếm, tham, sân và kiến; trùng tụng về nghiệp đạo, phối theo nhóm ba pháp.
 
-#super[4]
-#strong[Trùng tụng về tham]
+== 18. Trùng tụng về tham (Rāgapeyyāla)
 
-#super[5] "Này các thầy, để thắng tri tham, cần tu tập ba pháp. Những gì là ba? Định Không, định Vô tướng, định Vô nguyện — này các thầy, để thắng tri tham, ba pháp ấy cần được tu tập. Cũng vậy, để liễu tri tham, để đoạn tận tham, để đoạn trừ tham, để diệt tận tham, để tham tàn lụi, để ly tham, để diệt tham, để xả tham, để từ bỏ tham, cần tu tập ba pháp ấy.
+=== AN 3.183–3.352 (nhóm kinh viết tắt trùng tụng)
+
+"Này các thầy, để thắng tri tham, cần tu tập ba pháp. Những gì là ba? Định Không, định Vô tướng, định Vô nguyện — này các thầy, để thắng tri tham, ba pháp ấy cần được tu tập. Cũng vậy, để liễu tri tham, để đoạn tận tham, để đoạn trừ tham, để diệt tận tham, để tham tàn lụi, để ly tham, để diệt tham, để xả tham, để từ bỏ tham, cần tu tập ba pháp ấy.
 
 Này các thầy, để thắng tri sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu, phóng dật, cần tu tập ba pháp: định Không, định Vô tướng, định Vô nguyện. Cũng vậy, để liễu tri, để đoạn tận, để đoạn trừ, để diệt tận, để tàn lụi, để ly tham, để diệt, để xả, để từ bỏ phóng dật — và tương tự đối với sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu — cần tu tập ba pháp ấy."
 

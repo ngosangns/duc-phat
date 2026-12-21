@@ -1816,7 +1816,7 @@ Này các thầy, thế nào là người sống mà sắc sống? Ở đây, n�
 
 Này các thầy, thế nào là người chín mà sắc chín? Ở đây, này các thầy, có người dáng đi tới, đi lui, nhìn, ngó, co, duỗi, mang tăng-già-lê, bát, y đều đáng mến. Người ấy như thật biết “Đây là khổ”, như thật biết “Đây là khổ tập”, như thật biết “Đây là khổ diệt”, như thật biết “Đây là con đường đưa đến khổ diệt”. Như vậy, này các thầy, là người chín mà sắc chín. Này các thầy, ví như xoài chín mà sắc chín; Ta nói người này cũng giống như vậy. Này các thầy, đó là bốn hạng người ví như xoài hiện hữu, có mặt ở đời.
 
-=== AN 4.106. Con Chuột (Mūsikasuttaṃ)
+=== AN 4.107. Con Chuột (Mūsikasuttaṃ)
 
 #super[1] Này các thầy, có bốn loại chuột này. Những gì là bốn? Đào hang mà không ở, ở mà không đào hang, không đào hang cũng không ở, vừa đào hang vừa ở — này các thầy, đó là bốn loại chuột. Cũng vậy, này các thầy, có bốn hạng người ví như chuột hiện hữu, có mặt ở đời. Những gì là bốn? Đào hang mà không ở, ở mà không đào hang, không đào hang cũng không ở, vừa đào hang vừa ở.
 
@@ -1828,7 +1828,7 @@ Này các thầy, thế nào là người không đào hang cũng không ở? �
 
 Này các thầy, thế nào là người vừa đào hang vừa ở? Ở đây, này các thầy, có người học Pháp — Khế kinh, Ứng tụng, Ký thuyết, Kệ tụng, Cảm hứng ngữ, Như thị ngữ, Bổn sanh, Vị tằng hữu pháp, Phương quảng. Người ấy như thật biết “Đây là khổ”, như thật biết “Đây là khổ tập”, như thật biết “Đây là khổ diệt”, như thật biết “Đây là con đường đưa đến khổ diệt”. Như vậy, này các thầy, là người vừa đào hang vừa ở. Này các thầy, ví như chuột vừa đào hang vừa ở; Ta nói người này cũng giống như vậy. Này các thầy, đó là bốn hạng người ví như chuột hiện hữu, có mặt ở đời.
 
-=== AN 4.107. Con Bò (Balībaddasuttaṃ)
+=== AN 4.108. Con Bò (Balībaddasuttaṃ)
 
 #super[1] Này các thầy, có bốn loại bò này. Những gì là bốn? Hung dữ với bò cùng đàn, không hung dữ với bò đàn khác; hung dữ với bò đàn khác, không hung dữ với bò cùng đàn; hung dữ với bò cùng đàn và với bò đàn khác; không hung dữ với bò cùng đàn, cũng không với bò đàn khác — này các thầy, đó là bốn loại bò. Cũng vậy, này các thầy, có bốn hạng người ví như bò hiện hữu, có mặt ở đời. Những gì là bốn? Hung dữ với bò cùng đàn, không hung dữ với bò đàn khác; hung dữ với bò đàn khác, không hung dữ với bò cùng đàn; hung dữ với bò cùng đàn và với bò đàn khác; không hung dữ với bò cùng đàn, cũng không với bò đàn khác.
 
@@ -1840,7 +1840,7 @@ Này các thầy, thế nào là người hung dữ với bò cùng đàn và v�
 
 Này các thầy, thế nào là người không hung dữ với bò cùng đàn, cũng không với bò đàn khác? Ở đây, này các thầy, có người không làm khiếp sợ hội chúng của mình, cũng không làm khiếp sợ hội chúng của người khác. Như vậy, này các thầy, là người không hung dữ với bò cùng đàn, cũng không với bò đàn khác. Này các thầy, ví như bò không hung dữ với bò cùng đàn, cũng không với bò đàn khác; Ta nói người này cũng giống như vậy. Này các thầy, đó là bốn hạng người ví như bò hiện hữu, có mặt ở đời.
 
-=== AN 4.108. Cây (Rukkhasuttaṃ)
+=== AN 4.109. Cây (Rukkhasuttaṃ)
 
 #super[1] Này các thầy, có bốn loại cây này. Những gì là bốn? Gỗ tạp với cụm gỗ tạp, gỗ tạp với cụm lõi, lõi với cụm gỗ tạp, lõi với cụm lõi — này các thầy, đó là bốn loại cây. Cũng vậy, này các thầy, có bốn hạng người ví như cây hiện hữu, có mặt ở đời. Những gì là bốn? Gỗ tạp với cụm gỗ tạp, gỗ tạp với cụm lõi, lõi với cụm gỗ tạp, lõi với cụm lõi.
 
@@ -1852,7 +1852,7 @@ Này các thầy, thế nào là người lõi với cụm gỗ tạp? Ở đây
 
 Này các thầy, thế nào là người lõi với cụm lõi? Ở đây, này các thầy, có người có giới, có pháp lành; hội chúng của người ấy cũng có giới, có pháp lành. Như vậy, này các thầy, là người lõi với cụm lõi. Này các thầy, ví như cây lõi với cụm lõi; Ta nói người này cũng giống như vậy. Này các thầy, đó là bốn hạng người ví như cây hiện hữu, có mặt ở đời.
 
-=== AN 4.109. Rắn Độc (Āsīvisasuttaṃ)
+=== AN 4.110. Rắn Độc (Āsīvisasuttaṃ)
 
 #super[1] Này các thầy, có bốn loại rắn độc này. Những gì là bốn? Độc phát nhanh nhưng không dữ, độc dữ nhưng không phát nhanh, vừa phát nhanh vừa dữ, không phát nhanh cũng không dữ — này các thầy, đó là bốn loại rắn độc. Cũng vậy, này các thầy, có bốn hạng người ví như rắn độc hiện hữu, có mặt ở đời. Những gì là bốn? Độc phát nhanh nhưng không dữ, độc dữ nhưng không phát nhanh, vừa phát nhanh vừa dữ, không phát nhanh cũng không dữ.
 
@@ -1870,17 +1870,17 @@ Này các thầy, thế nào là người không phát nhanh cũng không dữ? 
 
 == 12. Cê-si (Kesivaggo)
 
-=== AN 4.110. Cê-si (Kesisuttaṃ)
+=== AN 4.111. Cê-si (Kesisuttaṃ)
 
 #super[1] Bấy giờ Kesi, người điều khiển ngựa, đi đến chỗ Thế Tôn; đến nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn nói với Kesi, người điều khiển ngựa, đang ngồi một bên: “Này Kesi, ông được tiếng là người điều khiển ngựa. Vậy này Kesi, ông điều phục ngựa như thế nào?” “Bạch Thế Tôn, con điều phục ngựa bằng cách nhu hòa, bằng cách thô ráp, và bằng cách vừa nhu hòa vừa thô ráp.” “Này Kesi, nếu con ngựa không chịu điều phục bằng cách nhu hòa, không chịu điều phục bằng cách thô ráp, không chịu điều phục bằng cách vừa nhu hòa vừa thô ráp, thì ông làm gì với nó?” “Bạch Thế Tôn, nếu con ngựa không chịu điều phục bằng cách nhu hòa, không chịu điều phục bằng cách thô ráp, không chịu điều phục bằng cách vừa nhu hòa vừa thô ráp, thì con giết nó. Vì sao? Để dòng họ thầy dạy của con không bị chê.” “Bạch Thế Tôn, Thế Tôn là bậc Điều ngự trượng phu vô thượng. Vậy bạch Thế Tôn, Thế Tôn điều phục người như thế nào?” “Này Kesi, Ta điều phục người bằng cách nhu hòa, bằng cách thô ráp, và bằng cách vừa nhu hòa vừa thô ráp. Này Kesi, đây là cách nhu hòa: thân thiện hạnh và quả dị thục của thân thiện hạnh, khẩu thiện hạnh và quả dị thục của khẩu thiện hạnh, ý thiện hạnh và quả dị thục của ý thiện hạnh, chư thiên, loài người. Này Kesi, đây là cách thô ráp: thân ác hạnh và quả dị thục của thân ác hạnh, khẩu ác hạnh và quả dị thục của khẩu ác hạnh, ý ác hạnh và quả dị thục của ý ác hạnh, địa ngục, loài bàng sinh, cõi ngạ quỷ. Này Kesi, đây là cách vừa nhu hòa vừa thô ráp: thân thiện hạnh và quả dị thục của thân thiện hạnh, thân ác hạnh và quả dị thục của thân ác hạnh, khẩu thiện hạnh và quả dị thục của khẩu thiện hạnh, khẩu ác hạnh và quả dị thục của khẩu ác hạnh, ý thiện hạnh và quả dị thục của ý thiện hạnh, ý ác hạnh và quả dị thục của ý ác hạnh, chư thiên, loài người, địa ngục, loài bàng sinh, cõi ngạ quỷ.” “Bạch Thế Tôn, nếu người không chịu điều phục bằng cách nhu hòa, không chịu điều phục bằng cách thô ráp, không chịu điều phục bằng cách vừa nhu hòa vừa thô ráp, thì Thế Tôn làm gì với người ấy?” “Này Kesi, nếu người không chịu điều phục bằng cách nhu hòa, không chịu điều phục bằng cách thô ráp, không chịu điều phục bằng cách vừa nhu hòa vừa thô ráp, thì Ta giết người ấy.” “Bạch Thế Tôn, Thế Tôn không được sát sinh. Thế mà Thế Tôn lại nói: ‘Này Kesi, Ta giết người ấy’!” “Đúng vậy, này Kesi! Như Lai không được sát sinh. Nhưng người nào không chịu điều phục bằng cách nhu hòa, không chịu điều phục bằng cách thô ráp, không chịu điều phục bằng cách vừa nhu hòa vừa thô ráp, thì Như Lai không xem người ấy đáng được nói đến, đáng được dạy bảo; các vị đồng Phạm hạnh có trí cũng không xem người ấy đáng được nói đến, đáng được dạy bảo. Này Kesi, đó là sự giết trong Luật của bậc Thánh: Như Lai không xem người ấy đáng được nói đến, đáng được dạy bảo; các vị đồng Phạm hạnh có trí cũng không xem người ấy đáng được nói đến, đáng được dạy bảo.” “Bạch Thế Tôn, chắc chắn người ấy bị giết hoàn toàn — khi Như Lai không xem người ấy đáng được nói đến, đáng được dạy bảo, các vị đồng Phạm hạnh có trí cũng không xem người ấy đáng được nói đến, đáng được dạy bảo. Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Bạch Thế Tôn, ví như người dựng đứng lại những gì bị quăng ngã, mở ra những gì bị che kín, chỉ đường cho người lạc lối, hay đem đèn sáng vào bóng tối để những ai có mắt thấy được sắc — cũng vậy, pháp đã được Thế Tôn dùng nhiều phương tiện làm cho sáng tỏ. Xin Thế Tôn nhận con làm cận sự nam, từ nay cho đến trọn đời, con đã quy y.”
 
-=== AN 4.111. Tốc Lực (Javasuttaṃ)
+=== AN 4.112. Tốc Lực (Javasuttaṃ)
 
 #super[1] Này các thầy, thành tựu bốn chi phần, con ngựa thuần chủng tốt của vua xứng đáng cho vua, dùng được cho vua, được kể là một phần của vua. Những gì là bốn? Ngay thẳng, tốc lực, nhẫn, nhu hòa — này các thầy, thành tựu bốn chi phần này, con ngựa thuần chủng tốt của vua xứng đáng cho vua, dùng được cho vua, được kể là một phần của vua.
 
 Cũng vậy, này các thầy, thành tựu bốn pháp, Tỷ-kheo xứng đáng được cúng dường, xứng đáng được tiếp đón, xứng đáng được bố thí, xứng đáng được chắp tay kính lễ, là ruộng phước vô thượng cho đời. Những gì là bốn? Ngay thẳng, tốc lực, nhẫn, nhu hòa — này các thầy, thành tựu bốn pháp này, Tỷ-kheo xứng đáng được cúng dường, xứng đáng được tiếp đón, xứng đáng được bố thí, xứng đáng được chắp tay kính lễ, là ruộng phước vô thượng cho đời.
 
-=== AN 4.112. Roi Đánh (Patodasuttaṃ)
+=== AN 4.113. Roi Đánh (Patodasuttaṃ)
 
 #super[1] Này các thầy, có bốn loại ngựa thuần chủng tốt này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có con ngựa thuần chủng tốt, thấy bóng roi liền chấn động, khởi tâm cấp thiết: “Hôm nay người điều khiển ngựa sẽ bắt ta làm việc gì, ta phải đối phó thế nào?” Này các thầy, cũng có con ngựa thuần chủng tốt như vậy. Này các thầy, đó là loại ngựa thuần chủng tốt thứ nhất hiện hữu, có mặt ở đời.
 
@@ -1898,7 +1898,7 @@ Lại nữa, này các thầy, có người thuần chủng tốt không phải 
 
 Lại nữa, này các thầy, có người thuần chủng tốt không phải nghe: “Tại làng kia hay thị trấn kia, người nữ hay người nam đang đau khổ, hoặc đã chết”, không tự mình thấy người nữ hay người nam đang đau khổ, hoặc đã chết, bà con huyết thống cũng không đang đau khổ hay đã chết, nhưng chính mình bị xúc chạm bởi những thọ thuộc thân, khổ, mãnh liệt, thô ráp, chua cay, không dễ chịu, không đáng ưa, nguy hại đến mạng sống. Người ấy do đó chấn động, khởi tâm cấp thiết. Đã cấp thiết, vị ấy tinh cần một cách như lý. Với tâm đã hướng, vị ấy thân chứng đế lý tối thượng, và dùng tuệ xuyên thấu mà thấy. Này các thầy, ví như con ngựa thuần chủng tốt khi roi đâm vào xương liền chấn động, khởi tâm cấp thiết; Ta nói người thuần chủng tốt này cũng giống như vậy. Này các thầy, cũng có người thuần chủng tốt như vậy. Này các thầy, đó là hạng người thuần chủng tốt thứ tư hiện hữu, có mặt ở đời. Này các thầy, đó là bốn hạng người thuần chủng tốt hiện hữu, có mặt ở đời.
 
-=== AN 4.113. Voi (Nāgasuttaṃ)
+=== AN 4.114. Voi (Nāgasuttaṃ)
 
 #super[1] Này các thầy, thành tựu bốn chi phần, voi của vua xứng đáng cho vua, dùng được cho vua, được kể là một phần của vua. Những gì là bốn? Ở đây, này các thầy, voi của vua là bậc nghe, là bậc đánh, là bậc nhẫn, là bậc đi.
 
@@ -1920,7 +1920,7 @@ Này các thầy, thế nào là Tỷ-kheo là bậc nhẫn? Ở đây, này cá
 
 Này các thầy, thế nào là Tỷ-kheo là bậc đi? Ở đây, này các thầy, phương nào từ trước đến nay trên con đường dài này chưa từng đi đến — tức là sự lắng dịu tất cả các hành, sự từ bỏ tất cả sanh y, sự đoạn tận ái, ly tham, diệt, Niết-bàn — vị ấy đi đến đó rất nhanh. Như vậy, này các thầy, Tỷ-kheo là bậc đi. Thành tựu bốn pháp này, Tỷ-kheo xứng đáng được cúng dường, xứng đáng được tiếp đón, xứng đáng được bố thí, xứng đáng được chắp tay kính lễ, là ruộng phước vô thượng cho đời.
 
-=== AN 4.114. Việc Làm (Ṭhānasuttaṃ)
+=== AN 4.115. Việc Làm (Ṭhānasuttaṃ)
 
 #super[1] Này các thầy, có bốn việc làm này. Những gì là bốn? Có việc làm không dễ chịu; khi làm lại đưa đến bất lợi. Có việc làm không dễ chịu; khi làm lại đưa đến lợi ích. Có việc làm dễ chịu; khi làm lại đưa đến bất lợi. Có việc làm dễ chịu; khi làm lại đưa đến lợi ích.
 
@@ -1932,27 +1932,27 @@ Này các thầy, việc làm dễ chịu, khi làm lại đưa đến bất l�
 
 Này các thầy, việc làm dễ chịu, khi làm lại đưa đến lợi ích — việc này, do cả hai lẽ, được xem là nên làm. Vì việc ấy dễ chịu nên được xem là nên làm; vì việc ấy khi làm đưa đến lợi ích nên cũng được xem là nên làm. Việc này, do cả hai lẽ, được xem là nên làm. Này các thầy, đó là bốn việc làm.
 
-=== AN 4.115. Không Phóng Dật (Appamādasuttaṃ)
+=== AN 4.116. Không Phóng Dật (Appamādasuttaṃ)
 
 #super[1] Này các thầy, cần không phóng dật đối với bốn việc. Những gì là bốn? Này các thầy, hãy từ bỏ thân ác hạnh, tu tập thân thiện hạnh; và ở đó chớ phóng dật. Này các thầy, hãy từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; và ở đó chớ phóng dật. Này các thầy, hãy từ bỏ ý ác hạnh, tu tập ý thiện hạnh; và ở đó chớ phóng dật. Này các thầy, hãy từ bỏ tà kiến, tu tập chánh kiến; và ở đó chớ phóng dật.
 
 Này các thầy, khi Tỷ-kheo đã từ bỏ thân ác hạnh, đã tu tập thân thiện hạnh; đã từ bỏ khẩu ác hạnh, đã tu tập khẩu thiện hạnh; đã từ bỏ ý ác hạnh, đã tu tập ý thiện hạnh; đã từ bỏ tà kiến, đã tu tập chánh kiến — vị ấy không sợ cái chết thuộc đời sau.
 
-=== AN 4.116. Hộ Trì (Ārakkhasuttaṃ)
+=== AN 4.117. Hộ Trì (Ārakkhasuttaṃ)
 
 #super[1] Này các thầy, đối với bốn trường hợp, cần tự mình không phóng dật, có niệm, hộ trì tâm. Những gì là bốn? “Mong tâm ta đừng nhiễm nơi các pháp đáng tham” — cần tự mình không phóng dật, có niệm, hộ trì tâm. “Mong tâm ta đừng sân nơi các pháp đáng sân” — cần tự mình không phóng dật, có niệm, hộ trì tâm. “Mong tâm ta đừng si nơi các pháp đáng si” — cần tự mình không phóng dật, có niệm, hộ trì tâm. “Mong tâm ta đừng say nơi các pháp đáng say” — cần tự mình không phóng dật, có niệm, hộ trì tâm.
 
 Này các thầy, khi Tỷ-kheo, vì đã ly tham, tâm không nhiễm nơi các pháp đáng tham; vì đã ly sân, tâm không sân nơi các pháp đáng sân; vì đã ly si, tâm không si nơi các pháp đáng si; vì đã ly say, tâm không say nơi các pháp đáng say — vị ấy không run, không dao động, không chấn động, không rơi vào kinh sợ, cũng không đi theo lời của các Sa-môn khác.
 
-=== AN 4.117. Nơi Khởi Tín (Saṃvejanīyasuttaṃ)
+=== AN 4.118. Nơi Khởi Tín (Saṃvejanīyasuttaṃ)
 
 #super[1] Này các thầy, có bốn nơi này đáng chiêm ngưỡng, đáng khởi tín cho thiện nam tử có lòng tin. Những gì là bốn? “Tại đây Như Lai đã đản sinh” — này các thầy, đó là nơi đáng chiêm ngưỡng, đáng khởi tín cho thiện nam tử có lòng tin. “Tại đây Như Lai đã chứng vô thượng Chánh Đẳng Giác” — này các thầy, đó là nơi đáng chiêm ngưỡng, đáng khởi tín cho thiện nam tử có lòng tin. “Tại đây Như Lai đã chuyển bánh xe Pháp vô thượng” — này các thầy, đó là nơi đáng chiêm ngưỡng, đáng khởi tín cho thiện nam tử có lòng tin. “Tại đây Như Lai đã nhập Niết-bàn với Niết-bàn giới không còn dư y” — này các thầy, đó là nơi đáng chiêm ngưỡng, đáng khởi tín cho thiện nam tử có lòng tin. Này các thầy, đó là bốn nơi đáng chiêm ngưỡng, đáng khởi tín cho thiện nam tử có lòng tin.
 
-=== AN 4.118. Sợ Hãi (1) (Paṭhamabhayasuttaṃ)
+=== AN 4.119. Sợ Hãi (1) (Paṭhamabhayasuttaṃ)
 
 #super[1] Này các thầy, có bốn sự sợ hãi này. Những gì là bốn? Sợ sinh, sợ già, sợ bệnh, sợ chết — này các thầy, đó là bốn sự sợ hãi.
 
-=== AN 4.119. Sợ Hãi (2) (Dutiyabhayasuttaṃ)
+=== AN 4.120. Sợ Hãi (2) (Dutiyabhayasuttaṃ)
 
 #super[1] Này các thầy, có bốn sự sợ hãi này. Những gì là bốn? Sợ lửa, sợ nước, sợ vua, sợ giặc — này các thầy, đó là bốn sự sợ hãi.
 
@@ -1962,7 +1962,7 @@ Này các thầy, khi Tỷ-kheo, vì đã ly tham, tâm không nhiễm nơi các
 
 == 13. Sợ Hãi (Bhayavaggo)
 
-=== AN 4.120. Tự Trách (Attānuvādasuttaṃ)
+=== AN 4.121. Tự Trách (Attānuvādasuttaṃ)
 
 #super[1] Này các thầy, có bốn sự sợ hãi này. Những gì là bốn? Sợ tự trách, sợ người khác trách, sợ hình phạt, sợ ác thú.
 
@@ -1976,7 +1976,7 @@ Người ấy nghĩ: “Do những nghiệp ác như vậy mà vua chúa bắt k
 
 Này các thầy, thế nào là sợ ác thú? Ở đây, này các thầy, có người suy xét: “Thân ác hạnh có quả báo xấu ác trong đời sau; khẩu ác hạnh có quả báo xấu ác trong đời sau; ý ác hạnh có quả báo xấu ác trong đời sau. Nếu ta làm ác hạnh về thân, về lời nói, về ý, thì làm sao ta tránh khỏi, sau khi thân hoại mạng chung, sinh vào cõi dữ, ác thú, đọa xứ, địa ngục?” Người ấy vì sợ ác thú nên từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ ác thú. Này các thầy, đó là bốn sự sợ hãi.
 
-=== AN 4.121. Sợ Sóng (Ūmibhayasuttaṃ)
+=== AN 4.122. Sợ Sóng (Ūmibhayasuttaṃ)
 
 #super[1] Này các thầy, có bốn sự sợ hãi này, người xuống nước cần trông đợi. Những gì là bốn? Sợ sóng, sợ cá sấu, sợ nước xoáy, sợ cá susukā — này các thầy, đó là bốn sự sợ hãi người xuống nước cần trông đợi. Cũng vậy, này các thầy, có bốn sự sợ hãi này, một thiện nam tử nào đó trong Pháp và Luật này từ bỏ gia đình, xuất gia sống không gia đình, cần trông đợi. Những gì là bốn? Sợ sóng, sợ cá sấu, sợ nước xoáy, sợ cá susukā.
 
@@ -1988,7 +1988,7 @@ Này các thầy, thế nào là sợ nước xoáy? Ở đây, này các thầy
 
 Này các thầy, thế nào là sợ cá susukā? Ở đây, này các thầy, có thiện nam tử vì lòng tin từ bỏ gia đình, xuất gia sống không gia đình: “Ta bị chìm trong sinh, già, chết, sầu, bi, khổ, ưu, não; bị chìm trong khổ, bị khổ bức bách; mong rằng sự chấm dứt toàn bộ khối khổ này sẽ được thấy rõ!” Vị đã xuất gia như vậy, buổi sáng đắp y, cầm bát y, vào làng hay thị trấn khất thực với thân không hộ trì, lời nói không hộ trì, tâm không hộ trì, niệm không an trú, các căn không chế ngự. Ở đó vị ấy thấy người nữ ăn mặc hở hang, che đậy không kín. Thấy người nữ ăn mặc hở hang, che đậy không kín, tham xâm chiếm tâm vị ấy. Với tâm bị tham xâm chiếm, vị ấy xả giới, hoàn tục. Này các thầy, đó gọi là Tỷ-kheo sợ cá susukā, xả giới, hoàn tục. Này các thầy, sợ cá susukā là tên gọi của người nữ. Này các thầy, đó gọi là sợ cá susukā. Này các thầy, đó là bốn sự sợ hãi một thiện nam tử nào đó trong Pháp và Luật này từ bỏ gia đình, xuất gia sống không gia đình, cần trông đợi.
 
-=== AN 4.122. Sai Khác (1) (Paṭhamanānākaraṇasuttaṃ)
+=== AN 4.123. Sai Khác (1) (Paṭhamanānākaraṇasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có người ly dục, ly pháp bất thiện, chứng đạt và an trú sơ thiền, có tầm có tứ, có hỷ lạc do viễn ly sinh. Người ấy nếm vị ấy, khao khát ấy, lấy ấy làm vui. An trú ở đó, hướng đến ấy, sống nhiều với ấy, không thối thất, khi mạng chung được sinh cộng trú với chư thiên Phạm chúng. Này các thầy, thọ mạng của chư thiên Phạm chúng là một kiếp. Ở đó, kẻ phàm phu sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi đi đến địa ngục, đi đến loài bàng sinh, đi đến cõi ngạ quỷ. Còn đệ tử của Thế Tôn, sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi nhập Niết-bàn ngay trong hữu ấy. Này các thầy, đó là sự sai khác, sự hơn kém, sự khác biệt giữa Thánh đệ tử có nghe và kẻ phàm phu không nghe, tức là về thú hướng, về tái sinh.
 
@@ -1998,7 +1998,7 @@ Lại nữa, này các thầy, có người do ly hỷ mà trú xả, chánh ni�
 
 Lại nữa, này các thầy, có người do đoạn lạc, đoạn khổ, do sự diệt trừ hỷ ưu đã có từ trước, chứng đạt và an trú tứ thiền, không khổ không lạc, xả niệm thanh tịnh. Người ấy nếm vị ấy, khao khát ấy, lấy ấy làm vui. An trú ở đó, hướng đến ấy, sống nhiều với ấy, không thối thất, khi mạng chung được sinh cộng trú với chư thiên Quảng Quả. Này các thầy, thọ mạng của chư thiên Quảng Quả là năm trăm kiếp. Ở đó, kẻ phàm phu sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi đi đến địa ngục, đi đến loài bàng sinh, đi đến cõi ngạ quỷ. Còn đệ tử của Thế Tôn, sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi nhập Niết-bàn ngay trong hữu ấy. Này các thầy, đó là sự sai khác, sự hơn kém, sự khác biệt giữa Thánh đệ tử có nghe và kẻ phàm phu không nghe, tức là về thú hướng, về tái sinh. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.123. Sai Khác (2) (Dutiyanānākaraṇasuttaṃ)
+=== AN 4.124. Sai Khác (2) (Dutiyanānākaraṇasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có người ly dục, ly pháp bất thiện, chứng đạt và an trú sơ thiền, có tầm có tứ, có hỷ lạc do viễn ly sinh. Những gì thuộc sắc, thuộc thọ, thuộc tưởng, thuộc hành, thuộc thức ở đó, vị ấy quán các pháp ấy là vô thường, khổ, bệnh, ung nhọt, mũi tên, tai họa, ốm đau, kẻ khác, hoại diệt, không, vô ngã. Sau khi thân hoại mạng chung, vị ấy sinh cộng trú với chư thiên Tịnh cư. Này các thầy, sự tái sinh này không chung với kẻ phàm phu.
 
@@ -2008,7 +2008,7 @@ Lại nữa, này các thầy, có người do ly hỷ mà trú xả, chánh ni�
 
 Lại nữa, này các thầy, có người do đoạn lạc, đoạn khổ, do sự diệt trừ hỷ ưu đã có từ trước, chứng đạt và an trú tứ thiền, không khổ không lạc, xả niệm thanh tịnh. Những gì thuộc sắc, thuộc thọ, thuộc tưởng, thuộc hành, thuộc thức ở đó, vị ấy quán các pháp ấy là vô thường, khổ, bệnh, ung nhọt, mũi tên, tai họa, ốm đau, kẻ khác, hoại diệt, không, vô ngã. Sau khi thân hoại mạng chung, vị ấy sinh cộng trú với chư thiên Tịnh cư. Này các thầy, sự tái sinh này không chung với kẻ phàm phu. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.124. Từ (1) (Paṭhamamettāsuttaṃ)
+=== AN 4.125. Từ (1) (Paṭhamamettāsuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có người an trú, biến mãn một phương với tâm câu hữu với từ, cũng vậy phương thứ hai, phương thứ ba, phương thứ tư. Như vậy, trên, dưới, ngang, khắp tất cả, đối với tất cả thế gian, vị ấy an trú, biến mãn với tâm câu hữu với từ, rộng rãi, lớn lao, vô lượng, không hận, không sân. Người ấy nếm vị ấy, khao khát ấy, lấy ấy làm vui. An trú ở đó, hướng đến ấy, sống nhiều với ấy, không thối thất, khi mạng chung được sinh cộng trú với chư thiên Phạm chúng. Này các thầy, thọ mạng của chư thiên Phạm chúng là một kiếp. Ở đó, kẻ phàm phu sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi đi đến địa ngục, đi đến loài bàng sinh, đi đến cõi ngạ quỷ. Còn đệ tử của Thế Tôn, sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi nhập Niết-bàn ngay trong hữu ấy. Này các thầy, đó là sự sai khác, sự hơn kém, sự khác biệt giữa Thánh đệ tử có nghe và kẻ phàm phu không nghe, tức là về thú hướng, về tái sinh.
 
@@ -2018,7 +2018,7 @@ Lại nữa, này các thầy, có người an trú, biến mãn một phương 
 
 Lại nữa, này các thầy, có người an trú, biến mãn một phương với tâm câu hữu với xả, cũng vậy phương thứ hai, phương thứ ba, phương thứ tư. Như vậy, trên, dưới, ngang, khắp tất cả, đối với tất cả thế gian, vị ấy an trú, biến mãn với tâm câu hữu với xả, rộng rãi, lớn lao, vô lượng, không hận, không sân. Người ấy nếm vị ấy, khao khát ấy, lấy ấy làm vui. An trú ở đó, hướng đến ấy, sống nhiều với ấy, không thối thất, khi mạng chung được sinh cộng trú với chư thiên Quảng Quả. Này các thầy, thọ mạng của chư thiên Quảng Quả là năm trăm kiếp. Ở đó, kẻ phàm phu sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi đi đến địa ngục, đi đến loài bàng sinh, đi đến cõi ngạ quỷ. Còn đệ tử của Thế Tôn, sống hết thọ mạng, tiêu hết thọ mạng của chư thiên ấy, rồi nhập Niết-bàn ngay trong hữu ấy. Này các thầy, đó là sự sai khác, sự hơn kém, sự khác biệt giữa Thánh đệ tử có nghe và kẻ phàm phu không nghe, tức là về thú hướng, về tái sinh. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.125. Từ (2) (Dutiyamettāsuttaṃ)
+=== AN 4.126. Từ (2) (Dutiyamettāsuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có người an trú, biến mãn một phương với tâm câu hữu với từ, cũng vậy phương thứ hai, phương thứ ba, phương thứ tư. Như vậy, trên, dưới, ngang, khắp tất cả, đối với tất cả thế gian, vị ấy an trú, biến mãn với tâm câu hữu với từ, rộng rãi, lớn lao, vô lượng, không hận, không sân. Những gì thuộc sắc, thuộc thọ, thuộc tưởng, thuộc hành, thuộc thức ở đó, vị ấy quán các pháp ấy là vô thường, khổ, bệnh, ung nhọt, mũi tên, tai họa, ốm đau, kẻ khác, hoại diệt, không, vô ngã. Sau khi thân hoại mạng chung, vị ấy sinh cộng trú với chư thiên Tịnh cư. Này các thầy, sự tái sinh này không chung với kẻ phàm phu.
 
@@ -2028,7 +2028,7 @@ Lại nữa, này các thầy, có người an trú, biến mãn một phương 
 
 Lại nữa, này các thầy, có người an trú, biến mãn một phương với tâm câu hữu với xả, cũng vậy phương thứ hai, phương thứ ba, phương thứ tư. Như vậy, trên, dưới, ngang, khắp tất cả, đối với tất cả thế gian, vị ấy an trú, biến mãn với tâm câu hữu với xả, rộng rãi, lớn lao, vô lượng, không hận, không sân. Những gì thuộc sắc, thuộc thọ, thuộc tưởng, thuộc hành, thuộc thức ở đó, vị ấy quán các pháp ấy là vô thường, khổ, bệnh, ung nhọt, mũi tên, tai họa, ốm đau, kẻ khác, hoại diệt, không, vô ngã. Sau khi thân hoại mạng chung, vị ấy sinh cộng trú với chư thiên Tịnh cư. Này các thầy, sự tái sinh này không chung với kẻ phàm phu. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.126. Pháp Hy Hữu Của Như Lai (1) (Paṭhamatathāgataacchariyasuttaṃ)
+=== AN 4.127. Pháp Hy Hữu Của Như Lai (1) (Paṭhamatathāgataacchariyasuttaṃ)
 
 #super[1] Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, bốn pháp hy hữu, kỳ diệu xuất hiện. Những gì là bốn? Này các thầy, khi Bồ-tát từ thân Đâu-suất (Tusita) mệnh chung, chánh niệm tỉnh giác nhập vào thai mẹ, bấy giờ trong thế giới gồm chư thiên, Ác ma, Phạm thiên, cùng quần sinh gồm Sa-môn, Bà-la-môn, chư thiên và loài người, một hào quang vô lượng, rộng lớn xuất hiện, vượt cả uy lực của chư thiên. Những khoảng giữa các thế giới, trống không, không che chắn, tối tăm, mù mịt, chỗ mà ánh sáng của mặt trăng mặt trời có đại thần lực, đại uy lực như vậy cũng không chiếu tới — ở đó cũng xuất hiện một hào quang vô lượng, rộng lớn, vượt cả uy lực của chư thiên. Những chúng sinh sinh ra ở đó, nhờ hào quang ấy, nhận ra lẫn nhau: “Này bạn, hóa ra ở đây còn có những chúng sinh khác cũng sinh ra.” Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, đó là pháp hy hữu, kỳ diệu thứ nhất xuất hiện.
 
@@ -2038,7 +2038,7 @@ Lại nữa, này các thầy, khi Như Lai chứng vô thượng Chánh Đẳng
 
 Lại nữa, này các thầy, khi Như Lai chuyển bánh xe Pháp vô thượng, bấy giờ trong thế giới gồm chư thiên, Ác ma, Phạm thiên, cùng quần sinh gồm Sa-môn, Bà-la-môn, chư thiên và loài người, một hào quang vô lượng, rộng lớn xuất hiện, vượt cả uy lực của chư thiên. Những khoảng giữa các thế giới, trống không, không che chắn, tối tăm, mù mịt, chỗ mà ánh sáng của mặt trăng mặt trời có đại thần lực, đại uy lực như vậy cũng không chiếu tới — ở đó cũng xuất hiện một hào quang vô lượng, rộng lớn, vượt cả uy lực của chư thiên. Những chúng sinh sinh ra ở đó, nhờ hào quang ấy, nhận ra lẫn nhau: “Này bạn, hóa ra ở đây còn có những chúng sinh khác cũng sinh ra.” Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, đó là pháp hy hữu, kỳ diệu thứ tư xuất hiện. Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, bốn pháp hy hữu, kỳ diệu này xuất hiện.
 
-=== AN 4.127. Pháp Hy Hữu Của Như Lai (2) (Dutiyatathāgataacchariyasuttaṃ)
+=== AN 4.128. Pháp Hy Hữu Của Như Lai (2) (Dutiyatathāgataacchariyasuttaṃ)
 
 #super[1] Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, bốn pháp hy hữu, kỳ diệu xuất hiện. Những gì là bốn? Này các thầy, chúng sinh ưa thích chỗ nương chấp, thích thú chỗ nương chấp, vui thích chỗ nương chấp; khi Như Lai thuyết pháp về không nương chấp, chúng muốn nghe, lắng tai, an trú tâm để biết. Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, đó là pháp hy hữu, kỳ diệu thứ nhất xuất hiện.
 
@@ -2048,7 +2048,7 @@ Này các thầy, chúng sinh ưa thích không tịch tịnh, thích thú khôn
 
 Này các thầy, chúng sinh bị vô minh, như bị trứng bọc, bị che phủ. Khi Như Lai thuyết pháp về sự điều phục vô minh, chúng muốn nghe, lắng tai, an trú tâm để biết. Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, đó là pháp hy hữu, kỳ diệu thứ tư xuất hiện. Này các thầy, khi Như Lai, bậc A-la-hán, Chánh Đẳng Giác xuất hiện, bốn pháp hy hữu, kỳ diệu này xuất hiện.
 
-=== AN 4.128. Pháp Hy Hữu Của A-nan (Ānandaacchariyasuttaṃ)
+=== AN 4.129. Pháp Hy Hữu Của A-nan (Ānandaacchariyasuttaṃ)
 
 #super[1] Này các thầy, có bốn pháp hy hữu, kỳ diệu nơi A-nan (Ānanda). Những gì là bốn? Này các thầy, nếu chúng Tỷ-kheo đi đến để gặp Ānanda, chúng hoan hỷ vì được gặp. Nếu ở đó Ānanda thuyết pháp, chúng cũng hoan hỷ vì được nghe. Chúng Tỷ-kheo chưa thỏa mãn, thì Ānanda im lặng.
 
@@ -2058,7 +2058,7 @@ Này các thầy, nếu chúng nam cư sĩ đi đến để gặp Ānanda, chún
 
 Này các thầy, nếu chúng nữ cư sĩ đi đến để gặp Ānanda, chúng hoan hỷ vì được gặp. Nếu ở đó Ānanda thuyết pháp, chúng cũng hoan hỷ vì được nghe. Chúng nữ cư sĩ chưa thỏa mãn, thì Ānanda im lặng. Này các thầy, đó là bốn pháp hy hữu, kỳ diệu nơi Ānanda.
 
-=== AN 4.129. Pháp Hy Hữu Của Chuyển Luân (Cakkavattiacchariyasuttaṃ)
+=== AN 4.130. Pháp Hy Hữu Của Chuyển Luân (Cakkavattiacchariyasuttaṃ)
 
 #super[1] Này các thầy, có bốn pháp hy hữu, kỳ diệu nơi vua Chuyển Luân. Những gì là bốn? Này các thầy, nếu chúng Sát-đế-lỵ đi đến để gặp vua Chuyển Luân, chúng hoan hỷ vì được gặp. Nếu ở đó vua Chuyển Luân nói, chúng cũng hoan hỷ vì được nghe. Chúng Sát-đế-lỵ chưa thỏa mãn, thì vua Chuyển Luân im lặng.
 
@@ -2082,7 +2082,7 @@ Này các thầy, nếu chúng nữ cư sĩ đi đến để gặp Ānanda, chú
 
 == 14. Con Người (Puggalavaggo)
 
-=== AN 4.130. Kiết Sử (2) (Saṃyojanasuttaṃ)
+=== AN 4.131. Kiết Sử (2) (Saṃyojanasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có người chưa đoạn hạ phần kiết sử, chưa đoạn kiết sử đưa đến tái sinh, chưa đoạn kiết sử đưa đến hữu.
 
@@ -2100,19 +2100,19 @@ Này các thầy, người nào đã đoạn hạ phần kiết sử, đã đo�
 
 Này các thầy, người nào đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, đã đoạn kiết sử đưa đến hữu? Bậc A-la-hán. Này các thầy, người này đã đoạn hạ phần kiết sử, đã đoạn kiết sử đưa đến tái sinh, đã đoạn kiết sử đưa đến hữu. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.131. Biện Tài (Paṭibhānasuttaṃ)
+=== AN 4.132. Biện Tài (Paṭibhānasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Biện tài thích hợp, không biện tài lưu loát; biện tài lưu loát, không biện tài thích hợp; vừa biện tài thích hợp vừa biện tài lưu loát; không biện tài thích hợp cũng không biện tài lưu loát — này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.132. Liễu Ngộ Nhanh (Ugghaṭitaññūsuttaṃ)
+=== AN 4.133. Liễu Ngộ Nhanh (Ugghaṭitaññūsuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Người liễu ngộ ngay khi được nêu, người liễu ngộ khi được giải thích, người cần được dẫn dắt, người chỉ đến mức văn tự — này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.133. Quả Của Nỗ Lực (Uṭṭhānaphalasuttaṃ)
+=== AN 4.134. Quả Của Nỗ Lực (Uṭṭhānaphalasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Sống nhờ quả của sự nỗ lực, không sống nhờ quả của nghiệp; sống nhờ quả của nghiệp, không sống nhờ quả của sự nỗ lực; vừa sống nhờ quả của sự nỗ lực vừa sống nhờ quả của nghiệp; không sống nhờ quả của sự nỗ lực cũng không sống nhờ quả của nghiệp — này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.134. Có Lỗi (Sāvajjasuttaṃ)
+=== AN 4.135. Có Lỗi (Sāvajjasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Có lỗi, nhiều lỗi, ít lỗi, không lỗi.
 
@@ -2124,7 +2124,7 @@ Này các thầy, thế nào là người ít lỗi? Ở đây, này các thầy
 
 Này các thầy, thế nào là người không lỗi? Ở đây, này các thầy, có người thành tựu thân nghiệp không lỗi, thành tựu khẩu nghiệp không lỗi, thành tựu ý nghiệp không lỗi. Như vậy, này các thầy, là người không lỗi. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.135. Giới (1) (Paṭhamasīlasuttaṃ)
+=== AN 4.136. Giới (1) (Paṭhamasīlasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có người không viên mãn giới, không viên mãn định, không viên mãn tuệ.
 
@@ -2134,7 +2134,7 @@ Này các thầy, thế nào là người không lỗi? Ở đây, này các th�
 
 Ở đây, này các thầy, có người viên mãn giới, viên mãn định, viên mãn tuệ. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.136. Giới (2) (Dutiyasīlasuttaṃ)
+=== AN 4.137. Giới (2) (Dutiyasīlasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Ở đây, này các thầy, có người không coi trọng giới, không lấy giới làm chủ; không coi trọng định, không lấy định làm chủ; không coi trọng tuệ, không lấy tuệ làm chủ.
 
@@ -2144,7 +2144,7 @@ Này các thầy, thế nào là người không lỗi? Ở đây, này các th�
 
 Ở đây, này các thầy, có người coi trọng giới, lấy giới làm chủ; coi trọng định, lấy định làm chủ; coi trọng tuệ, lấy tuệ làm chủ. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.137. Ẩn Cư (Nikaṭṭhasuttaṃ)
+=== AN 4.138. Ẩn Cư (Nikaṭṭhasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Thân ẩn cư, tâm không ẩn cư; thân không ẩn cư, tâm ẩn cư; thân không ẩn cư, tâm không ẩn cư; thân ẩn cư, tâm ẩn cư.
 
@@ -2156,7 +2156,7 @@ Này các thầy, thế nào là người thân không ẩn cư, tâm không ẩ
 
 Này các thầy, thế nào là người thân ẩn cư, tâm ẩn cư? Ở đây, này các thầy, có người sống tại những sàng tọa rừng núi, chỗ xa vắng. Ở đó vị ấy tầm ly dục, tầm không sân, tầm không hại. Như vậy, này các thầy, là người thân ẩn cư, tâm ẩn cư. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
-=== AN 4.138. Người Thuyết Pháp (Dhammakathikasuttaṃ)
+=== AN 4.139. Người Thuyết Pháp (Dhammakathikasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người thuyết pháp này. Những gì là bốn? Ở đây, này các thầy, có người thuyết pháp nói ít và không tương ưng; hội chúng của vị ấy cũng không khéo biết điều tương ưng và không tương ưng. Này các thầy, người thuyết pháp như vậy, đối với hội chúng như vậy, được kể là người thuyết pháp.
 
@@ -2166,7 +2166,7 @@ Này các thầy, thế nào là người thân ẩn cư, tâm ẩn cư? Ở đ�
 
 Ở đây, này các thầy, có người thuyết pháp nói nhiều và tương ưng; hội chúng của vị ấy khéo biết điều tương ưng và không tương ưng. Này các thầy, người thuyết pháp như vậy, đối với hội chúng như vậy, được kể là người thuyết pháp. Này các thầy, đó là bốn hạng người thuyết pháp.
 
-=== AN 4.139. Người Biện Luận (Vādīsuttaṃ)
+=== AN 4.140. Người Biện Luận (Vādīsuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người biện luận này. Những gì là bốn? Này các thầy, có người biện luận bị cạn về nghĩa, không bị cạn về văn; này các thầy, có người biện luận bị cạn về văn, không bị cạn về nghĩa; này các thầy, có người biện luận bị cạn cả về nghĩa lẫn về văn; này các thầy, có người biện luận không bị cạn về nghĩa cũng không bị cạn về văn. Này các thầy, đó là bốn hạng người biện luận. Này các thầy, không có trường hợp, không có khả năng, người thành tựu bốn vô ngại giải lại bị cạn về nghĩa hay về văn.
 
@@ -2176,45 +2176,45 @@ Này các thầy, thế nào là người thân ẩn cư, tâm ẩn cư? Ở đ�
 
 == 15. Ánh Sáng (Ābhāvaggo)
 
-=== AN 4.140. Ánh Sáng (Ābhāsuttaṃ)
+=== AN 4.141. Ánh Sáng (Ābhāsuttaṃ)
 
 #super[1] Này các thầy, có bốn thứ ánh sáng. Thế nào là bốn? Ánh sáng mặt trăng, ánh sáng mặt trời, ánh sáng lửa, ánh sáng trí tuệ — đó là bốn thứ ánh sáng. Này các thầy, trong bốn thứ ánh sáng ấy, ánh sáng trí tuệ là tối thượng.
 
-=== AN 4.141. Ánh Sáng (Pabhāsuttaṃ)
+=== AN 4.142. Ánh Sáng (Pabhāsuttaṃ)
 
 #super[1] Này các thầy, có bốn thứ ánh sáng. Thế nào là bốn? Ánh sáng mặt trăng, ánh sáng mặt trời, ánh sáng lửa, ánh sáng trí tuệ — đó là bốn thứ ánh sáng. Này các thầy, trong bốn thứ ánh sáng ấy, ánh sáng trí tuệ là tối thượng.
 
-=== AN 4.142. Ánh (Ālokasuttaṃ)
+=== AN 4.143. Ánh (Ālokasuttaṃ)
 
 #super[1] Này các thầy, có bốn thứ ánh soi. Thế nào là bốn? Ánh soi mặt trăng, ánh soi mặt trời, ánh soi lửa, ánh soi trí tuệ — đó là bốn thứ ánh soi. Này các thầy, trong bốn thứ ánh soi ấy, ánh soi trí tuệ là tối thượng.
 
-=== AN 4.143. Chói Sáng (Obhāsasuttaṃ)
+=== AN 4.144. Chói Sáng (Obhāsasuttaṃ)
 
 #super[1] Này các thầy, có bốn thứ hào quang. Thế nào là bốn? Hào quang mặt trăng, hào quang mặt trời, hào quang lửa, hào quang trí tuệ — đó là bốn thứ hào quang. Này các thầy, trong bốn thứ hào quang ấy, hào quang trí tuệ là tối thượng.
 
-=== AN 4.144. Đèn (Pajjotasuttaṃ)
+=== AN 4.145. Đèn (Pajjotasuttaṃ)
 
 #super[1] Này các thầy, có bốn thứ ánh chói. Thế nào là bốn? Ánh chói mặt trăng, ánh chói mặt trời, ánh chói lửa, ánh chói trí tuệ — đó là bốn thứ ánh chói. Này các thầy, trong bốn thứ ánh chói ấy, ánh chói trí tuệ là tối thượng.
 
-=== AN 4.145. Thời (1) (Paṭhamakālasuttaṃ)
+=== AN 4.146. Thời (1) (Paṭhamakālasuttaṃ)
 
 #super[1] Này các thầy, có bốn thời điểm này. Thế nào là bốn? Đúng lúc nghe pháp, đúng lúc đàm luận về pháp, đúng lúc quán xét pháp, đúng lúc tu tập thiền quán — đó là bốn thời điểm.
 
-=== AN 4.146. Thời (2) (Dutiyakālasuttaṃ)
+=== AN 4.147. Thời (2) (Dutiyakālasuttaṃ)
 
 #super[1] Này các thầy, có bốn thời điểm này, nếu được tu tập đúng đắn, thực hành đúng đắn, tuần tự sẽ đưa đến đoạn tận các lậu hoặc. Thế nào là bốn? Đúng lúc nghe pháp, đúng lúc đàm luận về pháp, đúng lúc quán xét pháp, đúng lúc tu tập thiền quán — đó là bốn thời điểm, nếu được tu tập đúng đắn, thực hành đúng đắn, tuần tự sẽ đưa đến đoạn tận các lậu hoặc.
 
 Này các thầy, ví như trên đỉnh núi mưa lớn đổ xuống với những hạt mưa to, nước ấy chảy theo triền dốc, tràn đầy các khe núi, hang núi, rãnh núi; các khe núi, hang núi, rãnh núi tràn đầy rồi thì tràn đầy các ao nhỏ; các ao nhỏ tràn đầy rồi thì tràn đầy các hồ lớn; các hồ lớn tràn đầy rồi thì tràn đầy các sông nhỏ; các sông nhỏ tràn đầy rồi thì tràn đầy các sông lớn; các sông lớn tràn đầy rồi thì tràn đầy biển cả. Cũng vậy, này các thầy, bốn thời điểm này, nếu được tu tập đúng đắn, thực hành đúng đắn, tuần tự sẽ đưa đến đoạn tận các lậu hoặc.
 
-=== AN 4.147. Ác Hạnh (Duccaritasuttaṃ)
+=== AN 4.148. Ác Hạnh (Duccaritasuttaṃ)
 
 #super[1] Này các thầy, có bốn ác hạnh về lời nói này. Thế nào là bốn? Nói dối, nói hai lưỡi, nói lời thô ác, nói lời phù phiếm — đó là bốn ác hạnh về lời nói.
 
-=== AN 4.148. Thiện Hạnh (Sucaritasuttaṃ)
+=== AN 4.149. Thiện Hạnh (Sucaritasuttaṃ)
 
 #super[1] Này các thầy, có bốn thiện hạnh về lời nói này. Thế nào là bốn? Nói lời chân thật, không nói hai lưỡi, nói lời hòa nhã, nói lời khôn ngoan có suy xét — đó là bốn thiện hạnh về lời nói.
 
-=== AN 4.149. Tinh Túy (Sārasuttaṃ)
+=== AN 4.150. Tinh Túy (Sārasuttaṃ)
 
 #super[1] Này các thầy, có bốn lõi cây này. Thế nào là bốn? Lõi giới, lõi định, lõi tuệ, lõi giải thoát — đó là bốn lõi cây.
 
@@ -2226,29 +2226,29 @@ Này các thầy, ví như trên đỉnh núi mưa lớn đổ xuống với nh�
 
 == 16. Căn (Indriyavaggo)
 
-=== AN 4.150. Căn (Indriyasuttaṃ)
+=== AN 4.151. Căn (Indriyasuttaṃ)
 
 #strong[Năm Mươi Kinh Thứ Tư]
 
 #super[1] Này các thầy, có bốn căn này. Thế nào là bốn? Tín căn, tấn căn, niệm căn, định căn — đó là bốn căn.
 
-=== AN 4.151. Tín Lực (Saddhābalasuttaṃ)
+=== AN 4.152. Tín Lực (Saddhābalasuttaṃ)
 
 #super[1] Này các thầy, có bốn lực này. Thế nào là bốn? Tín lực, tấn lực, niệm lực, định lực — đó là bốn lực.
 
-=== AN 4.152. Tuệ Lực (Paññābalasuttaṃ)
+=== AN 4.153. Tuệ Lực (Paññābalasuttaṃ)
 
 #super[1] Này các thầy, có bốn lực này. Thế nào là bốn? Tuệ lực, tấn lực, lực không lỗi lầm, lực nhiếp phục — đó là bốn lực.
 
-=== AN 4.153. Niệm Lực (Satibalasuttaṃ)
+=== AN 4.154. Niệm Lực (Satibalasuttaṃ)
 
 #super[1] Này các thầy, có bốn lực này. Thế nào là bốn? Niệm lực, định lực, lực không lỗi lầm, lực nhiếp phục — đó là bốn lực.
 
-=== AN 4.154. Lực Tư Sát (Paṭisaṅkhānabalasuttaṃ)
+=== AN 4.155. Lực Tư Sát (Paṭisaṅkhānabalasuttaṃ)
 
 #super[1] Này các thầy, có bốn lực này. Thế nào là bốn? Lực thẩm sát, lực tu tập, lực không lỗi lầm, lực nhiếp phục — đó là bốn lực.
 
-=== AN 4.155. Kiếp (Kappasuttaṃ)
+=== AN 4.156. Kiếp (Kappasuttaṃ)
 
 #super[1] Này các thầy, có bốn điều không thể tính đếm của một kiếp. Thế nào là bốn? Này các thầy, khi kiếp đang hoại, thật không dễ tính đếm rằng có chừng ấy năm, chừng ấy trăm năm, chừng ấy ngàn năm, hay chừng ấy trăm ngàn năm.
 
@@ -2258,7 +2258,7 @@ Này các thầy, khi kiếp đang thành, thật không dễ tính đếm rằn
 
 Này các thầy, khi kiếp đã thành và đang an trụ, thật không dễ tính đếm rằng có chừng ấy năm, chừng ấy trăm năm, chừng ấy ngàn năm, hay chừng ấy trăm ngàn năm. Này các thầy, đó là bốn điều không thể tính đếm của một kiếp.
 
-=== AN 4.156. Bệnh (Rogasuttaṃ)
+=== AN 4.157. Bệnh (Rogasuttaṃ)
 
 #super[1] Này các thầy, có hai loại bệnh này. Thế nào là hai? Bệnh về thân và bệnh về tâm. Này các thầy, có thể thấy những chúng sinh tự nhận không có bệnh về thân suốt một năm, hai năm, ba năm, bốn năm, năm năm, mười năm, hai mươi năm, ba mươi năm, bốn mươi năm, năm mươi năm, một trăm năm, hay lâu hơn nữa. Nhưng này các thầy, thật hiếm có ở đời những chúng sinh tự nhận không có bệnh về tâm dù chỉ trong chốc lát, ngoại trừ những vị đã đoạn tận các lậu hoặc.
 
@@ -2266,7 +2266,7 @@ Này các thầy, có bốn bệnh của người xuất gia. Thế nào là b�
 
 Vì vậy, này các thầy, các thầy cần tu học như vầy: "Chúng ta sẽ không muốn nhiều, không bực bội, sẽ biết đủ với y áo, đồ ăn khất thực, chỗ ở, thuốc men chữa bệnh dù là loại tầm thường có được; chúng ta sẽ không khởi lên ước muốn xấu xa mong được người khác không xem thường mình, mong được lợi lộc, cung kính, tiếng tăm; chúng ta sẽ không ra sức, không cố gắng, không nỗ lực để được người khác không xem thường mình, được lợi lộc, cung kính, tiếng tăm; chúng ta sẽ kham nhẫn được lạnh, nóng, đói, khát, sự xúc chạm của ruồi muỗi, gió, nắng, các loài bò sát, những lời nói khó nghe khó chịu; chúng ta sẽ chịu đựng được những cảm thọ khổ đau nơi thân đã khởi lên — dữ dội, nhức nhối, chua xót, khó chịu, không vừa ý, có thể nguy hại đến tính mạng." Này các thầy, các thầy cần tu học như vậy.
 
-=== AN 4.157. Thối Đọa (Parihānisuttaṃ)
+=== AN 4.158. Thối Đọa (Parihānisuttaṃ)
 
 #super[1] Bấy giờ, Tôn giả Xá-lợi-phất (Sāriputta) gọi các Tỷ-kheo: "Này các hiền giả." Các Tỷ-kheo ấy vâng đáp: "Thưa hiền giả." Tôn giả Sāriputta nói như sau:
 
@@ -2274,7 +2274,7 @@ Vì vậy, này các thầy, các thầy cần tu học như vầy: "Chúng ta s
 
 Này các hiền giả, Tỷ-kheo hay Tỷ-kheo-ni nào thấy nơi mình có đủ bốn pháp này, thì nên đi đến kết luận: 'Ta không thoái thất khỏi các thiện pháp.' Thế Tôn gọi đó là sự không thoái đọa. Thế nào là bốn? Tham dục mỏng nhẹ, sân mỏng nhẹ, si mỏng nhẹ, và tuệ nhãn của vị ấy thấu suốt được những chỗ sâu kín, những gì nên làm và không nên làm. Này các hiền giả, Tỷ-kheo hay Tỷ-kheo-ni nào thấy nơi mình có đủ bốn pháp này, thì nên đi đến kết luận: 'Ta không thoái thất khỏi các thiện pháp.' Thế Tôn gọi đó là sự không thoái đọa."
 
-=== AN 4.158. Tỷ-kheo-ni (Bhikkhunīsuttaṃ)
+=== AN 4.159. Tỷ-kheo-ni (Bhikkhunīsuttaṃ)
 
 #super[1] Tôi nghe như vầy: Một thời Tôn giả A-nan (Ānanda) trú tại Kiều-thưởng-di (Kosambi), trong khu vườn Cù-sư-la (Ghosita).
 
@@ -2298,7 +2298,7 @@ Rồi Tỷ-kheo-ni ấy đứng dậy khỏi giường, đắp y vắt qua một
 
 "Quả thật, này hiền tỷ, cô đã phạm lỗi, vì ngu si, vì mê muội, vì bất thiện mà cô đã làm như vậy. Nhưng vì cô đã thấy lỗi lầm là lỗi lầm và sửa chữa đúng pháp, nên ta chấp nhận cho cô. Này hiền tỷ, trong Luật của bậc Thánh, đó chính là sự tăng trưởng: khi thấy lỗi lầm là lỗi lầm, sửa chữa đúng pháp và ngăn ngừa trong tương lai."
 
-=== AN 4.159. Luật Của Thiện Thệ (Sugatavinayasuttaṃ)
+=== AN 4.160. Luật Của Thiện Thệ (Sugatavinayasuttaṃ)
 
 #super[1] Này các thầy, khi Đấng Thiện Thệ còn trụ thế, hay Luật của Đấng Thiện Thệ còn tồn tại ở đời, điều ấy đem lại lợi ích cho số đông, an lạc cho số đông, vì lòng thương tưởng đối với đời, vì lợi ích, vì an lạc cho chư thiên và loài người.
 
@@ -2328,11 +2328,11 @@ Căn, tín lực, tuệ lực, rồi niệm lực, thẩm sát lực là năm; K
 
 == 17. Đạo Lộ (Paṭipadāvaggo)
 
-=== AN 4.160. Tóm Tắt (Saṃkhittasuttaṃ)
+=== AN 4.161. Tóm Tắt (Saṅkhittasuttaṃ)
 
 #super[1] Này các thầy, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh. Này các thầy, đó là bốn đạo lộ.
 
-=== AN 4.161. Chi Tiết (Vitthārasuttaṃ)
+=== AN 4.162. Chi Tiết (Vitthārasuttaṃ)
 
 #super[1] Này các thầy, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh.
 
@@ -2346,7 +2346,7 @@ Này các thầy, thế nào là đạo lộ lạc, thắng tri nhanh? Ở đây
 
 Này các thầy, đó là bốn đạo lộ.
 
-=== AN 4.162. Bất Tịnh (Asubhasuttaṃ)
+=== AN 4.163. Bất Tịnh (Asubhasuttaṃ)
 
 #super[1] Này các thầy, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh.
 
@@ -2360,7 +2360,7 @@ Này các thầy, thế nào là đạo lộ lạc, thắng tri nhanh? Ở đây
 
 Này các thầy, đó là bốn đạo lộ.
 
-=== AN 4.163. Nhẫn (1) (Paṭhamakhamasuttaṃ)
+=== AN 4.164. Nhẫn (1) (Paṭhamakhamasuttaṃ)
 
 #super[1] Này các thầy, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ không nhẫn, đạo lộ nhẫn, đạo lộ điều phục, đạo lộ tịnh chỉ.
 
@@ -2374,7 +2374,7 @@ Này các thầy, thế nào là đạo lộ tịnh chỉ? Ở đây, này các 
 
 Này các thầy, đó là bốn đạo lộ.
 
-=== AN 4.164. Nhẫn (2) (Dutiyakhamasuttaṃ)
+=== AN 4.165. Nhẫn (2) (Dutiyakhamasuttaṃ)
 
 #super[1] Này các thầy, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ không nhẫn, đạo lộ nhẫn, đạo lộ điều phục, đạo lộ tịnh chỉ.
 
@@ -2388,7 +2388,7 @@ Này các thầy, thế nào là đạo lộ tịnh chỉ? Ở đây, này các 
 
 Này các thầy, đó là bốn đạo lộ.
 
-=== AN 4.165. Cả Hai (Ubhayasuttaṃ)
+=== AN 4.166. Cả Hai (Ubhayasuttaṃ)
 
 #super[1] Này các thầy, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh.
 
@@ -2402,19 +2402,19 @@ Này các thầy, đó là bốn đạo lộ.
 
 Này các thầy, đó là bốn đạo lộ.
 
-=== AN 4.166. Mục Kiền Liên (Mahāmoggallānasuttaṃ)
+=== AN 4.167. Mục Kiền Liên (Mahāmoggallānasuttaṃ)
 
 #super[1] Rồi Tôn giả Xá-lợi-phất (Sāriputta) đi đến chỗ Tôn giả Mục Kiền Liên (Mahāmoggallāna); đến rồi, cùng Tôn giả Mahāmoggallāna hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Sāriputta nói với Tôn giả Mahāmoggallāna: "Này hiền giả Mục-kiền-liên (Moggallāna), có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh. Này hiền giả, đó là bốn đạo lộ. Này hiền giả, trong bốn đạo lộ ấy, nhờ đạo lộ nào mà tâm hiền giả được giải thoát khỏi các lậu hoặc, không còn chấp thủ?"
 
 "Này hiền giả Sāriputta, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh. Này hiền giả, đó là bốn đạo lộ. Này hiền giả, trong bốn đạo lộ ấy, nhờ đạo lộ khổ, thắng tri nhanh, tâm tôi được giải thoát khỏi các lậu hoặc, không còn chấp thủ."
 
-=== AN 4.167. Xá-lợi-phất (Sāriputtasuttaṃ)
+=== AN 4.168. Xá-lợi-phất (Sāriputtasuttaṃ)
 
 #super[1] Rồi Tôn giả Mục Kiền Liên (Mahāmoggallāna) đi đến chỗ Tôn giả Xá-lợi-phất (Sāriputta); đến rồi, cùng Tôn giả Sāriputta hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Mahāmoggallāna nói với Tôn giả Sāriputta: "Này hiền giả Sāriputta, có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh. Này hiền giả, đó là bốn đạo lộ. Này hiền giả, trong bốn đạo lộ ấy, nhờ đạo lộ nào mà tâm hiền giả được giải thoát khỏi các lậu hoặc, không còn chấp thủ?"
 
 "Này hiền giả Mục-kiền-liên (Moggallāna), có bốn đạo lộ này. Thế nào là bốn? Đạo lộ khổ, thắng tri chậm; đạo lộ khổ, thắng tri nhanh; đạo lộ lạc, thắng tri chậm; đạo lộ lạc, thắng tri nhanh. Này hiền giả, đó là bốn đạo lộ. Này hiền giả, trong bốn đạo lộ ấy, nhờ đạo lộ lạc, thắng tri nhanh, tâm tôi được giải thoát khỏi các lậu hoặc, không còn chấp thủ."
 
-=== AN 4.168. Hữu Hành (Sasaṅkhārasuttaṃ)
+=== AN 4.169. Hữu Hành (Sasaṅkhārasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện diện, có mặt ở đời. Thế nào là bốn? Ở đây, này các thầy, có người ngay trong đời này nhập Niết-bàn với hữu hành. Ở đây, này các thầy, có người khi thân hoại nhập Niết-bàn với hữu hành. Ở đây, này các thầy, có người ngay trong đời này nhập Niết-bàn không cần hữu hành. Ở đây, này các thầy, có người khi thân hoại nhập Niết-bàn không cần hữu hành.
 
@@ -2428,7 +2428,7 @@ Này các thầy, thế nào là người khi thân hoại nhập Niết-bàn kh
 
 Này các thầy, đó là bốn hạng người hiện diện, có mặt ở đời.
 
-=== AN 4.169. Song Hành (Yuganaddhasuttaṃ)
+=== AN 4.170. Song Hành (Yuganaddhasuttaṃ)
 
 #super[1] Tôi nghe như vầy: Một thời Tôn giả A-nan (Ānanda) trú tại Kiều-thưởng-di (Kosambī), trong khu vườn Cù-sư-la (Ghosita). Tại đó Tôn giả Ānanda gọi các Tỷ-kheo: "Này chư hiền." Các Tỷ-kheo ấy đáp lại Tôn giả Ānanda: "Này hiền giả." Tôn giả Ānanda nói như vầy:
 
@@ -2454,7 +2454,7 @@ hữu hành, cùng với song hành.
 
 == 18. Tư (Sañcetaniyavaggo)
 
-=== AN 4.170. Tư (Cetanāsuttaṃ)
+=== AN 4.171. Tư (Cetanāsuttaṃ)
 
 #super[1] Này các thầy, khi có thân, do nhân duyên thân tư, nội tâm sinh lạc khổ. Này các thầy, khi có lời nói, do nhân duyên khẩu tư, nội tâm sinh lạc khổ. Này các thầy, khi có ý, do nhân duyên ý tư, nội tâm sinh lạc khổ — đều do duyên vô minh.
 
@@ -2480,7 +2480,7 @@ Nhưng ở đây, này Sāriputta, có người các kiết sử thuộc hạ ph
 
 Này Sāriputta, đó là nhân, đó là duyên, khiến ở đây có một số chúng sanh mệnh chung từ thân ấy rồi còn trở lại, còn đi đến trạng thái này. Này Sāriputta, đó là nhân, đó là duyên, khiến ở đây có một số chúng sanh mệnh chung từ thân ấy rồi không còn trở lại, không đi đến trạng thái này."
 
-=== AN 4.171. Phân Tích (Vibhattisuttaṃ)
+=== AN 4.172. Phân Tích (Vibhattisuttaṃ)
 
 #super[1] Tại đó Tôn giả Xá-lợi-phất (Sāriputta) gọi các Tỷ-kheo: "Này chư hiền." Các Tỷ-kheo ấy đáp lại Tôn giả Sāriputta: "Này hiền giả." Tôn giả Sāriputta nói như vầy:
 
@@ -2492,7 +2492,7 @@ Này chư hiền, khi tôi thọ cụ túc được nửa tháng, tôi đã ch�
 
 Này chư hiền, khi tôi thọ cụ túc được nửa tháng, tôi đã chứng ngộ biện vô ngại giải, cả về nội dung lẫn văn cú. Tôi dùng nhiều phương tiện tuyên thuyết, giảng dạy, làm cho biết, thiết lập, khai mở, phân tích, làm cho rõ ràng pháp ấy. Ai còn nghi hoặc do dự, hãy hỏi tôi. Tôi sẽ trả lời. Bậc Đạo Sư của chúng ta đang hiện tiền, Ngài rất thiện xảo đối với các pháp."
 
-=== AN 4.172. Ma-ha-câu-hi-la (Mahākoṭṭhikasuttaṃ)
+=== AN 4.173. Ma-ha-câu-hi-la (Mahākoṭṭhikasuttaṃ)
 
 #super[1] Rồi Tôn giả Ma-ha-câu-hi-la (Mahākoṭṭhika) đi đến chỗ Tôn giả Xá-lợi-phất (Sāriputta); đến rồi, cùng Tôn giả Sāriputta hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Mahākoṭṭhika nói với Tôn giả Sāriputta: "Này hiền giả, khi sáu xúc xứ được ly tham, diệt tận không dư tàn, còn có cái gì khác nữa không?"
 
@@ -2514,7 +2514,7 @@ Này chư hiền, khi tôi thọ cụ túc được nửa tháng, tôi đã ch�
 
 "Này hiền giả, nói rằng 'Khi sáu xúc xứ được ly tham, diệt tận không dư tàn, còn có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Nói rằng 'không còn có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Nói rằng 'vừa có vừa không có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Nói rằng 'không phải có cũng không phải không có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Này hiền giả, phạm vi của sáu xúc xứ đi đến đâu, phạm vi của hý luận đi đến đó; phạm vi của hý luận đi đến đâu, phạm vi của sáu xúc xứ đi đến đó. Này hiền giả, khi sáu xúc xứ được ly tham, diệt tận không dư tàn, ấy là sự diệt hý luận, sự lắng dịu hý luận."
 
-=== AN 4.173. A-nan (Ānandasuttaṃ)
+=== AN 4.174. A-nan (Ānandasuttaṃ)
 
 #super[1] Rồi Tôn giả A-nan (Ānanda) đi đến chỗ Tôn giả Ma-ha-câu-hi-la (Mahākoṭṭhika); đến rồi, cùng Tôn giả Mahākoṭṭhika hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Ānanda nói với Tôn giả Mahākoṭṭhika: "Này hiền giả, khi sáu xúc xứ được ly tham, diệt tận không dư tàn, còn có cái gì khác nữa không?"
 
@@ -2536,7 +2536,7 @@ Này chư hiền, khi tôi thọ cụ túc được nửa tháng, tôi đã ch�
 
 "Này hiền giả, nói rằng 'Khi sáu xúc xứ được ly tham, diệt tận không dư tàn, còn có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Nói rằng 'không còn có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Nói rằng 'vừa có vừa không có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Nói rằng 'không phải có cũng không phải không có cái gì khác nữa', ấy là hý luận hóa cái không nên hý luận. Này hiền giả, phạm vi của sáu xúc xứ đi đến đâu, phạm vi của hý luận đi đến đó. Phạm vi của hý luận đi đến đâu, phạm vi của sáu xúc xứ đi đến đó. Này hiền giả, khi sáu xúc xứ được ly tham, diệt tận không dư tàn, ấy là sự diệt hý luận, sự lắng dịu hý luận."
 
-=== AN 4.174. U-ba-va-na (Upavāṇasuttaṃ)
+=== AN 4.175. U-ba-va-na (Upavāṇasuttaṃ)
 
 #super[1] Rồi Tôn giả Ưu-ba-ma-na (Upavāṇa) đi đến chỗ Tôn giả Xá-lợi-phất (Sāriputta); đến rồi, cùng Tôn giả Sāriputta hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Upavāṇa nói với Tôn giả Sāriputta: "Này hiền giả Sāriputta, có phải do minh mà làm cho chấm dứt không?"
 
@@ -2558,7 +2558,7 @@ Này chư hiền, khi tôi thọ cụ túc được nửa tháng, tôi đã ch�
 
 "Này hiền giả, nếu do minh mà làm cho chấm dứt, thì người vẫn còn chấp thủ cũng đã làm cho chấm dứt. Này hiền giả, nếu do hạnh mà làm cho chấm dứt, thì người vẫn còn chấp thủ cũng đã làm cho chấm dứt. Này hiền giả, nếu do minh và hạnh mà làm cho chấm dứt, thì người vẫn còn chấp thủ cũng đã làm cho chấm dứt. Này hiền giả, nếu ngoài minh và hạnh mà làm cho chấm dứt, thì phàm phu đã làm cho chấm dứt. Vì này hiền giả, phàm phu chính là ở ngoài minh và hạnh. Này hiền giả, người khuyết hạnh thì không biết, không thấy như thật. Người đầy đủ hạnh thì biết, thấy như thật. Biết, thấy như thật thì làm cho chấm dứt."
 
-=== AN 4.175. Ước Nguyện (Āyācanasuttaṃ)
+=== AN 4.176. Ước Nguyện (Āyācanasuttaṃ)
 
 #super[1] Này các thầy, vị Tỷ-kheo có lòng tin, khi ước nguyện chân chính, nên ước nguyện như vầy: "Mong ta được như Xá-lợi-phất (Sāriputta) và Mục-kiền-liên (Moggallāna)." Này các thầy, đó là cán cân, đó là chuẩn mực cho các Tỷ-kheo đệ tử của Ta, tức là Sāriputta và Moggallāna.
 
@@ -2568,7 +2568,7 @@ Này các thầy, người cư sĩ có lòng tin, khi ước nguyện chân chí
 
 Này các thầy, nữ cư sĩ có lòng tin, khi ước nguyện chân chính, nên ước nguyện như vầy: "Mong ta được như nữ cư sĩ Khujjuttarā và nữ cư sĩ Veḷukaṇḍakiyā Nan-đa-mẫu (Nandamātā)." Này các thầy, đó là cán cân, đó là chuẩn mực cho các nữ đệ tử cư sĩ của Ta, tức là nữ cư sĩ Khujjuttarā và nữ cư sĩ Veḷukaṇḍakiyā Nandamātā.
 
-=== AN 4.176. La-hầu-la (Rāhulasuttaṃ)
+=== AN 4.177. La-hầu-la (Rāhulasuttaṃ)
 
 #super[1] Rồi Tôn giả La-hầu-la (Rāhula) đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Thế Tôn nói với Tôn giả Rāhula đang ngồi một bên:
 
@@ -2582,7 +2582,7 @@ Này Rāhula, phong đại nội thuộc và phong đại ngoại thuộc, đó 
 
 Này Rāhula, khi Tỷ-kheo đối với bốn đại này không còn thấy tự ngã, cũng không còn thấy những gì thuộc tự ngã, này Rāhula, vị ấy được gọi là Tỷ-kheo đã cắt đứt ái, đã chuyển hướng các kiết sử, nhờ chánh trí liễu ngộ mạn mà làm cho chấm dứt khổ."
 
-=== AN 4.177. Vũng Lầy (Jambālīsuttaṃ)
+=== AN 4.178. Vũng Lầy (Jambālīsuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện diện, có mặt ở đời. Thế nào là bốn?
 
@@ -2596,7 +2596,7 @@ Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một t
 
 Này các thầy, đó là bốn hạng người hiện diện, có mặt ở đời.
 
-=== AN 4.178. Niết-bàn (Nibbānasuttaṃ)
+=== AN 4.179. Niết-bàn (Nibbānasuttaṃ)
 
 #super[1] Rồi Tôn giả A-nan (Ānanda) đi đến chỗ Tôn giả Xá-lợi-phất (Sāriputta); đến rồi, cùng Tôn giả Sāriputta hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Ānanda nói với Tôn giả Sāriputta: "Này hiền giả Sāriputta, do nhân gì, duyên gì, ở đây có một số chúng sanh ngay trong đời này không nhập Niết-bàn?"
 
@@ -2606,7 +2606,7 @@ Này các thầy, đó là bốn hạng người hiện diện, có mặt ở đ
 
 "Ở đây, này hiền giả Ānanda, chúng sanh biết như thật rằng 'Đây là các tưởng thuộc phần thối đọa', biết như thật rằng 'Đây là các tưởng thuộc phần an trú', biết như thật rằng 'Đây là các tưởng thuộc phần thù thắng', biết như thật rằng 'Đây là các tưởng thuộc phần thể nhập'. Này hiền giả Ānanda, đó là nhân, đó là duyên, khiến ở đây có một số chúng sanh ngay trong đời này nhập Niết-bàn."
 
-=== AN 4.179. Đại Giáo Thọ (Mahāpadesasuttaṃ)
+=== AN 4.180. Đại Giáo Thọ (Mahāpadesasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở thị trấn Bô-ga (Bhoga), tại đền A-nan (Ānanda). Tại đó Thế Tôn gọi các Tỷ-kheo: "Này các thầy." Các Tỷ-kheo ấy đáp lại Thế Tôn: "Bạch Thế Tôn." Thế Tôn nói như vầy: "Này các thầy, Ta sẽ giảng bốn đại giáo thọ. Hãy nghe, hãy khéo tác ý; Ta sẽ nói."
 
@@ -2642,7 +2642,7 @@ Niết-bàn, cùng đại giáo thọ.
 
 == 19. Bà-la-môn (Brāhmaṇavaggo)
 
-=== AN 4.180. Chiến Sĩ (Yodhājīvasuttaṃ)
+=== AN 4.181. Chiến Sĩ (Yodhājīvasuttaṃ)
 
 #super[1] Này các thầy, chiến sĩ đầy đủ bốn chi phần thì xứng đáng với nhà vua, được vua nuôi dưỡng, được kể là một chi phần của vua. Bốn chi phần nào? Ở đây, này các thầy, chiến sĩ thiện xảo về thế đứng, bắn xa, bắn trúng đích trong khoảnh khắc, và phá tan khối lớn. Này các thầy, chiến sĩ đầy đủ bốn chi phần ấy thì xứng đáng với nhà vua, được vua nuôi dưỡng, được kể là một chi phần của vua.
 
@@ -2658,7 +2658,7 @@ Này các thầy, thế nào là Tỷ-kheo phá tan khối lớn? Ở đây, nà
 
 Này các thầy, Tỷ-kheo đầy đủ bốn pháp ấy thì xứng đáng được cúng dường, xứng đáng được tiếp đãi, xứng đáng được bố thí, xứng đáng được chắp tay kính lễ, là ruộng phước vô thượng ở đời.
 
-=== AN 4.181. Bảo Đảm (Pāṭibhogasuttaṃ)
+=== AN 4.182. Bảo Đảm (Pāṭibhogasuttaṃ)
 
 #super[1] Này các thầy, đối với bốn pháp, không ai có thể bảo đảm — dù là Sa-môn, Bà-la-môn, chư thiên, Ác ma, Phạm thiên, hay bất cứ ai ở đời.
 
@@ -2666,7 +2666,7 @@ Bốn pháp nào? "Cái có tánh già, chớ để già" — không ai có th�
 
 Này các thầy, đối với bốn pháp ấy, không ai có thể bảo đảm — dù là Sa-môn, Bà-la-môn, chư thiên, Ác ma, Phạm thiên, hay bất cứ ai ở đời.
 
-=== AN 4.182. Được Nghe (Sutasuttaṃ)
+=== AN 4.183. Được Nghe (Sutasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Vương Xá (Rājagaha), tại Trúc Lâm (Veḷuvana), chỗ nuôi sóc. Rồi Bà-la-môn Vũ-xá (Vassakāra), đại thần nước Ma-kiệt-đà (Magadha), đi đến chỗ Thế Tôn; đến rồi, cùng Thế Tôn hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Bà-la-môn Vassakāra, đại thần nước Magadha, bạch Thế Tôn: "Thưa Tôn giả Cù-đàm (Gotama), tôi chủ trương như vầy, kiến giải như vầy: 'Ai nói điều đã thấy: Như vậy tôi đã thấy — không có lỗi từ đó. Ai nói điều đã nghe: Như vậy tôi đã nghe — không có lỗi từ đó. Ai nói điều đã cảm nhận: Như vậy tôi đã cảm nhận — không có lỗi từ đó. Ai nói điều đã nhận thức: Như vậy tôi đã nhận thức — không có lỗi từ đó.'"
 
@@ -2682,7 +2682,7 @@ Này Bà-la-môn, điều đã nhận thức nào, khi nói ra thì các pháp b
 
 Rồi Bà-la-môn Vassakāra, đại thần nước Magadha, tùy hỷ, hoan hỷ lời Thế Tôn dạy, từ chỗ ngồi đứng dậy rồi ra đi.
 
-=== AN 4.183. Không Sợ (Abhayasuttaṃ)
+=== AN 4.184. Không Sợ (Abhayasuttaṃ)
 
 #super[1] Rồi Bà-la-môn Sanh Lậu (Jāṇussoṇi) đi đến chỗ Thế Tôn; đến rồi, cùng Thế Tôn hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Bà-la-môn Jāṇussoṇi bạch Thế Tôn: "Thưa Tôn giả Cù-đàm (Gotama), tôi chủ trương như vầy, kiến giải như vầy: 'Không có ai vốn có tánh chết mà không sợ, không kinh hãi cái chết.'"
 
@@ -2710,7 +2710,7 @@ Này Bà-la-môn, đó là bốn hạng người vốn có tánh chết mà khô
 
 "Thật vi diệu thay, Tôn giả Gotama! Thật vi diệu thay, Tôn giả Gotama! Ví như người dựng lại vật bị lật úp, mở ra vật bị che kín, chỉ đường cho kẻ lạc lối, hay đem đèn dầu vào chỗ tối tăm để những ai có mắt có thể thấy các sắc; cũng vậy, Tôn giả Gotama đã dùng nhiều phương tiện trình bày Pháp. Con xin quy y Tôn giả Gotama, quy y Pháp và chúng Tỷ-kheo. Xin Tôn giả Gotama nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 4.184. Đế Lý Bà-la-môn (Brāhmaṇasaccasuttaṃ)
+=== AN 4.185. Đế Lý Bà-la-môn (Brāhmaṇasaccasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Vương Xá (Rājagaha), trên núi Linh Thứu (Gijjhakūṭa). Lúc bấy giờ, nhiều du sĩ có danh tiếng đang ở tại khu vườn du sĩ trên bờ sông Si-bi-ni (Sippini), như Annabhāra, Varadhara, du sĩ Sa-cu-lu-đa-di (Sakuludāyī), và các du sĩ có danh tiếng khác.
 
@@ -2732,7 +2732,7 @@ Lại nữa, này các du sĩ, vị Bà-la-môn nói như vầy: 'Ta không thu�
 
 Này các du sĩ, đó là bốn đế lý của Bà-la-môn, được Ta tự mình thắng tri, chứng ngộ rồi công bố."
 
-=== AN 4.185. Đường Tâm (Ummaggasuttaṃ)
+=== AN 4.186. Đường Tâm (Ummaggasuttaṃ)
 
 #super[1] Rồi một Tỷ-kheo đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi xuống một bên, Tỷ-kheo ấy bạch Thế Tôn: "Bạch Thế Tôn, thế gian được dẫn dắt bởi cái gì, bị kéo lôi bởi cái gì, và khi cái gì sinh khởi thì đi theo sự chi phối của nó?"
 
@@ -2766,7 +2766,7 @@ Này các du sĩ, đó là bốn đế lý của Bà-la-môn, được Ta tự m
 
 "Ở đây, này Tỷ-kheo, bậc trí, đại tuệ không tư duy để hại mình, không tư duy để hại người, không tư duy để hại cả hai; khi nghĩ, vị ấy chỉ nghĩ đến lợi mình, lợi người, lợi cả hai, lợi tất cả thế gian. Này Tỷ-kheo, như vậy được gọi là bậc trí, đại tuệ."
 
-=== AN 4.186. Vũ-xá (Vassakārasuttaṃ)
+=== AN 4.187. Vũ-xá (Vassakārasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Vương Xá (Rājagaha), tại Trúc Lâm (Veḷuvana), chỗ nuôi sóc. Rồi Bà-la-môn Vũ-xá (Vassakāra), đại thần nước Ma-kiệt-đà (Magadha), đi đến chỗ Thế Tôn; đến rồi, cùng Thế Tôn hỏi thăm, nói chuyện xã giao thân mật, rồi ngồi xuống một bên. Ngồi xuống một bên, Bà-la-môn Vassakāra, đại thần nước Magadha, bạch Thế Tôn: "Thưa Tôn giả Cù-đàm (Gotama), người bất thiện có thể biết người bất thiện: 'Vị này là người bất thiện' không?"
 
@@ -2800,7 +2800,7 @@ Thật kỳ diệu thay, Tôn giả Gotama! Thật hy hữu thay, Tôn giả Got
 
 Rồi Bà-la-môn Vassakāra, đại thần nước Magadha, tùy hỷ, hoan hỷ lời Thế Tôn dạy, từ chỗ ngồi đứng dậy rồi ra đi.
 
-=== AN 4.187. U-ba-ca (Upakasuttaṃ)
+=== AN 4.188. U-ba-ca (Upakasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Vương Xá (Rājagaha), trên núi Linh Thứu (Gijjhakūṭa). Rồi Upaka, con trai Maṇḍikā, đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi xuống một bên, Upaka, con trai Maṇḍikā, bạch Thế Tôn: "Bạch Thế Tôn, con chủ trương như vầy, kiến giải như vầy: 'Ai nêu lời chỉ trích người khác, khi nêu lời chỉ trích người khác thì không chứng minh được. Không chứng minh được thì đáng chê, đáng trách.'"
 
@@ -2814,7 +2814,7 @@ Này Upaka, Ta đã tuyên bố: Đây là thiện. Về điểm ấy, có vô l
 
 Rồi Upaka, con trai Maṇḍikā, tùy hỷ, hoan hỷ lời Thế Tôn dạy, từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân bên phải hướng về Ngài, rồi đi đến chỗ vua Ma-kiệt-đà (Māgadha) A-xà-thế (Ajātasattu), con bà Vi-đề-ha (Videhi); đến rồi, thuật lại cho vua Māgadha Ajātasattu, con bà Videhi, tất cả cuộc đàm luận đã có với Thế Tôn. Được nói như vậy, vua Māgadha Ajātasattu, con bà Videhi, nổi giận, bất mãn, nói với Upaka, con trai Maṇḍikā: "Thằng bé thợ muối này thật đáng vứt đi, thật lắm mồm, thật xấc xược, dám nghĩ đến việc xúc phạm Thế Tôn, bậc A-la-hán, Chánh Đẳng Giác. Này Upaka, cút đi, biến đi, đừng để ta thấy ngươi."
 
-=== AN 4.188. Cần Chứng Ngộ (Sacchikaraṇīyasuttaṃ)
+=== AN 4.189. Cần Chứng Ngộ (Sacchikaraṇīyasuttaṃ)
 
 #super[1] Này các thầy, có bốn pháp cần được chứng ngộ. Thế nào là bốn? Này các thầy, có pháp cần chứng ngộ bằng thân; này các thầy, có pháp cần chứng ngộ bằng niệm; này các thầy, có pháp cần chứng ngộ bằng mắt; này các thầy, có pháp cần chứng ngộ bằng tuệ.
 
@@ -2828,7 +2828,7 @@ Này các thầy, những pháp nào cần chứng ngộ bằng tuệ? Này các
 
 Này các thầy, đó là bốn pháp cần được chứng ngộ.
 
-=== AN 4.189. Bố-tát (Uposathasuttaṃ)
+=== AN 4.190. Bố-tát (Uposathasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Đông Viên, lầu của mẹ Di-già-la (Migāra). Lúc bấy giờ, vào ngày Bố-tát, Thế Tôn đang ngồi, được chúng Tỷ-kheo vây quanh. Rồi Thế Tôn nhìn khắp chúng Tỷ-kheo đang im lặng, im lặng, và gọi các Tỷ-kheo:
 
@@ -2854,7 +2854,7 @@ Upaka, cần chứng, và Bố-tát.
 
 == 20. Đại Phẩm (Mahāvaggo)
 
-=== AN 4.190. Pháp Được Nghe (Sotānugatasuttaṃ)
+=== AN 4.191. Pháp Được Nghe (Sotānugatasuttaṃ)
 
 #super[1] Này các thầy, đối với các pháp đã được tai nghe theo, đã được miệng luyện tập, đã được ý quán sát, đã được kiến giải khéo xuyên thấu, có bốn lợi ích đáng chờ đợi. Thế nào là bốn?
 
@@ -2874,7 +2874,7 @@ Ví như, này các thầy, hai người bạn từng chơi đùa với nhau t�
 
 Này các thầy, đối với các pháp đã được tai nghe theo, đã được miệng luyện tập, đã được ý quán sát, đã được kiến giải khéo xuyên thấu, có bốn lợi ích này đáng chờ đợi.
 
-=== AN 4.191. Căn Cứ (Ṭhānasuttaṃ)
+=== AN 4.192. Căn Cứ (Ṭhānasuttaṃ)
 
 #super[1] Này các thầy, có bốn sự việc này cần được biết bằng bốn cách. Thế nào là bốn? Này các thầy, giới cần được biết bằng sự sống chung, và phải trải thời gian dài, không phải trong chốc lát; do người tác ý, không phải do người không tác ý; do người có tuệ, không phải do người kém tuệ. Này các thầy, sự trong sạch cần được biết bằng sự giao dịch, và phải trải thời gian dài, không phải trong chốc lát; do người tác ý, không phải do người không tác ý; do người có tuệ, không phải do người kém tuệ. Này các thầy, sức chịu đựng cần được biết trong những lúc tai họa, và phải trải thời gian dài, không phải trong chốc lát; do người tác ý, không phải do người không tác ý; do người có tuệ, không phải do người kém tuệ. Này các thầy, tuệ cần được biết bằng sự đàm luận, và phải trải thời gian dài, không phải trong chốc lát; do người tác ý, không phải do người không tác ý; do người có tuệ, không phải do người kém tuệ.
 
@@ -2902,7 +2902,7 @@ Ví như, này các thầy, một người có mắt đứng trên bờ hồ nư
 
 Này các thầy, đó là bốn sự việc cần được biết bằng bốn cách ấy.
 
-=== AN 4.192. Ba-đi-da (Bhaddiyasuttaṃ)
+=== AN 4.193. Ba-đi-da (Bhaddiyasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), trong Đại Lâm, tại giảng đường Trùng Các. Rồi Ba-đi-da (Bhaddiya) người Ly- xa tử (Licchavi) đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi xuống một bên, Bhaddiya người Licchavi bạch Thế Tôn: "Bạch Thế Tôn, con được nghe: 'Sa-môn Cù-đàm (Gotama) là nhà ảo thuật, biết phép ảo thuật nhiếp hóa, dùng phép ấy nhiếp hóa các đệ tử ngoại đạo.' Bạch Thế Tôn, những người nói như vậy: 'Sa-môn Gotama là nhà ảo thuật, biết phép ảo thuật nhiếp hóa, dùng phép ấy nhiếp hóa các đệ tử ngoại đạo' — những người ấy có phải là nói đúng lời Thế Tôn, không vu khống Thế Tôn bằng điều không thật, giải thích đúng pháp tùy pháp, và không có điều gì hợp lý nào có thể bị chỉ trích rơi vào chỗ đáng chê? Bạch Thế Tôn, chúng con không muốn vu khống Thế Tôn."
 
@@ -3024,7 +3024,7 @@ Này Bhaddiya, những bậc chân nhân thiện sĩ ở đời khuyến hóa đ
 
 "Đúng vậy, này Bhaddiya, đúng vậy, này Bhaddiya! Này Bhaddiya, nếu tất cả Sát-đế-lỵ được nhiếp hóa bằng phép nhiếp hóa ấy, để đoạn trừ pháp bất thiện, chứng đạt pháp thiện, thì cũng sẽ lâu dài đưa đến lợi ích, an lạc cho tất cả Sát-đế-lỵ. Này Bhaddiya, nếu tất cả Bà-la-môn được nhiếp hóa bằng phép nhiếp hóa ấy, để đoạn trừ pháp bất thiện, chứng đạt pháp thiện, thì cũng sẽ lâu dài đưa đến lợi ích, an lạc cho tất cả Bà-la-môn. Này Bhaddiya, nếu tất cả Phệ-xá được nhiếp hóa bằng phép nhiếp hóa ấy, để đoạn trừ pháp bất thiện, chứng đạt pháp thiện, thì cũng sẽ lâu dài đưa đến lợi ích, an lạc cho tất cả Phệ-xá. Này Bhaddiya, nếu tất cả Thủ-đà-la được nhiếp hóa bằng phép nhiếp hóa ấy, để đoạn trừ pháp bất thiện, chứng đạt pháp thiện, thì cũng sẽ lâu dài đưa đến lợi ích, an lạc cho tất cả Thủ-đà-la. Này Bhaddiya, nếu thế gian cùng với chư thiên, Ác ma, Phạm thiên, cùng với quần sanh gồm Sa-môn, Bà-la-môn, chư thiên và loài người, được nhiếp hóa bằng phép nhiếp hóa ấy, để đoạn trừ pháp bất thiện, chứng đạt pháp thiện, thì cũng sẽ lâu dài đưa đến lợi ích, an lạc cho thế gian cùng với chư thiên, Ác ma, Phạm thiên, cùng với quần sanh gồm Sa-môn, Bà-la-môn, chư thiên và loài người. Này Bhaddiya, dù những cây sala lớn này được nhiếp hóa bằng phép nhiếp hóa ấy, để đoạn trừ pháp bất thiện, chứng đạt pháp thiện, thì cũng sẽ lâu dài đưa đến lợi ích, an lạc cho những cây sala lớn ấy. Huống hồ gì một con người!"
 
-=== AN 4.193. Dân Sa-mu-ga (Sāmugiyasuttaṃ)
+=== AN 4.194. Dân Sa-mu-ga (Sāmugiyasuttaṃ)
 
 #super[1] Một thời Tôn giả A-nan (Ānanda) trú giữa dân Cô-li-da (Koliya), tại Sa-mu-ga (Sāmuga), một thị trấn của dân Koliya. Rồi nhiều thanh niên Koliya người Sāmuga đi đến chỗ Tôn giả Ānanda; đến rồi, đảnh lễ Tôn giả Ānanda, ngồi xuống một bên. Tôn giả Ānanda nói với các thanh niên Koliya người Sāmuga đang ngồi một bên:
 
@@ -3040,7 +3040,7 @@ Này các Byagghapajja, thế nào là chi phần tinh cần hướng đến gi�
 
 Này các Byagghapajja, đó là bốn chi phần tinh cần hướng đến thanh tịnh, được Thế Tôn ấy — bậc biết, bậc thấy, A-la-hán, Chánh Đẳng Giác — khéo thuyết, vì sự thanh tịnh của chúng sanh, vì vượt qua sầu bi, vì diệt trừ khổ ưu, vì chứng đạt chánh đạo, vì chứng ngộ Niết-bàn."
 
-=== AN 4.194. Báp-ba (Vappasuttaṃ)
+=== AN 4.195. Báp-ba (Vappasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú giữa dân Thích-ca (Sakka), tại Ca-tỳ-la-vệ (Kapilavatthu), trong khu vườn Ni-câu-luật Thọ Viên (Nigrodha). Rồi Vappa người Sakka, đệ tử của Ni kiền tử (Nigaṇṭha), đi đến chỗ Tôn giả Mục Kiền Liên (Mahāmoggallāna); đến rồi, đảnh lễ Tôn giả Mahāmoggallāna, ngồi xuống một bên. Tôn giả Mahāmoggallāna nói với Vappa người Sakka, đệ tử của Nigaṇṭha, đang ngồi một bên: "Này Vappa, giả sử có người chế ngự nơi thân, chế ngự nơi lời, chế ngự nơi ý, do ly tham đối với vô minh mà minh sinh khởi. Ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
 
@@ -3078,7 +3078,7 @@ Cũng vậy, này Vappa, Tỷ-kheo có tâm giải thoát chân chính như vậ
 
 Được nói như vậy, Vappa người Sakka, đệ tử của Nigaṇṭha, bạch Thế Tôn: "Bạch Thế Tôn, ví như một người vì lợi nhuận mà nuôi ngựa để bán. Người ấy không đạt được lợi nhuận, lại còn phải chịu mệt nhọc, tổn hại. Cũng vậy, bạch Thế Tôn, con vì lợi nhuận mà thân cận các Nigaṇṭha ngu si. Con không đạt được lợi nhuận, lại còn phải chịu mệt nhọc, tổn hại. Bạch Thế Tôn, kể từ hôm nay, lòng tin của con đối với các Nigaṇṭha ngu si, con tung theo gió lớn, hoặc để dòng sông chảy xiết cuốn đi. Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Ví như người dựng lại vật bị lật úp, mở ra vật bị che kín, chỉ đường cho kẻ lạc lối, hay đem đèn dầu vào chỗ tối tăm để những ai có mắt có thể thấy các sắc; cũng vậy, Thế Tôn đã dùng nhiều phương tiện trình bày Pháp. Con xin quy y Thế Tôn, quy y Pháp và chúng Tỷ-kheo. Xin Thế Tôn nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 4.195. Sa-ha (Sāḷhasuttaṃ)
+=== AN 4.196. Sa-ha (Sāḷhasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), trong Đại Lâm, tại giảng đường Trùng Các. Rồi Sa-ha (Sāḷha) người Ly- xa tử (Licchavi) và Vô úy (Abhaya) người Licchavi đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi xuống một bên, Sāḷha người Licchavi bạch Thế Tôn: "Bạch Thế Tôn, có một số Sa-môn, Bà-la-môn tuyên bố sự vượt qua bộc lưu bằng hai cách: do nhân giới thanh tịnh, và do nhân khổ hạnh nhàm chán. Bạch Thế Tôn, ở đây Thế Tôn nói thế nào?"
 
@@ -3118,7 +3118,7 @@ Này Sāḷha, ví như chiến sĩ bắn trúng đích trong khoảnh khắc; c
 
 Này Sāḷha, ví như chiến sĩ phá tan khối lớn; cũng vậy, này Sāḷha, Thánh đệ tử có chánh giải thoát. Này Sāḷha, Thánh đệ tử có chánh giải thoát phá tan khối vô minh lớn."
 
-=== AN 4.196. Hoàng Hậu Ma-li-ca (Mallikādevīsuttaṃ)
+=== AN 4.197. Hoàng Hậu Ma-li-ca (Mallikādevīsuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Kỳ-đà Lâm (Jetavana), khu vườn ông Cấp Cô Độc (Anāthapiṇḍika). Rồi hoàng hậu Ma-li-ca (Mallikā) đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi xuống một bên, hoàng hậu Mallikā bạch Thế Tôn: "Bạch Thế Tôn, do nhân gì, duyên gì, ở đây có người nữ dung sắc xấu, hình tướng xấu, rất khó nhìn; lại nghèo, ít của, ít hưởng thụ, ít uy thế?
 
@@ -3146,7 +3146,7 @@ Bạch Thế Tôn, chắc trong một đời khác con không có tánh ganh t�
 
 Bạch Thế Tôn, kể từ hôm nay con sẽ không hay giận, không nhiều ưu sầu; dù bị nói nhiều cũng không xúc phạm, không nổi giận, không sân hận, không cố chấp, không bày tỏ phẫn nộ, sân và bất mãn. Con sẽ bố thí cho Sa-môn hay Bà-la-môn đồ ăn, thức uống, y phục, xe cộ, vòng hoa, hương liệu, dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Con sẽ không có tánh ganh tỵ; đối với sự được lợi, cung kính, tôn trọng, quý mến, đảnh lễ, cúng dường của người khác, con sẽ không ganh tỵ, không bất bình, không ôm lòng ganh tỵ. Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Ví như người dựng lại vật bị lật úp, mở ra vật bị che kín, chỉ đường cho kẻ lạc lối, hay đem đèn dầu vào chỗ tối tăm để những ai có mắt có thể thấy các sắc; cũng vậy, Thế Tôn đã dùng nhiều phương tiện trình bày Pháp. Con xin quy y Thế Tôn, quy y Pháp và chúng Tỷ-kheo. Xin Thế Tôn nhận con làm nữ cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
-=== AN 4.197. Tự Hành Hạ (Attantapasuttaṃ)
+=== AN 4.198. Tự Hành Hạ (Attantapasuttaṃ)
 
 #super[1] "Này các thầy, có bốn hạng người có mặt, hiện hữu ở đời. Bốn hạng nào? Ở đây, này các thầy, có người tự hành hạ mình, chuyên tâm vào việc tự hành hạ mình. Ở đây, này các thầy, có người hành hạ người khác, chuyên tâm vào việc hành hạ người khác. Ở đây, này các thầy, có người vừa tự hành hạ mình, chuyên tâm vào việc tự hành hạ mình, vừa hành hạ người khác, chuyên tâm vào việc hành hạ người khác. Ở đây, này các thầy, có người không tự hành hạ mình, không chuyên tâm vào việc tự hành hạ mình, không hành hạ người khác, không chuyên tâm vào việc hành hạ người khác. Vị ấy không tự hành hạ mình, không hành hạ người khác, ngay trong đời này đã không còn khát ái, đã tịch tĩnh, đã mát lạnh, cảm thọ an lạc, sống với tự ngã đã trở thành Phạm thiên.
 
@@ -3180,7 +3180,7 @@ Với tâm định tĩnh như vậy, trong sạch, trong sáng, không uế nhi�
 
 Khi vị ấy biết như vậy, thấy như vậy, tâm được giải thoát khỏi dục lậu, tâm được giải thoát khỏi hữu lậu, tâm được giải thoát khỏi vô minh lậu. Trong sự giải thoát, có trí biết: đã giải thoát. Vị ấy biết: 'Sanh đã tận, Phạm hạnh đã thành, việc cần làm đã làm, không còn trở lại đời này nữa.' Này các thầy, như vậy là người không tự hành hạ mình, không chuyên tâm vào việc tự hành hạ mình, không hành hạ người khác, không chuyên tâm vào việc hành hạ người khác. Vị ấy không tự hành hạ mình, không hành hạ người khác, ngay trong đời này đã không còn khát ái, đã tịch tĩnh, đã mát lạnh, cảm thọ an lạc, sống với tự ngã đã trở thành Phạm thiên. Này các thầy, đó là bốn hạng người có mặt, hiện hữu ở đời."
 
-=== AN 4.198. Ái (Taṇhāsuttaṃ)
+=== AN 4.199. Ái (Taṇhāsuttaṃ)
 
 #super[1] Thế Tôn nói như vầy: "Này các thầy, Ta sẽ thuyết cho các thầy về ái — có lưới, chảy lan, lan rộng, bám chặt — do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi ác thú, đọa xứ, đọa lạc, luân hồi. Hãy nghe và khéo tác ý, Ta sẽ nói." "Thưa vâng, bạch Thế Tôn." Các Tỷ-kheo ấy đáp lại Thế Tôn. Thế Tôn nói như vầy:
 
@@ -3194,7 +3194,7 @@ Như vậy, mười tám sự du hành của ái lấy nội phần làm sở y,
 
 Này các thầy, đây là ái có lưới, chảy lan, lan rộng, bám chặt, do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi ác thú, đọa xứ, đọa lạc, luân hồi."
 
-=== AN 4.199. Thương Mến (Pemasuttaṃ)
+=== AN 4.200. Thương Mến (Pemasuttaṃ)
 
 #super[1] "Này các thầy, có bốn sự thương mến sanh ra. Bốn sự nào? Từ thương mến, thương mến sanh ra; từ thương mến, sân sanh ra; từ sân, thương mến sanh ra; từ sân, sân sanh ra.
 
@@ -3243,7 +3243,7 @@ Ma-li-ca (Mallikā), Tự hành hạ, Ái và Thương mến — đủ mười.
 
 == 21. Bậc Chân Nhân (Sappurisavaggo)
 
-=== AN 4.200. Học Xứ (Sikkhāpadasuttaṃ)
+=== AN 4.201. Học Xứ (Sikkhāpadasuttaṃ)
 
 #strong[Năm mươi kinh thứ năm]
 
@@ -3257,7 +3257,7 @@ Này các thầy, thế nào là bậc chân nhân? Ở đây, này các thầy,
 
 Này các thầy, thế nào là bậc chân nhân hơn bậc chân nhân? Ở đây, này các thầy, có người tự mình từ bỏ sát sinh và khuyến hóa người khác từ bỏ sát sinh; tự mình từ bỏ lấy của không cho và khuyến hóa người khác từ bỏ lấy của không cho; tự mình từ bỏ tà hạnh trong các dục và khuyến hóa người khác từ bỏ tà hạnh trong các dục; tự mình từ bỏ nói dối và khuyến hóa người khác từ bỏ nói dối; tự mình từ bỏ uống rượu men rượu cất là chỗ phóng dật và khuyến hóa người khác từ bỏ uống rượu men rượu cất là chỗ phóng dật. Này các thầy, người ấy được gọi là bậc chân nhân hơn bậc chân nhân."
 
-=== AN 4.201. Không Có Tín (Assaddhasuttaṃ)
+=== AN 4.202. Không Có Tín (Assaddhasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ không chân chính, và kẻ không chân chính hơn kẻ không chân chính; về bậc chân nhân, và bậc chân nhân hơn bậc chân nhân. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3269,7 +3269,7 @@ Này các thầy, thế nào là bậc chân nhân? Ở đây, này các thầy,
 
 Này các thầy, thế nào là bậc chân nhân hơn bậc chân nhân? Ở đây, này các thầy, có người tự mình đầy đủ tín và khuyến hóa người khác đầy đủ tín; tự mình có tàm và khuyến hóa người khác có tàm; tự mình có quý và khuyến hóa người khác có quý; tự mình nghe nhiều và khuyến hóa người khác nghe nhiều; tự mình tinh cần và khuyến hóa người khác tinh cần; tự mình an trú niệm và khuyến hóa người khác an trú niệm; tự mình đầy đủ tuệ và khuyến hóa người khác đầy đủ tuệ. Này các thầy, người ấy được gọi là bậc chân nhân hơn bậc chân nhân."
 
-=== AN 4.202. Bảy Nghiệp (Sattakammasuttaṃ)
+=== AN 4.203. Bảy Nghiệp (Sattakammasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ không chân chính, và kẻ không chân chính hơn kẻ không chân chính; về bậc chân nhân, và bậc chân nhân hơn bậc chân nhân. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3281,7 +3281,7 @@ Này các thầy, thế nào là bậc chân nhân? Ở đây, này các thầy,
 
 Này các thầy, thế nào là bậc chân nhân hơn bậc chân nhân? Ở đây, này các thầy, có người tự mình từ bỏ và khuyến hóa người khác từ bỏ các việc: sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối, nói hai lưỡi, nói lời thô ác, nói lời phù phiếm. Này các thầy, người ấy được gọi là bậc chân nhân hơn bậc chân nhân."
 
-=== AN 4.203. Mười Nghiệp (Dasakammasuttaṃ)
+=== AN 4.204. Mười Nghiệp (Dasakammasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ không chân chính, và kẻ không chân chính hơn kẻ không chân chính; về bậc chân nhân, và bậc chân nhân hơn bậc chân nhân. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3293,7 +3293,7 @@ Này các thầy, thế nào là bậc chân nhân? Ở đây, này các thầy,
 
 Này các thầy, thế nào là bậc chân nhân hơn bậc chân nhân? Ở đây, này các thầy, có người tự mình từ bỏ và khuyến hóa người khác từ bỏ sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối, nói hai lưỡi, nói lời thô ác, nói lời phù phiếm; tự mình không tham lam và khuyến hóa người khác không tham lam; tự mình không sân tâm và khuyến hóa người khác không sân; tự mình chánh kiến và khuyến hóa người khác chánh kiến. Này các thầy, người ấy được gọi là bậc chân nhân hơn bậc chân nhân."
 
-=== AN 4.204. Tám Chi (Aṭṭhaṅgikasuttaṃ)
+=== AN 4.205. Tám Chi (Aṭṭhaṅgikasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ không chân chính, và kẻ không chân chính hơn kẻ không chân chính; về bậc chân nhân, và bậc chân nhân hơn bậc chân nhân. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3305,7 +3305,7 @@ Này các thầy, thế nào là bậc chân nhân? Ở đây, này các thầy,
 
 Này các thầy, thế nào là bậc chân nhân hơn bậc chân nhân? Ở đây, này các thầy, có người tự mình thành tựu và khuyến hóa người khác thành tựu chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Này các thầy, người ấy được gọi là bậc chân nhân hơn bậc chân nhân."
 
-=== AN 4.205. Mười Đạo (Dasamaggasuttaṃ)
+=== AN 4.206. Mười Đạo (Dasamaggasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ không chân chính, và kẻ không chân chính hơn kẻ không chân chính; về bậc chân nhân, và bậc chân nhân hơn bậc chân nhân. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3317,7 +3317,7 @@ Này các thầy, thế nào là bậc chân nhân? Ở đây, này các thầy,
 
 Này các thầy, thế nào là bậc chân nhân hơn bậc chân nhân? Ở đây, này các thầy, có người tự mình thành tựu và khuyến hóa người khác thành tựu chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định, chánh trí, chánh giải thoát. Này các thầy, người ấy được gọi là bậc chân nhân hơn bậc chân nhân."
 
-=== AN 4.206. Ác Pháp (1) (Paṭhamapāpadhammasuttaṃ)
+=== AN 4.207. Ác Pháp (1) (Paṭhamapāpadhammasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ ác, và kẻ ác hơn kẻ ác; về người thiện, và người thiện hơn người thiện. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3329,7 +3329,7 @@ Này các thầy, thế nào là người thiện? Ở đây, này các thầy, 
 
 Này các thầy, thế nào là người thiện hơn người thiện? Ở đây, này các thầy, có người tự mình từ bỏ sát sinh và khuyến hóa người khác từ bỏ sát sinh, cho đến tự mình chánh kiến và khuyến hóa người khác chánh kiến — đủ mười nghiệp. Này các thầy, người ấy được gọi là người thiện hơn người thiện."
 
-=== AN 4.207. Ác Pháp (2) (Dutiyapāpadhammasuttaṃ)
+=== AN 4.208. Ác Pháp (2) (Dutiyapāpadhammasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ ác, và kẻ ác hơn kẻ ác; về người thiện, và người thiện hơn người thiện. Hãy nghe và khéo tác ý, Ta sẽ nói." "Thưa vâng, bạch Thế Tôn." Các Tỷ-kheo ấy đáp lại Thế Tôn. Thế Tôn nói như vầy:
 
@@ -3341,7 +3341,7 @@ Này các thầy, thế nào là người thiện? Ở đây, này các thầy, 
 
 Này các thầy, thế nào là người thiện hơn người thiện? Ở đây, này các thầy, có người tự mình thành tựu và khuyến hóa người khác thành tựu chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định, chánh trí, chánh giải thoát. Này các thầy, người ấy được gọi là người thiện hơn người thiện."
 
-=== AN 4.208. Ác Pháp (3) (Tatiyapāpadhammasuttaṃ)
+=== AN 4.209. Ác Pháp (3) (Tatiyapāpadhammasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ có pháp ác, và kẻ có pháp ác hơn kẻ có pháp ác; về người có pháp thiện, và người có pháp thiện hơn người có pháp thiện. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3353,7 +3353,7 @@ Này các thầy, thế nào là người có pháp thiện? Ở đây, này cá
 
 Này các thầy, thế nào là người có pháp thiện hơn người có pháp thiện? Ở đây, này các thầy, có người tự mình từ bỏ sát sinh và khuyến hóa người khác từ bỏ sát sinh, cho đến tự mình chánh kiến và khuyến hóa người khác chánh kiến — đủ mười nghiệp. Này các thầy, người ấy được gọi là người có pháp thiện hơn người có pháp thiện."
 
-=== AN 4.209. Ác Pháp (4) (Catutthapāpadhammasuttaṃ)
+=== AN 4.210. Ác Pháp (4) (Catutthapāpadhammasuttaṃ)
 
 #super[1] "Này các thầy, Ta sẽ thuyết cho các thầy về kẻ có pháp ác, và kẻ có pháp ác hơn kẻ có pháp ác; về người có pháp thiện, và người có pháp thiện hơn người có pháp thiện. Hãy nghe và khéo tác ý, Ta sẽ nói.
 
@@ -3374,49 +3374,49 @@ Tám chi và mười đạo, hai ác pháp, lại hai nữa.
 
 == 22. Hội Chúng (Parisāvaggo)
 
-=== AN 4.210. Hội Chúng (Parisāsuttaṃ)
+=== AN 4.211. Hội Chúng (Parisāsuttaṃ)
 
 #super[1] "Này các thầy, có bốn hạng làm ô uế hội chúng. Bốn hạng nào? Tỷ-kheo phá giới, có pháp ác, làm ô uế hội chúng; Tỷ-kheo-ni phá giới, có pháp ác, làm ô uế hội chúng; nam cư sĩ phá giới, có pháp ác, làm ô uế hội chúng; nữ cư sĩ phá giới, có pháp ác, làm ô uế hội chúng. Này các thầy, đó là bốn hạng làm ô uế hội chúng.
 
 Này các thầy, có bốn hạng làm trang nghiêm hội chúng. Bốn hạng nào? Tỷ-kheo có giới, có pháp thiện, làm trang nghiêm hội chúng; Tỷ-kheo-ni có giới, có pháp thiện, làm trang nghiêm hội chúng; nam cư sĩ có giới, có pháp thiện, làm trang nghiêm hội chúng; nữ cư sĩ có giới, có pháp thiện, làm trang nghiêm hội chúng. Này các thầy, đó là bốn hạng làm trang nghiêm hội chúng."
 
-=== AN 4.211. Kiến (Diṭṭhisuttaṃ)
+=== AN 4.212. Kiến (Diṭṭhisuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, tà kiến. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, chánh kiến. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.212. Vong Ân (Akataññutāsuttaṃ)
+=== AN 4.213. Vong Ân (Akataññutāsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, vong ân không biết ơn. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, biết ơn biết nghĩa. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.213. Sát Sinh (Pāṇātipātīsuttaṃ)
+=== AN 4.214. Sát Sinh (Pāṇātipātīsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối."
 
-=== AN 4.214. Đạo (1) (Paṭhamamaggasuttaṃ)
+=== AN 4.215. Đạo (1) (Paṭhamamaggasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tà kiến, tà tư duy, tà ngữ, tà nghiệp. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp."
 
-=== AN 4.215. Đạo (2) (Dutiyamaggasuttaṃ)
+=== AN 4.216. Đạo (2) (Dutiyamaggasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tà mạng, tà tinh tấn, tà niệm, tà định. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 
-=== AN 4.216. Đường Ngôn Ngữ (1) (Paṭhamavohārapathasuttaṃ)
+=== AN 4.217. Đường Ngôn Ngữ (1) (Paṭhamavohārapathasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Nói đã thấy với điều không thấy, nói đã nghe với điều không nghe, nói đã cảm với điều không cảm, nói đã biết với điều không biết. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Nói không thấy với điều không thấy, nói không nghe với điều không nghe, nói không cảm với điều không cảm, nói không biết với điều không biết."
 
-=== AN 4.217. Đường Ngôn Ngữ (2) (Dutiyavohārapathasuttaṃ)
+=== AN 4.218. Đường Ngôn Ngữ (2) (Dutiyavohārapathasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Nói không thấy với điều đã thấy, nói không nghe với điều đã nghe, nói không cảm với điều đã cảm, nói không biết với điều đã biết. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Nói đã thấy với điều đã thấy, nói đã nghe với điều đã nghe, nói đã cảm với điều đã cảm, nói đã biết với điều đã biết."
 
-=== AN 4.218. Không Tàm (Ahirikasuttaṃ)
+=== AN 4.219. Không Tàm (Ahirikasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Không có tín, phá giới, không tàm, không quý. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Có tín, có giới, có tàm, có quý."
 
-=== AN 4.219. Phá Giới (Dussīlasuttaṃ)
+=== AN 4.220. Phá Giới (Dussīlasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Không có tín, phá giới, biếng nhác, ác tuệ. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
@@ -3430,51 +3430,51 @@ Hội chúng, Kiến, Vong ân, Sát sinh, rồi hai đạo; Hai đường ngôn
 
 == 23. Ác Hạnh (Duccaritavaggo)
 
-=== AN 4.220. Ác Hạnh (Duccaritasuttaṃ)
+=== AN 4.221. Ác Hạnh (Duccaritasuttaṃ)
 
 #super[1] "Này các thầy, có bốn ác hạnh về lời. Bốn hạnh nào? Nói dối, nói hai lưỡi, nói lời thô ác, nói lời phù phiếm — này các thầy, đó là bốn ác hạnh về lời.
 
 Này các thầy, có bốn thiện hạnh về lời. Bốn hạnh nào? Nói lời chân thật, nói lời không hai lưỡi, nói lời nhu hòa, nói lời có suy xét — này các thầy, đó là bốn thiện hạnh về lời."
 
-=== AN 4.221. Kiến (Diṭṭhisuttaṃ)
+=== AN 4.222. Kiến (Diṭṭhisuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, tà kiến. Này các thầy, thành tựu bốn pháp ấy, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức.
 
 Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, chánh kiến. Này các thầy, thành tựu bốn pháp ấy, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức."
 
-=== AN 4.222. Vong Ân (Akataññutāsuttaṃ)
+=== AN 4.223. Vong Ân (Akataññutāsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, vong ân không biết ơn. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, biết ơn biết nghĩa."
 
-=== AN 4.223. Sát Sinh (Pāṇātipātīsuttaṃ)
+=== AN 4.224. Sát Sinh (Pāṇātipātīsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối."
 
-=== AN 4.224. Đạo (1) (Paṭhamamaggasuttaṃ)
+=== AN 4.225. Đạo (1) (Paṭhamamaggasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Tà kiến, tà tư duy, tà ngữ, tà nghiệp. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp."
 
-=== AN 4.225. Đạo (2) (Dutiyamaggasuttaṃ)
+=== AN 4.226. Đạo (2) (Dutiyamaggasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Tà mạng, tà tinh tấn, tà niệm, tà định. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 
-=== AN 4.226. Đường Ngôn Ngữ (1) (Paṭhamavohārapathasuttaṃ)
+=== AN 4.227. Đường Ngôn Ngữ (1) (Paṭhamavohārapathasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Nói đã thấy với điều không thấy, nói đã nghe với điều không nghe, nói đã cảm với điều không cảm, nói đã biết với điều không biết. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Nói không thấy với điều không thấy, nói không nghe với điều không nghe, nói không cảm với điều không cảm, nói không biết với điều không biết."
 
-=== AN 4.227. Đường Ngôn Ngữ (2) (Dutiyavohārapathasuttaṃ)
+=== AN 4.228. Đường Ngôn Ngữ (2) (Dutiyavohārapathasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Nói không thấy với điều đã thấy, nói không nghe với điều đã nghe, nói không cảm với điều đã cảm, nói không biết với điều đã biết. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Nói đã thấy với điều đã thấy, nói đã nghe với điều đã nghe, nói đã cảm với điều đã cảm, nói đã biết với điều đã biết."
 
-=== AN 4.228. Không Tàm (Ahirikasuttaṃ)
+=== AN 4.229. Không Tàm (Ahirikasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Không có tín, phá giới, không tàm, không quý. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Có tín, có giới, có tàm, có quý."
 
-=== AN 4.229. Ác Tuệ (Duppaññasuttaṃ)
+=== AN 4.230. Ác Tuệ (Duppaññasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Không có tín, phá giới, biếng nhác, ác tuệ. Này các thầy, thành tựu bốn pháp, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức. Bốn pháp nào? Có tín, có giới, tinh cần, có tuệ. Này các thầy, thành tựu bốn pháp ấy, bậc trí thông hiểu, bậc chân nhân, tự mang lấy bản thân không tổn hại, không hủy hoại, không bị chê trách, không bị các bậc trí quở trách, và tạo nhiều công đức."
 
-=== AN 4.230. Thi Nhân (Kavisuttaṃ)
+=== AN 4.231. Thi Nhân (Kavisuttaṃ)
 
 #super[1] "Này các thầy, có bốn hạng thi nhân. Bốn hạng nào? Thi nhân do tư duy, thi nhân do nghe, thi nhân do nghĩa, thi nhân do biện tài — này các thầy, đó là bốn hạng thi nhân."
 
@@ -3487,11 +3487,11 @@ Hai đường ngôn ngữ đã nói, Không tàm, Ác tuệ và Thi nhân.
 
 == 24. Nghiệp (Kammavaggo)
 
-=== AN 4.231. Vắn Tắt (Saṃkhittasuttaṃ)
+=== AN 4.232. Vắn Tắt (Saṅkhittasuttaṃ)
 
 #super[1] "Này các thầy, có bốn nghiệp này, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết. Bốn nghiệp nào? Có nghiệp đen, quả đen; có nghiệp trắng, quả trắng; có nghiệp đen trắng, quả đen trắng; có nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp. Này các thầy, đó là bốn nghiệp, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết."
 
-=== AN 4.232. Rộng Thuyết (Vitthārasuttaṃ)
+=== AN 4.233. Rộng Thuyết (Vitthārasuttaṃ)
 
 #super[1] "Này các thầy, có bốn nghiệp này, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết. Bốn nghiệp nào? Có nghiệp đen, quả đen; có nghiệp trắng, quả trắng; có nghiệp đen trắng, quả đen trắng; có nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp.
 
@@ -3503,7 +3503,7 @@ Này các thầy, thế nào là nghiệp đen trắng, quả đen trắng? Ở 
 
 Này các thầy, thế nào là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp? Ở đây, này các thầy, tư nào nhằm đoạn trừ nghiệp đen quả đen, tư nào nhằm đoạn trừ nghiệp trắng quả trắng, tư nào nhằm đoạn trừ nghiệp đen trắng quả đen trắng — này các thầy, đây được gọi là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp. Này các thầy, đó là bốn nghiệp, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết."
 
-=== AN 4.233. Sô-na-ca-da-na (Soṇakāyanasuttaṃ)
+=== AN 4.234. Sô-na-ca-da-na (Soṇakāyanasuttaṃ)
 
 #super[1] Rồi Bà-la-môn Sikhāmoggallāna đi đến chỗ Thế Tôn; sau khi đến, chào hỏi thân mật với Thế Tôn. Sau khi nói những lời chào hỏi thân mật, đáng nhớ, ông ngồi xuống một bên. Ngồi xuống một bên, Bà-la-môn Sikhāmoggallāna bạch Thế Tôn: "Thưa tôn giả Cù-đàm (Gotama), những ngày trước đây, thanh niên Sô-na-ca-da-na (Soṇakāyana) đã đến chỗ tôi; sau khi đến, nói với tôi như vầy: 'Sa-môn Gotama tuyên bố vô tác đối với mọi nghiệp. Mà tuyên bố vô tác đối với mọi nghiệp tức là nói đoạn diệt của thế gian. Thưa tôn giả, thế gian lấy nghiệp làm sự thật, thế gian tồn tại nhờ sự tạo nghiệp.'"
 
@@ -3517,7 +3517,7 @@ Này Bà-la-môn, thế nào là nghiệp đen trắng, quả đen trắng? Ở 
 
 Này Bà-la-môn, thế nào là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp? Ở đây, này các thầy, tư nào nhằm đoạn trừ nghiệp đen quả đen, tư nào nhằm đoạn trừ nghiệp trắng quả trắng, tư nào nhằm đoạn trừ nghiệp đen trắng quả đen trắng — này các thầy, đây được gọi là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp. Này Bà-la-môn, đó là bốn nghiệp, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết."
 
-=== AN 4.234. Học Xứ (1) (Paṭhamasikkhāpadasuttaṃ)
+=== AN 4.235. Học Xứ (1) (Paṭhamasikkhāpadasuttaṃ)
 
 #super[1] "Này các thầy, có bốn nghiệp này, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết. Bốn nghiệp nào? Có nghiệp đen, quả đen; có nghiệp trắng, quả trắng; có nghiệp đen trắng, quả đen trắng; có nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp.
 
@@ -3529,7 +3529,7 @@ Này các thầy, thế nào là nghiệp đen trắng, quả đen trắng? Ở 
 
 Này các thầy, thế nào là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp? Ở đây, này các thầy, tư nào nhằm đoạn trừ nghiệp đen quả đen, tư nào nhằm đoạn trừ nghiệp trắng quả trắng, tư nào nhằm đoạn trừ nghiệp đen trắng quả đen trắng — này các thầy, đây được gọi là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp. Này các thầy, đó là bốn nghiệp, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết."
 
-=== AN 4.235. Học Xứ (2) (Dutiyasikkhāpadasuttaṃ)
+=== AN 4.236. Học Xứ (2) (Dutiyasikkhāpadasuttaṃ)
 
 #super[1] "Này các thầy, có bốn nghiệp này, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết. Bốn nghiệp nào? Có nghiệp đen, quả đen; có nghiệp trắng, quả trắng; có nghiệp đen trắng, quả đen trắng; có nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp.
 
@@ -3541,7 +3541,7 @@ Này các thầy, thế nào là nghiệp đen trắng, quả đen trắng? Ở 
 
 Này các thầy, thế nào là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp? Ở đây, này các thầy, tư nào nhằm đoạn trừ nghiệp đen quả đen, tư nào nhằm đoạn trừ nghiệp trắng quả trắng, tư nào nhằm đoạn trừ nghiệp đen trắng quả đen trắng — này các thầy, đây được gọi là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp. Này các thầy, đó là bốn nghiệp, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết."
 
-=== AN 4.236. Thánh Đạo (Ariyamaggasuttaṃ)
+=== AN 4.237. Thánh Đạo (Ariyamaggasuttaṃ)
 
 #super[1] "Này các thầy, có bốn nghiệp này, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết. Bốn nghiệp nào? Có nghiệp đen, quả đen; có nghiệp trắng, quả trắng; có nghiệp đen trắng, quả đen trắng; có nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp.
 
@@ -3553,7 +3553,7 @@ Này các thầy, thế nào là nghiệp đen trắng, quả đen trắng? Ở 
 
 Này các thầy, thế nào là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp? Chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Này các thầy, đây được gọi là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp. Này các thầy, đó là bốn nghiệp, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết."
 
-=== AN 4.237. Giác Chi (Bojjhaṅgasuttaṃ)
+=== AN 4.238. Giác Chi (Bojjhaṅgasuttaṃ)
 
 #super[1] "Này các thầy, có bốn nghiệp này, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết. Bốn nghiệp nào? Có nghiệp đen, quả đen; có nghiệp trắng, quả trắng; có nghiệp đen trắng, quả đen trắng; có nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp.
 
@@ -3565,19 +3565,19 @@ Này các thầy, thế nào là nghiệp đen trắng, quả đen trắng? Ở 
 
 Này các thầy, thế nào là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp? Niệm giác chi, trạch pháp giác chi, tinh tấn giác chi, hỷ giác chi, khinh an giác chi, định giác chi, xả giác chi. Này các thầy, đây được gọi là nghiệp không đen không trắng, quả không đen không trắng, đưa đến đoạn tận nghiệp. Này các thầy, đó là bốn nghiệp, Ta đã tự mình chứng tri bằng thắng trí rồi tuyên thuyết."
 
-=== AN 4.238. Có Tội (Sāvajjasuttaṃ)
+=== AN 4.239. Có Tội (Sāvajjasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Thân nghiệp có tội, khẩu nghiệp có tội, ý nghiệp có tội, kiến có tội. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thân nghiệp không tội, khẩu nghiệp không tội, ý nghiệp không tội, kiến không tội. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.239. Không Não Hại (Abyābajjhasuttaṃ)
+=== AN 4.240. Không Não Hại (Abyābajjhasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Thân nghiệp có não hại, khẩu nghiệp có não hại, ý nghiệp có não hại, kiến có não hại. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thân nghiệp không não hại, khẩu nghiệp không não hại, ý nghiệp không não hại, kiến không não hại. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.240. Sa-môn (Samaṇasuttaṃ)
+=== AN 4.241. Sa-môn (Samaṇasuttaṃ)
 
 #super[1] "Này các thầy, 'Chính ở đây có Sa-môn thứ nhất, ở đây có Sa-môn thứ hai, ở đây có Sa-môn thứ ba, ở đây có Sa-môn thứ tư; các luận thuyết khác trống rỗng, không có Sa-môn' — này các thầy, hãy rống lên tiếng rống sư tử chân chánh như vậy.
 
@@ -3591,7 +3591,7 @@ Này các thầy, thế nào là Sa-môn thứ tư? Ở đây, này các thầy,
 
 Này các thầy, 'Chính ở đây có Sa-môn thứ nhất, ở đây có Sa-môn thứ hai, ở đây có Sa-môn thứ ba, ở đây có Sa-môn thứ tư; các luận thuyết khác trống rỗng, không có Sa-môn' — này các thầy, hãy rống lên tiếng rống sư tử chân chánh như vậy."
 
-=== AN 4.241. Lợi Ích Của Bậc Chân Nhân (Sappurisānisaṃsasuttaṃ)
+=== AN 4.242. Lợi Ích Của Bậc Chân Nhân (Sappurisānisaṃsasuttaṃ)
 
 #super[1] "Này các thầy, nương tựa bậc chân nhân, bốn lợi ích đáng được mong đợi. Bốn lợi ích nào? Tăng trưởng Thánh giới, tăng trưởng Thánh định, tăng trưởng Thánh tuệ, tăng trưởng Thánh giải thoát. Này các thầy, nương tựa bậc chân nhân, bốn lợi ích ấy đáng được mong đợi."
 
@@ -3606,7 +3606,7 @@ Sa-môn và Lợi ích của bậc chân nhân.
 
 == 25. Sợ Tội (Āpattibhayavaggo)
 
-=== AN 4.242. Phá Tăng (Saṅghabhedakasuttaṃ)
+=== AN 4.243. Phá Tăng (Saṅghabhedakasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Kiều-thưởng-di (Kosambī), tại Ghô-si-đa-la-ma (Ghositārāma). Rồi Tôn giả A-nan (Ānanda) đi đến chỗ Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn nói với Tôn giả Ānanda đang ngồi một bên: "Này Ānanda, sự tranh tụng ấy đã được dẹp yên chưa?"
 
@@ -3622,7 +3622,7 @@ Lại nữa, này Ānanda, Tỷ-kheo ác tà mạng, nuôi sống bằng tà m�
 
 Lại nữa, này Ānanda, Tỷ-kheo ác tham lợi dưỡng, tham cung kính, muốn không bị khinh thường. Vị ấy nghĩ: 'Nếu các Tỷ-kheo biết ta tham lợi dưỡng, tham cung kính, muốn không bị khinh thường, thì khi hòa hợp họ sẽ không cung kính, không tôn trọng, không lễ kính, không cúng dường ta; còn khi chia rẽ họ sẽ cung kính, tôn trọng, lễ kính, cúng dường ta.' Này Ānanda, đó là sự lợi thứ tư mà Tỷ-kheo ác thấy nên vui thích sự phá Tăng. Này Ānanda, thấy bốn sự lợi ấy, Tỷ-kheo ác vui thích sự phá Tăng."
 
-=== AN 4.243. Sợ Tội (Āpattibhayasuttaṃ)
+=== AN 4.244. Sợ Tội (Āpattibhayasuttaṃ)
 
 #super[1] "Này các thầy, có bốn sự sợ tội. Bốn sự nào?
 
@@ -3636,7 +3636,7 @@ Này các thầy, ví như người mặc áo đen, tóc tai rũ rượi, đi đ
 
 Này các thầy, đó là bốn sự sợ tội."
 
-=== AN 4.244. Lợi Ích Của Học Pháp (Sikkhānisaṃsasuttaṃ)
+=== AN 4.245. Lợi Ích Của Học Pháp (Sikkhānisaṃsasuttaṃ)
 
 #super[1] "Này các thầy, Phạm hạnh này được sống với lợi ích của học pháp, lấy tuệ làm tối thượng, lấy giải thoát làm lõi, lấy niệm làm chủ. Này các thầy, thế nào là có lợi ích của học pháp? Ở đây, này các thầy, Ta đã chế định cho các đệ tử học pháp về oai nghi chánh hạnh, để những người chưa tịnh tín được tịnh tín, để những người đã tịnh tín được tăng trưởng. Này các thầy, tùy theo học pháp về oai nghi chánh hạnh mà Ta đã chế định như vậy, vị ấy thực hành học pháp ấy không bể, không thủng, không đốm, không lẫn lộn, thọ trì và học tập trong các học xứ.
 
@@ -3648,7 +3648,7 @@ Này các thầy, thế nào là lấy giải thoát làm lõi? Ở đây, này 
 
 Này các thầy, thế nào là lấy niệm làm chủ? 'Học pháp về oai nghi chánh hạnh chưa viên mãn, ta sẽ làm cho viên mãn; học pháp về oai nghi chánh hạnh đã viên mãn, ta sẽ dùng tuệ nâng đỡ chỗ này chỗ kia' — niệm khéo an trú ở bên trong. 'Học pháp căn bản của Phạm hạnh chưa viên mãn, ta sẽ làm cho viên mãn; học pháp căn bản của Phạm hạnh đã viên mãn, ta sẽ dùng tuệ nâng đỡ chỗ này chỗ kia' — niệm khéo an trú ở bên trong. 'Pháp chưa được tuệ quán sát, ta sẽ dùng tuệ quán sát; pháp đã được tuệ quán sát, ta sẽ dùng tuệ nâng đỡ chỗ này chỗ kia' — niệm khéo an trú ở bên trong. 'Pháp chưa được xúc chạm bằng giải thoát, ta sẽ xúc chạm bằng giải thoát; pháp đã được xúc chạm bằng giải thoát, ta sẽ dùng tuệ nâng đỡ chỗ này chỗ kia' — niệm khéo an trú ở bên trong. Này các thầy, như vậy là lấy niệm làm chủ. 'Này các thầy, Phạm hạnh này được sống với lợi ích của học pháp, lấy tuệ làm tối thượng, lấy giải thoát làm lõi, lấy niệm làm chủ' — điều đã được nói là do duyên ấy mà được nói."
 
-=== AN 4.245. Nằm (Seyyāsuttaṃ)
+=== AN 4.246. Nằm (Seyyāsuttaṃ)
 
 #super[1] "Này các thầy, có bốn thế nằm này. Bốn thế nào? Thế nằm của ngạ quỷ, thế nằm của người hưởng dục, thế nằm của sư tử, thế nằm của Như Lai.
 
@@ -3660,31 +3660,31 @@ Này các thầy, thế nào là thế nằm của sư tử? Này các thầy, s
 
 Này các thầy, thế nào là thế nằm của Như Lai? Ở đây, này các thầy, Như Lai ly dục, ly pháp bất thiện, chứng đạt và an trú sơ thiền, có tầm có tứ, có hỷ lạc do viễn ly sinh. Do sự lắng dịu của tầm và tứ, chứng đạt và an trú nhị thiền, có nội tĩnh, nhất tâm, không tầm không tứ, có hỷ lạc do định sinh. Do ly hỷ mà trú xả, chánh niệm tỉnh giác, thân cảm nhận lạc thọ, điều mà các bậc Thánh gọi là "người có xả, có niệm, an trú lạc", chứng đạt và an trú tam thiền. Do đoạn lạc, đoạn khổ, do sự diệt trừ hỷ ưu đã có từ trước, chứng đạt và an trú tứ thiền, không khổ không lạc, xả niệm thanh tịnh. Này các thầy, đây được gọi là thế nằm của Như Lai. Này các thầy, đó là bốn thế nằm."
 
-=== AN 4.246. Đáng Xây Tháp (Thūpārahasuttaṃ)
+=== AN 4.247. Đáng Xây Tháp (Thūpārahasuttaṃ)
 
 #super[1] "Này các thầy, có bốn vị đáng được xây tháp. Bốn vị nào? Như Lai, bậc A-la-hán, Chánh Đẳng Giác, đáng được xây tháp; Độc Giác Phật đáng được xây tháp; đệ tử của Như Lai đáng được xây tháp; Chuyển luân vương đáng được xây tháp. Này các thầy, đó là bốn vị đáng được xây tháp."
 
-=== AN 4.247. Tăng Trưởng Tuệ (Paññāvuddhisuttaṃ)
+=== AN 4.248. Tăng Trưởng Tuệ (Paññāvuddhisuttaṃ)
 
 #super[1] "Này các thầy, có bốn pháp đưa đến tăng trưởng tuệ. Bốn pháp nào? Thân cận bậc chân nhân, nghe Chánh pháp, như lý tác ý, thực hành pháp và tùy pháp. Này các thầy, đó là bốn pháp đưa đến tăng trưởng tuệ."
 
-=== AN 4.248. Nhiều Lợi Ích (Bahukārasuttaṃ)
+=== AN 4.249. Nhiều Lợi Ích (Bahukārasuttaṃ)
 
 #super[1] "Này các thầy, có bốn pháp đem lại nhiều lợi ích cho người đã sanh làm người. Bốn pháp nào? Thân cận bậc chân nhân, nghe Chánh pháp, như lý tác ý, thực hành pháp và tùy pháp. Này các thầy, đó là bốn pháp đem lại nhiều lợi ích cho người đã sanh làm người."
 
-=== AN 4.249. Lời Nói (1) (Paṭhamavohārasuttaṃ)
+=== AN 4.250. Lời Nói (1) (Paṭhamavohārasuttaṃ)
 
 #super[1] "Này các thầy, có bốn lời nói không Thánh. Bốn lời nào? Nói đã thấy với điều không thấy, nói đã nghe với điều không nghe, nói đã cảm với điều không cảm, nói đã biết với điều không biết. Này các thầy, đó là bốn lời nói không Thánh."
 
-=== AN 4.250. Lời Nói (2) (Dutiyavohārasuttaṃ)
+=== AN 4.251. Lời Nói (2) (Dutiyavohārasuttaṃ)
 
 #super[1] "Này các thầy, có bốn lời nói Thánh. Bốn lời nào? Nói không thấy với điều không thấy, nói không nghe với điều không nghe, nói không cảm với điều không cảm, nói không biết với điều không biết. Này các thầy, đó là bốn lời nói Thánh."
 
-=== AN 4.251. Lời Nói (3) (Tatiyavohārasuttaṃ)
+=== AN 4.252. Lời Nói (3) (Tatiyavohārasuttaṃ)
 
 #super[1] "Này các thầy, có bốn lời nói không Thánh. Bốn lời nào? Nói không thấy với điều đã thấy, nói không nghe với điều đã nghe, nói không cảm với điều đã cảm, nói không biết với điều đã biết. Này các thầy, đó là bốn lời nói không Thánh."
 
-=== AN 4.252. Lời Nói (4) (Catutthavohārasuttaṃ)
+=== AN 4.253. Lời Nói (4) (Catutthavohārasuttaṃ)
 
 #super[1] "Này các thầy, có bốn lời nói Thánh. Bốn lời nào? Nói đã thấy với điều đã thấy, nói đã nghe với điều đã nghe, nói đã cảm với điều đã cảm, nói đã biết với điều đã biết. Này các thầy, đó là bốn lời nói Thánh."
 
@@ -3701,7 +3701,7 @@ Bốn lời nói đứng vững.
 
 == 26. Thắng Tri (Abhiññāvaggo)
 
-=== AN 4.253. Thắng Tri (Abhiññāsuttaṃ)
+=== AN 4.254. Thắng Tri (Abhiññāsuttaṃ)
 
 #super[1] "Này các thầy, có bốn pháp. Bốn pháp nào? Có pháp cần được thắng tri rồi liễu tri; có pháp cần được thắng tri rồi đoạn trừ; có pháp cần được thắng tri rồi tu tập; có pháp cần được thắng tri rồi tác chứng.
 
@@ -3713,17 +3713,17 @@ Này các thầy, thế nào là pháp cần được thắng tri rồi tu tập
 
 Này các thầy, thế nào là pháp cần được thắng tri rồi tác chứng? Minh và giải thoát — này các thầy, những cái ấy được gọi là pháp cần được thắng tri rồi tác chứng. Này các thầy, đó là bốn pháp."
 
-=== AN 4.254. Tầm Cầu (Pariyesanāsuttaṃ)
+=== AN 4.255. Tầm Cầu (Pariyesanāsuttaṃ)
 
 #super[1] "Này các thầy, có bốn sự tầm cầu không Thánh. Bốn sự nào? Ở đây, này các thầy, có người tự mình vốn có pháp già, lại tầm cầu cái có pháp già; tự mình vốn có pháp bệnh, lại tầm cầu cái có pháp bệnh; tự mình vốn có pháp chết, lại tầm cầu cái có pháp chết; tự mình vốn có pháp cấu uế, lại tầm cầu cái có pháp cấu uế. Này các thầy, đó là bốn sự tầm cầu không Thánh.
 
 Này các thầy, có bốn sự tầm cầu Thánh. Bốn sự nào? Ở đây, này các thầy, có người tự mình vốn có pháp già, thấy rõ tai hại trong pháp già, tầm cầu cái không già, vô thượng, an ổn khỏi các ách, Niết-bàn; tự mình vốn có pháp bệnh, thấy rõ tai hại trong pháp bệnh, tầm cầu cái không bệnh, vô thượng, an ổn khỏi các ách, Niết-bàn; tự mình vốn có pháp chết, thấy rõ tai hại trong pháp chết, tầm cầu cái bất tử, vô thượng, an ổn khỏi các ách, Niết-bàn; tự mình vốn có pháp cấu uế, thấy rõ tai hại trong pháp cấu uế, tầm cầu cái không cấu uế, vô thượng, an ổn khỏi các ách, Niết-bàn. Này các thầy, đó là bốn sự tầm cầu Thánh."
 
-=== AN 4.255. Nhiếp Sự (Saṅgahavatthusuttaṃ)
+=== AN 4.256. Nhiếp Sự (Saṅgahavatthusuttaṃ)
 
 #super[1] "Này các thầy, có bốn nhiếp sự. Bốn sự nào? Bố thí, ái ngữ, lợi hành, đồng sự. Này các thầy, đó là bốn nhiếp sự."
 
-=== AN 4.256. Con Trai Ma-luân-khê (Mālukyaputtasuttaṃ)
+=== AN 4.257. Con Trai Ma-luân-khê (Mālukyaputtasuttaṃ)
 
 #super[1] Rồi Tôn giả Ma-luân-khê (Mālukyaputta) đi đến chỗ Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Mālukyaputta bạch Thế Tôn: "Lành thay, bạch Thế Tôn, xin Thế Tôn thuyết pháp vắn tắt cho con. Sau khi nghe pháp của Thế Tôn, con sẽ sống một mình, viễn ly, không phóng dật, nhiệt tâm, tinh cần."
 
@@ -3737,13 +3737,13 @@ Này Mālukyaputta, khi nào ái của Tỷ-kheo đã được đoạn trừ, đ
 
 Được Thế Tôn giáo giới bằng lời giáo giới ấy, Tôn giả Mālukyaputta từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân bên phải hướng về Ngài, rồi ra đi. Rồi Tôn giả Mālukyaputta sống một mình, viễn ly, không phóng dật, nhiệt tâm, tinh cần; không bao lâu, ngay trong đời này, tự mình chứng tri bằng thắng trí, chứng đạt và an trú mục đích vô thượng của Phạm hạnh, vì mục đích ấy các thiện nam tử chánh đẳng xuất gia từ gia đình, sống không nhà. Vị ấy thắng tri: "Sanh đã tận, Phạm hạnh đã thành, việc cần làm đã làm, không còn trở lại đời này nữa." Tôn giả Mālukyaputta trở thành một vị A-la-hán nữa.
 
-=== AN 4.257. Gia Tộc (Kulasuttaṃ)
+=== AN 4.258. Gia Tộc (Kulasuttaṃ)
 
 #super[1] "Này các thầy, những gia tộc nào đã đạt sự lớn lao về tài sản mà không bền lâu, tất cả đều do bốn trường hợp, hoặc một trong những trường hợp ấy. Bốn trường hợp nào? Không tìm lại những gì đã mất; không sửa sang những gì đã cũ; ăn uống không chừng mực; đặt người đàn bà hay người đàn ông phá giới vào địa vị chủ. Này các thầy, những gia tộc nào đã đạt sự lớn lao về tài sản mà không bền lâu, tất cả đều do bốn trường hợp ấy, hoặc một trong những trường hợp ấy.
 
 Này các thầy, những gia tộc nào đã đạt sự lớn lao về tài sản mà bền lâu, tất cả đều do bốn trường hợp, hoặc một trong những trường hợp ấy. Bốn trường hợp nào? Tìm lại những gì đã mất; sửa sang những gì đã cũ; ăn uống có chừng mực; đặt người đàn bà hay người đàn ông có giới vào địa vị chủ. Này các thầy, những gia tộc nào đã đạt sự lớn lao về tài sản mà bền lâu, tất cả đều do bốn trường hợp ấy, hoặc một trong những trường hợp ấy."
 
-=== AN 4.258. Ngựa Thuần Chủng (1) (Paṭhamaājānīyasuttaṃ)
+=== AN 4.259. Ngựa Thuần Chủng (1) (Paṭhamaājānīyasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn chi phần, con ngựa thuần chủng tốt của vua đáng được vua dùng, đáng được vua thọ hưởng, được kể là một bộ phận của vua. Bốn chi phần nào? Ở đây, này các thầy, con ngựa thuần chủng tốt của vua đầy đủ dung sắc, đầy đủ sức mạnh, đầy đủ tốc lực, đầy đủ chiều cao và vòng thân. Này các thầy, thành tựu bốn chi phần ấy, con ngựa thuần chủng tốt của vua đáng được vua dùng, đáng được vua thọ hưởng, được kể là một bộ phận của vua.
 
@@ -3759,7 +3759,7 @@ Này các thầy, thế nào là Tỷ-kheo đầy đủ chiều cao và vòng th
 
 Này các thầy, thành tựu bốn pháp ấy, Tỷ-kheo đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời."
 
-=== AN 4.259. Ngựa Thuần Chủng (2) (Dutiyaājānīyasuttaṃ)
+=== AN 4.260. Ngựa Thuần Chủng (2) (Dutiyaājānīyasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn chi phần, con ngựa thuần chủng tốt của vua đáng được vua dùng, đáng được vua thọ hưởng, được kể là một bộ phận của vua. Bốn chi phần nào? Ở đây, này các thầy, con ngựa thuần chủng tốt của vua đầy đủ dung sắc, đầy đủ sức mạnh, đầy đủ tốc lực, đầy đủ chiều cao và vòng thân. Này các thầy, thành tựu bốn chi phần ấy, con ngựa thuần chủng tốt của vua đáng được vua dùng, đáng được vua thọ hưởng, được kể là một bộ phận của vua.
 
@@ -3775,17 +3775,17 @@ Này các thầy, thế nào là Tỷ-kheo đầy đủ chiều cao và vòng th
 
 Này các thầy, thành tựu bốn pháp ấy, Tỷ-kheo đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời."
 
-=== AN 4.260. Lực (Balasuttaṃ)
+=== AN 4.261. Lực (Balasuttaṃ)
 
 #super[1] "Này các thầy, có bốn lực. Bốn lực nào? Tinh tấn lực, niệm lực, định lực, tuệ lực. Này các thầy, đó là bốn lực."
 
-=== AN 4.261. Rừng (Araññasuttaṃ)
+=== AN 4.262. Rừng (Araññasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, Tỷ-kheo không thích hợp để lui tới những chỗ trú ngụ thanh vắng, rừng núi hoang vu. Bốn pháp nào? Tầm dục, tầm sân, tầm hại; là người ác tuệ, ngu độn, đần độn. Này các thầy, thành tựu bốn pháp ấy, Tỷ-kheo không thích hợp để lui tới những chỗ trú ngụ thanh vắng, rừng núi hoang vu.
 
 Này các thầy, thành tựu bốn pháp, Tỷ-kheo thích hợp để lui tới những chỗ trú ngụ thanh vắng, rừng núi hoang vu. Bốn pháp nào? Tầm xuất ly, tầm không sân, tầm không hại; là người có tuệ, không ngu độn, không đần độn. Này các thầy, thành tựu bốn pháp ấy, Tỷ-kheo thích hợp để lui tới những chỗ trú ngụ thanh vắng, rừng núi hoang vu."
 
-=== AN 4.262. Nghiệp (Kammasuttaṃ)
+=== AN 4.263. Nghiệp (Kammasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức. Bốn pháp nào? Thân nghiệp có tội, khẩu nghiệp có tội, ý nghiệp có tội, kiến có tội. Này các thầy, thành tựu bốn pháp ấy, kẻ ngu không thông hiểu, không chân chính, tự mang lấy bản thân bị tổn hại, bị hủy hoại, bị chê trách và bị các bậc trí quở trách, và tạo nhiều phi công đức.
 
@@ -3800,61 +3800,61 @@ Gia tộc, hai Ngựa thuần chủng, Lực, Rừng và Nghiệp.
 
 == 27. Con Đường Nghiệp (Kammapathavaggo)
 
-=== AN 4.263. Sát Sinh (Pāṇātipātīsuttaṃ)
+=== AN 4.264. Sát Sinh (Pāṇātipātīsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình sát sinh, xúi người khác sát sinh, tùy hỷ sát sinh, và nói lời khen ngợi sát sinh. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ sát sinh, khuyến hóa người khác từ bỏ sát sinh, tùy hỷ từ bỏ sát sinh, và nói lời khen ngợi từ bỏ sát sinh. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.264. Lấy Của Không Cho (Adinnādāyīsuttaṃ)
+=== AN 4.265. Lấy Của Không Cho (Adinnādāyīsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình lấy của không cho, xúi người khác lấy của không cho, tùy hỷ lấy của không cho, và nói lời khen ngợi lấy của không cho. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ lấy của không cho, khuyến hóa người khác từ bỏ lấy của không cho, tùy hỷ từ bỏ lấy của không cho, và nói lời khen ngợi từ bỏ lấy của không cho. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.265. Tà Hạnh (Micchācārīsuttaṃ)
+=== AN 4.266. Tà Hạnh (Micchācārīsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình tà hạnh trong các dục, xúi người khác tà hạnh trong các dục, tùy hỷ tà hạnh trong các dục, và nói lời khen ngợi tà hạnh trong các dục. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ tà hạnh trong các dục, khuyến hóa người khác từ bỏ tà hạnh trong các dục, tùy hỷ từ bỏ tà hạnh trong các dục, và nói lời khen ngợi từ bỏ tà hạnh trong các dục. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.266. Nói Dối (Musāvādīsuttaṃ)
+=== AN 4.267. Nói Dối (Musāvādīsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói dối, xúi người khác nói dối, tùy hỷ nói dối, và nói lời khen ngợi nói dối. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói dối, khuyến hóa người khác từ bỏ nói dối, tùy hỷ từ bỏ nói dối, và nói lời khen ngợi từ bỏ nói dối. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.267. Nói Hai Lưỡi (Pisuṇavācāsuttaṃ)
+=== AN 4.268. Nói Hai Lưỡi (Pisuṇavācāsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói hai lưỡi, xúi người khác nói hai lưỡi, tùy hỷ nói hai lưỡi, và nói lời khen ngợi nói hai lưỡi. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói hai lưỡi, khuyến hóa người khác từ bỏ nói hai lưỡi, tùy hỷ từ bỏ nói hai lưỡi, và nói lời khen ngợi từ bỏ nói hai lưỡi. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.268. Nói Lời Thô Ác (Pharusavācāsuttaṃ)
+=== AN 4.269. Nói Lời Thô Ác (Pharusavācāsuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói lời thô ác, xúi người khác nói lời thô ác, tùy hỷ nói lời thô ác, và nói lời khen ngợi nói lời thô ác. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói lời thô ác, khuyến hóa người khác từ bỏ nói lời thô ác, tùy hỷ từ bỏ nói lời thô ác, và nói lời khen ngợi từ bỏ nói lời thô ác. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.269. Nói Lời Phù Phiếm (Samphappalāpasuttaṃ)
+=== AN 4.270. Nói Lời Phù Phiếm (Samphappalāpasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói lời phù phiếm, xúi người khác nói lời phù phiếm, tùy hỷ nói lời phù phiếm, và nói lời khen ngợi nói lời phù phiếm. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói lời phù phiếm, khuyến hóa người khác từ bỏ nói lời phù phiếm, tùy hỷ từ bỏ nói lời phù phiếm, và nói lời khen ngợi từ bỏ nói lời phù phiếm. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.270. Tham Lam (Abhijjhālusuttaṃ)
+=== AN 4.271. Tham Lam (Abhijjhālusuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình tham lam, xúi người khác tham lam, tùy hỷ tham lam, và nói lời khen ngợi tham lam. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình không tham lam, khuyến hóa người khác không tham lam, tùy hỷ không tham lam, và nói lời khen ngợi không tham lam. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.271. Sân Tâm (Byāpannacittasuttaṃ)
+=== AN 4.272. Sân Tâm (Byāpannacittasuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình sân tâm, xúi người khác sân tâm, tùy hỷ sân tâm, và nói lời khen ngợi sân tâm. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
 Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình không sân tâm, khuyến hóa người khác không sân tâm, tùy hỷ không sân tâm, và nói lời khen ngợi không sân tâm. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
 
-=== AN 4.272. Tà Kiến (Micchādiṭṭhisuttaṃ)
+=== AN 4.273. Tà Kiến (Micchādiṭṭhisuttaṃ)
 
 #super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình tà kiến, xúi người khác tà kiến, tùy hỷ tà kiến, và nói lời khen ngợi tà kiến. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
 
@@ -3862,32 +3862,23 @@ Này các thầy, thành tựu bốn pháp thì như được đặt để, đư
 
 #strong[(Hết phẩm Con Đường Nghiệp.)]
 
-#super[2]
-#strong[Trùng tụng về tham]
+== 28. Trùng tụng về tham (Rāgapeyyāla)
 
-=== AN 4.273. Niệm Xứ (Satipaṭṭhānasuttaṃ)
+=== AN 4.274. Niệm Xứ (Satipaṭṭhānasuttaṃ)
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập bốn pháp. Bốn pháp nào? Ở đây, này các thầy, Tỷ-kheo quán thân trên thân, nhiệt tâm, tỉnh giác, có niệm, nhiếp phục tham ưu ở đời; quán thọ trên các thọ; quán tâm trên tâm; quán pháp trên các pháp, nhiệt tâm, tỉnh giác, có niệm, nhiếp phục tham ưu ở đời. Này các thầy, để thắng tri tham, bốn pháp ấy cần được tu tập."
 
-=== AN 4.274. Chánh Cần (Sammappadhānasuttaṃ)
+=== AN 4.275. Chánh Cần (Sammappadhānasuttaṃ)
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập bốn pháp. Bốn pháp nào? Ở đây, này các thầy, Tỷ-kheo đối với các ác pháp bất thiện chưa sanh, khởi lên dục, tinh cần, nỗ lực, sách tâm, tinh tấn để chúng không sanh; đối với các ác pháp bất thiện đã sanh, khởi lên dục, tinh cần, nỗ lực, sách tâm, tinh tấn để đoạn trừ; đối với các thiện pháp chưa sanh, khởi lên dục, tinh cần, nỗ lực, sách tâm, tinh tấn để chúng sanh; đối với các thiện pháp đã sanh, khởi lên dục, tinh cần, nỗ lực, sách tâm, tinh tấn để chúng an trú, không quên, tăng trưởng, quảng đại, tu tập, viên mãn. Này các thầy, để thắng tri tham, bốn pháp ấy cần được tu tập."
 
-=== AN 4.275. Thần Túc (Iddhipādasuttaṃ)
+=== AN 4.276. Thần Túc (Iddhipādasuttaṃ)
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập bốn pháp. Bốn pháp nào? Ở đây, này các thầy, Tỷ-kheo tu tập thần túc câu hữu với định do dục và các hành tinh cần; thần túc câu hữu với định do tinh tấn và các hành tinh cần; thần túc câu hữu với định do tâm và các hành tinh cần; thần túc câu hữu với định do thẩm sát và các hành tinh cần. Này các thầy, để thắng tri tham, bốn pháp ấy cần được tu tập."
-
-=== AN 4.4–4.30 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Cũng vậy, này các thầy, để liễu tri, đoạn tận, đoạn trừ, diệt tận, tàn lụi, ly tham, diệt, xả, từ bỏ tham, cần tu tập bốn pháp — bốn niệm xứ, bốn chánh cần, bốn thần túc — như đã nói ở các kinh trên.
 
 === AN 4.277–4.303 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để liễu tri tham, để đoạn tận tham, để đoạn trừ tham, để diệt tận tham, để tham tàn lụi, để ly tham, để diệt tham, để xả tham, để từ bỏ tham, cần tu tập bốn pháp: bốn niệm xứ, bốn chánh cần, bốn thần túc."
-
-=== AN 4.31–4.510 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Cũng vậy, đối với sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu, phóng dật: để thắng tri, liễu tri, đoạn tận, đoạn trừ, diệt tận, tàn lụi, ly tham, diệt, xả, từ bỏ mỗi pháp ấy, cần tu tập bốn pháp — bốn niệm xứ, bốn chánh cần, bốn thần túc.
 
 === AN 4.304–4.783 (nhóm kinh viết tắt trùng tụng)
 

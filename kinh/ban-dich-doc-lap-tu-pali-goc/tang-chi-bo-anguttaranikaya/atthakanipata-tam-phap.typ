@@ -1737,7 +1737,7 @@ Vị ấy được hai mươi hạ hoặc hơn hai mươi hạ.
 
 Này Ānanda, Tỷ-kheo thành tựu tám pháp này thì được suy cử làm vị giáo giới Tỷ-kheo-ni."
 
-=== AN 8.53. Tóm Tắt (Saṃkhittasuttaṃ)
+=== AN 8.53. Tóm Tắt (Saṅkhittasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường nóc nhọn. Rồi Ma-ha-bà-xà-ba-đề (Mahāpajāpatī) Cù-đàm-di (Gotamī) đi đến Thế Tôn; đến rồi, đảnh lễ Thế Tôn, đứng một bên. Đứng một bên, Mahāpajāpatī Gotamī bạch Thế Tôn: "Bạch Thế Tôn, lành thay, mong Thế Tôn thuyết pháp cho con một cách tóm tắt. Sau khi nghe pháp của Thế Tôn, con sẽ sống một mình, viễn ly, không phóng dật, nhiệt tâm, tinh cần."
 
@@ -2010,7 +2010,7 @@ Này các thầy, Tỷ-kheo thành tựu hai pháp thì đủ tư cách cho mìn
 
 Này các thầy, Tỷ-kheo thành tựu hai pháp thì đủ tư cách cho người khác, không đủ tư cách cho mình. Hai pháp nào? Ở đây, này các thầy, Tỷ-kheo không nhanh chóng lãnh hội các pháp thiện; không thuộc tính ghi nhớ những pháp đã nghe; không xét nghĩa những pháp đã nhớ; không sau khi hiểu nghĩa, hiểu pháp, thực hành pháp tùy pháp; nói lời tốt, diễn đạt tốt, thành tựu lời nói nhã nhặn, lưu loát, không nghẹn, khiến hiểu được nghĩa; chỉ bày, khuyến khích, khích lệ, làm hoan hỷ các đồng Phạm hạnh. Này các thầy, Tỷ-kheo thành tựu hai pháp này thì đủ tư cách cho người khác, không đủ tư cách cho mình."
 
-=== AN 8.63. Tóm Tắt (Saṃkhittasuttaṃ)
+=== AN 8.63. Tóm Tắt (Saṅkhittasuttaṃ)
 
 #super[1] Rồi một Tỷ-kheo đi đến Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi một bên, Tỷ-kheo ấy bạch Thế Tôn: "Bạch Thế Tôn, lành thay, mong Thế Tôn thuyết pháp cho con một cách tóm tắt. Sau khi nghe pháp của Thế Tôn, con sẽ sống một mình, viễn ly, không phóng dật, nhiệt tâm, tinh cần."
 
@@ -2560,28 +2560,35 @@ Này các thầy, đối với Tỷ-kheo thành tựu tám pháp, nếu muốn, 
 
 #strong[Tổng thuyết kệ:] Niệm, Puṇṇiya, căn bản, đạo tặc, Sa-môn là thứ năm; danh vọng, úp bát cùng tịnh tín, hòa giải và chánh hạnh.
 
-#super[2]
-#strong[Phẩm Đồng Pháp]
+== 10. Đồng Pháp (Sāmaññavaggo)
 
-Bôc-ha (Bojjhā), Thi-lợi-ma (Sirīmā), Padumā, Sutanā, Manujā, Uất-đa-la (Uttarā), Muttā, An Hòa (Khemā), Rucī, Chuẩn Đề (Cundī), Bimbī, Tô-ma-na (Sumanā), Ma-li-ca (Mallikā), Đề-xá (Tissā), mẹ của Tissā, Tô-na (Soṇā), mẹ của Soṇā, Ca-na (Kāṇā), mẹ của Kāṇā, Uttarā Nan-đa-mẫu (Nandamātā), Tỳ-xá-khư (Visākhā) Lộc Mẫu (Migāramātā), nữ cư sĩ Khujjuttarā, nữ cư sĩ Sāmāvatī, Su-ba-ba-sa (Suppavāsā) con gái họ Cô-li-da (Koliya), nữ cư sĩ Su-bi-da (Suppiyā), nữ gia chủ Na-ku-la-mẫu (Nakulamātā).
+=== AN 8.91–8.117 (nhóm kinh viết tắt trùng tụng)
+
+#super[1] Bôc-ha (Bojjhā), Thi-lợi-ma (Sirīmā), Padumā, Sutanā, Manujā, Uất-đa-la (Uttarā), Muttā, An Hòa (Khemā), Rucī, Chuẩn Đề (Cundī), Bimbī, Tô-ma-na (Sumanā), Ma-li-ca (Mallikā), Đề-xá (Tissā), mẹ của Tissā, Tô-na (Soṇā), mẹ của Soṇā, Ca-na (Kāṇā), mẹ của Kāṇā, Uttarā Nan-đa-mẫu (Nandamātā), Tỳ-xá-khư (Visākhā) Lộc Mẫu (Migāramātā), nữ cư sĩ Khujjuttarā, nữ cư sĩ Sāmāvatī, Su-ba-ba-sa (Suppavāsā) con gái họ Cô-li-da (Koliya), nữ cư sĩ Su-bi-da (Suppiyā), nữ gia chủ Na-ku-la-mẫu (Nakulamātā).
 
 #strong[(Hết phẩm Đồng Pháp.)]
 
 #strong[(Hết năm mươi kinh giữa.)]
 
-#strong[Trùng tụng về tham]
+== 11. Trùng Tụng Về Tham (Rāgapeyyāla)
 
-#super[3] "Này các thầy, để thắng tri tham, cần tu tập tám pháp. Tám pháp nào? Chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định — này các thầy, để thắng tri tham, tám pháp ấy cần được tu tập."
+=== AN 8.118
 
-#super[4] "Này các thầy, để thắng tri tham, cần tu tập tám pháp. Tám pháp nào? Nội tâm có tưởng về sắc, nhìn các sắc bên ngoài hạn hẹp, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về sắc, nhìn các sắc bên ngoài vô lượng, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài hạn hẹp, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài vô lượng, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài màu xanh, sắc xanh, hiện tướng xanh, ánh sáng xanh; màu vàng, sắc vàng, hiện tướng vàng, ánh sáng vàng; màu đỏ, sắc đỏ, hiện tướng đỏ, ánh sáng đỏ; màu trắng, sắc trắng, hiện tướng trắng, ánh sáng trắng; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Này các thầy, để thắng tri tham, tám pháp ấy cần được tu tập."
+#super[1] "Này các thầy, để thắng tri tham, cần tu tập tám pháp. Tám pháp nào? Chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định — này các thầy, để thắng tri tham, tám pháp ấy cần được tu tập."
 
-#super[5] "Này các thầy, để thắng tri tham, cần tu tập tám pháp. Tám pháp nào? Có sắc, nhìn các sắc; nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài; chỉ hướng tâm đến cái đẹp; vượt khỏi hoàn toàn các tưởng về sắc, diệt các tưởng đối ngại, không tác ý các tưởng sai biệt, nghĩ 'hư không là vô biên', chứng đạt và an trú Không vô biên xứ; vượt khỏi hoàn toàn Không vô biên xứ, nghĩ 'thức là vô biên', chứng đạt và an trú Thức vô biên xứ; vượt khỏi hoàn toàn Thức vô biên xứ, nghĩ 'không có gì', chứng đạt và an trú Vô sở hữu xứ; vượt khỏi hoàn toàn Vô sở hữu xứ, chứng đạt và an trú Phi tưởng phi phi tưởng xứ; vượt khỏi hoàn toàn Phi tưởng phi phi tưởng xứ, chứng đạt và an trú diệt thọ tưởng. Này các thầy, để thắng tri tham, tám pháp ấy cần được tu tập."
+=== AN 8.119
 
-=== AN 8.120–8.146 (nhóm kinh viết tắt trùng tụng)
+#super[1] "Này các thầy, để thắng tri tham, cần tu tập tám pháp. Tám pháp nào? Nội tâm có tưởng về sắc, nhìn các sắc bên ngoài hạn hẹp, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về sắc, nhìn các sắc bên ngoài vô lượng, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài hạn hẹp, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài vô lượng, đẹp và xấu; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài màu xanh, sắc xanh, hiện tướng xanh, ánh sáng xanh; màu vàng, sắc vàng, hiện tướng vàng, ánh sáng vàng; màu đỏ, sắc đỏ, hiện tướng đỏ, ánh sáng đỏ; màu trắng, sắc trắng, hiện tướng trắng, ánh sáng trắng; sau khi thắng phục chúng, 'ta biết, ta thấy' — có tưởng như vậy. Này các thầy, để thắng tri tham, tám pháp ấy cần được tu tập."
+
+=== AN 8.120
+
+#super[1] "Này các thầy, để thắng tri tham, cần tu tập tám pháp. Tám pháp nào? Có sắc, nhìn các sắc; nội tâm có tưởng về vô sắc, nhìn các sắc bên ngoài; chỉ hướng tâm đến cái đẹp; vượt khỏi hoàn toàn các tưởng về sắc, diệt các tưởng đối ngại, không tác ý các tưởng sai biệt, nghĩ 'hư không là vô biên', chứng đạt và an trú Không vô biên xứ; vượt khỏi hoàn toàn Không vô biên xứ, nghĩ 'thức là vô biên', chứng đạt và an trú Thức vô biên xứ; vượt khỏi hoàn toàn Thức vô biên xứ, nghĩ 'không có gì', chứng đạt và an trú Vô sở hữu xứ; vượt khỏi hoàn toàn Vô sở hữu xứ, chứng đạt và an trú Phi tưởng phi phi tưởng xứ; vượt khỏi hoàn toàn Phi tưởng phi phi tưởng xứ, chứng đạt và an trú diệt thọ tưởng. Này các thầy, để thắng tri tham, tám pháp ấy cần được tu tập."
+
+=== AN 8.121–8.147 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để liễu tri tham, để đoạn tận tham, để đoạn trừ tham, để diệt tận tham, để tham tàn lụi, để ly tham, để diệt tham, để xả tham, để từ bỏ tham, cần tu tập tám pháp. Tám pháp ấy là Bát Thánh đạo; hoặc tám thắng xứ; hoặc tám giải thoát."
 
-=== AN 8.147–8.626 (nhóm kinh viết tắt trùng tụng)
+=== AN 8.148–8.627 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để thắng tri, để liễu tri, để đoạn tận, để đoạn trừ, để diệt tận, để tàn lụi, để ly tham, để diệt, để xả, để từ bỏ sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu, phóng dật, cần tu tập tám pháp. Tám pháp ấy là Bát Thánh đạo; hoặc tám thắng xứ; hoặc tám giải thoát."
 

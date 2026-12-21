@@ -2090,27 +2090,25 @@ Này các thầy, đoạn trừ sáu pháp thì có thể sống quán thân tr�
 
 #super[1] "Này các thầy, gia chủ Tapussa thành tựu sáu pháp thì đối với Như Lai đã đi đến chỗ quyết định, thấy được bất tử, sống sau khi đã chứng ngộ bất tử. Sáu pháp nào? Tịnh tín bất động đối với Phật, tịnh tín bất động đối với Pháp, tịnh tín bất động đối với Tăng, Thánh giới, Thánh trí, Thánh giải thoát. Này các thầy, gia chủ Tapussa thành tựu sáu pháp ấy thì đối với Như Lai đã đi đến chỗ quyết định, thấy được bất tử, sống sau khi đã chứng ngộ bất tử."
 
-=== AN 6.4–6.23 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Các kinh bắt đầu từ Bhallika. Cũng như gia chủ Tapussa, mỗi vị thành tựu sáu pháp: tịnh tín bất động đối với Phật, đối với Pháp, đối với Tăng, Thánh giới, Thánh trí, Thánh giải thoát; đối với Như Lai đã đi đến chỗ quyết định, thấy được bất tử, sống sau khi đã chứng ngộ bất tử.
-
 === AN 6.120–6.139 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, gia chủ Bhallika thành tựu sáu pháp thì đối với Như Lai đã đi đến chỗ quyết định, thấy được bất tử, sống sau khi đã chứng ngộ bất tử. Cũng vậy, gia chủ Tu-đạt-đa (Sudatta) Cấp Cô Độc (Anāthapiṇḍika), gia chủ Citta ở Mạc-chi-ca-san-đa (Macchikāsaṇḍa), Hatthaka A-la-ba-ca (Āḷavaka), Ma-ha-nam (Mahānāma) người Thích-ca (Sakya), gia chủ Ugga ở Tỳ-xá-ly (Vesālī), gia chủ Uggata, Sūrambaṭṭha, Kỳ-bà (Jīvaka) Cô-ma-la-ba-xa (Komārabhacca), gia chủ Na-cu-la-bi-đa (Nakulapitā), gia chủ Tavakaṇṇika, gia chủ Phú-lan-na (Pūraṇa), gia chủ Isidatta, gia chủ Tán-đà-na (Sandhāna), gia chủ Vicaya, gia chủ Vijayamāhika, gia chủ Mên-đa-ca (Meṇḍaka), cư sĩ Bà-tất-sá (Vāseṭṭha), cư sĩ A-lợi-sá (Ariṭṭha), cư sĩ Sāragga thành tựu sáu pháp thì đối với Như Lai đã đi đến chỗ quyết định, thấy được bất tử, sống sau khi đã chứng ngộ bất tử. Sáu pháp nào? Tịnh tín bất động đối với Phật, tịnh tín bất động đối với Pháp, tịnh tín bất động đối với Tăng, Thánh giới, Thánh trí, Thánh giải thoát. Này các thầy, cư sĩ Sāragga thành tựu sáu pháp ấy thì đối với Như Lai đã đi đến chỗ quyết định, thấy được bất tử, sống sau khi đã chứng ngộ bất tử."
 
 #strong[(Hết phẩm Sa-môn.)]
 
-=== AN 6.122
+== 13. Trùng tụng về tham (Rāgapeyyāla)
+
+=== AN 6.140
 
 #strong[Trùng tụng về tham]
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập sáu pháp. Sáu pháp nào? Kiến vô thượng, văn vô thượng, đắc vô thượng, học vô thượng, hầu hạ vô thượng, tùy niệm vô thượng. Này các thầy, để thắng tri tham, cần tu tập sáu pháp ấy."
 
-=== AN 6.123
+=== AN 6.141
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập sáu pháp. Sáu pháp nào? Phật tùy niệm, Pháp tùy niệm, Tăng tùy niệm, giới tùy niệm, thí tùy niệm, thiên tùy niệm. Này các thầy, để thắng tri tham, cần tu tập sáu pháp ấy."
 
-=== AN 6.124
+=== AN 6.142
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập sáu pháp. Sáu pháp nào? Vô thường tưởng, khổ tưởng trong vô thường, vô ngã tưởng trong khổ, đoạn trừ tưởng, ly tham tưởng, diệt tưởng. Này các thầy, để thắng tri tham, cần tu tập sáu pháp ấy."
 

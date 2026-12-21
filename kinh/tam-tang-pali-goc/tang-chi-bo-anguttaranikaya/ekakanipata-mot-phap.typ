@@ -837,8 +837,7 @@ anāgāmiphalasacchikiriyā hoti, arahattaphalasacchikiriyā hotī''ti.
 
 Ekapuggalavaggo terasamo.
 
-== 14. Etadaggavaggo
-== 1. Paṭhamavaggo
+== 14. Paṭhamavagga
 #block[
 #set enum(numbering: "1.", start: 188)
 + ‘‘Etadaggaṃ, bhikkhave, mama sāvakānaṃ bhikkhūnaṃ rattaññūnaṃ yadidaṃ
@@ -867,7 +866,7 @@ Ekapuggalavaggo terasamo.
 
 Vaggo paṭhamo.
 
-== 2. Dutiyavaggo
+== 15. Dutiyavagga
 #block[
 #set enum(numbering: "1.", start: 198)
 + ‘‘Etadaggaṃ, bhikkhave, mama sāvakānaṃ bhikkhūnaṃ manomayaṃ kāyaṃ
@@ -897,7 +896,7 @@ Vaggo paṭhamo.
 
 Vaggo dutiyo.
 
-== 3. Tatiyavaggo
+== 16. Tatiyavagga
 #block[
 #set enum(numbering: "1.", start: 209)
 + ‘‘Etadaggaṃ, bhikkhave, mama sāvakānaṃ bhikkhūnaṃ sikkhākāmānaṃ
@@ -925,7 +924,7 @@ Vaggo dutiyo.
 
 Vaggo tatiyo.
 
-== 4. Catutthavaggo
+== 17. Catutthavagga
 #block[
 #set enum(numbering: "1.", start: 219)
 + ‘‘Etadaggaṃ, bhikkhave, mama sāvakānaṃ bhikkhūnaṃ bahussutānaṃ yadidaṃ
@@ -964,7 +963,7 @@ Vaggo tatiyo.
 
 Vaggo catuttho.
 
-== 5. Pañcamavaggo
+== 18. Pañcamavagga
 #block[
 #set enum(numbering: "1.", start: 235)
 + ‘‘Etadaggaṃ, bhikkhave, mama sāvikānaṃ bhikkhunīnaṃ rattaññūnaṃ
@@ -998,7 +997,7 @@ Vaggo catuttho.
 
 Vaggo pañcamo.
 
-== 6. Chaṭṭhavaggo
+== 19. Chaṭṭhavagga
 #block[
 #set enum(numbering: "1.", start: 248)
 + ‘‘Etadaggaṃ, bhikkhave, mama sāvakānaṃ upāsakānaṃ paṭhamaṃ saraṇaṃ
@@ -1028,7 +1027,7 @@ Vaggo pañcamo.
 
 Vaggo chaṭṭho.
 
-== 7. Sattamavaggo
+== 20. Sattamavagga
 #block[
 #set enum(numbering: "1.", start: 258)
 + ‘‘Etadaggaṃ, bhikkhave, mama sāvikānaṃ upāsikānaṃ paṭhamaṃ saraṇaṃ
@@ -1059,9 +1058,10 @@ Vaggo sattamo.
 
 Etadaggavaggo cuddasamo.
 
+== 21. Paṭhamavagga
+#strong[Aṭṭhānapāḷi]
 #block[
-#set enum(numbering: "1.", start: 15)
-+ Aṭṭhānapāḷi
+#set enum(numbering: "1.", start: 268)
 
 + ‘‘Aṭṭhānametaṃ, bhikkhave, anavakāso yaṃ diṭṭhisampanno puggalo kañci
   \[kiñci (ka.)\] saṅkhāraṃ niccato upagaccheyya. Netaṃ ṭhānaṃ vijjati.
@@ -1105,6 +1105,7 @@ Etadaggavaggo cuddasamo.
 
 Ṭhānametaṃ vijjatī''ti.
 
+== 22. Dutiyavagga
 #block[
 #set enum(numbering: "1.", start: 276)
 + ‘‘Aṭṭhānametaṃ, bhikkhave, anavakāso yaṃ diṭṭhisampanno puggalo aññaṃ
@@ -1120,6 +1121,7 @@ Etadaggavaggo cuddasamo.
 
 Vaggo paṭhamo.
 
+== 23. Tatiyavagga
 #block[
 #set enum(numbering: "1.", start: 278)
 + ‘‘Aṭṭhānametaṃ, bhikkhave, anavakāso yaṃ ekissā lokadhātuyā dve rājāno
@@ -1208,10 +1210,10 @@ Vaggo tatiyo.
 
 Aṭṭhānapāḷi pannarasamo.
 
+== 24. Paṭhamavagga
+#strong[Ekadhammapāḷi]
 #block[
-#set enum(numbering: "1.", start: 16)
-+ Ekadhammapāḷi
-
+#set enum(numbering: "1.", start: 296)
 + ‘‘Ekadhammo, bhikkhave, bhāvito bahulīkato ekantanibbidāya virāgāya
   nirodhāya upasamāya abhiññāya sambodhāya nibbānāya saṃvattati. Katamo
   ekadhammo? Buddhānussati. Ayaṃ kho, bhikkhave, ekadhammo bhāvito
@@ -1229,6 +1231,7 @@ Aṭṭhānapāḷi pannarasamo.
 
 Vaggo paṭhamo.
 
+== 25. Dutiyavagga
 #block[
 #set enum(numbering: "1.", start: 298)
 + ‘‘Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yena anuppannā vā
@@ -1316,6 +1319,7 @@ bhikkhave, bhaddikā''ti.
 
 Vaggo dutiyo.
 
+== 26. Tatiyavagga
 #block[
 #set enum(numbering: "1.", start: 308)
 + ‘‘Ekapuggalo, bhikkhave, loke uppajjamāno uppajjati bahujanaahitāya
@@ -1388,7 +1392,7 @@ Vaggo dutiyo.
 
 Vaggo tatiyo.
 
-== 4. Catutthavaggo
+== 27. Catutthavagga
 #block[
 #set enum(numbering: "1.", start: 322)
 + ‘‘Seyyathāpi, bhikkhave, appamattakaṃ imasmiṃ jambudīpe
@@ -1521,7 +1525,7 @@ Jambudīpapeyyālo niṭṭhito.
 
 Ekadhammapāḷi soḷasamo.
 
-== 17. Pasādakaradhammavaggo
+== 28. Pasādakaradhammavaggo
 
 366-381. ‘‘Addhamidaṃ, bhikkhave, lābhānaṃ yadidaṃ āraññikattaṃ \[araññakattaṃ (sabbattha)\]
 …pe… piṇḍapātikattaṃ… paṃsukūlikattaṃ… tecīvarikattaṃ…
@@ -1534,7 +1538,7 @@ Soḷasa pasādakaradhammā niṭṭhitā.
 
 Pasādakaradhammavaggo sattarasamo.
 
-== 18. Aparaaccharāsaṅghātavaggo
+== 29. Aparaaccharāsaṅghātavaggo
 #block[
 #set enum(numbering: "1.", start: 382)
 + ‘‘Accharāsaṅghātamattampi ce, bhikkhave, bhikkhu paṭhamaṃ jhānaṃ
@@ -1653,7 +1657,7 @@ bahulīkarontī''ti!
 
 Aparaaccharāsaṅghātavaggo aṭṭhārasamo.
 
-== 19. Kāyagatāsativaggo
+== 30. Kāyagatāsativaggo
 #block[
 #set enum(numbering: "1.", start: 563)
 + ‘‘Yassa kassaci, bhikkhave, mahāsamuddo cetasā phuṭo antogadhā tassa
@@ -1750,7 +1754,7 @@ nibbedhikapaññatāya saṃvattatī''ti.
 
 Kāyagatāsativaggo ekūnavīsatimo.
 
-== 20. Amatavaggo
+== 31. Amatavaggo
 #block[
 #set enum(numbering: "1.", start: 600)
 + ‘‘Amataṃ te, bhikkhave, na paribhuñjanti ye kāyagatāsatiṃ na

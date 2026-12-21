@@ -34,7 +34,7 @@ Này các thầy, Tỷ-kheo thành tựu bảy pháp thì được các vị đ�
 
 Này các thầy, Tỷ-kheo thành tựu bảy pháp thì được các vị đồng Phạm hạnh yêu mến, khả ái, được tôn trọng, đáng noi gương. Bảy pháp nào? Ở đây, này các thầy, Tỷ-kheo không ham lợi dưỡng, không ham cung kính, không ham khỏi bị khinh thường, có tàm, có quý, không ganh tỵ, và không xan tham. Này các thầy, Tỷ-kheo thành tựu bảy pháp ấy thì được các vị đồng Phạm hạnh yêu mến, khả ái, được tôn trọng, đáng noi gương."
 
-=== AN 7.3. Lực Tóm Tắt (Saṃkhittabalasuttaṃ)
+=== AN 7.3. Lực Tóm Tắt (Saṅkhittabalasuttaṃ)
 
 #super[1] Tôi nghe như vầy: một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Kỳ-đà Lâm (Jetavana), khu vườn ông Cấp Cô Độc (Anāthapiṇḍika). Tại đó Thế Tôn gọi các Tỷ-kheo: "Này các thầy." Các Tỷ-kheo ấy đáp lại Thế Tôn: "Bạch Thế Tôn." Thế Tôn nói như vầy:
 
@@ -80,7 +80,7 @@ thấy rõ nghĩa bằng tuệ; \
 như ngọn đèn tắt lặng, \
 tâm được giải thoát — Niết-bàn."
 
-=== AN 7.5. Tài Sản Tóm Tắt (Saṃkhittadhanasuttaṃ)
+=== AN 7.5. Tài Sản Tóm Tắt (Saṅkhittadhanasuttaṃ)
 
 #super[1] "Này các thầy, có bảy tài sản này. Bảy tài sản nào? Tín tài, giới tài, tàm tài, quý tài, văn tài, xả tài, tuệ tài. Này các thầy, đó là bảy tài sản.
 
@@ -1858,7 +1858,7 @@ Lại nữa, này các thầy, ở đây có người trú quán vô thường n
 
 Này các thầy, đó là bảy hạng người xứng đáng được cúng dường, được tiếp đãi, được bố thí, được chắp tay kính lễ, là ruộng phước vô thượng ở đời."
 
-=== AN 7.96–7.622 (nhóm kinh viết tắt trùng tụng)
+=== AN 7.96–7.614 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, có bảy hạng người xứng đáng được cúng dường, được tiếp đãi, được bố thí, được chắp tay kính lễ, là ruộng phước vô thượng ở đời. Bảy hạng nào? Ở đây, này các thầy, có người trú quán khổ nơi mắt; trú quán vô ngã nơi mắt; trú quán diệt tận nơi mắt; trú quán tàn lụi nơi mắt; trú quán ly tham nơi mắt; trú quán diệt nơi mắt; trú quán từ bỏ nơi mắt — tưởng như vậy, cảm nhận như vậy, liên tục, không gián đoạn, không xen hở, tâm hướng đến, tuệ thâm nhập. Với mỗi sự quán ấy cũng có bảy hạng người như kinh trước: hoặc do đoạn tận các lậu hoặc, ngay trong hiện tại chứng đạt tâm giải thoát, tuệ giải thoát không còn lậu hoặc; hoặc các lậu hoặc và thọ mạng cùng tận không trước không sau; hoặc do đoạn tận năm hạ phần kiết sử mà là bậc Trung gian Niết-bàn, Tổn hại Niết-bàn, Vô hành Niết-bàn, Hữu hành Niết-bàn, hay Thượng lưu đi đến Sắc Cứu Kính thiên (Akaniṭṭha).
 
@@ -1887,25 +1887,27 @@ trong phẩm Xứng Đáng Cúng Dường.
 
 #strong[(Hết phẩm Xứng Đáng Cúng Dường.)]
 
-=== AN 7.97
+== 11. Trùng tụng về tham (Rāgapeyyāla)
+
+=== AN 7.615
 
 #strong[Trùng tụng về tham]
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập bảy pháp. Bảy pháp nào? Niệm giác chi, trạch pháp giác chi, tinh tấn giác chi, hỷ giác chi, khinh an giác chi, định giác chi, xả giác chi — này các thầy, để thắng tri tham, bảy pháp ấy cần được tu tập."
 
-=== AN 7.98
+=== AN 7.616
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập bảy pháp. Bảy pháp nào? Tưởng vô thường, tưởng vô ngã, tưởng bất tịnh, tưởng quá họa, tưởng đoạn trừ, tưởng ly tham, tưởng diệt — này các thầy, để thắng tri tham, bảy pháp ấy cần được tu tập."
 
-=== AN 7.99
+=== AN 7.617
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập bảy pháp. Bảy pháp nào? Tưởng bất tịnh, tưởng chết, tưởng nhàm chán trong món ăn, tưởng không ưa thích trong tất cả thế gian, tưởng vô thường, tưởng khổ trong vô thường, tưởng vô ngã trong khổ — này các thầy, để thắng tri tham, bảy pháp ấy cần được tu tập."
 
-=== AN 7.626–7.652 (nhóm kinh viết tắt trùng tụng)
+=== AN 7.618–7.644 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để liễu tri tham, để đoạn tận tham, để đoạn trừ tham, để diệt tận tham, để tham tàn lụi, để ly tham, để diệt tham, để xả tham, để từ bỏ tham, cũng cần tu tập bảy pháp ấy: bảy giác chi — niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả; bảy tưởng — tưởng vô thường, tưởng vô ngã, tưởng bất tịnh, tưởng quá họa, tưởng đoạn trừ, tưởng ly tham, tưởng diệt; và bảy tưởng — tưởng bất tịnh, tưởng chết, tưởng nhàm chán trong món ăn, tưởng không ưa thích trong tất cả thế gian, tưởng vô thường, tưởng khổ trong vô thường, tưởng vô ngã trong khổ."
 
-=== AN 7.653–7.1132 (nhóm kinh viết tắt trùng tụng)
+=== AN 7.645–7.1124 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để thắng tri, để liễu tri, để đoạn tận, để đoạn trừ, để diệt tận, để tàn lụi, để ly tham, để diệt, để xả, để từ bỏ sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu, phóng dật, cũng cần tu tập bảy pháp ấy: bảy giác chi — niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả; bảy tưởng — tưởng vô thường, tưởng vô ngã, tưởng bất tịnh, tưởng quá họa, tưởng đoạn trừ, tưởng ly tham, tưởng diệt; và bảy tưởng — tưởng bất tịnh, tưởng chết, tưởng nhàm chán trong món ăn, tưởng không ưa thích trong tất cả thế gian, tưởng vô thường, tưởng khổ trong vô thường, tưởng vô ngã trong khổ."
 

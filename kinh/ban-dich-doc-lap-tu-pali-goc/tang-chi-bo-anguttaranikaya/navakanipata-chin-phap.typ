@@ -1364,7 +1364,7 @@ Này các thầy, để đoạn trừ năm sự yếu kém trong học giới n�
 
 "Này các thầy, để đoạn trừ năm triền cái, năm dục công đức, năm thủ uẩn, năm kiết sử phần dưới, năm thú, năm xan tham, năm kiết sử phần trên, năm tâm hoang vu, bốn chánh cần cần được tu tập. Thế nào là bốn? Ở đây, này các thầy, vị Tỷ-kheo đối với các pháp ác bất thiện chưa sinh, khởi lên ước muốn để chúng không sinh khởi, nỗ lực, phát tinh tấn, sách tâm, tinh cần; đối với các pháp ác bất thiện đã sinh, khởi lên ước muốn để đoạn trừ chúng, nỗ lực, phát tinh tấn, sách tâm, tinh cần; đối với các pháp thiện chưa sinh, khởi lên ước muốn để chúng sinh khởi, nỗ lực, phát tinh tấn, sách tâm, tinh cần; đối với các pháp thiện đã sinh, khởi lên ước muốn để chúng được duy trì, không quên mất, tăng trưởng, sung mãn, tu tập, viên mãn, nỗ lực, phát tinh tấn, sách tâm, tinh cần. Này các thầy, để đoạn trừ mỗi nhóm năm pháp ấy, bốn chánh cần này cần được tu tập."
 
-=== AN 9.75
+=== AN 9.82
 
 #super[1] "Này các thầy, có năm tâm triền phược này. Thế nào là năm? Ở đây, này các thầy, vị Tỷ-kheo chưa ly tham đối với các dục, chưa hết dục vọng, chưa hết thương mến, chưa hết khát khao, chưa hết nhiệt não, chưa hết ái; chưa ly tham đối với thân; chưa ly tham đối với sắc; ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của xúc chạm, lạc của ngủ nghỉ; sống Phạm hạnh với nguyện vọng sinh vào một loài trời, nghĩ rằng: 'Với giới này, hoặc với hạnh này, hoặc với khổ hạnh này, hoặc với Phạm hạnh này, ta sẽ thành chư thiên hay một vị chư thiên nào đó.' Này các thầy, đó là năm tâm triền phược.
 
@@ -1374,7 +1374,7 @@ Này các thầy, để đoạn trừ năm tâm triền phược này, bốn ch�
 
 == 9. Thần Túc (Iddhipādavaggo)
 
-=== AN 9.76. Học Giới (Sikkhasuttaṃ)
+=== AN 9.83. Học Giới (Sikkhasuttaṃ)
 
 #super[1] "Này các thầy, có năm sự yếu kém trong học giới này. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói dối, uống rượu men rượu nấu đưa đến phóng dật — này các thầy, đó là năm sự yếu kém trong học giới.
 
@@ -1386,7 +1386,7 @@ Này các thầy, để đoạn trừ năm sự yếu kém trong học giới n�
 
 "Này các thầy, để đoạn trừ năm triền cái, năm dục công đức, năm thủ uẩn, năm kiết sử phần dưới, năm thú, năm xan tham, năm kiết sử phần trên, năm tâm hoang vu, bốn thần túc cần được tu tập. Thế nào là bốn? Ở đây, này các thầy, vị Tỷ-kheo tu tập thần túc câu hữu với định do dục và các hành tinh cần; tu tập thần túc câu hữu với định do tinh tấn và các hành tinh cần; tu tập thần túc câu hữu với định do tâm và các hành tinh cần; tu tập thần túc câu hữu với định do tư sát và các hành tinh cần. Này các thầy, để đoạn trừ mỗi nhóm năm pháp ấy, bốn thần túc này cần được tu tập."
 
-=== AN 9.78
+=== AN 9.92
 
 #super[1] "Này các thầy, có năm tâm triền phược này. Thế nào là năm? Ở đây, này các thầy, vị Tỷ-kheo chưa ly tham đối với các dục, chưa hết dục vọng, chưa hết thương mến, chưa hết khát khao, chưa hết nhiệt não, chưa hết ái; chưa ly tham đối với thân; chưa ly tham đối với sắc; ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của xúc chạm, lạc của ngủ nghỉ; sống Phạm hạnh với nguyện vọng sinh vào một loài trời, nghĩ rằng: 'Với giới này, hoặc với hạnh này, hoặc với khổ hạnh này, hoặc với Phạm hạnh này, ta sẽ thành chư thiên hay một vị chư thiên nào đó.' Này các thầy, đó là năm tâm triền phược.
 
@@ -1396,16 +1396,13 @@ Này các thầy, để đoạn trừ năm tâm triền phược này, bốn th�
 
 Cũng như niệm xứ, bốn chánh cần cũng vậy; và bốn thần túc, cũng được kết hợp như thế.
 
-=== AN 9.79
+== 10. Trùng tụng về tham (Rāgapeyyāla)
 
-#super[1]
-#strong[Trùng tụng về tham]
-
-=== AN 9.80
+=== AN 9.93
 
 #super[1] "Này các thầy, để thắng tri tham, chín pháp cần được tu tập. Chín pháp nào? Tưởng bất tịnh, tưởng chết, tưởng nhàm chán trong món ăn, tưởng không vui thích đối với tất cả thế gian, tưởng vô thường, tưởng khổ trong vô thường, tưởng vô ngã trong khổ, tưởng đoạn trừ, tưởng ly tham — này các thầy, để thắng tri tham, chín pháp này cần được tu tập."
 
-=== AN 9.81
+=== AN 9.94
 
 #super[1] "Này các thầy, để thắng tri tham, chín pháp cần được tu tập. Chín pháp nào? Sơ thiền, nhị thiền, tam thiền, tứ thiền, Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ, Phi tưởng phi phi tưởng xứ, diệt thọ tưởng — này các thầy, để thắng tri tham, chín pháp này cần được tu tập."
 

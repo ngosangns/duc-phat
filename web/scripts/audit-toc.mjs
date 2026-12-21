@@ -144,6 +144,159 @@ export function audit(catalog, nikaya, canon) {
   return { eds, issues };
 }
 
+// AN headings use chapter-qualified IDs and sometimes cover abbreviated ranges.
+// Pāli headings are numbered within each vagga, while VN leaves can contain a
+// whole vagga; neither can safely be assigned an SC ID from its position alone.
+const AN_NIPATA = ["ekakanipata", "dukanipata", "tikanipata", "catukkanipata", "pancakanipata", "chakkanipata", "sattakanipata", "atthakanipata", "navakanipata", "dasakanipata", "ekadasakanipata"];
+
+export function anInnerHeadings(html) {
+  return [...html.matchAll(/<h([2-6])(?:\s[^>]*)?>([\s\S]*?)<\/h\1>/gi)]
+    .map((m) => m[2].replace(/<[^>]*>/g, "").replace(/&amp;/g, "&").trim())
+    .filter((title) => /^AN\s*\d+\.\d+/i.test(title));
+}
+
+export function collectAn(catalog, readText) {
+  const result = {};
+  for (const ed of ["pali", "vn", "new"]) {
+    const vol = catalog.collections.find((c) => c.id === ed)?.volumes.find((v) => v.id === "an");
+    const list = [];
+    function visit(node, parents) {
+      const path = [...parents, node];
+      if (node.path && !isFront(node)) {
+        const group = path[1];
+        const chapter = ed === "vn" ? (vol.children ?? []).indexOf(group) + 1 : AN_NIPATA.indexOf(group?.id) + 1;
+        const vagga = path.length > 2 ? path[2].title : null;
+        const match = node.title.match(/^\s*AN\s*(\d+)\.(\d+)(?:\s*[–-]\s*(?:(\d+)\.)?(\d+))?/i);
+        const inner = !match && readText ? anInnerHeadings(readText(node.path)) : [];
+        list.push({ chapter, nipata: group?.title ?? null, vagga, title: node.title, route: node.route, inner,
+          start: match ? Number(match[2]) : null, end: match ? Number(match[4] ?? match[2]) : null,
+          labelChapter: match ? Number(match[1]) : null, endChapter: match && match[3] ? Number(match[3]) : null });
+      }
+      for (const child of node.children ?? []) visit(child, path);
+    }
+    if (vol) visit(vol, []);
+    result[ed] = list;
+  }
+  return result;
+}
+
+const AN_NIP_SLUGS = ["ekakanipata", "dukanipata", "tikanipata", "catukkanipata", "pancakanipata", "chakkanipata", "sattakanipata", "atthakanipata", "navakanipata", "dasakanipata", "ekadasakanipata"];
+
+export function auditAn(catalog, readText, canon) {
+  const eds = collectAn(catalog, readText);
+  const issues = [];
+  const add = (kind, ed, where, detail, severity = "error") => issues.push({ kind, ed, where, detail, severity });
+  for (const [ed, list] of Object.entries(eds)) {
+    if (!list.length) add("edition-missing", ed, "an", "no reading units in catalog");
+    for (const l of list) {
+      if (!l.chapter) add("chapter-unknown", ed, l.route, "unknown nipāta");
+      if (ed !== "new") continue;
+      if (l.start === null) {
+        if (!l.inner.length) add("no-number", ed, l.route, `no AN number in "${l.title}"`);
+        continue;
+      }
+      else if (l.chapter !== l.labelChapter || (l.endChapter !== null && l.endChapter !== l.labelChapter)) add("chapter", ed, l.route, "numbered chapter does not match nipāta");
+      else if (l.end < l.start) add("range", ed, l.route, "range ends before it starts");
+    }
+  }
+  // Preserve source order inside each chapter; catalog groups are alphabetically sorted.
+  for (let chapter = 1; chapter <= 11; chapter++) {
+    let previous = null;
+    for (const item of eds.new.filter((l) => l.chapter === chapter && l.start !== null)) {
+      if (previous && item.start <= previous.end) add("overlap-or-order", "new", item.route, `AN ${chapter}.${item.start}–${item.end} follows AN ${chapter}.${previous.start}–${previous.end}`);
+      previous = item;
+    }
+  }
+  // SuttaCentral canon: every canonical unit (except bracketed empty texts such
+  // as AN 4.106) must be covered by a numbered heading; ranges in the
+  // independent translation may cover several consecutive canon units.
+  if (canon?.nipatas) {
+    for (let chapter = 1; chapter <= 11; chapter++) {
+      const ref = canon.nipatas[String(chapter)];
+      if (!ref) { add("canon-missing", "new", String(chapter), "no SuttaCentral reference for this nipāta"); continue; }
+      const units = eds.new.filter((l) => l.chapter === chapter && l.start !== null);
+      const covered = new Map();
+      for (const unit of units) for (let n = unit.start; n <= unit.end; n++) covered.set(n, unit);
+      for (const item of ref.items) {
+        if (item.empty) continue;
+        for (let n = item.n; n <= item.end; n++) {
+          if (!covered.has(n)) add("canon-missing", "new", `AN ${chapter}.${n}`, `SuttaCentral ${item.uid} is absent`);
+        }
+      }
+      const known = new Set(ref.items.flatMap((item) => Array.from({ length: item.end - item.n + 1 }, (_, i) => item.n + i)));
+      for (const unit of units) for (let n = unit.start; n <= unit.end; n++) {
+        if (!known.has(n)) add("canon-extra", "new", unit.route, `AN ${chapter}.${n} is not in SuttaCentral canon`);
+      }
+      // compare vagga headings (title in parentheses) and count
+      const vaggas = [...new Map(eds.new.filter((l) => l.chapter === chapter && l.vagga).map((l) => [l.vagga, l])).values()];
+      if (vaggas.length !== ref.vaggas.length) add("vagga-count", "new", `AN ${chapter}`, `${vaggas.length} vaggas in catalog, ${ref.vaggas.length} in SuttaCentral`);
+      // For Pali, the number of pages is not expected to equal the canon count
+      // of suttas, but the number of vaggas should match SC (after AN1 fix).
+      if (chapter === 1) {
+        const pv = [...new Map(eds.pali.filter((l) => l.chapter === 1 && l.vagga).map((l) => [l.vagga, l])).values()];
+        if (pv.length !== ref.vaggas.length) add("vagga-count", "pali", `AN 1`, `${pv.length} vaggas in catalog, ${ref.vaggas.length} in SuttaCentral`);
+      }
+      // source order can place a range under the first canon unit's vagga
+      for (const unit of units) {
+        const startItem = ref.items.find((item) => unit.start >= item.n && unit.start <= item.end);
+        if (!startItem || !unit.vagga) continue;
+        const refNum = (startItem.vagga.match(/^(\d+)\./) ?? [])[1] ?? null;
+        const vnum = (unit.vagga.match(/^(\d+)\./) ?? [])[1] ?? null;
+        if (refNum && vnum !== refNum) add("vagga-order", "new", unit.route, `AN ${chapter}.${unit.start} sits in "${unit.vagga}", SuttaCentral vagga ${startItem.vagga}`);
+        const norm = (t) => t.replace(/vaggo$/, "vagga").replace(/vagga$/, "vagga");
+        const refName = norm(startItem.vagga.replace(/^\d+\.\s*/, ""));
+        const vRaw = unit.vagga.replace(/^\d+\.\s*/, "").trim();
+        const paren = vRaw.match(/\(([^)]*)\)$/)?.[1]?.trim();
+        const vName = norm(paren || vRaw.replace(/\s*\([^)]*\)$/, ""));
+        if (refNum === null && vName && vName !== refName) add("vagga-name", "new", unit.route, `vagga "${unit.vagga}" vs SuttaCentral "${startItem.vagga}"`);
+      }
+    }
+  }
+  return { eds, issues };
+}
+
+// Chapter-level checks only: same chapter does not prove that two pages are
+// the same sutta, especially where an edition has grouped a whole vagga.
+export function auditAnLinks(eds, dist) {
+  const issues = [];
+  const byRoute = new Map(Object.values(eds).flat().map((item) => [item.route, item]));
+  for (const [ed, list] of Object.entries(eds)) for (const item of list) {
+    const file = join(dist, `${item.route}.html`);
+    if (!existsSync(file)) {
+      issues.push({ kind: "no-page", ed, where: item.route, detail: "no prerendered page", severity: "error" });
+      continue;
+    }
+    const { links, tabs } = htmlTargets(readFileSync(file, "utf8"));
+    for (const [, rel, lang, href] of links) {
+      if (!href.startsWith("https://phat.gnas.dev/")) continue;
+      const target = href.slice("https://phat.gnas.dev/".length);
+      const other = byRoute.get(target);
+      if (other && item.chapter !== other.chapter)
+        issues.push({ kind: rel === "canonical" ? "canonical-chapter" : "hreflang-chapter", ed, where: item.route, detail: `${lang ?? rel} -> ${target}`, severity: "error" });
+    }
+    for (const target of tabs) {
+      const other = byRoute.get(target);
+      if (other && item.chapter !== other.chapter)
+        issues.push({ kind: "tab-chapter", ed, where: item.route, detail: `tab -> ${target}`, severity: "error" });
+    }
+  }
+  return issues;
+}
+
+function markdownAn(eds, issues) {
+  const lines = ["# TOC inventory: an", "", "Counts are reading units, not individual suttas. Pāli and VN numbering requires textual alignment.", "", "| edition | units |", "|---|---:|"];
+  for (const [ed, list] of Object.entries(eds)) lines.push(`| ${ed} | ${list.length} |`);
+  lines.push("", "| edition | nipāta | vagga | title | route |", "|---|---|---|---|---|");
+  const safe = (s) => String(s ?? "").replaceAll("|", "\\|").replaceAll("\n", " ");
+  for (const [ed, list] of Object.entries(eds)) for (const l of list) {
+    lines.push(`| ${ed} | ${l.chapter} ${safe(l.nipata)} | ${safe(l.vagga)} | ${safe(l.title)} | ${safe(l.route)} |`);
+    for (const title of l.inner) lines.push(`| ${ed} | ${l.chapter} ${safe(l.nipata)} | ${safe(l.vagga)} | ↳ ${safe(title)} | ${safe(l.route)} |`);
+  }
+  lines.push("", `## Findings (${issues.length})`, "");
+  for (const i of issues) lines.push(`- [${i.severity}] ${i.kind} ${i.ed} ${i.where}: ${i.detail}`);
+  return lines.join("\n");
+}
+
 function htmlTargets(html) {
   const links = [...html.matchAll(/<link rel="(canonical|alternate)"(?: hreflang="([^"]+)")? href="([^"]+)"/g)];
   const tabs = [...(html.match(/<nav class="edition-tabs"[^>]*>([\s\S]*?)<\/nav>/)?.[1] ?? "").matchAll(/href="\/([^"]+)"/g)].map((m) => m[1]);
@@ -230,6 +383,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
 //   node scripts/audit-toc.mjs kn --json out.json      # structured findings
 //   node scripts/audit-toc.mjs kn --check              # exit 1 when an issue is found
 //   node scripts/audit-toc.mjs kn --data dist/data     # catalog.json elsewhere
+//   node scripts/audit-toc.mjs an --data public/data --dist dist # chapter-level link checks
 //
 // It reads catalog.json (public/data, from scripts/build-web.py) and uses the same
 // bridge code as the site (src/editions.ts) to judge what the "Pāli gốc" / "Bản dịch AI" /
@@ -542,7 +696,7 @@ async function main() {
   const args = process.argv.slice(2);
   const nik = args.find((a) => !a.startsWith("--") && args[args.indexOf(a) - 1] !== "--data" && args[args.indexOf(a) - 1] !== "--json" && args[args.indexOf(a) - 1] !== "--canon");
   if (!nik) {
-    console.error("usage: node scripts/audit-toc.mjs <dn|mn|sn|an|kn|vinaya> [--data dir] [--canon file] [--json out] [--check]");
+    console.error("usage: node scripts/audit-toc.mjs <dn|mn|sn|an|kn|vinaya> [--data dir] [--canon file] [--json out] [--dist dir] [--check]");
     process.exit(2);
   }
   const opt = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
@@ -550,6 +704,16 @@ async function main() {
   const cat = JSON.parse(readFileSync(join(dataDir, "catalog.json"), "utf8"));
   const canonFile = resolve(opt("--canon") ?? join(knRoot, `audit/canon-${nik}.json`));
   const canon = existsSync(canonFile) ? JSON.parse(readFileSync(canonFile, "utf8")) : undefined;
+  if (nik === "an") {
+    const readText = (path) => { const file = join(dataDir, path); return existsSync(file) ? readFileSync(file, "utf8") : ""; };
+    const { eds, issues } = auditAn(cat, readText, canon);
+    if (opt("--dist")) issues.push(...auditAnLinks(eds, resolve(opt("--dist"))));
+    const report = { nikaya: nik, counts: Object.fromEntries(Object.entries(eds).map(([k, v]) => [k, v.length])), eds, issues };
+    if (opt("--json")) writeFileSync(opt("--json"), JSON.stringify(report, null, 1) + "\n");
+    console.log(markdownAn(eds, issues));
+    if (args.includes("--check") && issues.length) process.exitCode = 1;
+    return;
+  }
   const report = await auditNikaya(cat, nik, { canon });
   if (opt("--json")) writeFileSync(opt("--json"), JSON.stringify(report, null, 1) + "\n");
   console.log(format(report));

@@ -20,7 +20,7 @@ _Trạng thái: đã dịch 276/276 kinh/nhóm; đã trọn tập._
 
 == 1. Sức Mạnh Của Bậc Hữu Học (Sekhabalavaggo)
 
-=== AN 5.1. Tóm Tắt (Saṃkhittasuttaṃ)
+=== AN 5.1. Tóm Tắt (Saṅkhittasuttaṃ)
 
 #strong[Năm Mươi Kinh Đầu]
 
@@ -74,7 +74,7 @@ _Trạng thái: đã dịch 276/276 kinh/nhóm; đã trọn tập._
 
 #super[1] "Này các thầy, có năm sức mạnh của bậc Hữu học. Thế nào là năm? Sức mạnh của tín, sức mạnh của tàm, sức mạnh của quý, sức mạnh của tấn, sức mạnh của tuệ — này các thầy, đó là năm sức mạnh của bậc Hữu học. Này các thầy, trong năm sức mạnh của bậc Hữu học ấy, đây là tối thượng, đây là thâu nhiếp, đây là kết hợp, tức là sức mạnh của tuệ. Này các thầy, cũng như đối với ngôi nhà có nóc nhọn, đây là tối thượng, đây là thâu nhiếp, đây là kết hợp, tức là nóc nhà. Cũng vậy, này các thầy, trong năm sức mạnh của bậc Hữu học ấy, đây là tối thượng, đây là thâu nhiếp, đây là kết hợp, tức là sức mạnh của tuệ. Do vậy, này các thầy, các thầy cần tu tập như vầy: 'Chúng ta sẽ thành tựu sức mạnh của tín, sức mạnh của tàm, sức mạnh của quý, sức mạnh của tấn, sức mạnh của tuệ — thuộc sức mạnh của bậc Hữu học.' Này các thầy, các thầy cần tu tập như vậy."
 
-=== AN 5.13. Tóm Tắt (Saṃkhittasuttaṃ)
+=== AN 5.13. Tóm Tắt (Saṅkhittasuttaṃ)
 
 #super[1] "Này các thầy, có năm sức mạnh này. Thế nào là năm? Sức mạnh của tín, sức mạnh của tấn, sức mạnh của niệm, sức mạnh của định, sức mạnh của tuệ — này các thầy, đó là năm sức mạnh."
 
@@ -2993,25 +2993,17 @@ cùng với tịnh tín nơi người.
 
 Này các thầy, đoạn trừ năm pháp này thì có thể chứng đạt và an trú sơ thiền. Những gì là năm? Xan tham chỗ ở, xan tham gia đình, xan tham lợi dưỡng, xan tham tán thán, xan tham pháp — này các thầy, đoạn trừ năm pháp này thì có thể chứng đạt và an trú sơ thiền."
 
-=== AN 5.7–5.13 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Nhóm bảy kinh: Kinh Nhị Thiền, Kinh Tam Thiền, Kinh Tứ Thiền, Kinh Quả Dự Lưu, Kinh Quả Nhất Lai, Kinh Quả Bất Lai, Kinh Chứng Ngộ A-la-hán.
-
 === AN 5.257–5.263 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, không đoạn trừ năm pháp này thì không thể chứng đạt và an trú nhị thiền, không thể chứng đạt và an trú tam thiền, không thể chứng đạt và an trú tứ thiền, không thể chứng quả Dự lưu, không thể chứng quả Nhất lai, không thể chứng quả Bất lai, không thể chứng ngộ A-la-hán. Những gì là năm? Xan tham chỗ ở, xan tham gia đình, xan tham lợi dưỡng, xan tham tán thán, xan tham pháp — này các thầy, không đoạn trừ năm pháp này thì không thể chứng ngộ A-la-hán.
 
 Này các thầy, đoạn trừ năm pháp này thì có thể chứng đạt và an trú nhị thiền, có thể chứng đạt và an trú tam thiền, có thể chứng đạt và an trú tứ thiền, có thể chứng quả Dự lưu, có thể chứng quả Nhất lai, có thể chứng quả Bất lai, có thể chứng ngộ A-la-hán. Những gì là năm? Xan tham chỗ ở, xan tham gia đình, xan tham lợi dưỡng, xan tham tán thán, xan tham pháp — này các thầy, đoạn trừ năm pháp này thì có thể chứng ngộ A-la-hán."
 
-=== AN 5.259. Sơ Thiền Khác (Aparapaṭhamajhānasuttaṃ)
+=== AN 5.264. Sơ Thiền Khác (Aparapaṭhamajhānasuttaṃ)
 
 #super[1] "Này các thầy, không đoạn trừ năm pháp này thì không thể chứng đạt và an trú sơ thiền. Những gì là năm? Xan tham chỗ ở, xan tham gia đình, xan tham lợi dưỡng, xan tham tán thán, không biết ơn không biết đáp ơn — này các thầy, không đoạn trừ năm pháp này thì không thể chứng đạt và an trú sơ thiền.
 
 Này các thầy, đoạn trừ năm pháp này thì có thể chứng đạt và an trú sơ thiền. Những gì là năm? Xan tham chỗ ở, xan tham gia đình, xan tham lợi dưỡng, xan tham tán thán, không biết ơn không biết đáp ơn — này các thầy, đoạn trừ năm pháp này thì có thể chứng đạt và an trú sơ thiền."
-
-=== AN 5.15–5.21 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Nhóm bảy kinh khác: Kinh Nhị Thiền, Kinh Tam Thiền, Kinh Tứ Thiền, Kinh Quả Dự Lưu, Kinh Quả Nhất Lai, Kinh Quả Bất Lai, Kinh Chứng Ngộ A-la-hán.
 
 === AN 5.265–5.271 (nhóm kinh viết tắt trùng tụng)
 
@@ -3021,7 +3013,9 @@ Này các thầy, đoạn trừ năm pháp này thì có thể chứng đạt v�
 
 #strong[(Hết phẩm Cụ Túc.)]
 
-=== AN 5.262. Phân Phối Ăn (Bhattuddesakasuttaṃ)
+== 27. Trùng tụng về chỉ định (Sammutipeyyāla)
+
+=== AN 5.272. Phân Phối Ăn (Bhattuddesakasuttaṃ)
 
 #strong[Trùng tụng về chỉ định]
 
@@ -3030,10 +3024,6 @@ Này các thầy, đoạn trừ năm pháp này thì có thể chứng đạt v�
 Này các thầy, người phân phối ăn hội đủ năm pháp thì nên được chỉ định. Những gì là năm? Không thiên vị vì ưa thích, không thiên vị vì sân, không thiên vị vì si, không thiên vị vì sợ, biết món đã phân và chưa phân — này các thầy, người phân phối ăn hội đủ năm pháp này thì nên được chỉ định.
 
 Cùng năm pháp ấy, người phân phối ăn đã được chỉ định thì không nên sai đi; đã được chỉ định thì nên sai đi; được biết là kẻ ngu; được biết là người trí; tự mình mang sự tổn hại, sự hủy hoại; tự mình không mang sự tổn hại, sự hủy hoại; chẳng khác nào bị quăng thẳng vào địa ngục; chẳng khác nào được đưa thẳng lên cõi trời. Những gì là năm? Không thiên vị vì ưa thích, không thiên vị vì sân, không thiên vị vì si, không thiên vị vì sợ, biết món đã phân và chưa phân — này các thầy, người phân phối ăn hội đủ năm pháp này thì chẳng khác nào được đưa thẳng lên cõi trời."
-
-=== AN 5.2–5.14 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Nhóm mười ba kinh: người chỉ định chỗ nằm ngồi, người cấp chỗ nằm ngồi, người giữ kho, người nhận y, người chia y, người chia cháo, người chia trái cây, người chia đồ khô, người phân phát vật nhỏ, người cấp y nội, người cấp bát, người sai người làm vườn, người sai Sa-di.
 
 === AN 5.273–5.285 (nhóm kinh viết tắt trùng tụng)
 
@@ -3057,7 +3047,9 @@ Với mỗi chức sự ấy, cùng năm pháp đối nghịch, còn áp dụng:
 
 #strong[(Hết trùng tụng về chỉ định.)]
 
-=== AN 5.265. Tỷ-kheo (Bhikkhusuttaṃ)
+== 28. Trùng tụng về học giới (Sikkhāpadapeyyāla)
+
+=== AN 5.286. Tỷ-kheo (Bhikkhusuttaṃ)
 
 #strong[Trùng tụng về học giới]
 
@@ -3065,23 +3057,15 @@ Với mỗi chức sự ấy, cùng năm pháp đối nghịch, còn áp dụng:
 
 Này các thầy, Tỷ-kheo hội đủ năm pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là năm? Từ bỏ sát sinh; từ bỏ lấy của không cho; từ bỏ không Phạm hạnh; từ bỏ nói dối; từ bỏ uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, Tỷ-kheo hội đủ năm pháp này thì chẳng khác nào được đưa thẳng lên cõi trời."
 
-=== AN 5.2–5.7 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Nhóm sáu kinh: Tỷ-kheo-ni, thức-xoa-ma-na, Sa-di, Sa-di-ni, nam cư sĩ, nữ cư sĩ.
-
 === AN 5.287–5.292 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, Tỷ-kheo-ni, thức-xoa-ma-na, Sa-di, Sa-di-ni, nam cư sĩ, nữ cư sĩ hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; tà hạnh trong các dục; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, nữ cư sĩ hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
 Này các thầy, nữ cư sĩ hội đủ năm pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là năm? Từ bỏ sát sinh; từ bỏ lấy của không cho; từ bỏ tà hạnh trong các dục; từ bỏ nói dối; từ bỏ uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, nữ cư sĩ hội đủ năm pháp này thì chẳng khác nào được đưa thẳng lên cõi trời."
 
-=== AN 5.268. Tà mạng ngoại đạo (Ājīvakasuttaṃ)
+=== AN 5.293. Tà mạng ngoại đạo (Ājīvakasuttaṃ)
 
 #super[1] "Này các thầy, người tà mạng ngoại đạo (Ājīvaka) hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; không Phạm hạnh; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, người Ājīvaka hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục."
-
-=== AN 5.9–5.17 (nhóm kinh viết tắt trùng tụng)
-
-#super[1] Nhóm chín kinh: Ni kiền tử (Nigaṇṭha), đệ tử đầu trọc, khổ hạnh bện tóc, du sĩ, Māgaṇḍika, người cầm ba gậy, Āruddhaka, Gô-đa-ma-ca (Gotamaka), Devadhammika.
 
 === AN 5.294–5.302 (nhóm kinh viết tắt trùng tụng)
 
@@ -3089,29 +3073,31 @@ Này các thầy, nữ cư sĩ hội đủ năm pháp thì chẳng khác nào đ
 
 #strong[(Hết trùng tụng về học giới.)]
 
-=== AN 5.271
+== 29. Trùng tụng về tham (Rāgapeyyāla)
+
+=== AN 5.303
 
 #strong[Trùng tụng về tham]
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập năm pháp. Những gì là năm? Tưởng bất tịnh, tưởng chết, tưởng tai hại, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian — này các thầy, để thắng tri tham, năm pháp này cần được tu tập."
 
-=== AN 5.272
+=== AN 5.304
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập năm pháp. Những gì là năm? Tưởng vô thường, tưởng vô ngã, tưởng chết, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian — này các thầy, để thắng tri tham, năm pháp này cần được tu tập."
 
-=== AN 5.273
+=== AN 5.305
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập năm pháp. Những gì là năm? Tưởng vô thường, tưởng khổ trong vô thường, tưởng vô ngã trong khổ, tưởng đoạn trừ, tưởng ly tham — này các thầy, để thắng tri tham, năm pháp này cần được tu tập."
 
-=== AN 5.274
+=== AN 5.306
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập năm pháp. Những gì là năm? Tín căn, tấn căn, niệm căn, định căn, tuệ căn — này các thầy, để thắng tri tham, năm pháp này cần được tu tập."
 
-=== AN 5.275
+=== AN 5.307
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập năm pháp. Những gì là năm? Tín lực, tấn lực, niệm lực, định lực, tuệ lực — này các thầy, để thắng tri tham, năm pháp này cần được tu tập."
 
-=== AN 5.308–5.1151 (nhóm kinh viết tắt trùng tụng)
+=== AN 5.308–5.1152 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để liễu tri, đoạn tận, đoạn trừ, diệt tận, tàn lụi, ly tham, diệt, xả, từ bỏ tham, cần tu tập năm pháp. Cũng vậy, để thắng tri, liễu tri, đoạn tận, đoạn trừ, diệt tận, tàn lụi, ly tham, diệt, xả, từ bỏ sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu, phóng dật, cần tu tập năm pháp.
 

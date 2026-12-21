@@ -170,14 +170,22 @@ def postprocess_body(html: str) -> str:
     #   "+ Xxxpāḷi/vaggo"    — first item of a shared enum block (Aṭṭhānapāḷi…)
     # Promote them to headings so parse_tree groups the following suttas.
     # The ol start attr carries the continuous ordinal.
+    # AN Pali files: nested list item "vaggo" (including value attr) -> h3
     html = re.sub(
-        r'<ol start="(\d+)"><li><ol start="\d+"><li(?:\s+value="\d+")?>([^<]*vaggo)</li></ol></li></ol>',
+        r'<ol start="(\d+)"><li><ol start="\d+"><li(?:\s+value="\d+")?>([^<]*vaggo(?:\s+[^<]*)?)</li></ol></li></ol>',
         lambda m: f"<h3>{m.group(1)}. {m.group(2).strip()}</h3>",
         html,
     )
+    # AN: an enum item whose text is a vagga / pāḷi / peyyāla heading
     html = re.sub(
-        r'<ol start="(\d+)"><li>(?:<p>)?([^<]{2,60}?(?:vaggo|saṃyuttaṃ|pāḷi)\s*)(?:</p>)?</li>',
-        lambda m: f"<h3>{m.group(1)}. {m.group(2).strip()}</h3><ol start=\"{m.group(1)}\">",
+        r'<ol(?: start="(\d+)")?><li>(?:<p>)?(\d+[–-]?\d*\.?\s*)?((?:\d+\.\s*)?[A-ZĀ-Ž][^<]{1,70}?(?:vaggo|peyyālaṃ|pāḷi)\s*(?:\d+[-–]\d+\..*)?)(?:</p>)?</li>',
+        lambda m: f"<h3>{(m.group(1) or m.group(2) or '').strip()} {m.group(3).strip()}</h3>",
+        html,
+    )
+    # AN: bare "Rāgapeyyālaṃ" item in a block (no number prefix)
+    html = re.sub(
+        r'<ol><li>(?:<p>)?(Rāgapeyyālaṃ|Kodhapeyyālaṃ|Akusalapeyyālaṃ|Vinayapeyyālaṃ|Sammutipeyyālaṃ|Sikkhāpadapeyyālaṃ)(?:</p>)?</li>',
+        lambda m: f"<h3>{m.group(1)}</h3>",
         html,
     )
     # An empty division heading followed by same-level headings that restart
@@ -363,6 +371,12 @@ class Unit:
 
 
 def looks_like_suttas(children: list[Node]) -> bool:
+    if not children:
+        return False
+    # Aṅguttara Nikāya independent-translation headings carry an explicit SC id
+    # ("AN 2.11", "AN 8.91–8.117"), even when a vagga holds a single page.
+    if any(re.match(r"^AN\s*\d+\.\d+", ch.title) for ch in children):
+        return True
     if len(children) < 2:
         return False
     hits = 0
@@ -462,7 +476,12 @@ def emit_units(node: Node, index: int, used: set[str]) -> Unit | None:
             kids.append(u)
     if not kids:
         return None
-    if len(kids) == 1 and kids[0].html and not kids[0].children:
+    if (
+        len(kids) == 1
+        and kids[0].html
+        and not kids[0].children
+        and not re.match(r"^AN\s*\d+\.\d+", kids[0].title)
+    ):
         kids[0].rel_id = uid
         if not kids[0].title:
             kids[0].title = title

@@ -404,17 +404,25 @@ Cũng vậy, này các thầy, Tỷ-kheo hội đủ mười một pháp thì kh
 
 #super[1] "Cũng vậy, này các thầy, Tỷ-kheo hội đủ mười một pháp ấy thì không thể an trú quán vô thường, quán khổ, quán vô ngã, quán diệt tận, quán tàn lụi, quán ly tham, quán diệt, quán từ bỏ đối với sắc tứ, đối với thanh tứ, đối với hương tứ, đối với vị tứ, đối với xúc tứ, đối với pháp tứ."
 
-=== AN 11.33
+=== AN 11.502–11.981 (nhóm kinh viết tắt trùng tụng)
+
+#super[1] "Này các thầy, người chăn bò hội đủ mười một chi phần thì có thể chăn giữ đàn bò, làm cho nó sinh sôi. Mười một chi phần ấy là gì? Này các thầy, ở đây người chăn bò biết sắc, thiện xảo về tướng, bắt ấu trùng, băng bó vết thương, hun khói, biết bến nước, biết chỗ uống, biết đường đi, thiện xảo về đồng cỏ, vắt sữa còn chừa lại, và những con bò đực, bò cha, bò đầu đàn, người ấy tôn kính bằng sự cúng dường đặc biệt. Này các thầy, người chăn bò hội đủ mười một chi phần ấy thì có thể chăn giữ đàn bò, làm cho nó sinh sôi.
+
+Cũng vậy, này các thầy, Tỷ-kheo hội đủ mười một pháp thì có thể an trú quán vô thường, quán khổ, quán vô ngã, quán diệt tận, quán tàn lụi, quán ly tham, quán diệt, quán từ bỏ đối với mắt, đối với tai, đối với mũi, đối với lưỡi, đối với thân, đối với ý; đối với các sắc, các thanh, các hương, các vị, các xúc, các pháp; đối với nhãn thức, nhĩ thức, tỷ thức, thiệt thức, thân thức, ý thức; đối với nhãn xúc, nhĩ xúc, tỷ xúc, thiệt xúc, thân xúc, ý xúc; đối với thọ do nhãn xúc sinh, thọ do nhĩ xúc sinh, thọ do tỷ xúc sinh, thọ do thiệt xúc sinh, thọ do thân xúc sinh, thọ do ý xúc sinh; đối với sắc tưởng, thanh tưởng, hương tưởng, vị tưởng, xúc tưởng, pháp tưởng; đối với sắc tư, thanh tư, hương tư, vị tư, xúc tư, pháp tư; đối với sắc ái, thanh ái, hương ái, vị ái, xúc ái, pháp ái; đối với sắc tầm, thanh tầm, hương tầm, vị tầm, xúc tầm, pháp tầm; đối với sắc tứ, thanh tứ, hương tứ, vị tứ, xúc tứ, pháp tứ."
+
+== 4. Trùng tụng về tham (Rāgapeyyāla)
+
+=== AN 11.982
 
 #strong[Trùng tụng về tham]
 
 #super[1] "Này các thầy, để thắng tri tham, cần tu tập mười một pháp. Mười một pháp nào? Sơ thiền, nhị thiền, tam thiền, tứ thiền, từ tâm giải thoát, bi tâm giải thoát, hỷ tâm giải thoát, xả tâm giải thoát, Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ. Này các thầy, để thắng tri tham, mười một pháp ấy cần được tu tập."
 
-=== AN 11.503–11.511 (nhóm kinh viết tắt trùng tụng)
+=== AN 11.983–11.991 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để liễu tri tham, để đoạn tận tham, để đoạn trừ tham, để diệt tận tham, để tham tàn lụi, để ly tham, để diệt tham, để xả tham, để từ bỏ tham, mười một pháp ấy cần được tu tập."
 
-=== AN 11.512–11.671 (nhóm kinh viết tắt trùng tụng)
+=== AN 11.992–11.1151 (nhóm kinh viết tắt trùng tụng)
 
 #super[1] "Này các thầy, để thắng tri sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu, phóng dật, cần tu tập mười một pháp. Mười một pháp nào? Sơ thiền, nhị thiền, tam thiền, tứ thiền, từ tâm giải thoát, bi tâm giải thoát, hỷ tâm giải thoát, xả tâm giải thoát, Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ. Này các thầy, để thắng tri phóng dật, mười một pháp ấy cần được tu tập. Cũng vậy, để liễu tri, để đoạn tận, để đoạn trừ, để diệt tận, để tàn lụi, để ly tham, để diệt, để xả, để từ bỏ phóng dật — và tương tự đối với sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu — cần tu tập mười một pháp ấy."
 
