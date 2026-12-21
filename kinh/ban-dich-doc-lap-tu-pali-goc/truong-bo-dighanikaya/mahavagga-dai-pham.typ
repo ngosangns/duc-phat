@@ -4048,7 +4048,7 @@ chạm sinh ra — này các Tỷ-kheo, đó gọi là ưu.
 
 #super[24] "Này các Tỷ-kheo, thế nào là não? Này các Tỷ-kheo, khi
 một người gặp phải một sự mất mát nào đó, bị một pháp khổ nào đó
-chi phối, sự bức rức, sự khốn khổ cùng cực, trạng thái bức rức,
+chi phối, sự bức rứt, sự khốn khổ cùng cực, trạng thái bức rứt,
 trạng thái khốn khổ cùng cực — này các Tỷ-kheo, đó gọi là não.
 
 #super[25] "Này các Tỷ-kheo, thế nào là khổ do gặp phải những gì
@@ -4331,7 +4331,7 @@ này ông quản xa, hãy đến chỗ các Bà-la-môn, gia chủ ở Setabya; 
 rồi, hãy nói với họ: 'Vương tử Pāyāsi có nói như vầy: Xin các vị
 hãy đợi, vương tử Pāyāsi cũng sẽ đến gặp Sa-môn Kumārakassapa.
 Trước khi Sa-môn Kumārakassapa làm cho các Bà-la-môn, gia chủ ở
-Setabya ngu dại, thiếu hiểu biết tin theo rằng có đời sau, có
+Setabya — những kẻ ngu dại, thiếu hiểu biết — tin theo rằng có đời sau, có
 chúng sinh hóa sanh, có quả báo của các nghiệp thiện ác — này ông
 quản xa, không có đời sau, không có chúng sinh hóa sanh, không có
 quả báo của các nghiệp thiện ác.'" — "Xin vâng, tâu vương tử" —
@@ -4736,13 +4736,13 @@ tử, hãy từ bỏ tà kiến ác ấy đi, đừng để nó gây bất lợi
 lâu dài cho vương tử."
 
 #super[24] "Dù hiền giả Kassapa nói như vậy, tôi vẫn không thể từ
-bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua chư hầu đều
+bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua lân bang đều
 biết tôi là: 'Vương tử Pāyāsi có chủ trương, có quan điểm như vầy:
 không có đời sau, không có chúng sinh hóa sanh, không có quả báo
 của các nghiệp thiện ác.' Nếu tôi từ bỏ tà kiến ác này, sẽ có
 người nói: 'Vương tử Pāyāsi quả thật ngu dại, thiếu hiểu biết,
-chấp chặt vào những gì đã nắm giữ sai lầm.' Vì lòng tự ái, vì tính
-khoe khoang, vì tính bảo thủ, tôi sẽ vẫn giữ nó."
+chấp chặt vào những gì đã nắm giữ sai lầm.' Vì sân giận, vì khinh
+miệt, vì ganh tỵ, tôi sẽ vẫn giữ nó."
 
 #strong[Ví Dụ Hai Người Dẫn Đoàn Xe]
 
@@ -4754,7 +4754,7 @@ có hai người dẫn đoàn, mỗi người phụ trách năm trăm chiếc xe
 nghĩ nên chia đoàn xe làm hai, mỗi bên năm trăm chiếc, và làm như
 vậy. Một người dẫn đoàn chất đầy nhiều cỏ, củi, nước lên xe, rồi
 cho đoàn xe khởi hành. Đi được hai ba ngày, đoàn xe ấy gặp một
-người da đen, mắt đỏ, mặc áo giáp, đội vòng hoa sen, quần áo ướt,
+người da đen, mắt đỏ, đeo ống tên, đội vòng hoa sen, quần áo ướt,
 tóc ướt, xe cộ lấm bùn, đang đi ngược lại. Người ấy nói với người
 dẫn đoàn: phía trước, trong vùng hoang mạc, có mưa lớn, đường sá
 đầy nước, có nhiều cỏ, củi, nước; nên vứt bỏ cỏ, củi, nước cũ đi,
@@ -4793,11 +4793,11 @@ tử, hãy từ bỏ tà kiến ác ấy đi, đừng để nó gây bất lợi
 lâu dài cho vương tử."
 
 #super[26] "Dù hiền giả Kassapa nói như vậy, tôi vẫn không thể từ
-bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua chư hầu đều
+bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua lân bang đều
 biết tôi là: 'Vương tử Pāyāsi có chủ trương: không có đời sau...'
 Nếu tôi từ bỏ, sẽ có người nói: 'Vương tử Pāyāsi quả thật ngu dại,
-chấp chặt vào những gì đã nắm giữ sai lầm.' Vì lòng tự ái, vì tính
-khoe khoang, vì tính bảo thủ, tôi sẽ vẫn giữ nó."
+chấp chặt vào những gì đã nắm giữ sai lầm.' Vì sân giận, vì khinh
+miệt, vì ganh tỵ, tôi sẽ vẫn giữ nó."
 
 #strong[Ví Dụ Người Gánh Phân]
 
@@ -4809,7 +4809,7 @@ vứt bỏ. Thấy vậy, anh nghĩ: 'Có nhiều phân khô bị vứt bỏ ở
 Anh trải áo choàng ra, chất đầy phân khô lên, buộc thành bó, đội
 lên đầu, rồi ra đi. Trên đường về, một trận mưa lớn bất thường đổ
 xuống. Anh vẫn mang gánh phân ấy đi, phân chảy ướt đẫm từ đầu đến
-chân, đến cả các ngón chân. Người ta thấy vậy, hỏi anh có điên,
+chân, cho đến tận đầu móng tay. Người ta thấy vậy, hỏi anh có điên,
 có mất trí không mà mang gánh phân chảy ướt đẫm như vậy. Anh đáp:
 'Chính các ông mới là những người điên, mất trí; đây là thức ăn
 cho heo của tôi.' Cũng vậy, này vương tử, ta thấy vương tử giống
@@ -4818,11 +4818,11 @@ như ví dụ người gánh phân ấy. Này vương tử, hãy từ bỏ tà k
 bất lợi, khổ đau lâu dài cho vương tử."
 
 #super[28] "Dù hiền giả Kassapa nói như vậy, tôi vẫn không thể từ
-bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua chư hầu đều
+bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua lân bang đều
 biết tôi là: 'Vương tử Pāyāsi có chủ trương: không có đời sau...'
 Nếu tôi từ bỏ, sẽ có người nói: 'Vương tử Pāyāsi quả thật ngu dại,
-chấp chặt vào những gì đã nắm giữ sai lầm.' Vì lòng tự ái, vì tính
-khoe khoang, vì tính bảo thủ, tôi sẽ vẫn giữ nó."
+chấp chặt vào những gì đã nắm giữ sai lầm.' Vì sân giận, vì khinh
+miệt, vì ganh tỵ, tôi sẽ vẫn giữ nó."
 
 #strong[Ví Dụ Hai Người Đánh Bạc]
 
@@ -4830,7 +4830,7 @@ khoe khoang, vì tính bảo thủ, tôi sẽ vẫn giữ nó."
 vương tử. Ngày xưa, này vương tử, có hai người đánh bạc bằng súc
 sắc. Một người mỗi khi thua đều nuốt luôn viên súc sắc xui xẻo
 vào bụng. Người thứ hai thấy vậy, nói: 'Này bạn, chắc chắn bạn sẽ
-thắng; hãy đưa súc sắc cho tôi, tôi sẽ làm lễ cầu khấn.' Người thứ
+thắng; hãy đưa súc sắc cho tôi, tôi sẽ gieo thử.' Người thứ
 nhất đồng ý, đưa súc sắc cho người kia. Người thứ hai tẩm độc vào
 súc sắc, rồi mời chơi tiếp. Người thứ nhất lại nuốt viên súc sắc
 xui xẻo vào bụng lần thứ hai. Người thứ hai thấy vậy, nói lên bài
@@ -4846,26 +4846,25 @@ tử, hãy từ bỏ tà kiến ác ấy đi, đừng để nó gây bất lợi
 lâu dài cho vương tử."
 
 #super[30] "Dù hiền giả Kassapa nói như vậy, tôi vẫn không thể từ
-bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua chư hầu đều
+bỏ tà kiến ác này. Vua Pasenadi nước Kosala và các vua lân bang đều
 biết tôi là: 'Vương tử Pāyāsi có chủ trương: không có đời sau...'
 Nếu tôi từ bỏ, sẽ có người nói: 'Vương tử Pāyāsi quả thật ngu dại,
-chấp chặt vào những gì đã nắm giữ sai lầm.' Vì lòng tự ái, vì tính
-khoe khoang, vì tính bảo thủ, tôi sẽ vẫn giữ nó."
+chấp chặt vào những gì đã nắm giữ sai lầm.' Vì sân giận, vì khinh
+miệt, vì ganh tỵ, tôi sẽ vẫn giữ nó."
 
 #strong[Ví Dụ Người Gánh Gai]
 
 #super[31] "Vậy thì, này vương tử, tôi sẽ đưa ra một ví dụ cho
 vương tử. Ngày xưa, này vương tử, có một vùng đất bị hoang tàn.
 Hai người bạn bảo nhau đến vùng đất ấy, biết đâu tìm được của cải
-gì. Họ đến một khu làng, thấy có nhiều sợi gai bị vứt bỏ, liền
+gì. Họ đến một khu làng, thấy có nhiều sợi gai (sāṇa) bị vứt bỏ, liền
 buộc thành gánh mang theo. Đến khu làng khác, họ thấy có nhiều chỉ
 gai bị vứt bỏ; một người nói nên vứt gánh gai, lấy gánh chỉ gai
 mà mang đi vì có giá trị hơn. Người kia đáp: 'Gánh gai của tôi đã
 mang từ xa, đã buộc chắc chắn, đủ rồi, bạn cứ tự quyết định.'
 Người bạn kia vứt bỏ gánh gai, lấy gánh chỉ gai.
 
-"Họ đến các khu làng khác nữa, lần lượt thấy có nhiều vải gai,
-bông, chỉ bông, vải bông, sắt, đồng, thiếc, chì, bạc bị vứt bỏ —
+"Họ đến các khu làng khác nữa, lần lượt thấy có nhiều vải gai, sợi lanh, chỉ lanh, vải lanh, bông, chỉ bông, vải bông, sắt, đồng, thiếc, chì, bạc bị vứt bỏ —
 mỗi lần một người đều đổi sang thứ có giá trị hơn, còn người kia
 vẫn giữ gánh gai của mình. Cuối cùng, họ đến một khu làng thấy có
 nhiều vàng bị vứt bỏ. Một người nói: 'Tất cả những thứ chúng ta
@@ -4905,7 +4904,7 @@ cho tôi."
 #strong[Chuyện Tế Lễ]
 
 #super[33] "Này vương tử, trong loại tế lễ nào mà bò bị giết, dê
-bị giết, gà heo bị giết, hay các loài sinh vật khác bị giết hại,
+và cừu bị giết, gà và heo bị giết, hay các loài sinh vật khác bị giết hại,
 và những người nhận lễ vật đều có tà kiến, tà tư duy, tà ngữ, tà
 nghiệp, tà mạng, tà tinh tấn, tà niệm, tà định — loại tế lễ như
 vậy không có kết quả lớn, không có lợi ích lớn, không có uy đức
@@ -4917,7 +4916,7 @@ tươi tốt, không được gieo đúng cách; trời cũng không mưa đúng
 Vậy những hạt giống ấy có thể phát triển, sinh trưởng, lớn mạnh
 được không, và người nông dân có thể thu được kết quả lớn không?"
 — "Bạch hiền giả Kassapa, không thể." — "Cũng vậy, này vương tử,
-loại tế lễ mà bò, dê, gà, heo hay các loài sinh vật khác bị giết
+loại tế lễ mà bò, dê, cừu, gà, heo hay các loài sinh vật khác bị giết
 hại, và những người nhận lễ vật đều có tà kiến... loại tế lễ như
 vậy không có kết quả lớn, không có lợi ích lớn.
 
@@ -4941,9 +4940,9 @@ hưởng rộng lớn."
 
 #super[34] Rồi vương tử Pāyāsi tổ chức lễ bố thí cho các Sa-môn,
 Bà-la-môn, người nghèo khó, người hành khất, người ăn xin. Trong
-lễ bố thí ấy, thức ăn được đem cho là loại cơm gạo xấu với nước
-chấm chua, và y phục được đem cho là loại vải thô xấu viền bằng
-vải vụn. Người phụ trách việc bố thí ấy là một thanh niên tên
+lễ bố thí ấy, thức ăn được đem cho là loại cháo chua loãng với
+hạt tiêu đen dại, và y phục được đem cho là loại vải thô có tua
+buộc nút. Người phụ trách việc bố thí ấy là một thanh niên tên
 Uất-đa-la (Uttara). Sau khi bố thí, thanh niên ấy hồi hướng: "Nhờ việc bố thí
 này, mong tôi được gặp lại vương tử Pāyāsi ở đời này, không phải
 ở đời khác." Vương tử Pāyāsi nghe được rằng thanh niên Uttara sau
@@ -4951,9 +4950,9 @@ khi bố thí đã hồi hướng như vậy. Vương tử cho gọi thanh niên
 Uttara đến, hỏi có đúng như vậy không. "Đúng vậy, thưa ngài." —
 "Vì sao con lại hồi hướng như vậy? Chẳng lẽ chúng ta không mong
 muốn công đức, không mong đợi kết quả của việc bố thí hay sao?" —
-"Thưa ngài, thức ăn trong lễ bố thí của ngài là loại cơm gạo xấu
-với nước chấm chua — loại mà ngài còn không muốn chạm vào bằng
-chân, huống hồ ăn; y phục là loại vải thô xấu viền bằng vải vụn —
+"Thưa ngài, thức ăn trong lễ bố thí của ngài là loại cháo chua
+loãng với hạt tiêu đen dại — loại mà ngài còn không muốn chạm vào bằng
+chân, huống hồ ăn; y phục là loại vải thô có tua buộc nút —
 loại mà ngài cũng không muốn chạm vào bằng chân, huống hồ mặc.
 Ngài là người tôi yêu mến, kính trọng — làm sao tôi có thể đem
 điều đáng yêu mến ấy hòa lẫn với điều không đáng yêu mến được?" —
@@ -4965,8 +4964,8 @@ vậy.
 #super[35] Rồi vương tử Pāyāsi, vì đã bố thí một cách không cung
 kính, không tự tay bố thí, không thành tâm bố thí, bố thí như vứt
 bỏ đi, nên sau khi thân hoại mạng chung, sinh làm bạn với chư
-thiên cõi Tứ Đại Thiên Vương, vào một cung điện trống trải tên là
-Serissaka (Serīsaka). Còn thanh niên Uttara, người phụ trách việc bố thí ấy,
+thiên cõi Tứ Đại Thiên Vương, vào một cung điện trống trải làm bằng
+gỗ sirisa (serīsaka). Còn thanh niên Uttara, người phụ trách việc bố thí ấy,
 vì đã bố thí một cách cung kính, tự tay bố thí, thành tâm bố thí,
 không bố thí như vứt bỏ đi, nên sau khi thân hoại mạng chung, sinh
 về cõi lành, cõi trời, làm bạn với chư thiên Tam Thập Tam.
@@ -4974,7 +4973,7 @@ về cõi lành, cõi trời, làm bạn với chư thiên Tam Thập Tam.
 #strong[Thiên Tử Pāyāsi]
 
 #super[36] Bấy giờ, Tôn giả Ngưu Chủ (Gavampati) thường đến nghỉ trưa tại
-cung điện trống trải Serīsaka ấy. Thiên tử Pāyāsi đến chỗ Tôn giả
+cung điện trống trải làm bằng gỗ sirisa ấy. Thiên tử Pāyāsi đến chỗ Tôn giả
 Gavampati; đến rồi, đảnh lễ Tôn giả Gavampati, đứng một bên. Tôn
 giả Gavampati hỏi thiên tử Pāyāsi đang đứng đó: "Này hiền giả, ông
 là ai?" — "Bạch Tôn giả, tôi là vương tử Pāyāsi." — "Này hiền giả,
@@ -4990,13 +4989,13 @@ sinh về cõi lành, cõi trời, làm bạn với chư thiên Tam Thập Tam.
 Còn tôi, bạch Tôn giả, vì đã bố thí một cách không cung kính,
 không tự tay bố thí, không thành tâm bố thí, bố thí như vứt bỏ đi,
 nên sau khi thân hoại mạng chung, đã sinh làm bạn với chư thiên
-cõi Tứ Đại Thiên Vương, vào cung điện trống trải Serīsaka này.
+cõi Tứ Đại Thiên Vương, vào cung điện trống trải làm bằng gỗ sirisa này.
 Vậy, bạch Tôn giả Gavampati, xin Tôn giả trở về thế gian loài
 người, báo cho họ biết rằng: 'Hãy bố thí một cách cung kính, hãy
 tự tay bố thí, hãy thành tâm bố thí, đừng bố thí như vứt bỏ đi.
 Vương tử Pāyāsi, vì đã bố thí một cách không cung kính, nên sau
 khi thân hoại mạng chung, đã sinh làm bạn với chư thiên cõi Tứ
-Đại Thiên Vương, vào cung điện trống trải Serīsaka. Còn thanh
+Đại Thiên Vương, vào cung điện trống trải làm bằng gỗ sirisa. Còn thanh
 niên Uttara, người phụ trách việc bố thí của vương tử ấy, vì đã bố
 thí một cách cung kính, nên đã sinh về cõi lành, cõi trời, làm bạn
 với chư thiên Tam Thập Tam.'" Rồi Tôn giả Gavampati trở về thế
@@ -5005,7 +5004,7 @@ kính, hãy tự tay bố thí, hãy thành tâm bố thí, đừng bố thí nh
 vứt bỏ đi. Vương tử Pāyāsi, vì đã bố thí một cách không cung kính,
 không tự tay bố thí, không thành tâm bố thí, bố thí như vứt bỏ đi,
 nên sau khi thân hoại mạng chung, đã sinh làm bạn với chư thiên
-cõi Tứ Đại Thiên Vương, vào cung điện trống trải Serīsaka. Còn
+cõi Tứ Đại Thiên Vương, vào cung điện trống trải làm bằng gỗ sirisa. Còn
 thanh niên Uttara, người phụ trách việc bố thí của vương tử ấy, vì
 đã bố thí một cách cung kính, tự tay bố thí, thành tâm bố thí,
 không bố thí như vứt bỏ đi, nên đã sinh về cõi lành, cõi trời, làm

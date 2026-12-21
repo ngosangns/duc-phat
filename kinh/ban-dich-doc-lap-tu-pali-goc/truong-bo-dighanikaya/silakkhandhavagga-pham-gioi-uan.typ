@@ -391,7 +391,7 @@ kia. Các vị này cũng do ý sinh, nuôi sống bằng hỷ lạc, tự chi�
 lại trong hư không, sống ở cõi đẹp đẽ, tồn tại rất lâu dài.
 
 #super[42] "Vị chúng sinh sinh đến trước tiên ấy nghĩ rằng: 'Ta là Phạm
-thiên, Đại Phạm thiên, đấng toàn năng, không ai chinh phục được, thấy rõ
+thiên, Đại Phạm thiên, đấng chiến thắng, đấng không bị ai chinh phục, thấy rõ
 hết thảy, có quyền năng chi phối, là chúa tể, là đấng sáng tạo, là đấng
 hóa sinh, là bậc tối thượng, là đấng an bài, là đấng tự tại, là cha của
 mọi chúng sinh đã sinh và sẽ sinh. Chính ta đã tạo ra những chúng sinh
@@ -1741,7 +1741,7 @@ xuyên qua vách, qua tường, qua núi không bị chướng ngại, như đi 
 qua hư không; độn thổ, trồi lên khỏi đất như ở trong nước; đi trên
 nước không chìm như đi trên đất liền; ngồi kiết già đi trên hư không
 như chim bay; dùng tay chạm đến mặt trăng, mặt trời vốn có đại uy lực
-như vậy; thân có thể bay đến tận cõi Phạm thiên.
+như vậy; thân có thể vận dụng quyền năng đến tận cõi Phạm thiên.
 
 #super[90] Này Đại vương, cũng như một người thợ gốm khéo léo, với
 đất sét đã nhồi nhuyễn, muốn làm loại đồ gốm nào cũng làm được. Hay
@@ -3576,15 +3576,13 @@ nữa." Tôn giả Kassapa trở thành một vị A-la-hán.
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú tại Xá-vệ (Sāvatthī), trong
 Kỳ Viên, tu viện của trưởng giả Cấp Cô Độc. Lúc bấy giờ, du sĩ
-BỐ-SÁ-BÀ-LÂU (Poṭṭhapāda) đang ở tại giảng đường tranh luận Tinduka, khu vườn một
-mái của bà Ma-li-ca (Mallikā), cùng với đông đảo hội chúng du sĩ, khoảng ba
+BỐ-SÁ-BÀ-LÂU (Poṭṭhapāda) đang ở tại khu vườn một mái của bà Ma-li-ca (Mallikā), nơi có giảng đường tranh luận dưới gốc cây tinduka, cùng với đông đảo hội chúng du sĩ, khoảng ba
 trăm vị. Sáng sớm hôm ấy, Thế Tôn đắp y, mang bát, vào thành Sāvatthī
 khất thực.
 
 #super[2] Thế Tôn nghĩ: "Còn quá sớm để vào thành Sāvatthī khất
-thực; vậy Ta nên đến giảng đường tranh luận Tinduka, khu vườn một
-mái của bà Mallikā, đến chỗ du sĩ Poṭṭhapāda." Rồi Thế Tôn đến giảng
-đường ấy.
+thực; vậy Ta nên đến khu vườn một mái của bà Mallikā, nơi có giảng
+đường tranh luận dưới gốc cây tinduka, đến chỗ du sĩ Poṭṭhapāda." Rồi Thế Tôn đến khu vườn ấy.
 
 #super[3] Lúc bấy giờ, du sĩ Poṭṭhapāda đang ngồi giữa đông đảo hội
 chúng du sĩ, đang ồn ào, lớn tiếng bàn đủ thứ chuyện phù phiếm — như
@@ -3718,7 +3716,7 @@ tưởng khác, bản ngã khác?" — "Này Poṭṭhapāda, vậy ông quan ni
 ngã như thế nào?" — "Bạch Thế Tôn, con quan niệm bản ngã là loại thô
 kệch, có hình sắc, do bốn đại hợp thành, được nuôi dưỡng bằng đoàn
 thực." — "Này Poṭṭhapāda, nếu bản ngã của ông là loại thô kệch như
-vậy, thì tưởng của ông sẽ là một, và bản ngã của ông sẽ là khác. Vì
+vậy, thì tưởng sẽ là một đàng, bản ngã sẽ là một đàng khác. Vì
 bản ngã thô kệch ấy vẫn tồn tại y nguyên, thế mà nơi người ấy, có
 những tưởng khác sinh khởi, có những tưởng khác đoạn diệt. Cần phải
 hiểu theo cách này rằng tưởng là khác, bản ngã là khác."
@@ -3726,15 +3724,15 @@ hiểu theo cách này rằng tưởng là khác, bản ngã là khác."
 #super[13] "Bạch Thế Tôn, con quan niệm bản ngã do ý tạo thành, đầy
 đủ mọi chi thể lớn nhỏ, không thiếu một căn nào." — "Này Poṭṭhapāda,
 nếu bản ngã của ông là loại do ý tạo thành như vậy, thì cũng vậy,
-tưởng của ông sẽ là một, bản ngã của ông sẽ là khác. Vì bản ngã do ý
+tưởng sẽ là một đàng, bản ngã sẽ là một đàng khác. Vì bản ngã do ý
 tạo thành ấy vẫn tồn tại y nguyên, thế mà nơi người ấy, có những
 tưởng khác sinh khởi, có những tưởng khác đoạn diệt. Cần phải hiểu
 theo cách này rằng tưởng là khác, bản ngã là khác."
 
 #super[14] "Bạch Thế Tôn, con quan niệm bản ngã là loại vô sắc, do
 tưởng tạo thành." — "Này Poṭṭhapāda, nếu bản ngã của ông là loại vô
-sắc như vậy, thì cũng vậy, tưởng của ông sẽ là một, bản ngã của ông
-sẽ là khác. Vì bản ngã vô sắc ấy vẫn tồn tại y nguyên, thế mà nơi
+sắc như vậy, thì cũng vậy, tưởng sẽ là một đàng, bản ngã sẽ là một
+đàng khác. Vì bản ngã vô sắc ấy vẫn tồn tại y nguyên, thế mà nơi
 người ấy, có những tưởng khác sinh khởi, có những tưởng khác đoạn
 diệt. Cần phải hiểu theo cách này rằng tưởng là khác, bản ngã là
 khác."
@@ -3744,22 +3742,23 @@ là bản ngã, hay tưởng khác bản ngã khác hay không?" — "Này
 Poṭṭhapāda, thật khó cho ông biết được điều ấy, vì ông có quan điểm
 khác, có kiến giải khác, có sở thích khác, có pháp môn tu tập khác,
 có thầy dạy khác." — "Bạch Thế Tôn, nếu quả thật khó biết vì những
-lý do như vậy, thì thế giới có thường hằng hay không, đó có phải là
-chân lý duy nhất, còn những cái khác đều sai lầm?" — "Này Poṭṭhapāda,
-câu hỏi ấy Ta không trả lời." — "Vậy thế giới không thường hằng...?"
-— "Câu hỏi ấy Ta cũng không trả lời." — "Vậy thế giới có biên giới,
+lý do như vậy, thì sao, bạch Thế Tôn: "Thế giới là thường hằng; chỉ
+điều này là chân lý, còn lại đều sai" — điều ấy thế nào?" — "Này Poṭṭhapāda,
+Ta không tuyên bố điều ấy." — "Vậy thế giới không thường hằng...?"
+— "Ta cũng không tuyên bố điều ấy." — "Vậy thế giới có biên giới,
 không có biên giới; mạng sống và thân xác là một, là khác; Như Lai
 còn tồn tại sau khi chết, không còn tồn tại, vừa còn vừa không, hay
-chẳng còn chẳng không — đó có phải là chân lý duy nhất?" — "Câu hỏi
-ấy Ta cũng không trả lời." — "Vì sao Thế Tôn không trả lời những câu
-hỏi ấy?" — "Này Poṭṭhapāda, những câu hỏi ấy không đem lại lợi ích,
+chẳng còn chẳng không — đó có phải là chân lý duy nhất?" — "Ta cũng
+không tuyên bố điều ấy." — "Vì sao Thế Tôn không tuyên bố những điều
+ấy?" — "Này Poṭṭhapāda, những câu hỏi ấy không đem lại lợi ích,
 không liên quan đến Chánh pháp, không phải là nền tảng của đời sống
 Phạm hạnh, không đưa đến sự nhàm chán, ly tham, đoạn diệt, an tịnh,
-thắng trí, giác ngộ, Niết-bàn — vì vậy Ta không trả lời." — "Vậy Thế
+thắng trí, giác ngộ, Niết-bàn — vì vậy Ta không tuyên bố." — "Vậy Thế
 Tôn có trả lời những câu hỏi nào?" — "Này Poṭṭhapāda, Ta đã trả lời:
+
 Đây là khổ; đây là nguyên nhân của khổ; đây là sự đoạn diệt khổ; đây
-là con đường đưa đến đoạn diệt khổ." — "Vì sao Thế Tôn trả lời những
-câu hỏi ấy?" — "Này Poṭṭhapāda, vì những câu hỏi ấy đem lại lợi ích,
+là con đường đưa đến đoạn diệt khổ." — "Vì sao Thế Tôn tuyên bố những
+điều ấy?" — "Này Poṭṭhapāda, vì những điều ấy đem lại lợi ích,
 liên quan đến Chánh pháp, là nền tảng của đời sống Phạm hạnh, đưa
 đến sự nhàm chán, ly tham, đoạn diệt, an tịnh, thắng trí, giác ngộ,
 Niết-bàn — vì vậy Ta trả lời." — "Đúng vậy, bạch Thế Tôn! Đúng vậy,
@@ -4239,7 +4238,7 @@ hình; xuyên qua vách, qua tường, qua núi không bị chướng ngại, nh
 đi ngang qua hư không; độn thổ, trồi lên khỏi đất như ở trong nước;
 đi trên nước không chìm như đi trên đất liền; ngồi kiết già đi trên
 hư không như chim bay; dùng tay chạm đến mặt trăng, mặt trời; thân
-có thể bay đến tận cõi Phạm thiên — cũng như một người thợ gốm,
+có thể vận dụng quyền năng đến tận cõi Phạm thiên — cũng như một người thợ gốm,
 người thợ ngà, hay người thợ vàng khéo léo, muốn làm loại đồ vật nào
 cũng làm được. Này thanh niên, đó cũng là phần tuệ của vị ấy.
 
@@ -4324,7 +4323,7 @@ thị hiện thần thông, vượt trên khả năng người thường, cho c�
 áo trắng xem."
 
 #super[2] Lần thứ hai, gia chủ tử Kevaṭṭa lại thưa Thế Tôn: "Bạch
-Thế Tôn, con không có ý ép buộc Thế Tôn; nhưng con chỉ muốn thưa:
+Thế Tôn, con không có ý chống đối Thế Tôn; nhưng con chỉ muốn thưa:
 Thành Nāḷandā này giàu mạnh, phồn vinh... Lành thay, xin Thế Tôn hãy
 chỉ định một vị Tỷ-kheo nào đó thị hiện thần thông..." Lần thứ hai,
 Thế Tôn cũng đáp như trước. Lần thứ ba, gia chủ tử Kevaṭṭa lại thưa y
@@ -4342,7 +4341,7 @@ nhiều thân, nhiều thân hợp lại thành một; hiện hình, ẩn hình;
 qua vách, qua tường, qua núi không bị chướng ngại, như đi ngang qua
 hư không; độn thổ, trồi lên khỏi đất như ở trong nước; đi trên nước
 không chìm như đi trên đất liền; ngồi kiết già đi trên hư không như
-chim bay; dùng tay chạm đến mặt trăng, mặt trời; thân có thể bay đến
+chim bay; dùng tay chạm đến mặt trăng, mặt trời; thân có thể vận dụng quyền năng đến
 tận cõi Phạm thiên. Có một người có lòng tin, có tịnh tín, thấy vị
 Tỷ-kheo ấy thị hiện các loại thần thông như vậy. Người ấy kể lại cho
 một người khác không có lòng tin: Thật kỳ diệu, thật hy hữu, oai lực
@@ -4430,7 +4429,7 @@ có chư Thiên cõi Phạm chúng thiên, cao hơn, thù thắng hơn ta; các 
 đường đến cõi Phạm thiên hiện ra trước tâm định tĩnh. Vị ấy đến chỗ
 chư Thiên cõi Phạm chúng thiên, hỏi như trên. Chư Thiên cõi Phạm
 chúng thiên đáp: Này Tỷ-kheo, chúng tôi cũng không biết. Nhưng có
-Đại Phạm thiên — đấng toàn năng, không ai chinh phục được, thấy rõ
+Đại Phạm thiên — đấng chiến thắng, đấng không bị ai chinh phục, thấy rõ
 hết thảy, có quyền năng chi phối, là chúa tể, là đấng sáng tạo, là
 đấng hóa sinh, là bậc tối thượng, là đấng an bài, là đấng tự tại, là
 cha của mọi chúng sinh — cao hơn, thù thắng hơn chúng tôi; ngài có
@@ -4444,7 +4443,7 @@ ra.
 #super[14] "Vị Tỷ-kheo ấy liền đến chỗ Đại Phạm thiên, hỏi: Này hiền
 giả, bốn đại chấm dứt hoàn toàn, không còn dư sót, ở nơi nào? Đại
 Phạm thiên đáp: Này Tỷ-kheo, ta là Phạm thiên, Đại Phạm thiên, đấng
-toàn năng... là cha của mọi chúng sinh. Vị Tỷ-kheo hỏi lại lần thứ
+chiến thắng... là cha của mọi chúng sinh. Vị Tỷ-kheo hỏi lại lần thứ
 hai: Tôi không hỏi ngài có phải là Phạm thiên hay không; tôi chỉ
 hỏi: bốn đại chấm dứt hoàn toàn ở nơi nào? Đại Phạm thiên vẫn đáp y
 như trước. Vị Tỷ-kheo hỏi lại lần thứ ba, y như vậy.
@@ -4472,7 +4471,7 @@ nào?
 thuở xưa, có những thương nhân đi biển mang theo một con chim biết
 tìm bờ, để dùng khi ra khơi bằng thuyền. Khi thuyền không còn thấy
 bờ, họ thả con chim ấy ra. Nó bay về hướng đông, hướng nam, hướng
-tây, hướng bắc, bay lên cao, bay khắp các hướng. Nếu nó thấy được bờ
+tây, hướng bắc, bay lên trên, bay cả các hướng trung gian. Nếu nó thấy được bờ
 ở đâu đó, nó sẽ bay thẳng đến đó luôn; còn nếu không thấy bờ ở đâu
 cả, nó sẽ bay trở về thuyền. Cũng vậy, này Tỷ-kheo, ông đã đi tìm
 kiếm câu trả lời cho câu hỏi này khắp nơi, cho đến tận cõi Phạm
@@ -4509,8 +4508,8 @@ tặng trọn quyền, là tài sản của một Bà-la-môn.
 như sau: "Nếu có Sa-môn hay Bà-la-môn nào chứng đắc được thiện pháp,
 thì sau khi chứng đắc, không nên nói lại cho người khác biết — vì
 người này làm sao có thể làm được gì cho người kia? Cũng như cắt đứt
-gông cùm cũ để rồi lại tự đeo vào một gông cùm mới — ta gọi đó là
-một hành vi tham lam xấu ác. Người này làm sao có thể làm được gì
+gông cùm cũ để rồi lại tự đeo vào một gông cùm mới — ta nói đó là
+kết quả của một hành vi tham lam xấu ác như vậy. Người này làm sao có thể làm được gì
 cho người kia?"
 
 #super[3] Bà-la-môn Lohicca nghe tin: "Sa-môn Cù-đàm (Gotama)... đã đến
@@ -4630,8 +4629,8 @@ khỏi lời dạy của thầy. Vị thầy ấy đáng bị khiển trách nh�
 giả xuất gia vì một mục đích nào đó, nhưng chưa đạt được; vậy mà Tôn
 giả đã thuyết pháp cho các đệ tử trong khi bản thân chưa đạt được
 mục đích ấy. Các đệ tử của Tôn giả không nghe theo, đi lệch khỏi lời
-dạy — cũng như một người đang xa lánh lại cứ đến gần, hay ôm một
-người đang quay mặt đi — ta gọi đó là một hành vi tham lam xấu ác.
+dạy — cũng như một người đang lùi lại cứ tiến tới, hay ôm một
+người đang quay mặt đi — ta nói đó là kết quả của một hành vi tham lam xấu ác như vậy.
 Người này làm sao có thể làm được gì cho người kia? Này Lohicca, đó
 là hạng thầy thứ nhất đáng bị khiển trách ở đời; ai khiển trách hạng
 thầy như vậy, sự khiển trách ấy là đúng thật, chân chính, hợp pháp,
@@ -4646,8 +4645,8 @@ thầy. Vị thầy ấy đáng bị khiển trách như vầy: Tôn giả xuấ
 một mục đích nào đó, nhưng chưa đạt được; vậy mà Tôn giả đã thuyết
 pháp cho các đệ tử trong khi bản thân chưa đạt được mục đích ấy. Các
 đệ tử của Tôn giả lại chịu nghe theo, không đi lệch — cũng như một
-người bỏ bê ruộng của chính mình mà lại đi chăm sóc ruộng của người
-khác — ta gọi đó là một hành vi tham lam xấu ác. Này Lohicca, đó là
+người bỏ bê ruộng của chính mình mà lại đi làm cỏ ruộng của người
+khác — ta nói đó là kết quả của một hành vi tham lam xấu ác như vậy. Này Lohicca, đó là
 hạng thầy thứ hai đáng bị khiển trách ở đời; ai khiển trách hạng
 thầy như vậy, sự khiển trách ấy là đúng thật, chân chính, hợp pháp,
 không đáng chê trách.
@@ -4661,8 +4660,8 @@ khỏi lời dạy của thầy. Vị thầy ấy đáng bị khiển trách nh�
 giả xuất gia vì một mục đích nào đó, và đã đạt được mục đích ấy; vậy
 mà Tôn giả đã thuyết pháp cho các đệ tử, thế nhưng các đệ tử của Tôn
 giả lại không nghe theo, đi lệch khỏi lời dạy — cũng như cắt đứt
-gông cùm cũ để rồi lại tự đeo vào một gông cùm mới — ta gọi đó là
-một hành vi tham lam xấu ác. Người này làm sao có thể làm được gì
+gông cùm cũ để rồi lại tự đeo vào một gông cùm mới — ta nói đó là
+kết quả của một hành vi tham lam xấu ác như vậy. Người này làm sao có thể làm được gì
 cho người kia? Này Lohicca, đó là hạng thầy thứ ba đáng bị khiển
 trách ở đời; ai khiển trách hạng thầy như vậy, sự khiển trách ấy là
 đúng thật, chân chính, hợp pháp, không đáng chê trách. Này Lohicca,

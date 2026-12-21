@@ -115,6 +115,8 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 
 Đợt kế tiếp đọc thêm 125 đoạn: toàn bộ DN 4 (23), DN 8 (25), DN 5 đoạn 1–25; các đoạn 28, 29, 10, 2 của DN 3; 2, 68, 88 của DN 2; 1, 18, 19 của DN 6; 1–3 của DN 7; 7, 15, 30 của DN 10; 9, 35 của DN 13; 26–28 của DN 15; 9, 12 của DN 18; 25 của DN 19; 23–26 của DN 21; 1, 2, 6, 11, 15–17, 20–22 của DN 24; 9 của DN 25; 27 của DN 26; 1, 29–32 của DN 29; 11 của DN 30; 3, 9 của DN 32; 1–3, 6 của DN 33; 1 của DN 34. Cộng với 59 đoạn DN 6, 7, 10 trước đó (có trùng vài đoạn), 33 đoạn DN 31 và 194 đoạn mẫu ban đầu, khoảng 411/1.367 đoạn đã được đọc đối chiếu; còn khoảng 956 đoạn chưa đọc từng câu với Pali.
 
+Đợt kế tiếp đọc toàn bộ 200 đoạn của DN 9 (38), DN 11 (20), DN 12 (17), DN 22 (34), DN 23 (36), DN 27 (30), DN 28 (23) với Pali và Sujato, thêm DN 1 đoạn 42 và DN 10 đoạn 3. Sau đợt này còn khoảng 756/1.367 đoạn chưa đọc từng câu: DN 1 (phần còn lại), 2, 3, 5, 6, 7, 10, 13–21, 24–26, 29–34.
+
 | Vị trí | Vấn đề | Nguồn | Xử lý |
 |---|---|---|---|
 | DN 5 đoạn 5 | Thiếu cuộc du hành ở Magadha cùng khoảng năm trăm Tỷ-kheo | https://suttacentral.net/dn5/pli/ms , https://suttacentral.net/dn5/en/sujato | Bổ sung hai chi tiết theo Pali |
@@ -152,6 +154,31 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 30 đoạn 11 | `khandhe ussado` dịch thành “phần cổ (vai)” | dn30:1.13.5; Sujato “his chest” | Sửa thành “phần ngực” |
 | DN 32 đoạn 9 | Tên Dạ-xoa `Dīgha` bị dịch sai thành “Trường Bộ (Dīgha)” | dn32:10.18; Sujato “Dīgha” | Sửa thành “Dīgha” |
 | Nhiều bài | Khoảng trắng sau gạch nối trong tên phiên âm (Ly- xa, Mạt- la, Tỳ-xá- bà, Câu-xá- bà-đề, Diệm-mâu- na, Tô-vĩ- la, Câu- ly-nhã, Bà-ma -đề-bà, Gia-bà -đề-bà, Thường- già); thiếu phẩy trong “Vô Thượng Sĩ Điều Ngự Trượng Phu”; “Khứ-- nậu-bà-đế”; “hỏi:” đầu đoạn DN 5 | Pali/Sujato tên gốc | Sửa chính tả và dấu câu |
+| DN 9 đoạn 1–2 | “giảng đường tranh luận Tinduka, khu vườn một mái” biến tên cây thành tên giảng đường | https://suttacentral.net/dn9/pli/ms , https://suttacentral.net/dn9/en/sujato (“single-halled monastery ... hedged by pale-moon ebony trees”) | Sửa thành khu vườn một mái có giảng đường dưới gốc cây tinduka |
+| DN 9 đoạn 12–14 | “tưởng của ông sẽ là một, và bản ngã của ông sẽ là khác” dễ hiểu sai là tưởng chỉ có một | `dn9:15.2`, `dn9:16.2`, `dn9:17.2` (`aññā va saññā bhavissati añño atta`) | Sửa thành “tưởng sẽ là một đàng, bản ngã sẽ là một đàng khác” |
+| DN 9 đoạn 15 | Câu hỏi về tà kiến “thế giới thường hằng” bị đổi thành câu hỏi có/không; “không trả lời” thay cho `abyākata` | `dn9:26.1`–`dn9:39.3`; Sujato “not declared” | Nêu nguyên văn tà kiến và dùng “không tuyên bố” |
+| DN 1 đoạn 42; DN 11 đoạn 13–14 | `abhibhu anabhibhuto` dịch “đấng toàn năng” | `dn1:2.5.2`, `dn11:67.3`, `dn11:68.5`; Sujato “the Vanquisher, the Unvanquished” | Sửa thành “đấng chiến thắng, đấng không bị ai chinh phục” |
+| DN 10 đoạn 3; DN 11 đoạn 4 | `kāyena vasaṁ vatteti` dịch “thân có thể bay đến tận cõi Phạm thiên” | `dn10:2.19.8`, `dn11:5.9`; Sujato “wields influence with the body as far as the Brahma realm” | Sửa thành “vận dụng quyền năng đến tận cõi Phạm thiên” |
+| DN 11 đoạn 2 | `na ... dhamsemi` dịch “không có ý ép buộc” | `dn11:2.2`; PTS `dhamsati` = thách thức, xúc phạm; Sujato “I am not teaching you the Dhamma” (dịch lệch) | Sửa thành “không có ý chống đối” |
+| DN 11 đoạn 17 | `anudisaṁ` dịch “khắp các hướng” | `dn11:71.5`; Sujato “intermediate direction” | Sửa thành “cả các hướng trung gian” |
+| DN 12 đoạn 2, 13–15 | `evaṁ sampadamidaṁ ... vadāmi` dịch “ta gọi đó là một hành vi tham lam xấu ác” (mất ý “kết quả”) | `dn12:2.4`, `dn12:16.13`, `dn12:17.9`, `dn12:18.11`; Sujato “That’s the consequence of such a wicked, greedy deed” | Sửa thành “ta nói đó là kết quả của một hành vi tham lam xấu ác như vậy” |
+| DN 12 đoạn 16 | `osakkantiyā vā ussakkeyya` dịch ngược thành “người đang xa lánh lại cứ đến gần” | `dn12:16.12`; Sujato “makes advances on a woman though she pulls away” | Sửa thành “người đang lùi lại cứ tiến tới” |
+| DN 12 đoạn 17 | `niddāyitabbaṁ` dịch “chăm sóc” | `dn12:17.9`; Sujato “weed someone else’s field” | Sửa thành “làm cỏ ruộng” |
+| DN 22 đoạn 24 | “bức rức” (lỗi chính tả) cho `upāyāsa` | `dn22:24.1`; Sujato “distress” | Sửa thành “bức rứt” |
+| DN 23 đoạn 3 | “làm cho ... ngu dại, thiếu hiểu biết tin theo” biến `bāle abyatte` (định ngữ cho người nghe) thành kết quả việc làm | `dn23:2.10`; Sujato “those foolish and incompetent brahmins and householders” | Sửa thành mệnh đề giải thích “— những kẻ ngu dại, thiếu hiểu biết —” |
+| DN 23 đoạn 24, 26, 28, 30 | `tirorājāno` dịch “các vua chư hầu”; `kopa/makkha/palāsa` dịch “lòng tự ái/khoe khoang/bảo thủ” | `dn23:22.2`, `22.7`, `24.2`, `24.6`, `26.2`, `26.7`, `28.2`, `28.7`; Sujato “foreign kings”, “anger, contempt, and spite” | Sửa thành “các vua lân bang”; “sân giận, khinh miệt, ganh tỵ” |
+| DN 23 đoạn 25 | `sannaddhakalāpaṁ` dịch “mặc áo giáp” | `dn23:23.13`; Sujato “armored with a quiver” | Sửa thành “đeo ống tên” |
+| DN 23 đoạn 28 | `yāva agganakhā` dịch “đến cả các ngón chân” | `dn23:25.10`, `25.12`; Sujato “down to his fingernails” | Sửa thành “cho đến tận đầu móng tay” |
+| DN 23 đoạn 29 | `ekantikena jināsi ... pajohissāmi` dịch “chắc chắn bạn sẽ thắng ... làm lễ cầu khấn” | `dn23:27.6`; Sujato “you’ve won it all! ... I will roll them” | Sửa thành “chắc chắn bạn thắng ... gieo thử” |
+| DN 23 đoạn 31 | `sāṇa/sāṇasutta/sāṇi`, `khoma` bị gộp và bỏ sót gai lanh | `dn23:29.7`–`29.34`; Sujato “sunn hemp / thread / cloth”, “flax / linen thread / linen cloth” | Thêm “sợi lanh, chỉ lanh, vải lanh” (khoma/khomasutta/khomadussa) |
+| DN 23 đoạn 33 | `ajelakā` dịch “dê” (mất cừu) | `dn23:30.4`, `30.20`; Sujato “goats and sheep” | Sửa thành “dê và cừu” |
+| DN 23 đoạn 34 | `kaṇājakaṁ bilaṅgadutiyaṁ` dịch “cơm gạo xấu với nước chấm chua”; `guḷavālakāni` dịch “viền bằng vải vụn” | `dn23:32.2`, `32.16`; Sujato “sour gruel with false black pepper”, “rough clothes with knotted fringes” | Sửa thành “cháo chua loãng với hạt tiêu đen dại”, “vải thô có tua buộc nút” |
+| DN 23 đoạn 35–36 | `serīsakaṁ vimānaṁ` (cung điện bằng gỗ sirisa) bị biến thành tên riêng Serissaka | `dn23:32.22`, `33.1`, `33.12`, `33.15`, `34.3`; Sujato “palace of sirisa wood” | Sửa thành “cung điện trống trải làm bằng gỗ sirisa” |
+| DN 27 đoạn 1–2 | “ngoài trời trống” thừa nghĩa cho `abbhokāse` | `dn27:1.4`, `2.1`; Sujato “in the open air” | Bỏ “trống” |
+| DN 27 đoạn 10, 13–14 | “bơ đặc hay sữa đông hảo hạng” cho `sappi ... navanīta` (bơ lỏng/bơ đặc) | `dn27:11.6`, `14.3`, `14.14`; Sujato “ghee or butter” | Sửa thành “bơ lỏng hay bơ đặc hảo hạng” |
+| DN 27 đoạn 13–14 | “giống như một loại nấm”, “loại cây kalambukā” | `dn27:14.2` (`ahicchattako`: nấm lá), `dn27:14.13` (`kalambukā`: trái cây); Sujato “mushroom”, “fruit of the kadam tree” | Sửa thành “nấm lá”, “trái cây kalambukā” |
+| DN 27 đoạn 15–17 | `apadānaṁ` dịch “dấu hiệu bị gặt hái”; `methunaṁ dhammaṁ paṭiseviṁsu` dịch “hành sự giao hợp” | `dn27:16.4`, `16.10`, `17.2`; Sujato “leaving no trace”, “had sex” | Sửa thành “dấu vết gặt hái”, “làm việc giao hợp” |
+| DN 28 đoạn 9 | “vượt qua da, thịt, máu của thân ấy, quan sát đến tận xương” làm nhập hai bước quán; tầng thứ tư thêm “đã đoạn tận, không còn tái sinh” thay vì `appatiṭṭhita` | `dn28:7.6`–`7.19`; Sujato “examine a person’s bones with skin, flesh, and blood”, “not established in either this world or the next” | Sửa thành “vượt qua da, thịt, máu của thân ấy, vị ấy quan sát đến tận xương”; “không còn chỗ đứng ở đời này cũng không còn chỗ đứng ở đời sau” |
 
 Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 3 đoạn 38; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52.
 
@@ -161,5 +188,6 @@ Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc l�
 
 - DN 20 đoạn 5 và các đoạn kệ diễn giải tự do khác vẫn cần đối chiếu toàn văn. DN 17 đoạn 24 và DN 30 đoạn 16 đã sửa các chi tiết nêu trên.
 - DN 19 và DN 33 và DN 34: tôi chỉ đối chiếu 3 đến 4 đoạn mỗi bài với Pali. 90% đoạn của bản AI chưa đọc từng câu với Pali. Cần người đọc Pali kiểm nếu muốn độ tin cậy cao.
+- Sau khi build, `web/lastmod.json` không đổi; không cần tạo lại.
 - vn: DN 34 còn một đoạn đầu lệch nhãn "1" của budsas; giữ nguyên.
 - Sau khi push cần build và deploy lại (không làm trong lượt này). URL pali cũ đã có 301.
