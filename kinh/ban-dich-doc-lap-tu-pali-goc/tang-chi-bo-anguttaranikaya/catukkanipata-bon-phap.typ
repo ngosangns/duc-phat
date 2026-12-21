@@ -2458,11 +2458,11 @@ hữu hành, cùng với song hành.
 
 #super[1] Này các thầy, khi có thân, do nhân duyên thân tư, nội tâm sinh lạc khổ. Này các thầy, khi có lời nói, do nhân duyên khẩu tư, nội tâm sinh lạc khổ. Này các thầy, khi có ý, do nhân duyên ý tư, nội tâm sinh lạc khổ — đều do duyên vô minh.
 
-Này các thầy, chính người ấy tự mình tạo tác thân hành, do duyên ấy nội tâm sinh lạc khổ. Hoặc người khác tạo tác thân hành ấy cho người ấy, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác thân hành với chánh tri, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác thân hành không với chánh tri, do duyên ấy nội tâm sinh lạc khổ.
+Này các thầy, chính người ấy tự mình tạo tác thân hành, do duyên ấy nội tâm sinh lạc khổ. Hoặc người khác tạo tác thân hành ấy cho người ấy, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác thân hành có tỉnh giác, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác thân hành không có tỉnh giác, do duyên ấy nội tâm sinh lạc khổ.
 
-Này các thầy, chính người ấy tự mình tạo tác khẩu hành, do duyên ấy nội tâm sinh lạc khổ. Hoặc người khác tạo tác khẩu hành ấy cho người ấy, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác khẩu hành với chánh tri, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác khẩu hành không với chánh tri, do duyên ấy nội tâm sinh lạc khổ.
+Này các thầy, chính người ấy tự mình tạo tác khẩu hành, do duyên ấy nội tâm sinh lạc khổ. Hoặc người khác tạo tác khẩu hành ấy cho người ấy, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác khẩu hành có tỉnh giác, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác khẩu hành không có tỉnh giác, do duyên ấy nội tâm sinh lạc khổ.
 
-Này các thầy, chính người ấy tự mình tạo tác ý hành, do duyên ấy nội tâm sinh lạc khổ. Hoặc người khác tạo tác ý hành ấy cho người ấy, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác ý hành với chánh tri, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác ý hành không với chánh tri, do duyên ấy nội tâm sinh lạc khổ.
+Này các thầy, chính người ấy tự mình tạo tác ý hành, do duyên ấy nội tâm sinh lạc khổ. Hoặc người khác tạo tác ý hành ấy cho người ấy, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác ý hành có tỉnh giác, do duyên ấy nội tâm sinh lạc khổ. Người ấy tạo tác ý hành không có tỉnh giác, do duyên ấy nội tâm sinh lạc khổ.
 
 Này các thầy, vô minh xen vào trong các pháp ấy. Nhưng chính vì vô minh được ly tham, diệt tận không dư tàn, nên thân ấy không còn — thân vốn là duyên khiến nội tâm sinh lạc khổ; lời nói ấy không còn — lời nói vốn là duyên khiến nội tâm sinh lạc khổ; ý ấy không còn — ý vốn là duyên khiến nội tâm sinh lạc khổ; ruộng ấy không còn; sở y ấy không còn; xứ ấy không còn; nhân duyên ấy không còn — vốn là duyên khiến nội tâm sinh lạc khổ.
 

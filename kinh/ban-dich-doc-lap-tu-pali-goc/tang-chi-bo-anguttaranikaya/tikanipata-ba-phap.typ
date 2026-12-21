@@ -118,7 +118,7 @@ Này các thầy, một Tỷ-kheo có danh tiếng mà thành tựu ba pháp th�
 
 Lại nữa, này các thầy, nơi mà vị vua Sát-đế-lỵ được làm lễ quán đảnh — đây là nơi đáng ghi nhớ thứ hai suốt đời đối với vị ấy.
 
-Lại nữa, này các thầy, nơi mà vị vua Sát-đế-lỵ đã làm lễ quán đảnh chiến thắng trận chiến, đánh bại kẻ thù, rồi ở lại ngay chiến trường ấy — đây là nơi đáng ghi nhớ thứ ba suốt đời đối với vị ấy. Này các thầy, đó là ba nơi đáng ghi nhớ suốt đời đối với một vị vua Sát-đế-lỵ đã làm lễ quán đảnh.
+Lại nữa, này các thầy, nơi mà vị vua Sát-đế-lỵ đã chiến thắng trận chiến, đánh bại kẻ thù, rồi ở lại ngay chiến trường ấy — đây là nơi đáng ghi nhớ thứ ba suốt đời đối với vị ấy. Này các thầy, đó là ba nơi đáng ghi nhớ suốt đời đối với một vị vua Sát-đế-lỵ đã làm lễ quán đảnh.
 
 Cũng vậy, này các thầy, có ba nơi đáng ghi nhớ suốt đời đối với một Tỷ-kheo. Những gì là ba? Này các thầy, nơi mà một Tỷ-kheo cạo bỏ râu tóc, khoác áo cà-sa, xuất gia từ bỏ đời sống gia đình, sống không nhà — đây là nơi đáng ghi nhớ thứ nhất suốt đời đối với vị Tỷ-kheo.
 
@@ -142,11 +142,11 @@ Và này các thầy, thế nào là người không hy vọng? Ở đây, này 
 
 Và này các thầy, thế nào là người có hy vọng? Ở đây, này các thầy, có Tỷ-kheo giữ giới, có thiện pháp. Vị ấy nghe rằng: 'Nghe nói Tỷ-kheo tên như vầy, do đoạn tận các lậu hoặc, đã tự mình chứng ngộ bằng thắng trí ngay trong đời này, chứng đắc và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc.' Vị ấy nghĩ: 'Không biết đến bao giờ ta cũng sẽ do đoạn tận các lậu hoặc, tự mình chứng ngộ bằng thắng trí ngay trong đời này, chứng đắc và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc!' Này các thầy, đây gọi là người có hy vọng.
 
-Và này các thầy, thế nào là người đã hết hy vọng? Ở đây, này các thầy, có Tỷ-kheo là bậc A-la-hán, đã đoạn tận các lậu hoặc. Vị ấy nghe rằng: 'Nghe nói Tỷ-kheo tên như vầy, do đoạn tận các lậu hoặc, đã tự mình chứng ngộ bằng thắng trí ngay trong đời này, chứng đắc và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc.' Nhưng vị ấy không nghĩ: 'Không biết đến bao giờ ta cũng sẽ...!' Vì sao vậy? Này các thầy, vì trước kia khi chưa giải thoát, niềm hy vọng được giải thoát của vị ấy đã lắng dịu — nay đã đạt được rồi. Này các thầy, đây gọi là người đã hết hy vọng. Này các thầy, đó là ba hạng người tồn tại, hiện hữu giữa các Tỷ-kheo."
+Và này các thầy, thế nào là người đã hết hy vọng? Ở đây, này các thầy, có Tỷ-kheo là bậc A-la-hán, đã đoạn tận các lậu hoặc. Vị ấy nghe rằng: 'Nghe nói Tỷ-kheo tên như vầy, do đoạn tận các lậu hoặc, đã tự mình chứng ngộ bằng thắng trí ngay trong đời này, chứng đắc và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc.' Nhưng vị ấy không nghĩ: 'Không biết đến bao giờ ta cũng sẽ do đoạn tận các lậu hoặc, tự mình chứng ngộ bằng thắng trí ngay trong đời này, chứng đắc và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc!' Vì sao vậy? Này các thầy, vì trước kia khi chưa giải thoát, niềm hy vọng được giải thoát của vị ấy đã lắng dịu — nay đã đạt được rồi. Này các thầy, đây gọi là người đã hết hy vọng. Này các thầy, đó là ba hạng người tồn tại, hiện hữu giữa các Tỷ-kheo."
 
 === AN 3.14. Chuyển Luân (Cakkavattisuttaṃ)
 
-#super[1] "Này các thầy, dù là vị vua Chuyển Luân, sống đúng pháp, là vị pháp vương, thì vị ấy cũng không chuyển bánh xe vương quyền mà không có ai làm chuẩn mực." Được nói như vậy, một vị Tỷ-kheo bạch Thế Tôn: "Bạch Thế Tôn, nhưng ai là vua của vị vua Chuyển Luân sống đúng pháp, là vị pháp vương?" Thế Tôn đáp: "Này Tỷ-kheo, đó là Pháp.
+#super[1] "Này các thầy, dù là vị vua Chuyển Luân, sống đúng pháp, là vị pháp vương, thì vị ấy cũng không chuyển bánh xe vương quyền khi không có vua." Được nói như vậy, một vị Tỷ-kheo bạch Thế Tôn: "Bạch Thế Tôn, nhưng ai là vua của vị vua Chuyển Luân sống đúng pháp, là vị pháp vương?" Thế Tôn đáp: "Này Tỷ-kheo, đó là Pháp.
 
 Ở đây, này Tỷ-kheo, vị vua Chuyển Luân sống đúng pháp, là vị pháp vương, nương tựa vào Pháp, tôn kính Pháp, trân trọng Pháp, đề cao Pháp, lấy Pháp làm cờ hiệu, lấy Pháp làm ngọn cờ, lấy Pháp làm bậc tối thượng, sắp đặt sự bảo hộ, che chở, gìn giữ đúng pháp cho người trong hoàng cung.
 
@@ -978,9 +978,9 @@ Hữu vi, núi, tinh cần, \
 
 #super[1] Rồi hai Bà-la-môn già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi, đi đến Thế Tôn; đến rồi, cùng Thế Tôn chào hỏi. Sau khi nói những lời chào hỏi thân thiện, đáng nhớ, họ ngồi xuống một bên. Ngồi một bên, các Bà-la-môn ấy bạch Thế Tôn:
 
-"Tôn giả Cù-đàm (Gotama), chúng tôi là những Bà-la-môn già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; chúng tôi chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương sợ hãi. Xin tôn giả Gotama hãy giáo giới chúng tôi, hãy chỉ dạy chúng tôi, để lâu dài được lợi ích, an lạc."
+"Tôn giả Cù-đàm (Gotama), chúng tôi là những Bà-la-môn già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; chúng tôi chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương cho kẻ sợ hãi. Xin tôn giả Gotama hãy giáo giới chúng tôi, hãy chỉ dạy chúng tôi, để lâu dài được lợi ích, an lạc."
 
-"Đúng vậy, này các Bà-la-môn, các ông già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; các ông chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương sợ hãi. Này các Bà-la-môn, thế gian này bị già, bệnh, chết lôi đi. Khi thế gian bị già, bệnh, chết lôi đi như vậy, sự tự chế về thân, sự tự chế về lời nói, sự tự chế về ý ở đây chính là chỗ nương, là hang ổ, là hòn đảo, là chỗ quy y, là chỗ hướng về cho người đã ra đi.
+"Đúng vậy, này các Bà-la-môn, các ông già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; các ông chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương cho kẻ sợ hãi. Này các Bà-la-môn, thế gian này bị già, bệnh, chết lôi đi. Khi thế gian bị già, bệnh, chết lôi đi như vậy, sự tự chế về thân, sự tự chế về lời nói, sự tự chế về ý ở đây chính là chỗ nương, là hang ổ, là hòn đảo, là chỗ quy y, là chỗ hướng về cho người đã ra đi.
 
 Mạng sống bị lôi đi, thọ mạng chẳng bao lâu, \
 người bị già lôi đi không có chỗ nương; \
@@ -996,9 +996,9 @@ phước mà khi còn sống đã tạo."
 
 #super[1] Rồi hai Bà-la-môn già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi, đi đến Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi một bên, các Bà-la-môn ấy bạch Thế Tôn:
 
-"Tôn giả Cù-đàm (Gotama), chúng tôi là những Bà-la-môn già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; chúng tôi chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương sợ hãi. Xin tôn giả Gotama hãy giáo giới chúng tôi, hãy chỉ dạy chúng tôi, để lâu dài được lợi ích, an lạc."
+"Tôn giả Cù-đàm (Gotama), chúng tôi là những Bà-la-môn già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; chúng tôi chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương cho kẻ sợ hãi. Xin tôn giả Gotama hãy giáo giới chúng tôi, hãy chỉ dạy chúng tôi, để lâu dài được lợi ích, an lạc."
 
-"Đúng vậy, này các Bà-la-môn, các ông già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; các ông chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương sợ hãi. Này các Bà-la-môn, thế gian này bị già, bệnh, chết thiêu đốt. Khi thế gian bị già, bệnh, chết thiêu đốt như vậy, sự tự chế về thân, sự tự chế về lời nói, sự tự chế về ý ở đây chính là chỗ nương, là hang ổ, là hòn đảo, là chỗ quy y, là chỗ hướng về cho người đã ra đi.
+"Đúng vậy, này các Bà-la-môn, các ông già nua, lớn tuổi, cao niên, đã trải nhiều năm, đã đến cuối đời, thọ một trăm hai mươi tuổi; các ông chưa làm điều lành, chưa làm điều thiện, chưa làm chỗ nương cho kẻ sợ hãi. Này các Bà-la-môn, thế gian này bị già, bệnh, chết thiêu đốt. Khi thế gian bị già, bệnh, chết thiêu đốt như vậy, sự tự chế về thân, sự tự chế về lời nói, sự tự chế về ý ở đây chính là chỗ nương, là hang ổ, là hòn đảo, là chỗ quy y, là chỗ hướng về cho người đã ra đi.
 
 Trong ngôi nhà đang cháy, \
 đồ đạc nào mang ra được, \
@@ -1999,7 +1999,7 @@ Này Mahānāma, như vậy Thế Tôn đã nói đến giới của bậc hữu
 
 === AN 3.74. Ni-kiền (Nigaṇṭhasuttaṃ)
 
-#super[1] Một thời Tôn giả A-nan (Ānanda) trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), trong giảng đường có nóc nhọn. Rồi Ly- xa tử (Licchavi) Vô úy (Abhaya) và Licchavi Paṇḍitakumāraka đi đến chỗ Tôn giả Ānanda; sau khi đến, đảnh lễ Tôn giả Ānanda rồi ngồi xuống một bên. Ngồi xuống một bên, Licchavi Abhaya nói với Tôn giả Ānanda: "Bạch Tôn giả, Ni kiền tử (Nigaṇṭha) Ni-kiền-tử (Nāṭaputta) tự nhận là biết tất cả, thấy tất cả, có trí kiến không thiếu sót: 'Khi ta đi, đứng, ngủ hay thức, trí kiến luôn luôn hiện diện liên tục nơi ta.' Ông ấy tuyên bố sự tiêu diệt các nghiệp cũ bằng khổ hạnh, và cắt đứt nhịp cầu bằng cách không làm các nghiệp mới. Như vậy, do nghiệp diệt nên khổ diệt, do khổ diệt nên thọ diệt, do thọ diệt nên tất cả khổ sẽ được tiêu mòn — đó là sự vượt qua nhờ sự tiêu mòn thanh tịnh thấy được ngay trong đời này. Bạch Tôn giả, ở đây Thế Tôn nói thế nào?"
+#super[1] Một thời Tôn giả A-nan (Ānanda) trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), trong giảng đường có nóc nhọn. Rồi Ly- xa tử (Licchavi) Vô úy (Abhaya) và Licchavi Paṇḍitakumāraka đi đến chỗ Tôn giả Ānanda; sau khi đến, đảnh lễ Tôn giả Ānanda rồi ngồi xuống một bên. Ngồi xuống một bên, Licchavi Abhaya nói với Tôn giả Ānanda: "Bạch Tôn giả, Nigaṇṭha Ni-kiền-tử (Nāṭaputta) tự nhận là biết tất cả, thấy tất cả, có trí kiến không thiếu sót: 'Khi ta đi, đứng, ngủ hay thức, trí kiến luôn luôn hiện diện liên tục nơi ta.' Ông ấy tuyên bố sự tiêu diệt các nghiệp cũ bằng khổ hạnh, và cắt đứt nhịp cầu bằng cách không làm các nghiệp mới. Như vậy, do nghiệp diệt nên khổ diệt, do khổ diệt nên thọ diệt, do thọ diệt nên tất cả khổ sẽ được tiêu mòn — đó là sự vượt qua nhờ sự tiêu mòn thanh tịnh thấy được ngay trong đời này. Bạch Tôn giả, ở đây Thế Tôn nói thế nào?"
 
 "Này Abhaya, có ba sự tiêu mòn thanh tịnh này, được Thế Tôn ấy, bậc biết, bậc thấy, A-la-hán, Chánh Đẳng Giác, khéo thuyết, vì sự thanh tịnh của chúng sinh, vì vượt qua sầu than, vì diệt trừ khổ ưu, vì chứng đắc chánh đạo, vì chứng ngộ Niết-bàn. Ba sự ấy là gì?
 
@@ -2907,11 +2907,11 @@ an tịnh, nằm ngủ an lạc.
 
 === AN 3.130. A-na-luật-đà Thứ Hai (Dutiyaanuruddhasuttaṃ)
 
-#super[1] Rồi Tôn giả A-na-luật-đà (Anuruddha) đi đến chỗ Tôn giả Xá-lợi-phất (Sāriputta); đến rồi cùng Tôn giả Sāriputta thăm hỏi nhau. Sau khi nói những lời chào hỏi thân thiện, Tôn giả ngồi một bên. Ngồi một bên, Tôn giả Anuruddha nói với Tôn giả Sāriputta: "Này hiền giả Sāriputta, ở đây tôi với thiên nhãn thanh tịnh siêu nhân nhìn thấy một ngàn thế giới. Tinh tấn của tôi đã được phát khởi, không thụ động; niệm đã được an trú, không thất niệm; thân đã khinh an, không thô cứng; tâm định tĩnh, nhất cảnh. Thế mà tâm tôi vẫn không giải thoát khỏi các lậu hoặc, không còn chấp thủ."
+#super[1] Rồi Tôn giả A-na-luật-đà (Anuruddha) đi đến chỗ Tôn giả Xá-lợi-phất (Sāriputta); đến rồi cùng Tôn giả Sāriputta thăm hỏi nhau. Sau khi nói những lời chào hỏi thân thiện, Tôn giả ngồi một bên. Ngồi một bên, Tôn giả Anuruddha nói với Tôn giả Sāriputta: "Này hiền giả Sāriputta, ở đây tôi với thiên nhãn thanh tịnh siêu nhân nhìn thấy một ngàn thế giới. Tinh tấn của tôi đã được phát khởi, không thụ động; niệm đã được an trú, không thất niệm; thân đã khinh an, không thô cứng; tâm định tĩnh, nhất cảnh. Thế mà tâm tôi vẫn không giải thoát khỏi các lậu hoặc nhờ không chấp thủ."
 
-"Này hiền giả Anuruddha, cái gì hiền giả nghĩ: 'Tôi với thiên nhãn thanh tịnh siêu nhân nhìn thấy một ngàn thế giới' — đó thuộc về mạn nơi hiền giả. Cái gì hiền giả nghĩ: 'Tinh tấn của tôi đã được phát khởi, không thụ động; niệm đã được an trú, không thất niệm; thân đã khinh an, không thô cứng; tâm định tĩnh, nhất cảnh' — đó thuộc về trạo cử nơi hiền giả. Cái gì hiền giả nghĩ: 'Thế mà tâm tôi vẫn không giải thoát khỏi các lậu hoặc, không còn chấp thủ' — đó thuộc về hối quá nơi hiền giả. Lành thay, Tôn giả Anuruddha hãy từ bỏ ba pháp này, không tác ý ba pháp này, hãy hướng tâm đến giới tử."
+"Này hiền giả Anuruddha, cái gì hiền giả nghĩ: 'Tôi với thiên nhãn thanh tịnh siêu nhân nhìn thấy một ngàn thế giới' — đó thuộc về mạn nơi hiền giả. Cái gì hiền giả nghĩ: 'Tinh tấn của tôi đã được phát khởi, không thụ động; niệm đã được an trú, không thất niệm; thân đã khinh an, không thô cứng; tâm định tĩnh, nhất cảnh' — đó thuộc về trạo cử nơi hiền giả. Cái gì hiền giả nghĩ: 'Thế mà tâm tôi vẫn không giải thoát khỏi các lậu hoặc nhờ không chấp thủ' — đó thuộc về hối quá nơi hiền giả. Lành thay, Tôn giả Anuruddha hãy từ bỏ ba pháp này, không tác ý ba pháp này, hãy hướng tâm đến giới bất tử."
 
-Rồi một thời sau, Tôn giả Anuruddha từ bỏ ba pháp ấy, không tác ý ba pháp ấy, hướng tâm đến giới tử. Rồi Tôn giả Anuruddha sống một mình, viễn ly, không phóng dật, nhiệt tâm, tinh cần. Không bao lâu, do mục đích mà các thiện nam tử chánh đáng xuất gia, từ bỏ gia đình, sống không gia đình, vị ấy ngay trong đời này tự mình chứng ngộ bằng thắng trí, chứng đạt và an trú cứu cánh vô thượng của Phạm hạnh ấy. Vị ấy thắng tri: "Sanh đã tận, Phạm hạnh đã thành, việc cần làm đã làm, không còn trở lui trạng thái này nữa." Và Tôn giả Anuruddha trở thành một vị A-la-hán.
+Rồi một thời sau, Tôn giả Anuruddha từ bỏ ba pháp ấy, không tác ý ba pháp ấy, hướng tâm đến giới bất tử. Rồi Tôn giả Anuruddha sống một mình, viễn ly, không phóng dật, nhiệt tâm, tinh cần. Không bao lâu, do mục đích mà các thiện nam tử chánh đáng xuất gia, từ bỏ gia đình, sống không gia đình, vị ấy ngay trong đời này tự mình chứng ngộ bằng thắng trí, chứng đạt và an trú cứu cánh vô thượng của Phạm hạnh ấy. Vị ấy thắng tri: "Sanh đã tận, Phạm hạnh đã thành, việc cần làm đã làm, không còn trở lui trạng thái này nữa." Và Tôn giả Anuruddha trở thành một vị A-la-hán.
 
 === AN 3.131. Che Giấu (Paṭicchannasuttaṃ)
 

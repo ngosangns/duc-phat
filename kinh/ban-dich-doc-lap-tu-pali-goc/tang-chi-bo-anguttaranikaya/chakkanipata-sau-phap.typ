@@ -507,7 +507,7 @@ Bạch Thế Tôn, đó là năm xứ tùy niệm."
 
 #super[1] "Này các thầy, có sáu pháp vô thượng này. Sáu pháp nào? Vô thượng về thấy, vô thượng về nghe, vô thượng về lợi đắc, vô thượng về học, vô thượng về hầu hạ, vô thượng về tùy niệm.
 
-Này các thầy, thế nào là vô thượng về thấy? Ở đây, này các thầy, có người đi xem ngọc voi, đi xem ngọc ngựa, đi xem ngọc ma-ni, hoặc đi xem những thứ cao thấp khác, hoặc đi xem Sa-môn hay Bà-la-môn có tà kiến, hành trì tà hạnh. Này các thầy, thấy ấy là có; Ta không nói là không có. Nhưng này các thầy, thấy ấy là hạ liệt, tầm thường, thuộc phàm phu, không thánh, không liên hệ đến lợi ích, không dẫn đến yếm ly, ly tham, diệt, tịch tịnh, thắng tri, giác ngộ, Niết-bàn. Còn này các thầy, ai đi yết kiến Như Lai hay đệ tử Như Lai, với tín đã an trú, ái đã an trú, hướng nhất hướng, tịnh tín sâu xa — này các thầy, đây là sự thấy vô thượng của các sự thấy, vì sự thanh tịnh của chúng sinh, vì sự vượt qua sầu bi, vì sự diệt tận khổ ưu, vì sự chứng đắc chánh lý, vì sự chứng ngộ Niết-bàn, tức là đi yết kiến Như Lai hay đệ tử Như Lai, với tín đã an trú, ái đã an trú, hướng nhất hướng, tịnh tín sâu xa. Này các thầy, đây gọi là vô thượng về thấy. Như vậy là vô thượng về thấy.
+Này các thầy, thế nào là vô thượng về thấy? Ở đây, này các thầy, có người đi xem voi báu, đi xem ngựa báu, đi xem châu báu, hoặc đi xem những thứ cao thấp khác, hoặc đi xem Sa-môn hay Bà-la-môn có tà kiến, hành trì tà hạnh. Này các thầy, thấy ấy là có; Ta không nói là không có. Nhưng này các thầy, thấy ấy là hạ liệt, tầm thường, thuộc phàm phu, không thánh, không liên hệ đến lợi ích, không dẫn đến yếm ly, ly tham, diệt, tịch tịnh, thắng tri, giác ngộ, Niết-bàn. Còn này các thầy, ai đi yết kiến Như Lai hay đệ tử Như Lai, với tín đã an trú, ái đã an trú, hướng nhất hướng, tịnh tín sâu xa — này các thầy, đây là sự thấy vô thượng của các sự thấy, vì sự thanh tịnh của chúng sinh, vì sự vượt qua sầu bi, vì sự diệt tận khổ ưu, vì sự chứng đắc chánh lý, vì sự chứng ngộ Niết-bàn, tức là đi yết kiến Như Lai hay đệ tử Như Lai, với tín đã an trú, ái đã an trú, hướng nhất hướng, tịnh tín sâu xa. Này các thầy, đây gọi là vô thượng về thấy. Như vậy là vô thượng về thấy.
 
 Vô thượng về nghe là thế nào? Ở đây, này các thầy, có người đi nghe tiếng trống, đi nghe tiếng đàn tỳ-bà, đi nghe tiếng hát, hoặc đi nghe những thứ cao thấp khác, hoặc đi nghe pháp của Sa-môn hay Bà-la-môn có tà kiến, hành trì tà hạnh. Này các thầy, nghe ấy là có; Ta không nói là không có. Nhưng này các thầy, nghe ấy là hạ liệt, tầm thường, thuộc phàm phu, không thánh, không liên hệ đến lợi ích, không dẫn đến yếm ly, ly tham, diệt, tịch tịnh, thắng tri, giác ngộ, Niết-bàn. Còn này các thầy, ai đi nghe pháp của Như Lai hay của đệ tử Như Lai, với tín đã an trú, ái đã an trú, hướng nhất hướng, tịnh tín sâu xa — này các thầy, đây là sự nghe vô thượng của các sự nghe, vì sự thanh tịnh của chúng sinh, vì sự vượt qua sầu bi, vì sự diệt tận khổ ưu, vì sự chứng đắc chánh lý, vì sự chứng ngộ Niết-bàn, tức là đi nghe pháp của Như Lai hay của đệ tử Như Lai, với tín đã an trú, ái đã an trú, hướng nhất hướng, tịnh tín sâu xa. Này các thầy, đây gọi là vô thượng về nghe. Như vậy là vô thượng về thấy, vô thượng về nghe.
 
@@ -536,7 +536,7 @@ chỗ khổ được diệt.
 
 #strong[Tổng thuyết kệ:] Sāmaka, không thối đọa, \
 sợ hãi, Tuyết sơn (Himavanta), tùy niệm; \
-Ma- ha Ca-chiên-diên (Kaccāna), hai kinh thời điểm, \
+Ma-ha Ca-chiên-diên (Kaccāna), hai kinh thời điểm, \
 Ưu đà di (Udāyī), và vô thượng.
 
 == 4. Thiên (Devatāvaggo)

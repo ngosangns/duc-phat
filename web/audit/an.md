@@ -79,4 +79,21 @@ Các khác biệt tên gọi như `Saṃkhitta`/`Saṅkhitta` trước đây và
 
 Ghi chú: các khác biệt như tên Việt hóa, cách viết `Saṃ`/`Saṅ`, các câu kết phẩm, và các đoạn tóm tắt trùng tụng theo mẫu được giữ nguyên. Một số câu văn Pali ngắn hơn bản dịch do giải thích thêm từ ngữ nhưng không làm đảo nghĩa.
 
-Còn lại cần rà: chương 3–11 (1.357 đơn vị), ưu tiên các bài dài thuộc các phẩm có nội dung pháp nghĩa phức tạp (trùng tụng đã phủ phần lớn ở các nhóm viết tắt chưa đọc từng câu). Chưa rà Pali gốc toàn văn.
+## Rà soát theo lô: chương 3–11 (lượt 2026-12-22)
+
+Đã quét tự động toàn bộ 1.357 đơn vị chương 3–11 (Ba Pháp 158, Bốn Pháp 277, Năm Pháp 271, Sáu Pháp 125, Bảy Pháp 101, Tám Pháp 96, Chín Pháp 82, Mười Pháp 211, Mười Một Pháp 36) đối chiếu `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an` và bản Việt: so độ dài, danh sách thuật ngữ, phủ định, hình thức lặp, số mục và tên trong ngoặc. Đọc đối chiếu thủ công chương 3 (158 đơn vị) và các đơn vị bị cờ ở chương 4–11. Nguồn: https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms/sutta/an và https://suttacentral.net/an.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 3.12 | “đã làm lễ quán đảnh chiến thắng trận chiến” thêm việc không có trong `saṅgāmaṃ abhivijinitvā vijitasaṅgamo` | Pāli `an3.12`, Sujato “won victory in battle, establishing himself as foremost in battle” | Sửa thành “đã chiến thắng trận chiến” |
+| 3.13 | Trích dẫn bị rút thành “ta cũng sẽ...!” trong khi Pāli và Sujato nêu đủ nội dung đoạn tận lậu hoặc | Pāli `an3.13:6.6` `kudāssu nāma ahampi āsavānaṁ khayā …pe…`, Sujato mở đủ câu | Khôi phục câu đầy đủ |
+| 3.14 | “không chuyển bánh xe vương quyền mà không có ai làm chuẩn mực” sai `na arājakaṁ cakkaṁ vatteti` (không có vua) | Pāli `an3.14:1.1`, Sujato “does not wield power without having their own king”; đối chiếu AN 5.133 | Sửa thành “khi không có vua” |
+| 3.51, 3.52 | “chưa làm chỗ nương sợ hãi” thiếu đối tượng của `akatabhīruttāṇā` (4 chỗ) | Pāli `an3.51`, `an3.52` `akatabhīruttāṇā`, Sujato “haven’t made a shelter from fear” | Sửa thành “chưa làm chỗ nương cho kẻ sợ hãi” |
+| 3.74, 9.38 | `nigaṇṭho nāṭaputto` bị tách đôi thành “Ni kiền tử (Nigaṇṭha) Ni-kiền-tử (Nāṭaputta)” | Pāli `an3.74:2.1`, `an9.38`, Sujato “Jain ascetic of the Ñātika clan” | Sửa thành “Nigaṇṭha Ni-kiền-tử (Nāṭaputta)” |
+| 3.130 | `nānupādāya āsavehi cittaṁ vimuccati` dịch thành “không giải thoát …, không còn chấp thủ”; `amatāya dhātuyā` dịch thành “giới tử” (2 chỗ) | Pāli `an3.130`, Sujato “not freed from the defilements by not grasping”, “the element of freedom from death” | Sửa thành “không … nhờ không chấp thủ” và “giới bất tử” |
+| 4.171 | `sampajāno / asampajāno` dịch thành “với chánh tri / không với chánh tri” (6 chỗ) | Pāli `an4.171`, Sujato “after deliberation / without deliberation”; quy ước repo: `sampajāna` = tỉnh giác | Sửa thành “có tỉnh giác / không có tỉnh giác” |
+| 6.30 | `hatthiratanaṁ, assaratanaṁ, maṇiratanaṁ` dịch thành “ngọc voi, ngọc ngựa, ngọc ma-ni” | Pāli `an6.30`, Sujato “elephant-treasure, horse-treasure, jewel-treasure” | Sửa thành “voi báu, ngựa báu, châu báu” |
+| 6.30, 10.172 | “Ma- ha Ca-chiên-diên” có khoảng trắng thừa (2 chỗ) | Pāli `mahākaccāna`; quy ước tên phiên âm trong repo | Sửa thành “Ma-ha Ca-chiên-diên” |
+| 7.95, 7.96–7.614 | Bốn hạng Bát-niết-bàn bị dịch sai: `antarāparinibbāyī` → “Trung gian Niết-bàn”, `upahaccaparinibbāyī` → “Tổn hại Niết-bàn”, `asaṅkhāraparinibbāyī` → “Vô hành Niết-bàn”, `sasaṅkhāraparinibbāyī` → “Hữu hành Niết-bàn” | Pāli `an7.95`, `an7.96–7.614`; Sujato “between one life and the next / upon landing / without extra effort / with extra effort”; đối chiếu AN 7.16–7.19 | Sửa theo thuật ngữ AN 7.16–7.19: “Trung Bát-niết-bàn”, “Sinh Bát-niết-bàn”, “Vô Hành Bát-niết-bàn”, “Hữu Hành Bát-niết-bàn” |
+
+Ghi chú: đã giữ cách diễn đạt cứng nhưng không đảo nghĩa, ví dụ “vốn có tánh chết” (AN 4.184). Chưa ghi nhận nghi vấn cần sửa thêm ở mức chắc chắn. Còn lại cần đọc thủ công từng câu các chương 4–11 (1.199 đơn vị), nhất là các bài dài 3.60, 3.65, 3.70, 3.91, 3.100, 3.102, 4.238, 5.49, 5.68, 5.139, 5.196, 7.16–7.19, 7.35, 8.20, 9.36, 10.172, 10.217–10.218, 10.223–10.224; chưa rà Pali gốc toàn văn.
