@@ -112,3 +112,18 @@ Tiếp tục đối chiếu `root/pli/ms/sutta/an`, `translation/en/sujato/sutta
 | 10.20, 10.93, 10.95, 10.96 | “Như Lai không tồn tại cũng không không tồn tại sau khi chết” (10 chỗ) trùng phủ định, khó hiểu cho `neva hoti na na hoti tathāgato paraṁ maraṇā` | Pāli `an10.20`, `an10.93`, `an10.95`, `an10.96`; Sujato “A Realized One neither still exists nor no longer exists after death” | Sửa thành “cũng không phải không tồn tại sau khi chết” |
 
 Ghi chú: các chỗ khác như “Ly- xa”, “Mạt- la”, “Diệm-mâu- na”, “Ni kiền tử” là biến thể tên phiên âm đã có trong toàn repo; không sửa tự ý theo quy ước giữ tên hiện có. Còn lại cần đọc thủ công từng câu phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 2)
+
+Đối chiếu thêm các đơn vị chương 4–11 đã đọc thủ công: 4.114, 4.170–171, 4.198–200, 4.237–238; 5.49, 5.57–58, 5.68, 5.75–76, 5.139, 5.155–157, 5.176–178, 5.192–196, 5.273. Các nhóm còn lại tiếp tục được quét đối chiếu độ dài, số mục, phủ định và thuật ngữ theo `root/pli/ms/sutta/an` và `translation/en/sujato/sutta/an`. Nguồn: https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms/sutta/an và https://suttacentral.net/an.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 5.76 | “đeo túi tên” bỏ mất `dhanu` (cung) trong `dhanukalāpaṃ sannayhitvā`; 10 chỗ | Pāli `an5.76` `asicammaṃ gahetvā dhanukalāpaṃ sannayhitvā`, Sujato “fastens his bow and arrows”; đối chiếu MN 50 dùng “mang theo cung và tên” | Sửa thành “mang theo cung và tên” (10 chỗ) |
+| 5.157 | “xúc chạm” dịch sai `abhisajjati` trong chuỗi `abhisajjati kuppati byāpajjati patitthīyati`; 2 chỗ | Pāli `an5.157:2.2` và các đoạn tương ứng, Sujato “lose their temper, becoming annoyed”; AN 3.25, 3.27 dùng cùng công thức “xúc phạm, nổi giận, sân hận, chống đối” | Sửa thành “xúc phạm” và “không xúc phạm” |
+| 5.178 | “đánh đập, trói buộc, trục xuất, hay xử theo tội danh” dịch sai `hananti vā bandhanti vā pabbājenti vā yathāpaccayaṃ vā karonti`; 11 chỗ | Pāli `an5.178:1.4`, `1.9`, `1.12` và các đoạn tương ứng; Sujato “execute, imprison, or banish them, or do what the case requires”; AN 3.100 dùng “xử theo duyên cớ” cho `yathāpaccayaṃ` | Sửa thành “xử tử, trói buộc, trục xuất, hay xử theo duyên cớ” (11 chỗ) |
+| 5.273–5.285 | “Người cấp y nội: biết y nội đã cấp và chưa cấp” dịch sai `sāṭiyaggāhāpako` (“người cấp y tắm”) | Pāli `an5.273–285:10.1` `Sāṭiyaggāhāpako`, Sujato “allocator of bathing cloths”; Luật Tang dùng “y tắm” cho `sāṭiya` | Sửa thành “Người cấp y tắm: biết y tắm đã cấp và chưa cấp” |
+
+Nghi vấn chưa sửa: 4.114 và 5.139 dịch `bheripaṇavasaṅkhatiṇavaninnādasadda` thành nhiều âm thanh (“tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ, tiếng reo hò” / “tiếng trống, chập chõa, tù và, tiếng reo hò vang dội”), trong khi Sujato ghi “drums, kettledrums, horns, and cymbals”. Cần thống nhất cách dịch `tiṇava` trước khi sửa; ghi nhận, chưa sửa. Các bài 5.176, 5.196, 4.131, 4.136, 4.138, 4.203, 4.205, 4.237–238, 5.49, 5.57–58, 5.68, 5.75, 5.155–156, 5.192–195 đã đối chiếu, không thấy lỗi nghĩa đủ chắc chắn để sửa.
+
+Còn lại cần đọc thủ công từng câu phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.

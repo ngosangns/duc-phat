@@ -211,3 +211,16 @@ test("AN 4-10 reviewed passages keep corrected wording", async () => {
   assert.ok(ten.includes("không tồn tại cũng không phải không tồn tại sau khi chết"));
   assert.ok(!ten.includes("không không tồn tại"));
 });
+
+test("AN 5 reviewed passages keep corrected wording", async () => {
+  const { readFileSync } = await import("node:fs");
+  const five = readFileSync(new URL("../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/pancakanipata-nam-phap.typ", import.meta.url), "utf8");
+  assert.ok(five.includes("thì xúc phạm, nổi giận, sân hận, chống đối"));
+  assert.ok(five.includes("thì không xúc phạm, không nổi giận, không sân hận, không chống đối"));
+  assert.ok(five.includes("chiến sĩ cầm kiếm và khiên, mang theo cung và tên, xông vào trận"));
+  assert.ok(!five.includes("đeo túi tên"));
+  assert.ok(five.includes("xử tử, trói buộc, trục xuất, hay xử theo duyên cớ"));
+  assert.ok(!five.includes("đánh đập, trói buộc"));
+  assert.ok(five.includes("Người cấp y tắm: biết y tắm đã cấp và chưa cấp."));
+  assert.ok(!five.includes("Người cấp y nội"));
+});
