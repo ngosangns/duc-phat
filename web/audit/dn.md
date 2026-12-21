@@ -111,6 +111,10 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 
 Đợt rà theo bài: đã đọc quét 33 đoạn DN 31 với bản Sujato, đối chiếu Pali tại các chỗ được sửa dưới đây. Công cụ `web/scripts/dump-dn-review.py` xuất các đoạn AI và các đoạn Pali/Sujato theo khoảng số do người đọc chọn; số đoạn của hai bản không được giả định là tương ứng. Chưa cộng 33 đoạn này vào tỷ lệ bao phủ cũ vì có thể trùng mẫu; các bài khác vẫn cần đối chiếu đầy đủ từng đoạn.
 
+Đợt tiếp theo đọc quét 59 đoạn DN 6 (19), DN 7 (3) và DN 10 (37) với Sujato, kiểm Pali tại những chỗ được sửa. Những đoạn này có thể trùng các mẫu trước; chưa cộng vào tỷ lệ đối chiếu đầy đủ và vẫn cần soát từng câu các bài còn lại.
+
+Đợt kế tiếp đọc thêm 125 đoạn: toàn bộ DN 4 (23), DN 8 (25), DN 5 đoạn 1–25; các đoạn 28, 29, 10, 2 của DN 3; 2, 68, 88 của DN 2; 1, 18, 19 của DN 6; 1–3 của DN 7; 7, 15, 30 của DN 10; 9, 35 của DN 13; 26–28 của DN 15; 9, 12 của DN 18; 25 của DN 19; 23–26 của DN 21; 1, 2, 6, 11, 15–17, 20–22 của DN 24; 9 của DN 25; 27 của DN 26; 1, 29–32 của DN 29; 11 của DN 30; 3, 9 của DN 32; 1–3, 6 của DN 33; 1 của DN 34. Cộng với 59 đoạn DN 6, 7, 10 trước đó (có trùng vài đoạn), 33 đoạn DN 31 và 194 đoạn mẫu ban đầu, khoảng 411/1.367 đoạn đã được đọc đối chiếu; còn khoảng 956 đoạn chưa đọc từng câu với Pali.
+
 | Vị trí | Vấn đề | Nguồn | Xử lý |
 |---|---|---|---|
 | DN 5 đoạn 5 | Thiếu cuộc du hành ở Magadha cùng khoảng năm trăm Tỷ-kheo | https://suttacentral.net/dn5/pli/ms , https://suttacentral.net/dn5/en/sujato | Bổ sung hai chi tiết theo Pali |
@@ -130,6 +134,24 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 20 đoạn 3, 12–21 | Diễn giải thiếu chính xác: voi do bậc Có Mắt điều phục; A-tu-la sống trong biển; quân Bali gặp Rāhu; sáu lần thêm ý mỗi nhóm chia thành mười; một số chi tiết kệ khác | https://suttacentral.net/dn20/pli/ms , https://suttacentral.net/dn20/en/sujato | Sửa các chi tiết trên và lời kệ ở đoạn 19–21 theo nguồn |
 | DN 30 đoạn 16 | Thêm gân xương, khớp chân và đầu gối thay cho thịt máu, da và phía trên bàn chân | https://suttacentral.net/dn30/pli/ms , https://suttacentral.net/dn30/en/sujato | Sửa theo Pali |
 | DN 31 đoạn 12, 14, 20, 21, 24, 28 | Kệ nợ nần và ngủ ngày sai nghĩa; lặp câu; thiếu tài sản, việc gia đình; đại từ bí mật không rõ; sai vai trò quản lý người giúp việc | https://suttacentral.net/dn31/pli/ms , https://suttacentral.net/dn31/en/sujato | Sửa và bỏ câu lặp |
+| DN 6 đoạn 1; DN 10 đoạn 7 | Lược mất phần mô tả Như Lai chứng ngộ thế giới; DN 10 còn thiếu ý đời tại gia khó sống Phạm hạnh viên mãn | https://suttacentral.net/dn6/pli/ms , https://suttacentral.net/dn6/en/sujato , https://suttacentral.net/dn10/pli/ms , https://suttacentral.net/dn10/en/sujato | Bổ sung theo Pali |
+| DN 10 đoạn 15 | “Tưởng sáng suốt” làm mất ý tưởng về ánh sáng | https://suttacentral.net/dn10/pli/ms , https://suttacentral.net/dn10/en/sujato | Sửa thành “tưởng ánh sáng” |
+| DN 6 đoạn 19; DN 7 đoạn 2–3 | Đảo nghĩa “thích đáng” thành “không nên” ở các mức thiền và trí trước khi lậu hoặc tận | https://suttacentral.net/dn6/pli/ms , https://suttacentral.net/dn6/en/sujato , https://suttacentral.net/dn7/pli/ms , https://suttacentral.net/dn7/en/sujato | Theo bản Pali SuttaCentral, khi lậu hoặc tận mới nói là không thích đáng; bản VRI ghi dị bản phủ định ở một số mức trước đó |
+| DN 2 đoạn 68 | “Tưởng sáng suốt” cho `ālokasaññī` (tưởng ánh sáng) | dn2:68.3; Sujato “perceiving light” | Sửa thành “tưởng ánh sáng” |
+| DN 2 đoạn 88; DN 10 đoạn 30 | “Lấy con rắn ra khỏi cái giỏ” cho `ahiṁ karaṇḍā uddhareyya` (rắn ra khỏi da lột) | dn2:86.7, dn10:2.24.7; Sujato “draw a snake out from its slough” | Sửa thành “khỏi vỏ lột” |
+| DN 3 đoạn 2 | Lược mất phần Như Lai chứng ngộ thế giới và tuyên thuyết cho chư thiên, Ma vương, Phạm thiên, Sa-môn, Bà-la-môn, loài người | dn3:1.4.5, dn3:1.4.6; Sujato | Bổ sung theo Pali |
+| DN 4 đoạn 1, 4; DN 5 đoạn 1; DN 12 đoạn 1; DN 3 đoạn 2 | “Như đất phong của Phạm thiên” cho `brahmadeyyaṁ` (đất vua ban cho Bà-la-môn) | dn3:1.2.1, dn4:1.3, dn5:1.4, dn12:1.3; Sujato “royal park endowed to a brahmin” | Sửa thành “trọn quyền, là tài sản của một Bà-la-môn” |
+| DN 5 đoạn 10 | Thiếu “cả chôn dưới đất lẫn cất trên cao” cho `bhūmigatañca vehāsaṭṭhañca` | dn5:7.8; Sujato “stored above and below ground” | Bổ sung theo Pali |
+| DN 5 đoạn 23, 25 | “Bơ, dầu” thiếu bơ đặc (`sappitelanavanīta`: bơ lỏng, dầu, bơ đặc) | dn5:18.5, dn5:20.9; Sujato “ghee, oil, butter” | Sửa thành “bơ lỏng, dầu, bơ đặc” |
+| DN 13 đoạn 35 | “Rơi vào tuyệt vọng” cho `visāraṁ pāpuṇanti`; “vượt qua an toàn” cho `sukkhataraṁ ... taranti` | dn13:36.2; Sujato “undergo drowning, imagining they are crossing to the dry shore” | Sửa thành “bị chết đuối ... vượt qua tới bờ khô” |
+| DN 13 đoạn 9 | Khoảng trắng sau gạch nối trong tên Vāmadeva, Yamataggi | dn13:13.1 | Sửa thành “Bà-ma-đề-bà”, “Gia-bà-đề-bà” |
+| DN 25 đoạn 9 | “Dùng tay liếm sạch chén bát” cho `hatthāpalekhano` | dn25:8.4; Sujato “lick their hands” | Sửa thành “dùng tay liếm tay cho sạch” |
+| DN 26 đoạn 27 | “Ham muốn, không ăn” cho `icchā, anasanaṁ` | dn26:23.5; Sujato “greed, starvation” | Sửa thành “tham lam, đói kém” |
+| DN 29 đoạn 1; DN 33 đoạn 6 | Tên Ni-kiền-tử chép lặp | dn29:1.3, dn33:1.6.4; Sujato “Jain ascetic of the Ñātika clan” | Gộp thành “Ni-kiền-tử Nāṭaputta (Nigaṇṭha Nāṭaputta)” |
+| DN 29 đoạn 29–32 | Đảo nghĩa `neva attanā samasamaṁ samanupassāmi kuto bhiyyo` thành “không tự thấy mình bằng họ, càng không nói là hơn họ” | dn29:35.11, 36.25, 38.11, 39.17; Sujato “I don’t see any such expositions that are equal to my own, still less superior” | Sửa cả bốn chỗ thành “không thấy có ai sánh bằng Ta, huống chi hơn Ta; trái lại...” |
+| DN 30 đoạn 11 | `khandhe ussado` dịch thành “phần cổ (vai)” | dn30:1.13.5; Sujato “his chest” | Sửa thành “phần ngực” |
+| DN 32 đoạn 9 | Tên Dạ-xoa `Dīgha` bị dịch sai thành “Trường Bộ (Dīgha)” | dn32:10.18; Sujato “Dīgha” | Sửa thành “Dīgha” |
+| Nhiều bài | Khoảng trắng sau gạch nối trong tên phiên âm (Ly- xa, Mạt- la, Tỳ-xá- bà, Câu-xá- bà-đề, Diệm-mâu- na, Tô-vĩ- la, Câu- ly-nhã, Bà-ma -đề-bà, Gia-bà -đề-bà, Thường- già); thiếu phẩy trong “Vô Thượng Sĩ Điều Ngự Trượng Phu”; “Khứ-- nậu-bà-đế”; “hỏi:” đầu đoạn DN 5 | Pali/Sujato tên gốc | Sửa chính tả và dấu câu |
 
 Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 3 đoạn 38; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52.
 

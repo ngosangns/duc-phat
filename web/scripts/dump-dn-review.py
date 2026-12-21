@@ -56,7 +56,7 @@ pli, eng = source(n, 'sc', args.cache), source(n, 'su', args.cache)
 limits = parse_range(args.sc) if args.sc else None
 print('\n## SuttaCentral Pali / Sujato English')
 for key, value in pli.items():
-    section = tuple(map(int, key.split(':', 1)[1].split('.')[:-1]))
+    section = tuple(map(int, key.split(':', 1)[1].split('-', 1)[0].split('.')[:-1]))
     if limits and not limits[0] <= section <= limits[1]:
         continue
     print(f'\n{key} PLI: {value.strip()}\n{key} EN:  {eng.get(key, "").strip()}')

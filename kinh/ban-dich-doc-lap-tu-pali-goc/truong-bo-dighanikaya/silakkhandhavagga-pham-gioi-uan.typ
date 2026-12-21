@@ -1591,7 +1591,7 @@ mặt.
 #super[68] Vị ấy từ bỏ tham ái đối với đời, sống với tâm không còn
 tham ái, gột rửa tâm khỏi tham ái. Từ bỏ sân hận, sống với tâm không
 sân hận, thương xót mọi loài chúng sinh. Từ bỏ hôn trầm thụy miên,
-sống thoát khỏi hôn trầm thụy miên, có tưởng sáng suốt, có chánh niệm
+sống thoát khỏi hôn trầm thụy miên, có tưởng ánh sáng, có chánh niệm
 tỉnh giác. Từ bỏ trạo cử hối quá, sống không trạo cử, nội tâm vắng
 lặng. Từ bỏ nghi ngờ, sống vượt khỏi nghi ngờ, không còn phân vân về
 các thiện pháp.
@@ -1726,7 +1726,7 @@ thiếu một căn nào.
 #super[88] Này Đại vương, cũng như một người rút một cọng lau ra
 khỏi vỏ lau, biết rằng: đây là vỏ, đây là cọng, hai thứ khác nhau,
 nhưng cọng được rút ra từ vỏ. Hay như người rút gươm ra khỏi vỏ gươm.
-Hay như người lấy con rắn ra khỏi cái giỏ. Cũng vậy, với tâm định
+Hay như người lấy con rắn ra khỏi vỏ lột. Cũng vậy, với tâm định
 tĩnh như vậy, Tỷ-kheo hóa hiện từ thân này một thân khác, có hình sắc,
 do ý tạo thành, đầy đủ mọi chi thể. Này Đại vương, đây cũng là một
 quả thiết thực hiện tại của hạnh Sa-môn, thù thắng hơn, vi diệu hơn
@@ -1894,15 +1894,16 @@ Thế Tôn trú trong rừng Icchānaṅgala.
 #super[2] Lúc bấy giờ, Bà-la-môn Phí-già-la-bà-la (Pokkharasāti) đang sống tại
 U-ca-tha (Ukkaṭṭha), một nơi dân cư đông đúc, cỏ cây, nước non, ngũ cốc đầy đủ,
 do vua Ba-tư-nặc (Pasenadi) nước Kosala ban cho làm thái ấp, được vua ban tặng
-trọn quyền như đất phong của Phạm thiên. Bà-la-môn Pokkharasāti nghe
+trọn quyền, là tài sản của một Bà-la-môn. Bà-la-môn Pokkharasāti nghe
 tin: "Sa-môn Cù-đàm (Gotama), dòng họ Thích-ca, đã xuất gia từ bỏ gia tộc
 Thích-ca, đang du hành trong xứ Kosala cùng đại chúng Tỷ-kheo khoảng
 năm trăm vị, đã đến Icchānaṅgala, hiện đang trú trong rừng
 Icchānaṅgala. Tiếng đồn tốt đẹp về Tôn giả Gotama ấy đã vang khắp
 nơi: Đây là Thế Tôn, bậc A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc,
 Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên
-Nhân Sư, Phật, Thế Tôn. Vị ấy tự mình chứng ngộ, rồi tuyên thuyết cho
-thế gian này. Vị ấy thuyết pháp, sơ thiện, trung thiện, hậu thiện,
+Nhân Sư, Phật, Thế Tôn. Vị ấy tự mình chứng ngộ thế giới này cùng
+chư thiên, Ma vương, Phạm thiên, cùng chúng Sa-môn, Bà-la-môn, chư thiên
+và loài người, rồi tuyên thuyết cho người khác. Vị ấy thuyết pháp, sơ thiện, trung thiện, hậu thiện,
 đầy đủ ý nghĩa và văn tự, tuyên thuyết đời sống Phạm hạnh hoàn toàn
 viên mãn, thanh tịnh. Được yết kiến một bậc A-la-hán như vậy quả
 thật là điều tốt lành."
@@ -2273,7 +2274,7 @@ thần của vua hay không?" — "Thưa không, thưa Tôn giả Gotama."
 #super[32] "Cũng vậy, này Ambaṭṭha, những vị ẩn sĩ xưa của các
 Bà-la-môn — những người đã soạn ra các câu chú, truyền lại các câu
 chú, mà ngày nay các Bà-la-môn vẫn tụng đọc, lặp lại, truyền tụng
-đúng như xưa — như Át-tha-ca (Aṭṭhaka), Bà-ma (Vāmaka), Bà-ma -đề-bà (Vāmadeva), Tì-bà-thẩm-sá (Vessāmitta), Gia-bà -đề-bà (Yamataggi),
+đúng như xưa — như Át-tha-ca (Aṭṭhaka), Bà-ma (Vāmaka), Bà-ma-đề-bà (Vāmadeva), Tì-bà-thẩm-sá (Vessāmitta), Gia-bà-đề-bà (Yamataggi),
 Ương-kỳ-la (Aṅgīrasa), Bạt-la-đà-phạn-xà (Bhāradvāja), Bà-tất-sá (Vāseṭṭha), Ca-diếp (Kassapa), Bà-cữu (Bhagu) — dù ông có nói: 'Con
 học thuộc những câu chú ấy' — thì cũng không vì thế mà ông trở thành
 một vị ẩn sĩ, hay đang tu theo con đường của một vị ẩn sĩ. Điều đó
@@ -2424,8 +2425,7 @@ tốt lành."
 thành Chiêm-bà (Campā). Tại đó, Thế Tôn trú bên bờ hồ sen Già-già liên-trì (Gaggarā) ở Campā. Lúc
 bấy giờ, Bà-la-môn CHỦNG ĐỨC (Soṇadaṇḍa) đang sống tại Campā, một nơi dân cư đông
 đúc, cỏ cây, nước non, ngũ cốc đầy đủ, do vua Tần-bà-sa (Bimbisāra) nước Ma-kiệt-đà (Magadha)
-ban cho làm thái ấp, được vua ban tặng trọn quyền như đất phong của
-Phạm thiên.
+ban cho làm thái ấp, được vua ban tặng trọn quyền, là tài sản của một Bà-la-môn.
 
 #super[2] Các gia chủ Bà-la-môn ở Campā nghe tin: "Sa-môn Cù-đàm (Gotama)...
 đã đến Campā, hiện đang trú bên bờ hồ sen Gaggarā. Tiếng đồn tốt đẹp
@@ -2474,8 +2474,8 @@ cầu học chú thuật nơi ngài; ngài lại tuổi cao, niên cao lạp tr�
 không lâu; ngài lại được vua Bimbisāra nước Magadha kính trọng, tôn
 quý, sùng bái; ngài lại được thầy Bà-la-môn Phí-già-la-bà-la (Pokkharasāti) kính trọng,
 tôn quý, sùng bái; ngài lại đang sống tại Campā, một thái ấp do vua
-Bimbisāra ban tặng như đất phong của Phạm thiên — chỉ riêng những lý
-do ấy cũng đủ để ngài không nên đến yết kiến Sa-môn Gotama; trái lại,
+Bimbisāra ban tặng, là tài sản của một Bà-la-môn — chỉ riêng những lý do ấy cũng đủ để ngài không nên
+đến yết kiến Sa-môn Gotama; trái lại,
 chính Sa-môn Gotama mới nên đến yết kiến ngài."
 
 #strong[Bàn Về Đức Hạnh Của Đức Phật]
@@ -2488,7 +2488,7 @@ khiết, dòng dõi trong sạch suốt bảy đời tổ phụ, không ai có t
 trách về huyết thống — chỉ riêng điều ấy cũng đủ để Sa-môn Gotama
 không cần đến yết kiến chúng ta; trái lại, chính chúng ta mới nên đến
 yết kiến Ngài. Sa-môn Gotama đã từ bỏ thân tộc đông đảo mà xuất gia;
-đã từ bỏ nhiều vàng bạc, châu báu, cả chôn giấu lẫn để lộ, mà xuất
+đã từ bỏ nhiều vàng bạc, châu báu, cả chôn dưới đất lẫn cất trên cao, mà xuất
 gia; tuy còn trẻ, tóc còn đen nhánh, đang độ thanh xuân, đã xuất gia
 sống không gia đình ngay từ buổi đầu đời; đã xuất gia dù cha mẹ không
 muốn, nước mắt đầm đìa, than khóc; Ngài đẹp đẽ, khả ái, uy nghi, có
@@ -2719,11 +2719,11 @@ cho Bà-la-môn Soṇadaṇḍa phấn khởi, hoan hỷ, liền đứng dậy r
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn đang du hành trong xứ
 Ma-kiệt-đà (Magadha), cùng với đại chúng Tỷ-kheo đông đảo, khoảng năm trăm vị, đi
-đến một làng Bà-la-môn tên là Khứ-- nậu-bà-đế (Khāṇumata) thuộc xứ Magadha. Tại đó, Thế
+đến một làng Bà-la-môn tên là Khứ-nậu-bà-đế (Khāṇumata) thuộc xứ Magadha. Tại đó, Thế
 Tôn trú tại vườn xoài Ambala (Ambalaṭṭhikā) ở Khāṇumata. Lúc bấy giờ, Bà-la-môn
 CỨU-LA-ĐÀN-ĐẦU (Kūṭadanta) đang sống tại Khāṇumata, một nơi dân cư đông đúc, cỏ cây,
 nước non, ngũ cốc đầy đủ, do vua Tần-bà-sa (Bimbisāra) nước Magadha ban cho làm
-thái ấp, được vua ban tặng trọn quyền như đất phong của Phạm thiên.
+thái ấp, được vua ban tặng trọn quyền, là tài sản của một Bà-la-môn.
 Lúc bấy giờ, Bà-la-môn Kūṭadanta đang chuẩn bị một đại lễ tế sinh: bảy
 trăm con bò đực, bảy trăm con bê đực, bảy trăm con bê cái, bảy trăm
 con dê, bảy trăm con cừu đều đã được cột vào cột tế để dùng trong lễ
@@ -2767,7 +2767,7 @@ Khāṇumata, mong được dự đại lễ tế của Bà-la-môn Kūṭadanta
 Bà-la-môn Kūṭadanta sắp đến yết kiến Sa-môn Gotama, các vị Bà-la-môn
 ấy đến gặp Kūṭadanta.
 
-#super[9] hỏi: "Có phải ngài Kūṭadanta sắp đến yết kiến Sa-môn
+#super[9] Hỏi: "Có phải ngài Kūṭadanta sắp đến yết kiến Sa-môn
 Gotama thật không?" — "Đúng vậy, tôi định đến yết kiến Sa-môn
 Gotama." — "Xin ngài đừng đến yết kiến Sa-môn Gotama. Ngài không nên
 làm như vậy. Nếu ngài đến yết kiến Sa-môn Gotama, danh tiếng của ngài
@@ -2791,7 +2791,7 @@ Gotama mới nên đến yết kiến ngài."
 "Vậy xin quý vị cũng nghe tôi nói, vì sao chính chúng ta mới nên đến
 yết kiến Sa-môn Gotama." Rồi ông kể ra đầy đủ các đức tính của Sa-môn
 Gotama — sinh ra thanh khiết cả hai bên; đã từ bỏ thân tộc đông đảo,
-vàng bạc châu báu mà xuất gia; tuy còn trẻ đã xuất gia sống không gia
+vàng bạc châu báu, cả chôn dưới đất lẫn cất trên cao, mà xuất gia; tuy còn trẻ đã xuất gia sống không gia
 đình; đẹp đẽ, uy nghi; có giới đức, ăn nói khéo léo; là thầy dạy của
 nhiều thầy khác; đã đoạn tận tham dục; chủ trương có nghiệp, có hành
 động; xuất gia từ một gia tộc Sát-đế-lỵ cao quý, giàu có; được người
@@ -2967,8 +2967,8 @@ làm cột tế; không có cỏ dabbha nào bị cắt để rải làm chỗ n
 người phục dịch trong lễ tế — dù là nô bộc, người giúp việc, hay công
 nhân — đều không bị roi vọt hay đe dọa mà làm việc trong nước mắt; ai
 muốn làm thì làm, ai không muốn thì thôi; muốn làm việc gì thì làm
-việc ấy, không muốn thì không làm. Lễ tế ấy chỉ hoàn thành bằng bơ,
-dầu, sữa đông, mật ong, và đường mía mà thôi.
+việc ấy, không muốn thì không làm. Lễ tế ấy chỉ hoàn thành bằng bơ lỏng,
+dầu, bơ đặc, sữa đông, mật ong, và đường mía mà thôi.
 
 #super[24] "Rồi các vị Sát-đế-lỵ chư hầu, các quan đại thần, các
 Bà-la-môn phú hào, các phú thương — mỗi người đều mang theo nhiều của
@@ -2986,7 +2986,7 @@ theo.
 phú hào dựng ở phía tây; các phú thương dựng ở phía bắc. Trong các lễ
 tế phụ ấy cũng vậy, không có con vật nào bị giết hại, không có cây
 nào bị đốn, không có ai bị ép buộc làm việc trong nước mắt; các lễ tế
-ấy cũng chỉ hoàn thành bằng bơ, dầu, sữa đông, mật ong, đường mía. Này
+ấy cũng chỉ hoàn thành bằng bơ lỏng, dầu, bơ đặc, sữa đông, mật ong, đường mía. Này
 Bà-la-môn, như vậy: bốn sự chấp thuận, tám đức tính của vua Mahāvijita,
 bốn đức tính của vị quốc sư, và ba điều suy xét — đó gọi là ba phần
 thành tựu và mười sáu vật dụng của lễ tế."
@@ -3112,7 +3112,12 @@ dòng họ Thích-ca, đã xuất gia từ bỏ gia tộc Thích-ca, hiện đan
 tại Vesālī, trong Đại Lâm, tại giảng đường Trùng Các. Tiếng đồn tốt
 đẹp về Tôn giả Gotama ấy đã vang khắp nơi: Đây là Thế Tôn, bậc
 A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải,
-Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Được
+Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Ngài
+tự mình chứng ngộ thế giới này cùng chư thiên, Ma vương, Phạm thiên,
+cùng chúng Sa-môn, Bà-la-môn, chư thiên và loài người, rồi tuyên thuyết
+cho người khác. Ngài thuyết pháp tốt đẹp ở đoạn đầu, đoạn giữa và đoạn
+cuối, đầy đủ ý nghĩa và văn từ; Ngài trình bày đời sống Phạm hạnh hoàn
+toàn viên mãn, thanh tịnh. Được
 yết kiến một bậc A-la-hán như vậy quả thật là điều tốt lành."
 
 #super[2] Rồi các sứ giả Bà-la-môn ấy đến Đại Lâm, tại giảng đường
@@ -3125,7 +3130,7 @@ tôi sẽ đợi đến khi được thấy Tôn giả Gotama rồi mới đi."
 
 #strong[Chuyện Vương Tử Licchavi Oṭṭhaddha]
 
-#super[3] Vương tử Ly- xa tử (Licchavi) Oṭṭhaddha, cùng với đông đảo tùy tùng
+#super[3] Vương tử Ly-xa tử (Licchavi) Oṭṭhaddha, cùng với đông đảo tùy tùng
 dòng Licchavi, cũng đến Đại Lâm, tại giảng đường Trùng Các, đến chỗ
 Tôn giả Nāgita, đảnh lễ, rồi đứng qua một bên. Đứng một bên, vương tử
 Oṭṭhaddha hỏi Tôn giả Nāgita: "Bạch Tôn giả Nāgita, hiện nay Thế Tôn,
@@ -3253,24 +3258,21 @@ hiền giả Gotama, mạng sống và thân xác là một, hay mạng sống v
 xác là khác nhau?'
 
 #super[19] "Ta đáp: 'Này hiền giả, vậy hãy lắng nghe, khéo tác ý, Ta
-sẽ giảng.' — 'Xin vâng, hiền giả' — hai vị ấy đáp lời. Ta giảng: 'Này
-hiền giả, ở đây, Như Lai xuất hiện ở đời...' — rồi Ta giảng toàn bộ
-tiến trình tu tập, từ việc nghe pháp cho đến đầy đủ giới hạnh, giống
-như đã giảng cho vua Ajātasattu (đoạn 41–63). Này hiền giả, vị
-Tỷ-kheo nào biết như vậy, thấy như vậy — vị ấy có nên nói: mạng sống
-và thân xác là một, hay mạng sống và thân xác là khác nhau, hay
-không? Này hiền giả, vị Tỷ-kheo biết như vậy, thấy như vậy, thì
-không nên nói như vậy. Còn Ta, này hiền giả, Ta biết như vậy, thấy
-như vậy, nhưng Ta không nói: mạng sống và thân xác là một, hay mạng
-sống và thân xác là khác nhau. Rồi tiếp tục, khi vị Tỷ-kheo ấy chứng
-Sơ thiền, Nhị thiền, Tam thiền, Tứ thiền, hướng tâm đến trí biết và
-thấy, cho đến trí đoạn tận các lậu hoặc, biết rõ: 'Sinh đã tận, Phạm
-hạnh đã thành, việc cần làm đã làm xong, không còn trở lui trạng
-thái này nữa' — vị Tỷ-kheo nào biết như vậy, thấy như vậy, cũng
-không nên nói: mạng sống và thân xác là một, hay mạng sống và thân
-xác là khác nhau. Còn Ta, Ta biết như vậy, thấy như vậy, nhưng Ta
-không nói như vậy." Thế Tôn thuyết giảng như vậy. Vương tử Oṭṭhaddha
-hoan hỷ tín thọ lời Thế Tôn dạy.
+sẽ giảng.' — 'Xin vâng, hiền giả' — hai vị ấy đáp lời. Ta giảng về
+Như Lai xuất hiện ở đời và vị Tỷ-kheo thành tựu giới hạnh, rồi chứng
+Sơ thiền. Ta hỏi: 'Vị Tỷ-kheo biết và thấy như vậy, có thích đáng để
+nói rằng mạng sống và thân xác là một, hay là khác nhau chăng?' Với
+vị ấy, nói như vậy là thích đáng. Nhưng Ta biết và thấy như vậy mà
+không nói mạng sống và thân xác là một hay là khác nhau.
+
+"Cũng vậy, khi vị Tỷ-kheo chứng Nhị thiền, Tam thiền, Tứ thiền, rồi
+hướng tâm đến trí biết và thấy, câu hỏi và câu trả lời ấy được nhắc
+lại. Nhưng khi vị ấy đoạn tận các lậu hoặc, biết rõ: 'Sinh đã tận,
+Phạm hạnh đã thành, việc cần làm đã làm xong, không còn trở lui trạng
+thái này nữa', thì với vị biết và thấy như vậy, nói rằng mạng sống và
+thân xác là một hay là khác nhau không còn thích đáng. Ta biết và thấy
+như vậy mà không nói như vậy.'" Thế Tôn thuyết giảng như vậy. Vương
+tử Oṭṭhaddha hoan hỷ tín thọ lời Thế Tôn dạy.
 
 #strong[(Hết Kinh Mahāli — Kinh Thứ Sáu.)]
 
@@ -3284,28 +3286,23 @@ bên, hai vị ấy bạch Thế Tôn: "Thưa hiền giả Cù-đàm (Gotama), m
 xác là một, hay mạng sống và thân xác là khác nhau?"
 
 #super[2] "Này hiền giả, vậy hãy lắng nghe, khéo tác ý, Ta sẽ giảng."
-— "Xin vâng, hiền giả" — hai vị ấy đáp lời. Thế Tôn giảng: "Này hiền
-giả, ở đây, Như Lai xuất hiện ở đời..." — rồi Thế Tôn giảng toàn bộ
-tiến trình tu tập, từ việc nghe pháp cho đến đầy đủ giới hạnh, giống
-như đã giảng cho vua Ajātasattu (đoạn 41–63). Này hiền giả, vị
-Tỷ-kheo nào biết như vậy, thấy như vậy — vị ấy có nên nói: mạng sống
-và thân xác là một, hay mạng sống và thân xác là khác nhau, hay
-không? Này hiền giả, vị Tỷ-kheo biết như vậy, thấy như vậy, thì
-không nên nói như vậy. Còn Ta, này hiền giả, Ta biết như vậy, thấy
-như vậy, nhưng Ta không nói: mạng sống và thân xác là một, hay mạng
-sống và thân xác là khác nhau. Rồi tiếp tục như vậy, khi vị Tỷ-kheo
-ấy chứng Sơ thiền, Nhị thiền, Tam thiền, Tứ thiền — vị ấy cũng không
-nên nói: mạng sống và thân xác là một hay khác nhau. Còn Ta, Ta biết
-như vậy, thấy như vậy, nhưng Ta không nói như vậy.
+— "Xin vâng, hiền giả" — hai vị ấy đáp lời. Thế Tôn giảng về Như Lai
+xuất hiện ở đời và vị Tỷ-kheo thành tựu giới hạnh, rồi chứng Sơ thiền.
+Ngài hỏi: "Vị Tỷ-kheo biết và thấy như vậy, có thích đáng để nói rằng
+mạng sống và thân xác là một, hay là khác nhau chăng?" Với vị ấy, nói
+như vậy là thích đáng. "Nhưng Ta biết và thấy như vậy mà không nói
+mạng sống và thân xác là một hay là khác nhau."
 
-#super[3] Rồi tiếp tục, khi vị Tỷ-kheo ấy hướng tâm đến trí biết và
-thấy, cho đến trí đoạn tận các lậu hoặc, biết rõ: "Sinh đã tận, Phạm
-hạnh đã thành, việc cần làm đã làm xong, không còn trở lui trạng
-thái này nữa" — vị Tỷ-kheo nào biết như vậy, thấy như vậy, cũng
-không nên nói: mạng sống và thân xác là một, hay mạng sống và thân
-xác là khác nhau. Còn Ta, Ta biết như vậy, thấy như vậy, nhưng Ta
-không nói như vậy." Thế Tôn thuyết giảng như vậy. Hai vị xuất gia ấy
-hoan hỷ tín thọ lời Thế Tôn dạy.
+"Cũng vậy, khi vị Tỷ-kheo chứng Nhị thiền, Tam thiền, Tứ thiền, rồi
+hướng tâm đến trí biết và thấy, câu hỏi và câu trả lời ấy được nhắc
+lại.
+
+#super[3] "Khi vị ấy đoạn tận các lậu hoặc, biết rõ: 'Sinh đã tận,
+Phạm hạnh đã thành, việc cần làm đã làm xong, không còn trở lui trạng
+thái này nữa', thì với vị biết và thấy như vậy, nói rằng mạng sống và
+thân xác là một hay là khác nhau không còn thích đáng. Ta biết và thấy
+như vậy mà không nói như vậy." Thế Tôn thuyết giảng như vậy. Hai vị
+xuất gia ấy hoan hỷ tín thọ lời Thế Tôn dạy.
 
 #strong[(Hết Kinh Jāliya — Kinh Thứ Bảy.)]
 
@@ -4054,13 +4051,16 @@ ca ngợi, khuyến khích mọi người an trú vào, là gì?" — "Này than
 niên, ở đây, Như Lai xuất hiện ở đời, là bậc A-la-hán, Chánh Đẳng
 Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều
 Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Như Lai tự mình chứng
-ngộ, rồi tuyên thuyết cho thế gian này. Như Lai thuyết pháp, sơ
+ngộ thế giới này cùng chư thiên, Ma vương, Phạm thiên, cùng chúng
+Sa-môn, Bà-la-môn, chư thiên và loài người, rồi tuyên thuyết. Như Lai thuyết pháp, sơ
 thiện, trung thiện, hậu thiện, đầy đủ ý nghĩa và văn tự, tuyên thuyết
 đời sống Phạm hạnh hoàn toàn viên mãn, thanh tịnh. Người nào nghe
 pháp ấy — có thể là gia chủ, hay con của gia chủ, hay người sinh ra
 trong một gia tộc nào khác — sau khi nghe pháp, khởi lòng tin nơi
 Như Lai, suy nghĩ: Đời sống tại gia thật chật hẹp, đầy bụi bặm; đời
-sống xuất gia thật thênh thang, rộng mở. Vậy ta nên cạo bỏ râu tóc,
+sống xuất gia thật thênh thang, rộng mở. Người sống tại gia khó có thể
+sống Phạm hạnh hoàn toàn viên mãn, thanh tịnh như vỏ ốc được đánh bóng.
+Vậy ta nên cạo bỏ râu tóc,
 khoác áo cà-sa, xuất gia sống không gia đình. Sau đó, người ấy từ bỏ
 tài sản, bà con quyến thuộc ít hay nhiều, xuất gia sống không gia
 đình. Xuất gia rồi, người ấy sống chế ngự theo giới bổn, đầy đủ oai
@@ -4132,7 +4132,7 @@ niệm trước mặt.
 #super[15] "Vị ấy từ bỏ tham ái đối với đời, sống với tâm không còn
 tham ái, gột rửa tâm khỏi tham ái. Từ bỏ sân hận, sống với tâm không
 sân hận, thương xót mọi loài chúng sinh. Từ bỏ hôn trầm thụy miên,
-sống thoát khỏi hôn trầm thụy miên, có tưởng sáng suốt, có chánh
+sống thoát khỏi hôn trầm thụy miên, có tưởng ánh sáng, có chánh
 niệm tỉnh giác. Từ bỏ trạo cử hối quá, sống không trạo cử, nội tâm
 vắng lặng. Từ bỏ nghi ngờ, sống vượt khỏi nghi ngờ, không còn phân
 vân về các thiện pháp.
@@ -4230,7 +4230,7 @@ thanh niên, đó là phần tuệ của vị ấy.
 một thân khác, có hình sắc, do ý tạo thành, đầy đủ mọi chi thể lớn
 nhỏ, không thiếu một căn nào — cũng như một người rút một cọng lau
 ra khỏi vỏ lau, hay rút gươm ra khỏi vỏ gươm, hay lấy con rắn ra
-khỏi cái giỏ. Này thanh niên, đó cũng là phần tuệ của vị ấy.
+khỏi vỏ lột. Này thanh niên, đó cũng là phần tuệ của vị ấy.
 
 #super[31] "Với tâm định tĩnh như vậy, Tỷ-kheo hướng tâm, dẫn tâm
 đến các loại thần thông. Vị ấy chứng được nhiều loại thần thông: một
@@ -4503,7 +4503,7 @@ Câu-tát-la (Kosala), cùng với đại chúng Tỷ-kheo đông đảo, khoả
 đến làng Sa-la-ba-đi-ca (Sālavatikā). Lúc bấy giờ, Bà-la-môn LÔ-HI-GIA (Lohicca) đang sống tại
 Sālavatikā, một nơi dân cư đông đúc, cỏ cây, nước non, ngũ cốc đầy
 đủ, do vua Ba-tư-nặc (Pasenadi) nước Kosala ban cho làm thái ấp, được vua ban
-tặng trọn quyền như đất phong của Phạm thiên.
+tặng trọn quyền, là tài sản của một Bà-la-môn.
 
 #super[2] Lúc bấy giờ, Bà-la-môn Lohicca khởi lên một tà kiến xấu ác
 như sau: "Nếu có Sa-môn hay Bà-la-môn nào chứng đắc được thiện pháp,
@@ -4710,7 +4710,7 @@ Tôn trú ở phía bắc làng Manasākata, trong rừng xoài bên bờ sông
 A-trí-la-phạt-để (Aciravatī).
 
 #super[2] Lúc bấy giờ, có rất nhiều vị đại Bà-la-môn danh tiếng
-đang cư trú tại Manasākata, như Bà-la-môn Thường- già (Caṅkī), Bà-la-môn Đa-lê-xa (Tārukkha),
+đang cư trú tại Manasākata, như Bà-la-môn Thường-già (Caṅkī), Bà-la-môn Đa-lê-xa (Tārukkha),
 Bà-la-môn Phí-già-la-bà-la (Pokkharasāti), Bà-la-môn Sanh Lậu (Jāṇussoni), Bà-la-môn Đạo-đề-da (Todeyya), và
 nhiều vị đại Bà-la-môn danh tiếng khác.
 
@@ -4732,7 +4732,7 @@ Vāseṭṭha.
 gia tộc Sakya, hiện đang trú tại Manasākata, phía bắc làng, trong
 rừng xoài bên bờ sông Aciravatī. Tiếng đồn tốt đẹp về Tôn giả Gotama
 ấy đã vang khắp nơi rằng: Đây là Thế Tôn, bậc A-la-hán, Chánh Đẳng
-Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ Điều
+Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều
 Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Này bạn Bhāradvāja,
 chúng ta hãy đến chỗ Sa-môn Gotama, hỏi ngài về việc này; Sa-môn
 Gotama giải đáp thế nào, chúng ta sẽ ghi nhớ như vậy." Thanh niên
@@ -4797,7 +4797,7 @@ Bà-la-môn tinh thông ba tập Veda, những vị đã soạn ra các bài ch�
 truyền bá các bài chú — mà ngày nay các Bà-la-môn tinh thông ba tập
 Veda vẫn còn tụng đọc, xướng lên, giảng lại đúng như lời cũ, đúng
 như âm điệu cũ đã được truyền dạy — tức là các vị Át-tha-ca (Aṭṭhaka), Bà-ma (Vāmaka),
-Bà-ma -đề-bà (Vāmadeva), Tì-bà-thẩm-sá (Vessāmitta), Gia-bà -đề-bà (Yamataggi), Ương-kỳ-la (Aṅgīrasa), Bhāradvāja, Vāseṭṭha,
+Bà-ma-đề-bà (Vāmadeva), Tì-bà-thẩm-sá (Vessāmitta), Gia-bà-đề-bà (Yamataggi), Ương-kỳ-la (Aṅgīrasa), Bhāradvāja, Vāseṭṭha,
 Ca-diếp (Kassapa), Bà-cữu (Bhagu) — có phải chính các vị ấy cũng từng nói: 'Chúng tôi
 biết điều này, chúng tôi thấy điều này — Phạm thiên ở đâu, Phạm
 thiên hướng nào, Phạm thiên tại nơi nào' hay không?" — "Thưa không,
@@ -5071,9 +5071,7 @@ Veda không được tự tại ấy, thì sau khi thân hoại mạng chung, đ
 sinh cộng trú với Phạm thiên được tự tại — điều ấy không thể có.
 
 #super[35] "Này Vāseṭṭha, như vậy, các Bà-la-môn tinh thông ba tập
-Veda ấy, khi bước xuống, thì bị lún sâu; khi đã lún sâu, thì rơi
-vào tuyệt vọng; mà vẫn tưởng rằng mình đang vượt qua một cách an
-toàn. Do đó, ba tập Veda của các Bà-la-môn còn được gọi là 'vùng
+Veda ấy, khi bước xuống, thì bị lún sâu; khi đã lún sâu, thì bị chết đuối; mà vẫn tưởng rằng mình đang vượt qua tới bờ khô. Do đó, ba tập Veda của các Bà-la-môn còn được gọi là 'vùng
 đất khô cằn của ba tập Veda', được gọi là 'chốn hoang vu của ba
 tập Veda', được gọi là 'tai họa của ba tập Veda'."
 

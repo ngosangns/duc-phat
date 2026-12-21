@@ -52,7 +52,7 @@ bạch Thế Tôn" — các Tỷ-kheo vâng đáp Thế Tôn. Thế Tôn giảng
 Tỳ-bà-thi (Vipassī), bậc A-la-hán, Chánh Đẳng Giác, đã xuất hiện ở đời. Này các
 Tỷ-kheo, cách đây ba mươi mốt kiếp, Thế Tôn Thi-khí (Sikhī), bậc A-la-hán,
 Chánh Đẳng Giác, đã xuất hiện ở đời. Cũng trong kiếp ba mươi mốt
-ấy, này các Tỷ-kheo, Thế Tôn Tỳ-xá- bà (Vessabhū), bậc A-la-hán, Chánh Đẳng
+ấy, này các Tỷ-kheo, Thế Tôn Tỳ-xá-bà (Vessabhū), bậc A-la-hán, Chánh Đẳng
 Giác, đã xuất hiện ở đời. Cũng trong hiền kiếp này, này các
 Tỷ-kheo, Thế Tôn Câu-lâu-tôn (Kakusandha), bậc A-la-hán, Chánh Đẳng Giác, đã xuất
 hiện ở đời. Cũng trong hiền kiếp này, Thế Tôn Câu-na-hàm (Koṇāgamana), bậc
@@ -69,7 +69,7 @@ Này các Tỷ-kheo, nay Ta, bậc A-la-hán, Chánh Đẳng Giác, cũng thuộ
 dòng Sát-đế-lỵ, sinh ra trong gia tộc Sát-đế-lỵ.
 
 #super[6] "Này các Tỷ-kheo, Thế Tôn Vipassī, Thế Tôn Sikhī, và Thế
-Tôn Vessabhū đều mang họ Câu- ly-nhã (Koṇḍañña). Thế Tôn Kakusandha, Thế Tôn
+Tôn Vessabhū đều mang họ Câu-ly-nhã (Koṇḍañña). Thế Tôn Kakusandha, Thế Tôn
 Koṇāgamana, và Thế Tôn Kassapa đều mang họ Kassapa. Này các
 Tỷ-kheo, nay Ta mang họ Cù-đàm (Gotama).
 
@@ -1316,7 +1316,7 @@ thọ lời Thế Tôn dạy.
 
 #strong[Kỹ Nữ Ambapālī]
 
-#super[31] Kỹ nữ Ambapālī nghe tin Thế Tôn đã đến Vesālī, trú tại vườn xoài của mình, liền cho thắng những cỗ xe tốt đẹp, đến chỗ Thế Tôn, đảnh lễ, ngồi xuống một bên. Thế Tôn thuyết pháp khích lệ, làm cho nàng hoan hỷ. Ambapālī liền thưa: "Bạch Thế Tôn, xin Thế Tôn nhận lời thọ trai ngày mai cùng chúng Tỷ-kheo." Thế Tôn im lặng nhận lời. Nàng đảnh lễ, đi vòng quanh theo phía hữu, ra về. Các vị Ly- xa tử (Licchavī) ở Vesālī cũng nghe tin, liền thắng xe đến. Trên đường, họ gặp Ambapālī cho xe chạy tránh né các công tử trẻ theo lối cố ý va chạm trục xe, bánh xe, ách xe. Các vị Licchavī hỏi vì sao nàng làm vậy, nàng đáp vì Thế Tôn đã nhận lời thọ trai của nàng ngày mai. Các vị Licchavī xin mua lại bữa cúng dường ấy với giá một trăm ngàn đồng, nhưng nàng từ chối, dù được dâng cả thành Vesālī. Các vị Licchavī búng ngón tay than: "Chúng ta đã thua cô gái xoài này rồi!" rồi vẫn đến chỗ Thế Tôn. Thấy họ từ xa, Thế Tôn bảo các Tỷ-kheo: "Này các Tỷ-kheo, những ai chưa từng thấy chư thiên cõi Tam thập tam, hãy nhìn hội chúng Licchavī này, xem hội chúng Licchavī này — giống hệt hội chúng chư thiên cõi Tam thập tam." Các vị Licchavī xuống xe, đến đảnh lễ Thế Tôn, ngồi xuống một bên. Thế Tôn thuyết pháp khích lệ họ. Họ thưa: "Bạch Thế Tôn, xin Thế Tôn nhận lời thọ trai ngày mai cùng chúng Tỷ-kheo." Thế Tôn đáp: "Này các Licchavī, Ta đã nhận lời thọ trai ngày mai của kỹ nữ Ambapālī rồi." Các vị Licchavī lại búng ngón tay than thở, rồi hoan hỷ tán thán lời Thế Tôn, đảnh lễ, đi vòng quanh theo phía hữu, ra về.
+#super[31] Kỹ nữ Ambapālī nghe tin Thế Tôn đã đến Vesālī, trú tại vườn xoài của mình, liền cho thắng những cỗ xe tốt đẹp, đến chỗ Thế Tôn, đảnh lễ, ngồi xuống một bên. Thế Tôn thuyết pháp khích lệ, làm cho nàng hoan hỷ. Ambapālī liền thưa: "Bạch Thế Tôn, xin Thế Tôn nhận lời thọ trai ngày mai cùng chúng Tỷ-kheo." Thế Tôn im lặng nhận lời. Nàng đảnh lễ, đi vòng quanh theo phía hữu, ra về. Các vị Ly-xa tử (Licchavī) ở Vesālī cũng nghe tin, liền thắng xe đến. Trên đường, họ gặp Ambapālī cho xe chạy tránh né các công tử trẻ theo lối cố ý va chạm trục xe, bánh xe, ách xe. Các vị Licchavī hỏi vì sao nàng làm vậy, nàng đáp vì Thế Tôn đã nhận lời thọ trai của nàng ngày mai. Các vị Licchavī xin mua lại bữa cúng dường ấy với giá một trăm ngàn đồng, nhưng nàng từ chối, dù được dâng cả thành Vesālī. Các vị Licchavī búng ngón tay than: "Chúng ta đã thua cô gái xoài này rồi!" rồi vẫn đến chỗ Thế Tôn. Thấy họ từ xa, Thế Tôn bảo các Tỷ-kheo: "Này các Tỷ-kheo, những ai chưa từng thấy chư thiên cõi Tam thập tam, hãy nhìn hội chúng Licchavī này, xem hội chúng Licchavī này — giống hệt hội chúng chư thiên cõi Tam thập tam." Các vị Licchavī xuống xe, đến đảnh lễ Thế Tôn, ngồi xuống một bên. Thế Tôn thuyết pháp khích lệ họ. Họ thưa: "Bạch Thế Tôn, xin Thế Tôn nhận lời thọ trai ngày mai cùng chúng Tỷ-kheo." Thế Tôn đáp: "Này các Licchavī, Ta đã nhận lời thọ trai ngày mai của kỹ nữ Ambapālī rồi." Các vị Licchavī lại búng ngón tay than thở, rồi hoan hỷ tán thán lời Thế Tôn, đảnh lễ, đi vòng quanh theo phía hữu, ra về.
 
 #super[32] Sáng hôm sau, kỹ nữ Ambapālī chuẩn bị các món ăn ngon tại vườn của mình, thỉnh Thế Tôn và chúng Tỷ-kheo đến thọ trai, tự tay dâng cúng, làm cho no đủ. Sau khi Thế Tôn thọ trai xong, nàng lấy một chỗ ngồi thấp, ngồi xuống một bên, thưa: "Bạch Thế Tôn, con xin dâng cúng khu vườn này cho chúng Tỷ-kheo có Đức Phật dẫn đầu." Thế Tôn nhận lời, thuyết pháp khích lệ nàng, rồi đứng dậy ra đi. Tại rừng Ambapālī, Thế Tôn cũng thường thuyết giảng về giới, định, tuệ như trên.
 
@@ -1406,7 +1406,7 @@ thọ lời Thế Tôn dạy.
 
 #strong[Pukkusa, Con Trai Dòng Malla]
 
-#super[62] Lúc bấy giờ, Pukkusa, con trai dòng Mạt- la (Malla), đệ tử của A-la-la (Āḷāra) Ca-lâm (Kālāma), đang đi trên đường từ Kusinārā đến Pāvā. Thấy Thế Tôn ngồi dưới một gốc cây, Pukkusa đến đảnh lễ, ngồi xuống một bên, thưa: "Bạch Thế Tôn, thật kỳ diệu thay, các bậc xuất gia an trú trong sự tịch tĩnh! Xưa kia, Āḷāra Kālāma, khi đang đi đường, đã ngồi nghỉ trưa dưới một gốc cây gần đường. Có khoảng năm trăm cỗ xe đi ngang qua rất gần. Một người đi phía sau đoàn xe đến hỏi Āḷāra Kālāma có thấy năm trăm cỗ xe ấy đi qua không. Āḷāra Kālāma đáp không thấy, cũng không nghe tiếng động, tuy vẫn thức, không ngủ, vẫn có tưởng (biết mình đang thức). Nhưng áo của ngài lại phủ đầy bụi. Người ấy kinh ngạc, tán thán sự tịch tĩnh phi thường của bậc xuất gia, rồi bỏ đi."
+#super[62] Lúc bấy giờ, Pukkusa, con trai dòng Mạt-la (Malla), đệ tử của A-la-la (Āḷāra) Ca-lâm (Kālāma), đang đi trên đường từ Kusinārā đến Pāvā. Thấy Thế Tôn ngồi dưới một gốc cây, Pukkusa đến đảnh lễ, ngồi xuống một bên, thưa: "Bạch Thế Tôn, thật kỳ diệu thay, các bậc xuất gia an trú trong sự tịch tĩnh! Xưa kia, Āḷāra Kālāma, khi đang đi đường, đã ngồi nghỉ trưa dưới một gốc cây gần đường. Có khoảng năm trăm cỗ xe đi ngang qua rất gần. Một người đi phía sau đoàn xe đến hỏi Āḷāra Kālāma có thấy năm trăm cỗ xe ấy đi qua không. Āḷāra Kālāma đáp không thấy, cũng không nghe tiếng động, tuy vẫn thức, không ngủ, vẫn có tưởng (biết mình đang thức). Nhưng áo của ngài lại phủ đầy bụi. Người ấy kinh ngạc, tán thán sự tịch tĩnh phi thường của bậc xuất gia, rồi bỏ đi."
 
 #super[63] Thế Tôn hỏi Pukkusa: "Này Pukkusa, ông nghĩ sao, điều nào khó hơn: một người thức, có tưởng, mà không thấy không nghe năm trăm cỗ xe đi qua gần mình; hay một người thức, có tưởng, mà không thấy không nghe được, ngay giữa lúc trời mưa to, sấm chớp vang rền, sét đánh liên hồi?" Pukkusa đáp: "Bạch Thế Tôn, so với năm trăm hay cả ngàn cỗ xe, điều khó hơn chính là không thấy không nghe được giữa lúc sấm sét như vậy." Thế Tôn kể: "Này Pukkusa, một thời Ta trú tại A-tu-ma (Ātumā), trong một nhà chứa rơm. Lúc ấy trời mưa to, sấm chớp vang rền, sét đánh chết hai anh em nông dân cùng bốn con bò gần đó. Đông người kéo đến xem. Lúc ấy Ta đang đi kinh hành ngoài cửa nhà chứa rơm. Có một người từ đám đông đến hỏi Ta có biết chuyện gì xảy ra không. Ta đáp không thấy, không nghe tiếng sét, tuy vẫn thức, có tưởng. Người ấy kinh ngạc, tán thán sự tịch tĩnh phi thường của bậc xuất gia, đảnh lễ rồi ra về." Nghe vậy, Pukkusa thưa: "Bạch Thế Tôn, lòng tin của con nơi Āḷāra Kālāma, nay con xin thổi bay theo cơn gió lớn, cuốn trôi theo dòng nước xiết. Thật vi diệu thay, bạch Thế Tôn... Con xin quy y Thế Tôn, quy y Pháp, quy y Tăng. Xin Thế Tôn nhận con làm cư sĩ, từ nay cho đến trọn đời, con xin quy y."
 
@@ -1539,7 +1539,7 @@ thọ lời Thế Tôn dạy.
 === 17. KINH ĐẠI THIỆN KIẾN VƯƠNG (Mahāsudassanasuttaṃ)
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú tại Câu-thi-na (Kusinārā), trong
-khu rừng sālā của dòng họ Mạt- la (Malla) ở Upavattana, giữa hai cây sālā song thọ, vào lúc
+khu rừng sālā của dòng họ Mạt-la (Malla) ở Upavattana, giữa hai cây sālā song thọ, vào lúc
 sắp nhập Niết-bàn. Bấy giờ, tôn giả A-nan (Ānanda) đi đến chỗ Thế Tôn, đảnh
 lễ Thế Tôn, rồi ngồi xuống một bên. Ngồi xuống một bên rồi, tôn giả
 Ānanda bạch Thế Tôn: "Bạch Thế Tôn, xin Thế Tôn đừng nhập Niết-bàn
@@ -1558,7 +1558,7 @@ nhỏ bé, thành hoang vu, thành ở nơi hẻo lánh'!"
 Này Ānanda, thuở xưa có một vị vua tên là Đại Thiện Kiến (Mahāsudassana), một vị
 Sát-đế-lỵ đã làm lễ quán đảnh lên ngôi, đã chinh phục bốn phương,
 đất nước vững bền. Này Ānanda, chính nơi đây, chỗ Kusinārā này, thuở
-ấy là kinh đô Câu-xá- bà-đề (Kusāvatī) của vua Mahāsudassana — dài mười hai do-tuần
+ấy là kinh đô Câu-xá-bà-đề (Kusāvatī) của vua Mahāsudassana — dài mười hai do-tuần
 từ đông sang tây, rộng bảy do-tuần từ bắc xuống nam. Này Ānanda,
 kinh đô Kusāvatī phồn vinh, sung túc, dân cư đông đúc, chen chúc,
 được mùa no đủ — cũng như kinh đô A-la-ca-man-đa (Āḷakamandā) của chư thiên vốn phồn
@@ -2070,7 +2070,7 @@ sự tịch tịnh ấy mới là an lạc."
 
 === 18. KINH XA-NI-SA (Janavasabhasuttaṃ)
 
-#super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú tại Nha-đi-ca (Ñātika), trong ngôi nhà gạch (Giñjakāvasatha). Lúc bấy giờ, Thế Tôn thường tuyên bố nơi tái sinh của những đệ tử tại gia đã qua đời ở khắp các vùng chung quanh — tại Ca-thi (Kāsi), Câu-tát-la (Kosala), Bạt-kỳ (Vajji), Mạt- la (Malla), Chi-đề (Ceti), Vaṃsa, Câu-lâu (Kuru), Ban-giá-la (Pañcāla), Bà-sá-la (Maccha), Sūrasena — rằng: "Vị này sinh nơi kia, vị kia sinh nơi này." Hơn năm mươi đệ tử tại gia người Ñātika đã qua đời, do đoạn trừ năm hạ phần kết sử, được sinh hóa sanh, nhập Niết-bàn ngay tại nơi ấy, không còn trở lại đời này. Hơn chín mươi vị, do đoạn trừ ba kết sử, do tham sân si mỏng nhẹ, là vị Nhất Lai, sẽ trở lại đời này một lần nữa rồi chấm dứt khổ đau. Hơn năm trăm vị, do đoạn trừ ba kết sử, là vị Dự Lưu, không còn rơi vào đọa xứ, chắc chắn hướng đến giác ngộ.
+#super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú tại Nha-đi-ca (Ñātika), trong ngôi nhà gạch (Giñjakāvasatha). Lúc bấy giờ, Thế Tôn thường tuyên bố nơi tái sinh của những đệ tử tại gia đã qua đời ở khắp các vùng chung quanh — tại Ca-thi (Kāsi), Câu-tát-la (Kosala), Bạt-kỳ (Vajji), Mạt-la (Malla), Chi-đề (Ceti), Vaṃsa, Câu-lâu (Kuru), Ban-giá-la (Pañcāla), Bà-sá-la (Maccha), Sūrasena — rằng: "Vị này sinh nơi kia, vị kia sinh nơi này." Hơn năm mươi đệ tử tại gia người Ñātika đã qua đời, do đoạn trừ năm hạ phần kết sử, được sinh hóa sanh, nhập Niết-bàn ngay tại nơi ấy, không còn trở lại đời này. Hơn chín mươi vị, do đoạn trừ ba kết sử, do tham sân si mỏng nhẹ, là vị Nhất Lai, sẽ trở lại đời này một lần nữa rồi chấm dứt khổ đau. Hơn năm trăm vị, do đoạn trừ ba kết sử, là vị Dự Lưu, không còn rơi vào đọa xứ, chắc chắn hướng đến giác ngộ.
 
 #super[2] Các đệ tử tại gia người Ñātika nghe được rằng Thế Tôn tuyên bố như vậy về những người đã qua đời ở khắp các vùng — Kāsi, Kosala, Vajji, Malla, Ceti, Vaṃsa, Kuru, Pañcāla, Maccha, Sūrasena — nói rằng vị này sinh nơi kia, vị kia sinh nơi này; hơn năm mươi vị nhập Niết-bàn ngay tại đó, không còn trở lại; hơn chín mươi vị là Nhất Lai; hơn năm trăm vị là Dự Lưu. Nghe vậy, các đệ tử tại gia người Ñātika hoan hỷ, phấn khởi, tràn đầy hỷ lạc.
 
@@ -2240,7 +2240,7 @@ quá khứ, cũng không thấy hiện nay, ngoại trừ Thế Tôn.
 
 "'Lại nữa, Thế Tôn đã khéo tuyên bố cho các đệ tử con đường đưa đến
 Niết-bàn, khiến con đường ấy và Niết-bàn hòa hợp với nhau, như nước
-sông Hằng (Gaṅgā) hòa hợp với nước sông Diệm-mâu- na (Yamunā). Một vị Đạo Sư tuyên bố con
+sông Hằng (Gaṅgā) hòa hợp với nước sông Diệm-mâu-na (Yamunā). Một vị Đạo Sư tuyên bố con
 đường đưa đến Niết-bàn hòa hợp như vậy, chúng ta chưa từng thấy
 trong quá khứ, cũng không thấy hiện nay, ngoại trừ Thế Tôn.
 
@@ -2497,14 +2497,14 @@ Reṇu, phân chia đất đai ấy thành bảy phần đồng đều, mỗi ph
 một thành lũy làm trung tâm. Ở giữa là lãnh địa của vua Reṇu."
 
 #super[17] Bảy đô thành ấy là: Nại-đa-bố-la (Dantapura) của xứ Ca-lăng-giới (Kaliṅga), Potana của
-xứ Ma-thấp-na-ka (Assaka), Ma-hi-sa-đi (Māhissati) của xứ Ương-đế-na (Avanti), Roruka của xứ Tô-vĩ- la (Sovīra), Di-tát-la (Mithilā)
+xứ Ma-thấp-na-ka (Assaka), Ma-hi-sa-đi (Māhissati) của xứ Ương-đế-na (Avanti), Roruka của xứ Tô-vĩ-la (Sovīra), Di-tát-la (Mithilā)
 của xứ Vi-đề-ha (Videha), Chiêm-bà (Campā) được xây dựng tại xứ Ương-già (Aṅga), và Ba-la-nại (Bārāṇasī) của xứ
 Ca-thi (Kāsi) — tất cả đều do Govinda quy hoạch, xây dựng.
 
 #super[18] "Sáu vị Sát-đế-lỵ ấy, được phần đất của mình, đều hoan
 hỷ, mãn nguyện: 'Điều chúng ta mong ước, khao khát, nhắm đến, cầu
 mong, nay đã đạt được!' [Có kệ tóm tắt tên bảy vị vua:] Phá Oan vương (Sattabhū),
-Phạm Thi (Brahmadatta), Tỳ-xá- bà (Vessabhū), Minh Ái vương (Bharata), Reṇu, và hai vị cùng tên Dhataraṭṭha
+Phạm Thi (Brahmadatta), Tỳ-xá-bà (Vessabhū), Minh Ái vương (Bharata), Reṇu, và hai vị cùng tên Dhataraṭṭha
 — đó là bảy vị vua đã gánh vác vương quyền khi ấy.
 
 #strong[(Hết tụng phần thứ nhất.)]
@@ -2948,7 +2948,7 @@ tiến đến khu rừng họp chúng.
 
 #super[11] "Kế đến, các Nāga từ Nāgasā, từ Tỳ-xá-ly (Vesāli) cùng dòng Tacchaka, các Nāga
 dòng Kambala và Assatara, dòng Ba-da-ga (Pāyāga) cùng thân quyến cũng đến; các
-Nāga dòng Diệm-mâu- na (Yāmuna) và Dhataraṭṭha danh tiếng cũng đến; Nāga vương
+Nāga dòng Diệm-mâu-na (Yāmuna) và Dhataraṭṭha danh tiếng cũng đến; Nāga vương
 Erāvaṇa vĩ đại cũng đã đến khu rừng họp chúng. Những loài chim thần
 Supaṇṇa (Kim-xí-điểu) — loài chim trời có mắt trong sáng, thường bắt
 các Nāga vương mang đi — cũng bay đến, hạ xuống giữa khu rừng ấy.

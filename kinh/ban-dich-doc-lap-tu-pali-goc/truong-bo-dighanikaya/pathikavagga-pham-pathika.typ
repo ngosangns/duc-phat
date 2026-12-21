@@ -22,7 +22,7 @@ _Trạng thái: đã dịch 11/11 kinh (kinh 24–34); đã trọn tập._
 
 === 24. KINH BA-LÊ (Pāthikasuttaṃ)
 
-#super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú giữa dân Mạt- la (Malla), tại
+#super[1] Tôi nghe như vầy. Một thời, Thế Tôn trú giữa dân Mạt-la (Malla), tại
 A-dật-di (Anupiya), một thị trấn của dân Malla. Rồi vào buổi sáng, Thế Tôn đắp
 y, mang bát, vào Anupiya khất thực. Thế Tôn nghĩ: "Còn quá sớm để đi
 khất thực ở Anupiya. Ta hãy đến tinh xá của du sĩ Bhaggavagotta, đến
@@ -35,7 +35,7 @@ dịp đến đây. Xin Thế Tôn ngồi, chỗ ngồi đã được soạn s�
 ngồi xuống chỗ đã soạn sẵn. Du sĩ Bhaggavagotta lấy một chỗ ngồi
 thấp khác, ngồi xuống một bên. Ngồi xuống một bên, du sĩ Bhaggavagotta
 thưa với Thế Tôn: "Bạch Thế Tôn, mấy ngày trước, Thiện Tịnh (Sunakkhatta), con
-trai dòng Ly- xa tử (Licchavi), đến chỗ con, thưa: 'Này Bhaggava, tôi đã từ bỏ
+trai dòng Ly-xa tử (Licchavi), đến chỗ con, thưa: 'Này Bhaggava, tôi đã từ bỏ
 Thế Tôn rồi. Tôi không còn sống hướng về Thế Tôn nữa.' Bạch Thế Tôn,
 có đúng như Sunakkhatta, con trai dòng Licchavi, đã nói vậy không?"
 — "Đúng như vậy, này Bhaggava, đúng như Sunakkhatta, con trai dòng
@@ -807,8 +807,7 @@ hạnh đoạn trừ nhiễm ô, lấy khổ hạnh đoạn trừ nhiễm ô là
 chặt với khổ hạnh đoạn trừ nhiễm ô. Bạch Thế Tôn, thế nào là khổ hạnh
 đoạn trừ nhiễm ô được thành tựu đầy đủ, thế nào là chưa được thành
 tựu đầy đủ?" Thế Tôn đáp: "Này Nigrodha, đây là trường hợp: có người
-tu khổ hạnh sống lõa thể, không theo khuôn phép, dùng tay liếm sạch
-chén bát; không chịu ai gọi 'xin lại đây', không chịu ai gọi 'xin
+tu khổ hạnh sống lõa thể, không theo khuôn phép, dùng tay liếm tay cho sạch; không chịu ai gọi 'xin lại đây', không chịu ai gọi 'xin
 đứng lại đó'; không nhận thức ăn đem đến, không nhận thức ăn làm
 riêng cho mình, không nhận lời mời; không nhận từ miệng nồi, không
 nhận từ miệng chảo; không nhận nơi ngưỡng cửa, không nhận nơi khoảng
@@ -1640,7 +1639,7 @@ mươi ngàn năm, các cô gái năm trăm tuổi mới có thể lấy chồng
 #strong[Vua Saṅkha Xuất Hiện]
 
 #super[27] "Này các Tỷ-kheo, khi loài người sống tám mươi ngàn
-năm, sẽ có ba loại bệnh: ham muốn, không ăn, và già. Này các
+năm, sẽ có ba loại bệnh: tham lam, đói kém, và già. Này các
 Tỷ-kheo, khi loài người sống tám mươi ngàn năm, cõi Diêm-phủ-đề (Jambudīpa) này
 sẽ trở nên giàu có, phồn thịnh, các làng mạc, thị trấn, kinh đô sẽ
 liền kề nhau như tiếng gà gáy vang từ nơi này sang nơi khác. Này
@@ -2290,7 +2289,7 @@ Vedhaññā, trong khu vườn xoài của họ, nơi lâu đài (Pāsāda).
 
 #strong[Nigaṇṭha Nāṭaputta Qua Đời]
 
-Lúc bấy giờ, Ni kiền tử (Nigaṇṭha) Ni-kiền-tử (Nāṭaputta) vừa mới qua đời tại Ba-vã (Pāvā). Sau khi ông
+Lúc bấy giờ, Ni-kiền-tử Nāṭaputta (Nigaṇṭha Nāṭaputta) vừa mới qua đời tại Ba-vã (Pāvā). Sau khi ông
 qua đời, các đệ tử Nigaṇṭha chia rẽ thành hai phe, sinh tranh chấp,
 cãi vã, tranh luận, dùng lời như gươm đâm nhau: "Ông không hiểu giáo
 pháp này, tôi mới hiểu giáo pháp này! Sao ông có thể hiểu giáo pháp
@@ -2817,9 +2816,8 @@ chủ trương: 'Tự ngã và thế giới là thường hằng, chỉ điều 
 đúng là các vị nói như vậy không?' Nhưng khi họ nói: 'Chỉ điều này
 mới đúng, ngoài ra đều sai' — điều đó Ta không đồng ý với họ. Vì sao
 vậy? Này Cunda, vì trong vấn đề này có những chúng sinh có quan niệm
-khác nhau. Này Cunda, đối với chủ trương như vậy, Ta cũng không tự
-thấy mình bằng họ, càng không nói là hơn họ; mà Ta còn hơn họ ở điểm
-này — đó là Ta có một cách nhận thức cao hơn.
+khác nhau. Này Cunda, đối với chủ trương như vậy, Ta không thấy có ai
+sánh bằng Ta, huống chi hơn Ta; trái lại, Ta là bậc hơn hết ở điểm này — đó là sự trình bày cao hơn.
 
 #super[30] "Này Cunda, đối với những Sa-môn, Bà-la-môn có quan điểm,
 chủ trương: 'Tự ngã và thế giới là vô thường... vừa thường vừa vô
@@ -2835,9 +2833,7 @@ họ và nói: 'Này hiền giả, có đúng là các vị nói như vậy khô
 khi họ nói: 'Chỉ điều này mới đúng, ngoài ra đều sai' — điều đó Ta
 không đồng ý với họ. Vì sao vậy? Này Cunda, vì trong vấn đề này có
 những chúng sinh có quan niệm khác nhau. Này Cunda, đối với chủ
-trương như vậy, Ta cũng không tự thấy mình bằng họ, càng không nói là
-hơn họ; mà Ta còn hơn họ ở điểm này — đó là Ta có một cách nhận thức
-cao hơn. Này Cunda, đó là những quan điểm dựa vào cực đoan quá khứ mà
+trương như vậy, Ta không thấy có ai sánh bằng Ta, huống chi hơn Ta; trái lại, Ta là bậc hơn hết ở điểm này — đó là sự trình bày cao hơn. Này Cunda, đó là những quan điểm dựa vào cực đoan quá khứ mà
 Ta đã giải đáp cho các thầy đúng như cách chúng cần được giải đáp;
 những gì không cần giải đáp thì Ta không giải đáp.
 
@@ -2858,9 +2854,8 @@ mới đúng, ngoài ra đều sai.' Đối với những Sa-môn, Bà-la-môn c
 các vị nói như vậy không?' Nhưng khi họ nói: 'Chỉ điều này mới đúng,
 ngoài ra đều sai' — điều đó Ta không đồng ý với họ. Vì sao vậy? Này
 Cunda, vì trong vấn đề này có những chúng sinh có quan niệm khác
-nhau. Này Cunda, đối với chủ trương như vậy, Ta cũng không tự thấy
-mình bằng họ, càng không nói là hơn họ; mà Ta còn hơn họ ở điểm này —
-đó là Ta có một cách nhận thức cao hơn.
+nhau. Này Cunda, đối với chủ trương như vậy, Ta không thấy có ai
+sánh bằng Ta, huống chi hơn Ta; trái lại, Ta là bậc hơn hết ở điểm này — đó là sự trình bày cao hơn.
 
 #super[32] "Này Cunda, đối với những Sa-môn, Bà-la-môn có quan điểm,
 chủ trương: 'Tự ngã không có hình sắc... vừa có hình sắc vừa không có
@@ -2872,8 +2867,7 @@ giác... tự ngã bị đoạn diệt, tiêu mất, không còn tồn tại sau
 nói: 'Chỉ điều này mới đúng, ngoài ra đều sai' — này Cunda, điều đó Ta
 không đồng ý với họ. Vì sao vậy? Vì trong vấn đề này có những chúng
 sinh có quan niệm khác nhau. Này Cunda, đối với chủ trương như vậy,
-Ta cũng không tự thấy mình bằng họ, càng không nói là hơn họ; mà Ta
-còn hơn họ ở điểm này — đó là Ta có một cách nhận thức cao hơn. Này
+Ta không thấy có ai sánh bằng Ta, huống chi hơn Ta; trái lại, Ta là bậc hơn hết ở điểm này — đó là sự trình bày cao hơn. Này
 Cunda, đó là những quan điểm dựa vào cực đoan tương lai mà Ta đã giải
 đáp cho các thầy đúng như cách chúng cần được giải đáp; những gì
 không cần giải đáp thì Ta không giải đáp.
@@ -3094,7 +3088,7 @@ người, đã từng bố thí các loại đồ ăn, thức uống thượng v
 khiết — các món để nhai, để ăn, để nhấm, để nuốt, để uống. Do nghiệp
 ấy đã làm... Từ đó mạng chung, trở lại làm người, Như Lai có được
 tướng Đại Nhân này: bảy chỗ trên thân đầy đặn — cả hai tay đầy đặn,
-cả hai chân đầy đặn, cả hai bả vai đầy đặn, và phần cổ (vai) đầy đặn.
+cả hai chân đầy đặn, cả hai bả vai đầy đặn, và phần ngực đầy đặn.
 Có tướng ấy, nếu sống đời gia chủ, sẽ trở thành Chuyển Luân Thánh
 Vương... Làm vua, vua được gì? Được các loại đồ ăn, thức uống thượng
 vị, tinh khiết — các món để nhai, để ăn, để nhấm, để nuốt, để uống.
@@ -4018,7 +4012,7 @@ lúc đó, nói lên bài Āṭānāṭiyā hộ trì này:
 
 #super[3] "Con xin đảnh lễ Đức Tỳ-bà-thi (Vipassī), Đấng có mắt sáng, đầy uy đức.
 Con xin đảnh lễ Đức Thi-khí (Sikhī), Đấng thương xót hết thảy chúng sinh. Con xin
-đảnh lễ Đức Tỳ-xá- bà (Vessabhū), Đấng đã tắm gội sạch, đã hoàn thành khổ hạnh. Con
+đảnh lễ Đức Tỳ-xá-bà (Vessabhū), Đấng đã tắm gội sạch, đã hoàn thành khổ hạnh. Con
 xin đảnh lễ Đức Câu-lâu-tôn (Kakusandha), Đấng đã nhiếp phục đạo binh Ác ma. Con xin
 đảnh lễ Đức Câu-na-hàm (Koṇāgamana), vị Bà-la-môn đã hoàn tất phạm hạnh. Con xin đảnh
 lễ Đức Ca-diếp (Kassapa), Đấng đã hoàn toàn giải thoát khắp mọi nơi. Con xin đảnh
@@ -4164,7 +4158,7 @@ Candana, Kāmaseṭṭha, Kinnughaṇḍu, Nighaṇḍu, Panāda, Opamañña, De
 Ma-đá-lợi (Mātali); Càn-thát-bà Cittasena, vua Naḷa Janesabha; Sa-tà-ghi-ra (Sātāgira), Hemavata,
 Phuẩn-na-ca (Puṇṇaka), Karatiya, Guḷa, Sivaka, Mucalinda, Tì-bà-thẩm-sá (Vessāmitta), Yugandhara,
 Gopāla, Supparodha, Hiri, Netti, Mandiya, Banh-xa-la-xan-đa (Pañcālacaṇḍa), A-la-ba-ca (Āḷavaka),
-Pajjunna, Sumana, Sumukha, Dadhimukha, Maṇi, Māṇivara, Trường Bộ (Dīgha), và
+Pajjunna, Sumana, Sumukha, Dadhimukha, Maṇi, Māṇivara, Dīgha, và
 Serissaka (Serīsaka). Đối với các vị Dạ-xoa, Đại Dạ-xoa, tướng quân, đại tướng quân
 này, phải than phiền, kêu ca, la lớn lên: 'Dạ-xoa này đang bắt giữ!
 Dạ-xoa này đang nhập vào người! Dạ-xoa này đang quấy nhiễu! Dạ-xoa này
@@ -4386,7 +4380,7 @@ giảng như vậy. Các Tỷ-kheo ấy hoan hỷ, tín thọ lời Thế Tôn d
 
 === 33. KINH PHÚNG TỤNG (Saṅgītisuttaṃ)
 
-#super[1] Tôi nghe như vầy. Một thời, Thế Tôn đang du hành trong xứ Mạt- la (Malla)
+#super[1] Tôi nghe như vầy. Một thời, Thế Tôn đang du hành trong xứ Mạt-la (Malla)
 cùng đại chúng Tỷ-kheo khoảng năm trăm vị, đến thành Ba-vã (Pāvā) của dân
 Malla. Tại đó, Thế Tôn trú trong rừng xoài của Thuần-đà (Cunda), con người thợ
 rèn.
@@ -4434,7 +4428,7 @@ con sư tử, hai chân gác lên nhau, chánh niệm, tỉnh giác, với tâm 
 
 #strong[Nigaṇṭha Nātaputta Qua Đời, Giáo Đoàn Chia Rẽ]
 
-#super[6] Lúc bấy giờ, Ni kiền tử (Nigaṇṭha) Ni-kiền-tử (Nātaputta) vừa mới qua đời tại Pāvā.
+#super[6] Lúc bấy giờ, Ni-kiền-tử Nāṭaputta (Nigaṇṭha Nāṭaputta) vừa mới qua đời tại Pāvā.
 Vì việc qua đời của ông, các đệ tử Nigaṇṭha chia rẽ, chia thành hai
 phe, xung đột, cãi vã, tranh luận với nhau, dùng lời như gươm đao đâm
 chọc nhau: "Ông không biết giáo pháp này, tôi biết giáo pháp này; sao
@@ -5011,7 +5005,7 @@ không phải với tâm sân hận.'
 #super[22] "Năm yếu tố hỗ trợ sự tinh cần. Này các Hiền giả, ở đây
 Tỷ-kheo có lòng tin, tin vào sự giác ngộ của Như Lai: 'Thế Tôn là vị
 A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải,
-Vô Thượng Sĩ Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.' Ít
+Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.' Ít
 bệnh, ít khổ, có sự tiêu hóa điều hòa, không quá lạnh không quá
 nóng, vừa phải, thích hợp cho sự tinh cần. Không giả dối, không lừa
 gạt, tự bày tỏ đúng như thật trước vị Đạo Sư hay các vị đồng tu có
@@ -5996,7 +5990,7 @@ pháp cần được chứng ngộ.
 "Thế nào là năm pháp giúp ích nhiều? Đó là năm chi phần của sự tinh
 cần: ở đây, này hiền giả, Tỷ-kheo có lòng tin, tin vào sự giác ngộ
 của Như Lai — 'Thế Tôn là A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc,
-Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ Điều Ngự Trượng Phu, Thiên
+Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên
 Nhân Sư, Phật, Thế Tôn'; ít bệnh, ít khổ, sự tiêu hóa điều hòa, không
 quá lạnh không quá nóng, thích hợp cho sự tinh cần; không dối trá,
 không xảo trá, tự bộc lộ mình đúng như thật trước Đạo Sư hay các vị
