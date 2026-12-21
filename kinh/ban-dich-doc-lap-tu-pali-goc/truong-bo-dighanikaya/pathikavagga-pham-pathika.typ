@@ -745,13 +745,10 @@ thích hợp cho việc sống độc cư tĩnh tọa."
 
 #super[5] Nghe vậy, du sĩ Nigrodha nói với gia chủ Sandhāna: "Này gia
 chủ, có bao giờ ông biết Sa-môn Gotama đàm luận với ai, đối thoại với
-ai, thể hiện sự thông tuệ về pháp với ai hay không? Trí tuệ của
-Sa-môn Gotama chỉ quen với nhà trống, không quen ở giữa hội chúng,
-không có khả năng đối đáp; ông ấy chỉ lui về những nơi hẻo lánh, xa
-vắng. Cũng như con bò một mắt chỉ biết đi vòng theo bờ ruộng, tránh
-xa giữa đồng — trí tuệ của Sa-môn Gotama cũng như vậy: chỉ quen với
-nhà trống, không quen ở giữa hội chúng, không có khả năng đối đáp,
-chỉ lui về những nơi hẻo lánh. Này gia chủ, nếu Sa-môn Gotama đến
+ai, thể hiện sự thông tuệ về pháp với ai hay không? Sống trong nhà trống đã làm hư trí tuệ của Sa-môn Gotama;
+không quen đến hội chúng nên Sa-môn Gotama không thể đối luận,
+ông ấy chỉ lui về những nơi hẻo lánh, xa vắng. Cũng như con bò một mắt chỉ biết đi vòng theo bờ ruộng, tránh
+xa giữa đồng — trí tuệ của Sa-môn Gotama cũng như vậy. Này gia chủ, nếu Sa-môn Gotama đến
 giữa hội chúng này, chúng ta chỉ cần một câu hỏi cũng đủ khiến ông ấy
 cứng miệng — chúng ta sẽ dễ dàng bắt bí ông ấy, như dễ dàng lật đổ
 một cái chum trống."
@@ -1093,7 +1090,8 @@ biết gì cao hơn thế này nữa!"
 giờ đây đang lóng tai, chú tâm, dồn hết ý muốn lắng nghe lời Thế Tôn
 nói, ông nói với du sĩ Nigrodha: "Bạch Tôn giả Nigrodha, trước đây
 ngài đã nói với con: 'Này gia chủ, ông có biết Sa-môn Gotama đàm
-luận với ai... trí tuệ của Sa-môn Gotama chỉ quen với nhà trống...
+luận với ai... sống trong nhà trống đã làm hư trí tuệ của Sa-môn Gotama,
+không quen đến hội chúng nên không thể đối luận, ông ấy chỉ lui về nơi hẻo lánh...
 nếu Sa-môn Gotama đến giữa hội chúng này, chúng ta chỉ cần một câu
 hỏi cũng đủ khiến ông ấy cứng miệng, dễ dàng bắt bí ông ấy như dễ
 dàng lật đổ một cái chum trống.' Nhưng giờ đây, chính Thế Tôn — vị
@@ -4084,8 +4082,7 @@ mọi phương — đó là các đoàn tùy tùng của vị vua ấy. Xe voi, 
 cõi trời đều sẵn sàng; lâu đài, kiệu che đều thuộc về vị Đại vương uy
 danh ấy. Vị ấy còn có những thành phố được kiến tạo giữa không gian:
 Āṭānātā, Kusinātā, Parakusinātā, Nāṭasuriyā, Parakusiṭanāṭā; về phía
-bắc có Kasivanta và Janogha; lại có chín mươi chín ngàn thành
-Am-ba-la Am-ba-la-ba-đi (Ambara-ambaravatī); kinh đô của vị ấy tên là A-la-ca-man-đa (Āḷakamandā). Lại nữa, kinh đô
+bắc có Kasivanta và Janogha; lại có thành Navanavutiyā, thành Ambara-ambaravatī; kinh đô của vị ấy tên là A-la-ca-man-đa (Āḷakamandā). Lại nữa, kinh đô
 của Đại vương Kuvera còn có tên là Visāṇā; vì vậy Đại vương Kuvera cũng
 được gọi là Vessavaṇa. Các vị quan hầu cận loan báo: Tatolā, Tattalā,
 Tatotalā, Ojasī, Tejasī, Tatojasī, Sūra, vua A-lợi-sá (Ariṭṭha), Nemi. Nơi ấy cũng
@@ -4281,8 +4278,7 @@ phương tiện ấy mà đi khắp mọi phương — đó là các đoàn tùy
 vua ấy. Xe voi, xe ngựa, xe cõi trời đều sẵn sàng; lâu đài, kiệu che
 đều thuộc về vị Đại vương uy danh ấy. Vị ấy còn có những thành phố được
 kiến tạo giữa không gian: Āṭānātā, Kusinātā, Parakusinātā, Nāṭasuriyā,
-Parakusiṭanāṭā; về phía bắc có Kasivanta và Janogha; lại có chín mươi
-chín ngàn thành Ambara-ambaravatī; kinh đô của vị ấy tên là Āḷakamandā.
+Parakusiṭanāṭā; về phía bắc có Kasivanta và Janogha; lại có thành Navanavutiyā, thành Ambara-ambaravatī; kinh đô của vị ấy tên là Āḷakamandā.
 Lại nữa, kinh đô của Đại vương Kuvera còn có tên là Visāṇā; vì vậy Đại
 vương Kuvera cũng được gọi là Vessavaṇa. Các vị quan hầu cận loan báo:
 Tatolā, Tattalā, Tatotalā, Ojasī, Tejasī, Tatojasī, Sūra, vua Ariṭṭha,

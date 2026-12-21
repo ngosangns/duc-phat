@@ -1772,7 +1772,7 @@ tha tâm thông. Vị ấy dùng tâm mình biết rõ tâm của các chúng si
 khác: tâm có tham, biết là tâm có tham; tâm không tham, biết là tâm
 không tham; cũng vậy đối với tâm có sân hay không sân, có si hay
 không si, tâm thu nhiếp hay tán loạn, tâm quảng đại hay không quảng
-đại, tâm còn tâm khác cao hơn hay không còn, tâm định tĩnh hay không
+đại, tâm còn pháp cao hơn hay không còn pháp cao hơn, tâm định tĩnh hay không
 định tĩnh, tâm giải thoát hay chưa giải thoát — đều biết rõ như thật.
 
 #super[94] Này Đại vương, cũng như một người nữ hay người nam, còn
@@ -4253,7 +4253,7 @@ niên, đó cũng là phần tuệ của vị ấy.
 đến tha tâm thông. Vị ấy dùng tâm mình biết rõ tâm của các chúng
 sinh khác: tâm có tham hay không tham, có sân hay không sân, có si
 hay không si, tâm thu nhiếp hay tán loạn, tâm quảng đại hay không
-quảng đại, tâm còn tâm khác cao hơn hay không còn, tâm định tĩnh hay
+quảng đại, tâm còn pháp cao hơn hay không còn pháp cao hơn, tâm định tĩnh hay
 không định tĩnh, tâm giải thoát hay chưa giải thoát — đều biết rõ
 như thật, cũng như một người soi mặt mình trong một tấm gương sạch
 sẽ, biết rõ mặt mình có tì vết hay không. Này thanh niên, đó cũng là
@@ -4266,7 +4266,7 @@ giãn nở: "Tại chỗ kia, ta tên như vậy, dòng họ như vậy, dung s�
 vậy, thức ăn như vậy, thọ khổ vui như vậy, tuổi thọ dài như vậy;
 chết ở đó, ta tái sinh chỗ nọ." Vị ấy nhớ lại nhiều đời quá khứ như
 vậy, đầy đủ chi tiết từng đời — cũng như một người rời làng mình đến
-một làng khác, rồi trở về, nhớ lại rõ ràng mình đã làm gì ở mỗi nơi.
+một làng khác, rồi trở về, nhớ lại rõ ràng tại đó mình đã đứng thế nào, ngồi thế nào, nói thế nào, im lặng thế nào.
 Này thanh niên, đó cũng là phần tuệ của vị ấy.
 
 #super[35] "Với tâm định tĩnh như vậy, Tỷ-kheo hướng tâm, dẫn tâm
@@ -4717,10 +4717,10 @@ nhiều vị đại Bà-la-môn danh tiếng khác.
 Bạt-la-đà-phạn-xà (Bhāradvāja) đang đi bách bộ dạo chơi, giữa họ khởi lên một cuộc bàn
 luận về con đường nào là đúng, con đường nào là sai. Thanh niên
 Vāseṭṭha nói: "Đây chính là con đường thẳng, con đường chân chính,
-dẫn đến giải thoát, đưa người thực hành đến cộng trú với Phạm thiên
+đưa người thực hành đến cộng trú với Phạm thiên
 — đó là con đường do Bà-la-môn Pokkharasāti chỉ dạy." Thanh niên
 Bhāradvāja lại nói: "Đây chính là con đường thẳng, con đường chân
-chính, dẫn đến giải thoát, đưa người thực hành đến cộng trú với
+chính, đưa người thực hành đến cộng trú với
 Phạm thiên — đó là con đường do Bà-la-môn Tārukkha chỉ dạy." Thanh
 niên Vāseṭṭha không thể thuyết phục được thanh niên Bhāradvāja, mà
 thanh niên Bhāradvāja cũng không thể thuyết phục được thanh niên
@@ -4763,23 +4763,17 @@ gì?"
 sai. Thưa hiền giả Gotama, tuy các vị Bà-la-môn chỉ dạy nhiều con
 đường khác nhau — Bà-la-môn phái Addhariya, Bà-la-môn phái
 Tittiriya, Bà-la-môn phái Chandoka, Bà-la-môn phái Bavhārijjha —
-nhưng tất cả các con đường ấy đều dẫn đến giải thoát, đều đưa
+nhưng tất cả các con đường ấy đều đưa tới, đều đưa
 người thực hành đến cộng trú với Phạm thiên. Thưa hiền giả Gotama,
 cũng như gần một làng hay một thị trấn, dù có nhiều con đường khác
 nhau, nhưng tất cả đều cùng dẫn về ngôi làng ấy — cũng vậy, thưa
 hiền giả Gotama, tuy các vị Bà-la-môn chỉ dạy nhiều con đường khác
-nhau, nhưng tất cả đều dẫn đến giải thoát, đều đưa người thực hành
+nhau, nhưng tất cả đều đưa tới, đều đưa người thực hành
 đến cộng trú với Phạm thiên."
 
 #strong[Chất Vấn Thanh Niên Vāseṭṭha]
 
-#super[8] "Này Vāseṭṭha, ông nói là 'đều dẫn đến giải thoát' phải
-không?" — "Thưa hiền giả Gotama, con nói là 'đều dẫn đến giải
-thoát'." — "Này Vāseṭṭha, ông nói là 'đều dẫn đến giải thoát' phải
-không?" — "Thưa hiền giả Gotama, con nói là 'đều dẫn đến giải
-thoát'." — "Này Vāseṭṭha, ông nói là 'đều dẫn đến giải thoát' phải
-không?" — "Thưa hiền giả Gotama, con nói là 'đều dẫn đến giải
-thoát'." — "Này Vāseṭṭha, ông nghĩ sao, trong số các vị Bà-la-môn
+#super[8] "Này Vāseṭṭha, ông nói là 'đều đưa tới' phải không?" — "Thưa hiền giả Gotama, con nói là 'đều đưa tới'." — "Này Vāseṭṭha, ông nói là 'đều đưa tới' phải không?" — "Thưa hiền giả Gotama, con nói là 'đều đưa tới'." — "Này Vāseṭṭha, ông nói là 'đều đưa tới' phải không?" — "Thưa hiền giả Gotama, con nói là 'đều đưa tới'." — "Này Vāseṭṭha, ông nghĩ sao, trong số các vị Bà-la-môn
 tinh thông ba tập Veda, có một vị Bà-la-môn nào đã từng tận mắt
 thấy Phạm thiên hay không?" — "Thưa không, hiền giả Gotama." — "Này
 Vāseṭṭha, vậy trong số các vị thầy của các vị Bà-la-môn tinh thông
@@ -4814,7 +4808,7 @@ Bhagu — cũng chưa từng nói rằng mình biết, mình thấy Phạm thiê
 đâu, hướng nào, tại nơi nào. Vậy mà chính các Bà-la-môn tinh thông
 ba tập Veda ấy lại nói: "Chúng tôi giảng dạy con đường đưa đến cộng
 trú với cái mà chúng tôi không biết, không thấy. Đây chính là con
-đường thẳng, con đường chân chính, dẫn đến giải thoát, đưa người
+đường thẳng, con đường chân chính, đưa người
 thực hành đến cộng trú với Phạm thiên."
 
 #super[11] "Này Vāseṭṭha, ông nghĩ sao, như vậy thì lời nói của các
@@ -4825,7 +4819,7 @@ lời nói không có căn cứ, không thể chứng minh." — "Lành thay,
 Vāseṭṭha! Quả thật, này Vāseṭṭha, các Bà-la-môn tinh thông ba tập
 Veda ấy giảng dạy con đường đưa đến cộng trú với cái mà chính họ
 không biết, không thấy — điều 'Đây chính là con đường thẳng, con
-đường chân chính, dẫn đến giải thoát, đưa người thực hành đến cộng
+đường chân chính, đưa người thực hành đến cộng
 trú với Phạm thiên' là điều không thể có.
 
 #super[12] "Này Vāseṭṭha, cũng như một hàng người mù nối đuôi
@@ -4840,22 +4834,22 @@ suông, chỉ là lời nói trống rỗng, chỉ là lời nói vô ích.
 #super[13] "Này Vāseṭṭha, ông nghĩ sao, các Bà-la-môn tinh thông ba
 tập Veda, cũng như nhiều người khác, có nhìn thấy mặt trăng mặt
 trời hay không — khi mặt trăng mặt trời mọc lên, khi lặn xuống — họ
-có cầu khấn, ca ngợi, chắp tay cung kính, đi vòng quanh đảnh lễ hay
+có cầu khấn, ca ngợi, chắp tay cung kính, đi vòng theo hay
 không?" — "Thưa hiền giả Gotama, đúng vậy, các Bà-la-môn tinh thông
 ba tập Veda, cũng như nhiều người khác, có nhìn thấy mặt trăng mặt
 trời, khi mọc lên khi lặn xuống, họ có cầu khấn, ca ngợi, chắp tay
-cung kính, đi vòng quanh đảnh lễ."
+cung kính, đi vòng theo."
 
 #super[14] "Này Vāseṭṭha, ông nghĩ sao, dù các Bà-la-môn tinh thông
 ba tập Veda, cũng như nhiều người khác, có nhìn thấy mặt trăng mặt
 trời như vậy, họ có thể giảng dạy con đường đưa đến cộng trú với
 mặt trăng mặt trời rằng: 'Đây chính là con đường thẳng, con đường
-chân chính, dẫn đến giải thoát, đưa người thực hành đến cộng trú
+chân chính, đưa người thực hành đến cộng trú
 với mặt trăng mặt trời' hay không?" — "Thưa không, hiền giả
 Gotama." — "Này Vāseṭṭha, như vậy, dù các Bà-la-môn tinh thông ba
 tập Veda, cũng như nhiều người khác, có nhìn thấy mặt trăng mặt
 trời, khi mọc lên khi lặn xuống, có cầu khấn, ca ngợi, chắp tay
-cung kính, đi vòng quanh đảnh lễ — họ vẫn không thể giảng dạy con
+cung kính, đi vòng theo — họ vẫn không thể giảng dạy con
 đường đưa đến cộng trú với mặt trăng mặt trời.
 
 #super[15] "Này Vāseṭṭha, như vậy, các Bà-la-môn tinh thông ba tập
@@ -4868,7 +4862,7 @@ Bhagu — cũng chưa từng nói rằng mình biết, mình thấy Phạm thiê
 đâu, hướng nào, tại nơi nào. Vậy mà chính các Bà-la-môn tinh thông
 ba tập Veda ấy lại nói: 'Chúng tôi giảng dạy con đường đưa đến cộng
 trú với cái mà chúng tôi không biết, không thấy — đây chính là con
-đường thẳng, con đường chân chính, dẫn đến giải thoát, đưa người
+đường thẳng, con đường chân chính, đưa người
 thực hành đến cộng trú với Phạm thiên.'
 
 #super[16] "Này Vāseṭṭha, ông nghĩ sao, như vậy thì lời nói của các
@@ -4910,7 +4904,7 @@ biết, mình thấy Phạm thiên ở đâu, hướng nào, tại nơi nào. V�
 chính các Bà-la-môn tinh thông ba tập Veda ấy lại nói: "Chúng tôi
 giảng dạy con đường đưa đến cộng trú với cái mà chúng tôi không
 biết, không thấy — đây chính là con đường thẳng, con đường chân
-chính, dẫn đến giải thoát, đưa người thực hành đến cộng trú với
+chính, đưa người thực hành đến cộng trú với
 Phạm thiên."
 
 #super[20] "Này Vāseṭṭha, ông nghĩ sao, như vậy thì lời nói của các
@@ -4945,7 +4939,7 @@ chưa từng nói rằng mình biết, mình thấy Phạm thiên ở đâu, hư
 nào, tại nơi nào. Vậy mà chính các Bà-la-môn tinh thông ba tập Veda
 ấy lại nói: "Chúng tôi giảng dạy con đường đưa đến cộng trú với cái
 mà chúng tôi không biết, không thấy — đây chính là con đường
-thẳng, con đường chân chính, dẫn đến giải thoát, đưa người thực
+thẳng, con đường chân chính, đưa người thực
 hành đến cộng trú với Phạm thiên."
 
 #super[24] "Này Vāseṭṭha, ông nghĩ sao, như vậy thì lời nói của các
@@ -4984,7 +4978,7 @@ với Phạm thiên, điều ấy không thể có.
 #super[28] "Này Vāseṭṭha, cũng như dòng sông Aciravatī này đang
 đầy nước, ngang bờ, quạ có thể uống được. Có một người đi đến, muốn
 qua bờ bên kia... nhưng người ấy bị trói chặt hai tay ra sau lưng
-bằng một sợi dây bền chắc, đang đứng trên bờ bên này. Này Vāseṭṭha,
+bằng một sợi dây xích bền chắc, đang đứng trên bờ bên này. Này Vāseṭṭha,
 ông nghĩ sao, người ấy có thể từ bờ bên này của sông Aciravatī mà
 qua được bờ bên kia hay không?" — "Thưa không, hiền giả Gotama."
 
@@ -5039,15 +5033,15 @@ hay không?" — "Thưa hiền giả Gotama, không có sở hữu." — "Tâm c
 oán hận hay không oán hận?" — "Không oán hận, thưa hiền giả
 Gotama." — "Tâm có sân độc hay không sân độc?" — "Không sân độc,
 thưa hiền giả Gotama." — "Tâm có nhiễm ô hay không nhiễm ô?" —
-"Không nhiễm ô, thưa hiền giả Gotama." — "Được tự tại hay không
-được tự tại?" — "Được tự tại, thưa hiền giả Gotama." — "Này
+"Không nhiễm ô, thưa hiền giả Gotama." — "Có quyền chi phối hay không
+có quyền chi phối?" — "Có quyền chi phối, thưa hiền giả Gotama." — "Này
 Vāseṭṭha, ông nghĩ sao, các Bà-la-môn tinh thông ba tập Veda có sở
 hữu tài sản hay không có sở hữu tài sản?" — "Có sở hữu, thưa hiền
 giả Gotama." — "Tâm có oán hận hay không oán hận?" — "Có oán hận,
 thưa hiền giả Gotama." — "Tâm có sân độc hay không sân độc?" — "Có
 sân độc, thưa hiền giả Gotama." — "Tâm có nhiễm ô hay không nhiễm
-ô?" — "Có nhiễm ô, thưa hiền giả Gotama." — "Được tự tại hay không
-được tự tại?" — "Không được tự tại, thưa hiền giả Gotama."
+ô?" — "Có nhiễm ô, thưa hiền giả Gotama." — "Có quyền chi phối hay không
+có quyền chi phối?" — "Không có quyền chi phối, thưa hiền giả Gotama."
 
 #super[34] "Này Vāseṭṭha, như vậy, các Bà-la-môn tinh thông ba tập
 Veda thì có sở hữu tài sản, còn Phạm thiên thì không có sở hữu tài
@@ -5061,16 +5055,15 @@ chung, được sinh cộng trú với Phạm thiên không có sở hữu tài 
 tinh thông ba tập Veda có oán hận, còn tâm Phạm thiên không oán
 hận... tâm các Bà-la-môn có sân độc, còn tâm Phạm thiên không sân
 độc... tâm các Bà-la-môn nhiễm ô, còn tâm Phạm thiên không nhiễm
-ô... các Bà-la-môn không được tự tại, còn Phạm thiên được tự tại —
-vậy thì giữa các Bà-la-môn tinh thông ba tập Veda không được tự
-tại với Phạm thiên được tự tại, có sự tương hợp, phù hợp với nhau
+ô... các Bà-la-môn không có quyền chi phối, còn Phạm thiên có quyền chi phối —
+vậy thì giữa các Bà-la-môn tinh thông ba tập Veda không có quyền chi phối với Phạm thiên có quyền chi phối, có sự tương hợp, phù hợp với nhau
 hay không?" — "Thưa không, hiền giả Gotama." — "Lành thay,
 Vāseṭṭha! Quả thật, này Vāseṭṭha, các Bà-la-môn tinh thông ba tập
-Veda không được tự tại ấy, thì sau khi thân hoại mạng chung, được
-sinh cộng trú với Phạm thiên được tự tại — điều ấy không thể có.
+Veda không có quyền chi phối ấy, thì sau khi thân hoại mạng chung, được
+sinh cộng trú với Phạm thiên có quyền chi phối — điều ấy không thể có.
 
 #super[35] "Này Vāseṭṭha, như vậy, các Bà-la-môn tinh thông ba tập
-Veda ấy, khi bước xuống, thì bị lún sâu; khi đã lún sâu, thì bị chết đuối; mà vẫn tưởng rằng mình đang vượt qua tới bờ khô. Do đó, ba tập Veda của các Bà-la-môn còn được gọi là 'vùng
+Veda ấy, khi lội xuống nước, thì bị lún sâu; khi đã lún sâu, thì bị chết đuối; mà vẫn tưởng rằng mình đang vượt qua tới bờ khô. Do đó, ba tập Veda của các Bà-la-môn còn được gọi là 'vùng
 đất khô cằn của ba tập Veda', được gọi là 'chốn hoang vu của ba
 tập Veda', được gọi là 'tai họa của ba tập Veda'."
 
@@ -5146,7 +5139,8 @@ hữu, thưa hiền giả Gotama." — "Tâm có oán hận hay không oán hậ
 — "Không oán hận, thưa hiền giả Gotama." — "Tâm có sân độc hay
 không sân độc?" — "Không sân độc, thưa hiền giả Gotama." — "Tâm có
 nhiễm ô hay không nhiễm ô?" — "Không nhiễm ô, thưa hiền giả
-Gotama." — "Được tự tại hay không được tự tại?" — "Được tự tại,
+Gotama." — "Có quyền chi phối hay không
+có quyền chi phối?" — "Có quyền chi phối,
 thưa hiền giả Gotama." — "Này Vāseṭṭha, như vậy, vị Tỷ-kheo không
 có sở hữu tài sản, Phạm thiên cũng không có sở hữu tài sản. Vậy
 thì giữa vị Tỷ-kheo không có sở hữu tài sản với Phạm thiên không có
@@ -5159,12 +5153,12 @@ tài sản — điều ấy có thể có."
 #super[41] "Này Vāseṭṭha, cũng vậy, tâm vị Tỷ-kheo không oán hận,
 tâm Phạm thiên cũng không oán hận... tâm vị Tỷ-kheo không sân độc,
 tâm Phạm thiên cũng không sân độc... tâm vị Tỷ-kheo không nhiễm ô,
-tâm Phạm thiên cũng không nhiễm ô... vị Tỷ-kheo được tự tại, Phạm
-thiên cũng được tự tại. Vậy thì giữa vị Tỷ-kheo được tự tại với
-Phạm thiên được tự tại, có sự tương hợp, phù hợp với nhau hay
+tâm Phạm thiên cũng không nhiễm ô... vị Tỷ-kheo có quyền chi phối, Phạm
+thiên cũng có quyền chi phối. Vậy thì giữa vị Tỷ-kheo có quyền chi phối với
+Phạm thiên có quyền chi phối, có sự tương hợp, phù hợp với nhau hay
 không?" — "Thưa có, hiền giả Gotama." — "Lành thay, Vāseṭṭha! Quả
-thật, này Vāseṭṭha, vị Tỷ-kheo được tự tại ấy, sau khi thân hoại
-mạng chung, sẽ được sinh cộng trú với Phạm thiên được tự tại — điều
+thật, này Vāseṭṭha, vị Tỷ-kheo có quyền chi phối ấy, sau khi thân hoại
+mạng chung, sẽ được sinh cộng trú với Phạm thiên có quyền chi phối — điều
 ấy có thể có."
 
 #super[42] Nghe vậy, hai thanh niên Vāseṭṭha và Bhāradvāja bạch Thế

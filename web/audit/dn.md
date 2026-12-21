@@ -115,7 +115,9 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 
 Đợt kế tiếp đọc thêm 125 đoạn: toàn bộ DN 4 (23), DN 8 (25), DN 5 đoạn 1–25; các đoạn 28, 29, 10, 2 của DN 3; 2, 68, 88 của DN 2; 1, 18, 19 của DN 6; 1–3 của DN 7; 7, 15, 30 của DN 10; 9, 35 của DN 13; 26–28 của DN 15; 9, 12 của DN 18; 25 của DN 19; 23–26 của DN 21; 1, 2, 6, 11, 15–17, 20–22 của DN 24; 9 của DN 25; 27 của DN 26; 1, 29–32 của DN 29; 11 của DN 30; 3, 9 của DN 32; 1–3, 6 của DN 33; 1 của DN 34. Cộng với 59 đoạn DN 6, 7, 10 trước đó (có trùng vài đoạn), 33 đoạn DN 31 và 194 đoạn mẫu ban đầu, khoảng 411/1.367 đoạn đã được đọc đối chiếu; còn khoảng 956 đoạn chưa đọc từng câu với Pali.
 
-Đợt kế tiếp đọc toàn bộ 200 đoạn của DN 9 (38), DN 11 (20), DN 12 (17), DN 22 (34), DN 23 (36), DN 27 (30), DN 28 (23) với Pali và Sujato, thêm DN 1 đoạn 42 và DN 10 đoạn 3. Sau đợt này còn khoảng 756/1.367 đoạn chưa đọc từng câu: DN 1 (phần còn lại), 2, 3, 5, 6, 7, 10, 13–21, 24–26, 29–34.
+Đợt kế tiếp đọc toàn bộ 200 đoạn của DN 9 (38), DN 11 (20), DN 12 (17), DN 22 (34), DN 23 (36), DN 27 (30), DN 28 (23) với Pali và Sujato, thêm DN 1 đoạn 42 và DN 10 đoạn 3.
+
+Đợt kế tiếp đọc toàn bộ 196 đoạn của DN 10 (37), DN 13 (42), DN 19 (38), DN 21 (26), DN 25 (31), DN 32 (21) và DN 2 đoạn 93 với Pali và Sujato. Sau đợt này còn khoảng 560/1.367 đoạn chưa đọc từng câu: DN 1 (phần còn lại), 2, 3, 5, 6, 7, 15, 16, 24, 26, 29, 30, 33, 34.
 
 | Vị trí | Vấn đề | Nguồn | Xử lý |
 |---|---|---|---|
@@ -179,6 +181,18 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 27 đoạn 13–14 | “giống như một loại nấm”, “loại cây kalambukā” | `dn27:14.2` (`ahicchattako`: nấm lá), `dn27:14.13` (`kalambukā`: trái cây); Sujato “mushroom”, “fruit of the kadam tree” | Sửa thành “nấm lá”, “trái cây kalambukā” |
 | DN 27 đoạn 15–17 | `apadānaṁ` dịch “dấu hiệu bị gặt hái”; `methunaṁ dhammaṁ paṭiseviṁsu` dịch “hành sự giao hợp” | `dn27:16.4`, `16.10`, `17.2`; Sujato “leaving no trace”, “had sex” | Sửa thành “dấu vết gặt hái”, “làm việc giao hợp” |
 | DN 28 đoạn 9 | “vượt qua da, thịt, máu của thân ấy, quan sát đến tận xương” làm nhập hai bước quán; tầng thứ tư thêm “đã đoạn tận, không còn tái sinh” thay vì `appatiṭṭhita` | `dn28:7.6`–`7.19`; Sujato “examine a person’s bones with skin, flesh, and blood”, “not established in either this world or the next” | Sửa thành “vượt qua da, thịt, máu của thân ấy, vị ấy quan sát đến tận xương”; “không còn chỗ đứng ở đời này cũng không còn chỗ đứng ở đời sau” |
+| DN 2 đoạn 93; DN 10 đoạn 33 | `sauttara`/`anuttara` dịch “tâm còn tâm khác cao hơn hay không còn” | `dn2:94.4`, `dn10:2.28.13`–`14`; Sujato “not supreme”/“supreme”; bản DN 22 dịch “pháp cao hơn” | Sửa thành “tâm còn pháp cao hơn hay không còn pháp cao hơn” |
+| DN 10 đoạn 34 | Simile `puriso sakamhā gāmā ...` bị rút còn “nhớ lại mình đã làm gì ở mỗi nơi” | `dn10:2.31.1`; Sujato “stood like this, sat like that, spoke like this” | Sửa thành “tại đó mình đã đứng thế nào, ngồi thế nào, nói thế nào, im lặng thế nào” |
+| DN 13 đoạn 3–5, 8, 10–11, 14, 16, 19, 23–25, 27 | `niyyāti takkarassa brahmasahabyatāya` dịch “dẫn đến giải thoát” (nghĩa là dẫn đến cộng trú Phạm thiên, không phải giải thoát) | `dn13:4.2`, `5.2`, `10.2`, `10.4`, `11.1`–`6`, `14.9`, `24.6`; Sujato “delivers one who applies it to the company of Divinity” | Bỏ “dẫn đến giải thoát”; sửa câu hỏi lặp thành “đều đưa tới” |
+| DN 13 đoạn 13–14 | `anuparivattanti` dịch “đi vòng quanh đảnh lễ” | `dn13:16.2`, `17.2`; Sujato “following their course … with cupped palms” | Sửa thành “chắp tay cung kính, đi vòng theo” |
+| DN 13 đoạn 28 | `anduyā ... gāḷhabandhanaṁ` dịch “sợi dây bền chắc” | `dn13:26.3`; Sujato “strong chain” | Sửa thành “sợi dây xích bền chắc” |
+| DN 13 đoạn 33–34, 40–41 | `vasavattī/avasavattī` (Phạm thiên có quyền chi phối) dịch “tự tại” | `dn13:31.10`–`11`, `32.10`–`11`, `35.4`, `36.1`; Sujato “wield power” | Sửa thành “có quyền chi phối / không có quyền chi phối” |
+| DN 13 đoạn 35 | `āsīditvā` dịch “khi bước xuống” | `dn13:36.2`; Sujato “having dived in” | Sửa thành “khi lội xuống nước” |
+| DN 19 đoạn 2 | `deve purakkhatvā` dịch “nhường chỗ cho chư thiên” | `dn19:2.3`–`2.6`; Sujato “in front of his gods” | Sửa thành “ngồi trước mặt chư thiên” |
+| DN 21 đoạn 22 | `ekantaajjhosānā` dịch “mục đích tối hậu”; lặp cụm “cùng một chủ trương” trong câu trả lời | `dn21:2.6.2`, `2.6.8`, `2.6.9`; Sujato “desire, and attachment” | Sửa thành “cùng một ước muốn, cùng một khuynh hướng”; bỏ cụm lặp |
+| DN 21 đoạn 25 | `disvāna ... vītabhayo` và kệ Sakka bị thêm “người bạn của ánh mặt trời” cho `ādiccabandhu`; `itthittaṁ virājetvā purisattaṁ bhāvetvā` dịch “tâm tính nữ nhân/nam nhân” | `dn21:2.8.20`, `2.11.?` (`ādiccabandhunaṁ` = Kinsman of the Sun); `dn21:1.11.6`; Sujato “Losing her attachment to femininity, she developed masculinity” | Sửa “bậc thân quyến của mặt trời” và “tính nữ/tính nam”; “con của chúng con” giữ nguyên |
+| DN 25 đoạn 5, 27 | `suññāgārahatā ... paññā` dịch “chỉ quen với nhà trống” (hiểu sai: nhập định trong nhà trống làm mất trí tuệ) | `dn25:5.3`, `20.6`; Sujato “Staying in empty huts has destroyed the ascetic Gotama’s wisdom” | Sửa thành “Sống trong nhà trống đã làm hư trí tuệ của Sa-môn Gotama” |
+| DN 32 đoạn 7, 17 | `Navanavutiyo ambaraambaravatiyo` bị gộp thành “chín mươi chín ngàn thành (Ambara-ambaravatī)” | `dn32:7.38`–`7.39`; Sujato “Navanavutiya, Ambara-ambaravatiya, and the royal capital named Āḷakamandā” | Sửa thành “thành Navanavutiyā, thành Ambara-ambaravatī” |
 
 Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 3 đoạn 38; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52.
 

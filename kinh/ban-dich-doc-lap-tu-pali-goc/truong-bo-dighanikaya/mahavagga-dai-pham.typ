@@ -2175,11 +2175,11 @@ ngày trăng tròn viên mãn, sau lễ Tự Tứ, toàn thể chư thiên Tam T
 Tam đã ngồi tụ hội trong giảng đường Thiện Pháp (Sudhammā); đại chúng chư thiên
 đông đảo ngồi vây quanh khắp bốn phía, và bốn vị Đại vương ngồi ở bốn
 phương: phương đông có Đại vương Trì Quốc Thiên vương (Dhataraṭṭha) ngồi quay mặt về hướng
-tây, nhường chỗ cho chư thiên; phương nam có Đại vương Tăng Trưởng Thiên vương (Virūḷhaka) ngồi
-quay mặt về hướng bắc, nhường chỗ cho chư thiên; phương tây có Đại
+tây, ngồi trước mặt chư thiên; phương nam có Đại vương Tăng Trưởng Thiên vương (Virūḷhaka) ngồi
+quay mặt về hướng bắc, ngồi trước mặt chư thiên; phương tây có Đại
 vương Quảng Mục Thiên vương (Virūpakkha) ngồi quay mặt về hướng đông, nhường chỗ cho chư
 thiên; phương bắc có Đại vương Tỳ-sa-môn (Vessavaṇa) ngồi quay mặt về hướng nam,
-nhường chỗ cho chư thiên. Bạch Thế Tôn, khi toàn thể chư thiên Tam
+ngồi trước mặt chư thiên. Bạch Thế Tôn, khi toàn thể chư thiên Tam
 Thập Tam đã ngồi tụ hội như vậy, đại chúng chư thiên đã ngồi vây
 quanh như vậy, bốn vị Đại vương đã ngồi bốn phương như vậy, thì đó là
 chỗ ngồi dành cho các vị; sau đó mới đến chỗ ngồi của chúng con.
@@ -3225,8 +3225,7 @@ các chúng A-tu-la suy giảm."
 
 #super[10] "Bạch Thế Tôn, ngay tại đây, ở Ca-tỳ-la-vệ (Kapilavatthu), có một
 thiếu nữ dòng Sakya tên Gopikā, có lòng tin nơi Phật, nơi Pháp, nơi
-Tăng, giữ giới trọn vẹn. Nàng đã từ bỏ tâm tính nữ nhân, tu tập tâm
-tính nam nhân, sau khi thân hoại mạng chung, được sinh về cõi lành,
+Tăng, giữ giới trọn vẹn. Nàng đã từ bỏ tính nữ, tu tập tính nam, sau khi thân hoại mạng chung, được sinh về cõi lành,
 cõi chư thiên, làm bạn với chư thiên Tam Thập Tam, trở thành con
 của chúng con. Ở đó người ta biết đến nàng với tên gọi 'thiên tử
 Gopaka, thiên tử Gopaka.' Bạch Thế Tôn, lại có ba vị Tỷ-kheo khác
@@ -3237,7 +3236,7 @@ các vị ấy đến hầu cận, phục dịch chúng con, thiên tử Gopaka 
 quở trách họ: 'Này các hiền giả, các vị đã nghe pháp của Thế Tôn
 theo cách nào mà lại ra như vậy? Ngay như tôi, khi còn là một
 người nữ, có lòng tin nơi Phật, nơi Pháp, nơi Tăng, giữ giới trọn
-vẹn, đã từ bỏ tâm tính nữ nhân, tu tập tâm tính nam nhân, sau khi
+vẹn, đã từ bỏ tính nữ, tu tập tính nam, sau khi
 thân hoại mạng chung, được sinh về cõi lành, cõi chư thiên, làm bạn
 với chư thiên Tam Thập Tam, trở thành con của Thiên chủ Sakka; ở
 đây người ta cũng biết đến tôi là thiên tử Gopaka. Còn các vị đã
@@ -3467,8 +3466,8 @@ trả lời của Thế Tôn."
 
 #super[22] Hoan hỷ, tán thán lời Thế Tôn, Thiên chủ Sakka hỏi tiếp
 câu hỏi khác: "Bạch Thế Tôn, có phải tất cả các Sa-môn, Bà-la-môn
-đều có cùng một chủ trương, cùng một giới hạnh, cùng một mong
-muốn, cùng một mục đích tối hậu chăng?" — "Không, này Thiên chủ,
+đều có cùng một chủ trương, cùng một giới hạnh, cùng một ước muốn,
+cùng một khuynh hướng chăng?" — "Không, này Thiên chủ,
 không phải tất cả các Sa-môn, Bà-la-môn đều như vậy." — "Bạch Thế
 Tôn, vì sao không phải tất cả đều như vậy?" — "Này Thiên chủ, thế
 gian gồm nhiều loại giới (dhātu), nhiều thành phần khác nhau. Trong
@@ -3476,16 +3475,14 @@ thế gian nhiều loại giới, nhiều thành phần khác nhau ấy, chúng
 sinh bám chấp vào loại giới nào, thì kiên trì, cố chấp bám giữ vào
 đó mà tuyên bố: 'Chỉ điều này là chân lý, mọi điều khác đều sai
 lầm.' Vì vậy, không phải tất cả các Sa-môn, Bà-la-môn đều có cùng
-một chủ trương, cùng một giới hạnh, cùng một mong muốn, cùng một
-mục đích tối hậu." — "Bạch Thế Tôn, có phải tất cả các Sa-môn,
+một chủ trương, cùng một giới hạnh, cùng một ước muốn, cùng một khuynh hướng." — "Bạch Thế Tôn, có phải tất cả các Sa-môn,
 Bà-la-môn đều đã đạt đến chỗ hoàn toàn cứu cánh, hoàn toàn an ổn,
-hoàn toàn sống đời phạm hạnh, hoàn toàn đạt đến mục đích tối hậu
+hoàn toàn sống đời phạm hạnh, hoàn toàn viên mãn
 chăng?" — "Không, này Thiên chủ, không phải tất cả đều như vậy." —
 "Bạch Thế Tôn, vì sao không phải tất cả đều như vậy?" — "Này Thiên
 chủ, những vị Tỷ-kheo nào đã giải thoát nhờ đoạn tận khát ái, những
 vị ấy mới là những vị đã đạt đến chỗ hoàn toàn cứu cánh, hoàn toàn
-an ổn, hoàn toàn sống đời phạm hạnh, hoàn toàn đạt đến mục đích tối
-hậu. Vì vậy, không phải tất cả các Sa-môn, Bà-la-môn đều đã đạt đến
+an ổn, hoàn toàn sống đời phạm hạnh, hoàn toàn viên mãn. Vì vậy, không phải tất cả các Sa-môn, Bà-la-môn đều đã đạt đến
 chỗ ấy." Được Thế Tôn đáp như vậy, Thiên chủ Sakka hoan hỷ, tán
 thán: "Đúng vậy, bạch Thế Tôn! Đúng vậy, thưa Thiện Thệ! Nghe được
 câu trả lời của Thế Tôn, con đã hết hoài nghi, dứt trừ do dự."
@@ -3589,7 +3586,7 @@ cho họ; nghe vậy họ hoan hỷ: "Chúng ta đã được gặp Vāsava!"
 dự, hôm nay con đã hết sợ hãi, được hầu cận đấng Chánh Đẳng Giác.
 
 "'Con xin đảnh lễ Đức Phật, đấng đã nhổ bỏ mũi tên khát ái, không
-ai sánh bằng, đấng đại hùng, người bạn của ánh mặt trời.
+ai sánh bằng, đấng đại hùng, bậc thân quyến của mặt trời.
 
 "'Điều mà chúng con thường làm để cúng dường Phạm thiên cùng các
 chư thiên khác, hôm nay con xin làm điều đó với Ngài — xin để chúng
