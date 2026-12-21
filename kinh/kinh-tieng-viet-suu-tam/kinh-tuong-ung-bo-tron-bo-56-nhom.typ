@@ -386,7 +386,8 @@ biết người ấy Hãy nói lên, Dạ-xoa.
 
 === III. Phẩm Kiếm (S.I,13)
 … (Nhân duyên ở Sàvatthi). Ðứng một bên, vị Thiên ấy nói lên bài kệ này trước mặt Thế Tôn:
-=== I. Kiếm:
+
+#strong[I. Kiếm]
 Như kiếm đã chạm da, Như lửa cháy trên đầu, Tỷ-kheo hãy chánh niệm, Xuất gia bỏ ái dục.
 \(Thế Tôn): Như kiếm đã chạm da, Như lửa cháy trên đầu, Tỷ-kheo hãy
 chánh niệm, Xuất gia bỏ thân kiến.

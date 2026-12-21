@@ -23,7 +23,7 @@ export function fold(raw) {
     .replace(/[đĐ]/g, "d")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "");
-  return s.replace(/(suttam|sutta)$/, "");
+  return s.replace(/(suttam|sutta)$/, "").replace(/m$/, "");
 }
 
 const isFront = (n) => n.route.split("/").includes("mo-dau") || /^mở đầu\b/i.test(n.title);
@@ -76,6 +76,7 @@ export function collect(catalog, nikaya, canon = null) {
 }
 
 export function audit(catalog, nikaya, canon) {
+  if (nikaya === "sn") return auditSn(catalog, canon);
   const eds = collect(catalog, nikaya, canon);
   const issues = [];
   const add = (kind, ed, where, detail, severity = "error") => issues.push({ kind, ed, where, detail, severity });
@@ -255,6 +256,66 @@ export function auditAn(catalog, readText, canon) {
   return { eds, issues };
 }
 
+// SN page boundaries differ between editions, and a canonical range can be
+// represented by one peyyāla page. Never infer an individual SN identifier
+// from a local vagga number or a page's position.
+export function auditSn(catalog, canon) {
+  const eds = {};
+  const issues = [];
+  for (const ed of ["pali", "vn", "new", "note"]) {
+    const vol = catalog.collections.find((c) => c.id === ed)?.volumes.find((v) => v.id === "sn");
+    eds[ed] = vol ? leaves(vol).map((l) => {
+      const m = l.title.match(/^Kinh\s+(\d+)\.(\d+)(?:\s*[-–]\s*(\d+))?/i);
+      const file = join(root, "public/data", l.path);
+      const html = ed === "new" && existsSync(file) ? readFileSync(file, "utf8") : "";
+      const ranges = [...html.matchAll(/Nhóm kinh\s+(\d+)\.(\d+)\s*[-–]\s*(\d+)/gi)].map((x) => `${x[1]}.${x[2]}-${x[3]}`);
+      for (const x of html.matchAll(/<h[1-6][^>]*>\s*Kinh\s+(\d+)\.(\d+)(?:\s*[-–]\s*(\d+))?/gi)) {
+        const id = `${x[1]}.${x[2]}${x[3] ? `-${x[3]}` : ""}`;
+        if (!ranges.includes(id)) ranges.push(id);
+      }
+      return { n: m ? `${m[1]}.${m[2]}${m[3] ? `-${m[3]}` : ""}` : null, name: l.title, title: l.title, route: l.route, vagga: vaggaOf(l, "sn", null), ranges, front: isFront(l) };
+    }).filter((l) => !l.front || l.ranges.length) : [];
+  }
+  const units = canon?.samyuttas?.flatMap((s) => s.vaggas.flatMap((v) => v.units)) ?? [];
+  const canonIds = new Set(units.map((u) => u.uid.replace(/^sn/, "")));
+  const canonById = new Map(units.map((u) => [u.uid.replace(/^sn/, ""), u]));
+  const interval = (id) => {
+    const m = id.match(/^(\d+)\.(\d+)(?:-(\d+))?$/);
+    return m ? [Number(m[1]), Number(m[2]), Number(m[3] ?? m[2])] : null;
+  };
+  const labels = eds.new.flatMap((l) => [l.n, ...l.ranges].filter(Boolean).map((id) => ({ id, route: l.route, span: interval(id) })));
+  const seen = new Set();
+  for (const l of eds.new) {
+    if (!l.n && !l.ranges.length) {
+      issues.push({ kind: "unidentified", ed: "new", where: l.route, detail: l.title, severity: "info" });
+      continue;
+    }
+    for (const r of l.ranges) seen.add(r);
+    if (!l.n) continue;
+    if (seen.has(l.n) && !l.ranges.includes(l.n)) issues.push({ kind: "duplicate", ed: "new", where: l.route, detail: `SN ${l.n}`, severity: "error" });
+    seen.add(l.n);
+    if (units.length && !canonIds.has(l.n)) issues.push({ kind: "number-or-grouping", ed: "new", where: l.route, detail: `SN ${l.n} has no exact SuttaCentral menu unit; verify ranges and text`, severity: "info" });
+    const expected = canonById.get(l.n);
+    const name = l.title.match(/\(([^()]*)\)\s*$/)?.[1];
+    if (expected && name && fold(name) !== fold(expected.name)) issues.push({ kind: "name-or-number", ed: "new", where: l.route, detail: `SN ${l.n}: ${name} vs ${expected.name}; check alternate spelling and content`, severity: "info" });
+  }
+  for (const u of units) {
+    const id = u.uid.replace(/^sn/, "");
+    if (!seen.has(id)) {
+      const span = interval(id);
+      const matches = labels.filter((l) => span && l.span && span[0] === l.span[0] && span[1] <= l.span[2] && l.span[1] <= span[2]);
+      let next = span?.[1] ?? 0;
+      for (const m of [...matches].sort((a, b) => a.span[1] - b.span[1])) {
+        if (m.span[1] > next) break;
+        next = Math.max(next, m.span[2] + 1);
+      }
+      const kind = !matches.length ? "unmatched-canon-unit" : next > span[2] ? "grouped-canon-unit" : "partially-labelled-canon-unit";
+      issues.push({ kind, ed: "new", where: u.uid, detail: `${u.name}; ${matches.length ? `overlapping labels: ${matches.map((m) => `${m.id} (${m.route})`).join(", ")}` : "no explicit overlapping label found; may still be included in a page"}`, severity: "info" });
+    }
+  }
+  return { eds, issues };
+}
+
 // Chapter-level checks only: same chapter does not prove that two pages are
 // the same sutta, especially where an edition has grouped a whole vagga.
 export function auditAnLinks(eds, dist) {
@@ -340,6 +401,16 @@ export function auditLinks(eds, dist, nikaya) {
 function markdown(nikaya, eds, issues) {
   const lines = [`# TOC audit: ${nikaya}`, "", "| edition | suttas |", "|---|---|"];
   for (const [ed, list] of Object.entries(eds)) lines.push(`| ${ed} | ${list.length} |`);
+  if (nikaya === "sn") {
+    for (const [ed, list] of Object.entries(eds)) {
+      lines.push("", `## ${ed}: catalog order`, "", "| Route | Title | SN identifier |", "|---|---|---|");
+      for (const l of list) lines.push(`| ${l.route} | ${l.title.replaceAll("|", "\\|")} | ${l.n ?? "unknown"} |`);
+    }
+    lines.push("", `## Findings (${issues.length})`, "");
+    for (const i of issues) lines.push(`- [${i.severity}] ${i.kind} ${i.ed} ${i.where}: ${i.detail}`);
+    return lines.join("\n");
+  }
+
   lines.push("", "| # | pali | vn | new |", "|---|---|---|---|");
   const all = [...new Set(Object.values(eds).flatMap((l) => l.map((x) => x.n)))].sort((a, b) => a - b);
   const by = Object.fromEntries(Object.entries(eds).map(([ed, l]) => [ed, new Map(l.map((x) => [x.n, x]))]));
@@ -358,7 +429,7 @@ function markdown(nikaya, eds, issues) {
   return lines.join("\n");
 }
 
-if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url) && (!process.argv[2] || ["dn", "mn"].includes(process.argv[2]))) {
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url) && (!process.argv[2] || ["dn", "mn", "sn"].includes(process.argv[2]))) {
   const args = process.argv.slice(2);
   const nikaya = args.find((a) => !a.startsWith("--")) ?? "dn";
   const flag = (name) => {
@@ -366,11 +437,12 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     return i >= 0 ? args[i + 1] : undefined;
   };
   const catalogPath = resolve(root, flag("--catalog") ?? "public/data/catalog.json");
-  const canonPath = resolve(root, flag("--canon") ?? `audit/canon-${nikaya}.json`);
+  const canonPath = resolve(root, flag("--canon") ?? (nikaya === "sn" ? "audit/sn-canon.json" : `audit/canon-${nikaya}.json`));
   const catalog = JSON.parse(readFileSync(catalogPath, "utf8"));
   const canon = existsSync(canonPath) ? JSON.parse(readFileSync(canonPath, "utf8")) : null;
   const { eds, issues } = audit(catalog, nikaya, canon);
   const dist = flag("--dist");
+  if (dist && nikaya === "sn") throw new Error("SN link audit requires verified cross-edition identifiers; positional matching is unsafe");
   if (dist) issues.push(...auditLinks(eds, resolve(root, dist), nikaya));
   if (args.includes("--json")) console.log(JSON.stringify({ nikaya, counts: Object.fromEntries(Object.entries(eds).map(([k, v]) => [k, v.length])), editions: eds, issues }, null, 2));
   else console.log(markdown(nikaya, eds, issues));
@@ -720,4 +792,4 @@ async function main() {
   if (args.includes("--check") && report.issues.some((i) => !["link-missing"].includes(i.kind) || i.where !== "vn")) process.exit(1);
 }
 
-if (process.argv[1] && process.argv[2] && !["dn", "mn"].includes(process.argv[2]) && import.meta.url === pathToFileURL(process.argv[1]).href) await main();
+if (process.argv[1] && process.argv[2] && !["dn", "mn", "sn"].includes(process.argv[2]) && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

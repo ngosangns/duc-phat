@@ -5032,7 +5032,7 @@ và pháp đoạn diệt — mười hai kinh.
 
 === Phẩm 3 (nguồn ghi 3). Cầu Thỉnh (Āyācanavaggo)
 
-#strong[Nhóm kinh 23.23–34 — Ma Vương Và Các Pháp Khác (Mārādisuttaekādasakaṃ)]
+==== Kinh 23.23–33. Ma Vương Và Các Pháp Khác (Mārādisuttaekādasakaṃ)
 
 #super[1] Nhân duyên tại Sāvatthi. Ngồi một bên, Tôn giả Rādha bạch Thế
 Tôn: "Lành thay, bạch Thế Tôn, xin Thế Tôn giảng pháp cho con một cách
@@ -5073,7 +5073,9 @@ trừ. Này Rādha, phàm cái gì là Ma vương, đối với cái ấy lòng 
 dục cần được đoạn trừ, tham cần được đoạn trừ, dục tham cần được đoạn
 trừ… (như trên, áp dụng cho cả năm uẩn).
 
-#super[12] Nhân duyên tại Sāvatthi. Ngồi một bên, Tôn giả Rādha bạch
+==== Kinh 23.34. Pháp Đoạn Diệt (Nirodhadhammasuttaṃ)
+
+#super[1] Nhân duyên tại Sāvatthi. Ngồi một bên, Tôn giả Rādha bạch
 Thế Tôn: "Lành thay, bạch Thế Tôn, xin Thế Tôn giảng pháp cho con một
 cách vắn tắt, để sau khi nghe pháp của Thế Tôn, con có thể sống một
 mình, ẩn cư, không phóng dật, tinh cần, nhiệt tâm." "Này Rādha, phàm
@@ -5099,7 +5101,7 @@ và pháp đoạn diệt — mười hai kinh.
 
 === Phẩm 4 (nguồn ghi 4). Ngồi Gần (Upanisinnavaggo)
 
-#strong[Nhóm kinh 23.35–46 — Ma Vương Và Các Pháp Khác (Mārādisuttaekādasakaṃ)]
+==== Kinh 23.35–45. Ma Vương Và Các Pháp Khác (Mārādisuttaekādasakaṃ)
 
 #super[1] Nhân duyên tại Sāvatthi. Thế Tôn nói với Tôn giả Rādha đang
 ngồi một bên: "Này Rādha, phàm cái gì là Ma vương, đối với cái ấy lòng
@@ -5134,7 +5136,9 @@ cần được đoạn trừ, tham cần được đoạn trừ, dục tham cầ
 dục cần được đoạn trừ, tham cần được đoạn trừ, dục tham cần được đoạn
 trừ… (như trên, áp dụng cho cả năm uẩn).
 
-#super[12] Nhân duyên tại Sāvatthi. Thế Tôn nói với Tôn giả Rādha đang
+==== Kinh 23.46. Pháp Đoạn Diệt (Nirodhadhammasuttaṃ)
+
+#super[1] Nhân duyên tại Sāvatthi. Thế Tôn nói với Tôn giả Rādha đang
 ngồi một bên: "Này Rādha, phàm cái gì là pháp đoạn diệt, đối với cái ấy
 lòng dục cần được đoạn trừ, tham cần được đoạn trừ, dục tham cần được
 đoạn trừ. Này Rādha, thế nào là pháp đoạn diệt? Này Rādha, sắc là pháp
@@ -5522,14 +5526,16 @@ kiến này sanh lên: 'Gió không thổi, sông không chảy, sản phụ kh�
 nở, mặt trăng mặt trời không mọc không lặn, đứng yên vững chắc như cột
 trụ.'"
 
-#super[2] (Cũng như ở phẩm trước, cả mười tám bài giải đáp — từ tà kiến
-"cái này là của tôi" cho đến tà kiến "Như Lai chẳng có chẳng không tồn
+#strong[Nhóm kinh 24.20–35]
+
+#super[1] (Cũng như ở phẩm trước, mười sáu bài giải đáp — từ tà kiến
+"cái này là của tôi" cho đến tà kiến "Như Lai vừa tồn tại vừa không tồn
 tại sau khi chết" — cần được khai triển đầy đủ theo cùng cách thức như
 trên, chỉ khác ở câu kết: thay vì kết bằng "vị ấy được gọi là Thánh đệ
 tử Dự lưu," mỗi bài ở đây đều kết bằng: "Như vậy, này các thầy, do khổ
 có mặt, do chấp thủ khổ, do bám chấp vào khổ mà tà kiến ấy sanh lên.")
 
-==== Kinh 24.20. Như Lai Chẳng Tồn Tại Chẳng Không Tồn Tại (Nevahotinanahotisuttaṃ)
+==== Kinh 24.36. Như Lai Chẳng Tồn Tại Chẳng Không Tồn Tại (Nevahotinanahotisuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, do cái gì có mặt, do
 chấp thủ cái gì, do bám chấp vào cái gì mà tà kiến này sanh lên: 'Như
@@ -5544,7 +5550,7 @@ sanh lên tà kiến ấy được không?" "Thưa không." "Như vậy, này c�
 do khổ có mặt, do chấp thủ khổ, do bám chấp vào khổ mà tà kiến này
 sanh lên: 'Như Lai chẳng có chẳng không tồn tại sau khi chết.'"
 
-==== Kinh 24.21. Ngã Hữu Sắc (Rūpīattāsuttaṃ)
+==== Kinh 24.37. Ngã Hữu Sắc (Rūpīattāsuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "…tà kiến này sanh lên: 'Tự ngã có
 hình sắc, không bệnh hoạn sau khi chết'?" — (như trước)… "Này các
@@ -5555,38 +5561,38 @@ mặt, do chấp thủ khổ, do bám chấp vào khổ mà tà kiến này sanh
 ngã có hình sắc, không bệnh hoạn sau khi chết.' Thọ…"… "Như vậy, này
 các thầy, do khổ có mặt mà tà kiến này sanh lên như vậy."
 
-==== Kinh 24.22. Ngã Vô Sắc (Arūpīattāsuttaṃ)
+==== Kinh 24.38. Ngã Vô Sắc (Arūpīattāsuttaṃ)
 
 #super[1] "…tà kiến này sanh lên: 'Tự ngã không có hình sắc, không
 bệnh hoạn sau khi chết'?" (Trùng tụng như trên.)
 
-==== Kinh 24.23. Ngã Vừa Hữu Sắc Vừa Vô Sắc (Rūpīcaarūpīcaattāsuttaṃ)
+==== Kinh 24.39. Ngã Vừa Hữu Sắc Vừa Vô Sắc (Rūpīcaarūpīcaattāsuttaṃ)
 
 #super[1] "…tà kiến này sanh lên: 'Tự ngã vừa có hình sắc vừa không có
 hình sắc, không bệnh hoạn sau khi chết'?" (Trùng tụng như trên.)
 
-==== Kinh 24.24. Ngã Chẳng Hữu Sắc Chẳng Vô Sắc (Nevarūpīnārūpīattāsuttaṃ)
+==== Kinh 24.40. Ngã Chẳng Hữu Sắc Chẳng Vô Sắc (Nevarūpīnārūpīattāsuttaṃ)
 
 #super[1] "…tà kiến này sanh lên: 'Tự ngã chẳng có hình sắc chẳng
 không có hình sắc, không bệnh hoạn sau khi chết'?" (Trùng tụng như
 trên.)
 
-==== Kinh 24.25. Hoàn Toàn Lạc (Ekantasukhīsuttaṃ)
+==== Kinh 24.41. Hoàn Toàn Lạc (Ekantasukhīsuttaṃ)
 
 #super[1] "…tà kiến này sanh lên: 'Tự ngã hoàn toàn an lạc, không
 bệnh hoạn sau khi chết'?" (Trùng tụng như trên.)
 
-==== Kinh 24.26. Hoàn Toàn Khổ (Ekantadukkhīsuttaṃ)
+==== Kinh 24.42. Hoàn Toàn Khổ (Ekantadukkhīsuttaṃ)
 
 #super[1] "…tà kiến này sanh lên: 'Tự ngã hoàn toàn khổ đau, không
 bệnh hoạn sau khi chết'?" (Trùng tụng như trên.)
 
-==== Kinh 24.27. Vừa Lạc Vừa Khổ (Sukhadukkhīsuttaṃ)
+==== Kinh 24.43. Vừa Lạc Vừa Khổ (Sukhadukkhīsuttaṃ)
 
 #super[1] "…tà kiến này sanh lên: 'Tự ngã vừa khổ vừa lạc, không bệnh
 hoạn sau khi chết'?" (Trùng tụng như trên.)
 
-==== Kinh 24.28. Không Khổ Không Lạc (Adukkhamasukhīsuttaṃ)
+==== Kinh 24.44. Không Khổ Không Lạc (Adukkhamasukhīsuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, do cái gì có mặt, do
 chấp thủ cái gì, do bám chấp vào cái gì mà tà kiến này sanh lên: 'Tự
@@ -5625,7 +5631,7 @@ hai mươi sáu kinh này được thuyết theo vòng trùng tụng thứ hai.
 
 === Phẩm 3 (nguồn ghi 3). Đi Lần Ba (Tatiyagamanavaggo)
 
-==== Kinh 24.29. Gió (Navātasuttaṃ)
+==== Kinh 24.45. Gió (Navātasuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, do cái gì có mặt, do
 chấp thủ cái gì, do bám chấp vào cái gì mà tà kiến này sanh lên: 'Gió
@@ -5644,7 +5650,9 @@ là khổ. Do khổ ấy có mặt, do chấp thủ khổ ấy mà tà kiến n�
 'Gió không thổi, sông không chảy, sản phụ không sanh nở, mặt trăng mặt
 trời không mọc không lặn, đứng yên vững chắc như cột trụ.'"
 
-#super[2] (Cũng như ở vòng trùng tụng thứ hai, hai mươi bốn bài kinh
+#strong[Nhóm kinh 24.46–69]
+
+#super[1] (Cũng như ở vòng trùng tụng thứ hai, hai mươi bốn bài kinh
 còn lại — từ tà kiến "cái này là của tôi" cho đến tà kiến "tự ngã hoàn
 toàn khổ đau, không bệnh hoạn sau khi chết" — cần được khai triển đầy
 đủ theo cùng cách thức, chỉ khác ở câu kết: mỗi bài đều kết bằng "Như
@@ -5652,7 +5660,9 @@ vậy, này các thầy, cái gì vô thường thì đó là khổ; do khổ �
 chấp thủ khổ ấy mà tà kiến ấy sanh lên," thay vì kết bằng "do khổ có
 mặt, do chấp thủ khổ" như ở vòng trùng tụng thứ hai.)
 
-#super[3] Nhân duyên tại Sāvatthi. "Này các thầy, do cái gì có mặt, do
+==== Kinh 24.70. Không Khổ Không Lạc (Adukkhamasukhīsuttaṃ)
+
+#super[1] Nhân duyên tại Sāvatthi. "Này các thầy, do cái gì có mặt, do
 chấp thủ cái gì, do bám chấp vào cái gì mà tà kiến này sanh lên: 'Tự
 ngã không khổ không lạc, không bệnh hoạn sau khi chết'?" "Bạch Thế Tôn,
 các pháp của chúng con đều lấy Thế Tôn làm căn bản…" "Này các thầy, do
@@ -5674,7 +5684,7 @@ khi chết.'"
 
 === Phẩm 4 (nguồn ghi 4). Đi Lần Bốn (Catutthagamanavaggo)
 
-==== Kinh 24.30. Gió (Navātasuttaṃ)
+==== Kinh 24.71. Gió (Navātasuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, do cái gì có mặt, do
 chấp thủ cái gì, do bám chấp vào cái gì mà tà kiến này sanh lên: 'Gió
@@ -5703,7 +5713,9 @@ phải là tôi, cái này không phải là tự ngã của tôi.' Thấy đư�
 vị ấy biết rõ: 'Sanh đã tận, Phạm hạnh đã thành, việc cần làm đã làm,
 không còn trở lại trạng thái này nữa.'"
 
-#super[2] (Cũng như ở vòng trùng tụng thứ hai, hai mươi bốn bài kinh
+#strong[Nhóm kinh 24.72–95]
+
+#super[1] (Cũng như ở vòng trùng tụng thứ hai, hai mươi bốn bài kinh
 còn lại — từ tà kiến "cái này là của tôi" cho đến tà kiến "tự ngã hoàn
 toàn khổ đau, không bệnh hoạn sau khi chết" — cần được khai triển đầy
 đủ theo cùng cách thức, mỗi bài đều dẫn đến kết luận: 'Cái này không
@@ -5711,7 +5723,9 @@ phải của tôi, cái này không phải là tôi, cái này không phải là
 của tôi,' và kết thúc bằng: 'Sanh đã tận, Phạm hạnh đã thành, việc cần
 làm đã làm, không còn trở lại trạng thái này nữa.')
 
-#super[3] Nhân duyên tại Sāvatthi. "Này các thầy, do cái gì có mặt, do
+==== Kinh 24.96. Không Khổ Không Lạc (Adukkhamasukhīsuttaṃ)
+
+#super[1] Nhân duyên tại Sāvatthi. "Này các thầy, do cái gì có mặt, do
 chấp thủ cái gì, do bám chấp vào cái gì mà tà kiến này sanh lên: 'Tự
 ngã không khổ không lạc, không bệnh hoạn sau khi chết'?" "Bạch Thế Tôn,
 các pháp của chúng con đều lấy Thế Tôn làm căn bản…" "Này các thầy, do

@@ -46,6 +46,226 @@ const VIN: Record<string, string> = {
   cullavagga: "culavagga",
 };
 
+/**
+ * Verified cross-edition targets for SN pages whose edition page boundaries
+ * differ. Keys come from the page's SN number (or "sam/N" / "N/pham/M" for
+ * chapter-level pages). A null value means no page in that edition holds the
+ * text, so the reader must not offer a misleading link.
+ */
+const P_SN = "pali/sn/";
+const V_SN = "vn/sn/";
+const SN_FIXED: Record<string, Partial<Record<Edition, string | null>>> = {
+  "23.23-33": { pali: P_SN + "khandhavagga/3-ayacanavaggo", vn: V_SN + "23/i-ve-mara-tap-quyen-6-ai-2-40c-s-iii-198" },
+  "23.34": { pali: P_SN + "khandhavagga/3-ayacanavaggo", vn: V_SN + "23/ii-oan-diet-tanh-s-iii-199-1-2" },
+  "23.35-45": { pali: P_SN + "khandhavagga/4-upanisinnavaggo", vn: null },
+  "23.46": { pali: P_SN + "khandhavagga/4-upanisinnavaggo", vn: null },
+  "24.8": { pali: P_SN + "khandhavagga/1-sotapattivaggo/8", vn: null },
+  "24.9": { pali: P_SN + "khandhavagga/1-sotapattivaggo/9", vn: V_SN + "24/ix" },
+  "24.10": { pali: P_SN + "khandhavagga/1-sotapattivaggo/10", vn: V_SN + "24/x" },
+  "24.17": { pali: P_SN + "khandhavagga/1-sotapattivaggo/17", vn: V_SN + "24/xvii" },
+  "24.18": { pali: P_SN + "khandhavagga/1-sotapattivaggo/18", vn: V_SN + "24/xviii" },
+  "24.19": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/1", vn: V_SN + "24/i-gio-nhung-kinh-i-ii-trong-pham-nay-la-" },
+  "24.36": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/18", vn: null },
+  "24.37": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/19", vn: V_SN + "24/i-tu-nga-co-sac-nhung-kinh-nay-giong-nhu" },
+  "24.38": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/20", vn: V_SN + "24/i-tu-nga-co-sac-nhung-kinh-nay-giong-nhu" },
+  "24.39": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/21", vn: V_SN + "24/i-tu-nga-co-sac-nhung-kinh-nay-giong-nhu" },
+  "24.40": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/22", vn: null },
+  "24.41": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/23", vn: V_SN + "24/v-thuan-lac" },
+  "24.42": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/24", vn: null },
+  "24.43": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/25", vn: null },
+  "24.44": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/26", vn: null },
+  "24.45": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo", vn: null },
+  "24.70": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo", vn: null },
+  "24.71": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo", vn: null },
+  "24.96": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo", vn: null },
+  "39.1-15": { pali: P_SN + "salayatanavagga/5-samandakasamyuttam/1", vn: V_SN + "39" },
+  "39.16": { pali: P_SN + "salayatanavagga/5-samandakasamyuttam/2", vn: null },
+  "45.56": { pali: P_SN + "mahavagga/6/7" },
+  "45.57-61": { pali: P_SN + "mahavagga/6/7" },
+  "45.62": { pali: P_SN + "mahavagga/6/7" },
+  "45.63": { pali: P_SN + "mahavagga/7" },
+  "45.64-68": { pali: P_SN + "mahavagga/7" },
+  "45.69": { pali: P_SN + "mahavagga/7" },
+  "45.70": { pali: P_SN + "mahavagga/7" },
+  "45.71-75": { pali: P_SN + "mahavagga/7" },
+  "45.76": { pali: P_SN + "mahavagga/7" },
+  "45.77": { pali: P_SN + "mahavagga/8" },
+  "45.78-82": { pali: P_SN + "mahavagga/8" },
+  "45.83": { pali: P_SN + "mahavagga/8" },
+  "45.84": { pali: P_SN + "mahavagga/8" },
+  "45.85-89": { pali: P_SN + "mahavagga/8" },
+  "45.90": { pali: P_SN + "mahavagga/8" },
+  "45.103": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.104-108": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.109": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.110-114": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.115": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.116-120": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.121": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.122-126": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.127": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.128-132": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.133": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.134-138": { pali: P_SN + "mahavagga/2-dutiyagangapeyyalavaggo" },
+  "45.169": { pali: P_SN + "mahavagga/7-esanavaggo/8" },
+  "45.170": { pali: P_SN + "mahavagga/7-esanavaggo/10" },
+  "45.171": { pali: P_SN + "mahavagga/8-oghavaggo/1" },
+  "45.180": { pali: P_SN + "mahavagga/8-oghavaggo/10" },
+  "46.35": { pali: P_SN + "mahavagga/4-nivaranavaggo/5" },
+  "46.38": { pali: P_SN + "mahavagga/4-nivaranavaggo/8" },
+  "46.121-129": { pali: P_SN + "mahavagga/13", vn: V_SN + "46/xiii" },
+  "46.130": { pali: P_SN + "mahavagga/13", vn: V_SN + "46/xiii" },
+  "47.49": { pali: P_SN + "mahavagga/5-amatavaggo/8" },
+  "47.50": { pali: P_SN + "mahavagga/5-amatavaggo/10" },
+  "35.43-51": { pali: P_SN + "salayatanavagga/5" },
+  "35.52": { pali: P_SN + "salayatanavagga/5" },
+  "sam/49": { pali: P_SN + "mahavagga/5-sammappadhanasamyuttam", vn: V_SN + "49" },
+  "sam/50": { pali: P_SN + "mahavagga/6-balasamyuttam", vn: V_SN + "50" },
+  "sam/53": { pali: P_SN + "mahavagga/9-jhanasamyuttam", vn: V_SN + "53" },
+  "46/pham/9": { pali: P_SN + "mahavagga/9", vn: V_SN + "46/ix" },
+  "46/pham/10": { pali: P_SN + "mahavagga/10", vn: V_SN + "46/x" },
+  "46/pham/11": { pali: P_SN + "mahavagga/11", vn: V_SN + "46/xi" },
+  "46/pham/12": { pali: P_SN + "mahavagga/12", vn: V_SN + "46/xii" },
+  "46/pham/13": { pali: P_SN + "mahavagga/13", vn: V_SN + "46/xiii" },
+  "46/pham/14": { pali: P_SN + "mahavagga/14", vn: null },
+  "46/pham/15": { pali: P_SN + "mahavagga/15", vn: V_SN + "46/xv" },
+  "46/pham/16": { pali: P_SN + "mahavagga/16", vn: V_SN + "46/xvi" },
+  "46/pham/17": { pali: P_SN + "mahavagga/17", vn: V_SN + "46/xvii" },
+  "46/pham/18": { pali: P_SN + "mahavagga/18", vn: V_SN + "46/xviii" },
+  "47/pham/6": { pali: P_SN + "mahavagga/6-gangapeyyalavaggo", vn: V_SN + "47/vi" },
+  "47/pham/7": { pali: P_SN + "mahavagga/7-appamadavaggo", vn: V_SN + "47/vii" },
+  "47/pham/8": { pali: P_SN + "mahavagga/8-balakaraniyavaggo", vn: V_SN + "47/viii" },
+  "47/pham/9": { pali: P_SN + "mahavagga/9-esanavaggo", vn: V_SN + "47/ix" },
+  "47/pham/10": { pali: P_SN + "mahavagga/10-oghavaggo", vn: V_SN + "47/x" },
+  "48/pham/8": { pali: P_SN + "mahavagga/8-gangapeyyalavaggo", vn: V_SN + "48/viii" },
+  "48/pham/9": { pali: P_SN + "mahavagga/8-gangapeyyalavaggo", vn: V_SN + "48/ix" },
+  "48/pham/10": { pali: P_SN + "mahavagga/8-gangapeyyalavaggo", vn: V_SN + "48/x" },
+  "48/pham/11": { pali: P_SN + "mahavagga/8-gangapeyyalavaggo", vn: V_SN + "48/xi" },
+  "48/pham/12": { pali: P_SN + "mahavagga/12-oghavaggo", vn: V_SN + "48/xii" },
+  "48/pham/13": { pali: P_SN + "mahavagga/13-gangapeyyalavaggo", vn: V_SN + "48/xiii" },
+  "48/pham/14": { pali: P_SN + "mahavagga/13-gangapeyyalavaggo", vn: null },
+  "48/pham/15": { pali: P_SN + "mahavagga/13-gangapeyyalavaggo", vn: null },
+  "48/pham/16": { pali: P_SN + "mahavagga/13-gangapeyyalavaggo", vn: null },
+  "48/pham/17": { pali: P_SN + "mahavagga/17-oghavaggo", vn: V_SN + "48/xvii" },
+  "51/pham/4": { pali: P_SN + "mahavagga/4-gangapeyyalavaggo", vn: V_SN + "51/iv" },
+  "51/pham/5": { pali: P_SN + "mahavagga/4-gangapeyyalavaggo", vn: null },
+  "51/pham/6": { pali: P_SN + "mahavagga/4-gangapeyyalavaggo", vn: null },
+  "51/pham/7": { pali: P_SN + "mahavagga/4-gangapeyyalavaggo", vn: null },
+  "51/pham/8": { pali: P_SN + "mahavagga/72", vn: V_SN + "51/viii" },
+};
+
+/** Verified VN page ranges for SN chapters whose leaves are chapter pages, not suttas. */
+const VN_SN_RANGES: Record<number, [number, number, string][]> = {
+  24: [
+    [1, 1, "24/i-gio-tap-7-ai-2-45a-s-iii-202-1-2"],
+    [2, 2, "24/ii"],
+    [3, 3, "24/iii"],
+    [4, 4, "24/iv"],
+    [5, 5, "24/v"],
+    [6, 6, "24/vi"],
+    [7, 7, "24/vii"],
+    [9, 9, "24/ix"],
+    [10, 10, "24/x"],
+    [17, 17, "24/xvii"],
+    [18, 18, "24/xviii"],
+  ],
+  35: [[43, 52, "phan-mot-nam-muoi-kinh-thu-nhat/v"]],
+  45: [
+    [1, 10, "45/mo-dau"],
+    [11, 20, "45/ii"],
+    [21, 30, "45/iii"],
+    [31, 62, "45/iv"],
+    [63, 69, "45/i"],
+    [70, 76, "45/ii-nhiep-phuc-tham"],
+    [77, 83, "45/i-lien-he-en-vien-ly"],
+    [84, 90, "45/7"],
+    [91, 102, "45/8"],
+    [103, 114, "45/ii-nhiep-phuc-tham-103-108-i-vi-huong-on"],
+    [115, 126, "45/iii-nhap-vao-bat-tu-amatogadha-115-120-i"],
+    [127, 138, "45/iv-thien-ve-niet-ban-127-132-i-vi-huong-"],
+    [139, 139, "45/iv-thien-ve-niet-ban-127-132-i-vi-huong-"],
+    [140, 148, "45/iv-niet-ban-1-2-3"],
+    [149, 160, "45/vi"],
+    [161, 161, "45/i-thang-tri"],
+    [162, 180, "45/iv-oan-tan-pahana-26-33"],
+  ],
+  46: [
+    [1, 10, "46/i"],
+    [11, 20, "46/ii"],
+    [21, 30, "46/iii"],
+    [31, 40, "46/iv"],
+    [41, 50, "46/v"],
+    [51, 56, "46/vi"],
+    [57, 66, "46/vii"],
+    [67, 76, "46/viii"],
+    [77, 88, "46/ix"],
+    [89, 98, "46/x"],
+    [99, 110, "46/xi"],
+    [111, 120, "46/xii"],
+    [121, 130, "46/xiii"],
+    [131, 142, "46/xv"],
+    [143, 154, "46/xvi"],
+    [155, 164, "46/xvii"],
+    [165, 174, "46/xviii"],
+  ],
+  47: [
+    [1, 10, "47/i"],
+    [11, 20, "47/ii"],
+    [21, 30, "47/iii"],
+    [31, 40, "47/iv"],
+    [41, 50, "47/v"],
+    [51, 62, "47/vi"],
+    [63, 72, "47/vii"],
+    [73, 84, "47/viii"],
+    [85, 94, "47/ix"],
+    [95, 104, "47/x"],
+  ],
+  48: [
+    [1, 10, "48/i"],
+    [11, 20, "48/ii"],
+    [21, 30, "48/iii"],
+    [31, 40, "48/iv"],
+    [41, 50, "48/v"],
+    [51, 60, "48/vi"],
+    [61, 70, "48/vii"],
+    [71, 82, "48/viii"],
+    [83, 92, "48/ix"],
+    [93, 104, "48/x"],
+    [105, 114, "48/xi"],
+    [115, 124, "48/xii"],
+    [125, 136, "48/xiii"],
+    [169, 178, "48/xvii"],
+  ],
+  51: [
+    [1, 10, "51/i"],
+    [11, 32, "51/ii"],
+    [33, 44, "51/iv"],
+    [77, 86, "51/viii"],
+  ],
+};
+
+function snSpan(node: CatNode): [number, number, number] | null {
+  const m = node.title.match(/^(?:Kinh|Nhóm kinh)\s+(\d+)\.(\d+)(?:\s*[–-]\s*(\d+))?/);
+  if (!m) return null;
+  return [Number(m[1]), Number(m[2]), Number(m[3] ?? m[2])];
+}
+
+function snFixedKey(node: CatNode): string | null {
+  const span = snSpan(node);
+  if (span) return span[1] === span[2] ? `${span[0]}.${span[1]}` : `${span[0]}.${span[1]}-${span[2]}`;
+  const sam = node.title.match(/^Tương ưng\s+(\d+)/);
+  if (sam) return `sam/${sam[1]}`;
+  const parts = node.route.split("/");
+  const samSeg = parts.find((p) => /^tuong-ung-\d+-/.test(p));
+  const pham = parts.find((p) => /^pham-\d+-nguon-ghi-/.test(p));
+  if (samSeg && pham) {
+    const s = samSeg.match(/^tuong-ung-(\d+)-/)?.[1];
+    const p = pham.match(/^pham-(\d+)-/)?.[1];
+    if (s && p) return `${s}/pham/${p}`;
+  }
+  return null;
+}
+
 /** vn SN "Phần ..." groups that stand in for saṃyuttas not numbered in the source. */
 const VN_SN_PHAN: Record<string, number> = {
   "phan-mot-noi-gioi-nam-kinh": 14,
@@ -579,6 +799,21 @@ export function parallelEdition(
   target: Edition,
 ): string | null {
   const index = buildIndex(cat);
+  if (nikaya === "sn") {
+    const key = snFixedKey(node);
+    const fixed = key ? SN_FIXED[key] : undefined;
+    if (fixed && Object.prototype.hasOwnProperty.call(fixed, target)) {
+      return fixed[target] ?? null;
+    }
+    if (target === "vn") {
+      const span = snSpan(node);
+      const ranges = span ? VN_SN_RANGES[span[0]] : undefined;
+      if (span && ranges) {
+        const hit = ranges.find(([a, b]) => span[1] <= b && span[2] >= a);
+        return hit ? `${V_SN}${hit[2]}` : null;
+      }
+    }
+  }
   // Keys this route actually owns in the bridge carry the right offsets for
   // editions that number locally (pali DN/MN vagga numbering, aligned pali AN).
   const owned = (index.keysOf.get(node.route) ?? [])

@@ -3296,7 +3296,7 @@ như thật về con đường đưa đến sự đoạn diệt của các hành
 
 (Với tất cả, phải làm theo bốn sự thật.)
 
-#strong[Nhóm kinh 12.93–103 — Mười Một Kinh Về Học Giới (Sikkhāsuttādipeyyālaekādasakaṃ)]
+#strong[Nhóm kinh 12.93–213 — Mười Một Nhóm Về Học Tập Và Các Pháp Khác (Sikkhāsuttādipeyyālaekādasakaṃ)]
 
 #super[1] "Này các thầy, người không biết, không thấy già chết như thật,
 muốn có trí tuệ như thật về già chết, phải học tập. (Văn trùng tụng. Phải

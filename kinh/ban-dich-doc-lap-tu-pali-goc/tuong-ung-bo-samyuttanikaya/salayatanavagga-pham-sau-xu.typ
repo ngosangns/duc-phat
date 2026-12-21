@@ -718,7 +718,7 @@ và pháp đoạn diệt — trọn mười kinh.
 
 === Phẩm 5 (nguồn ghi 5). Tất Cả Vô Thường (Sabbaaniccavaggo)
 
-#strong[Nhóm kinh 35.43–51 — Vô Thường, Khổ, Vô Ngã Và Các Pháp Khác (Aniccādisuttanavakaṃ)]
+==== Nhóm kinh 35.43–51. Vô Thường, Khổ, Vô Ngã Và Các Pháp Khác (Aniccādisuttanavakaṃ)
 
 #super[1] Nhân duyên tại Sāvatthi. "Này các thầy, tất cả là vô thường.
 Này các thầy, tất cả là vô thường là gì? Mắt, này các thầy, là vô
@@ -4449,7 +4449,7 @@ thì chúng đều hiện ra trống rỗng, hoang vắng, rỗng không. Nhữn
 trộm cướp phá làng — đó là từ chỉ cho sáu ngoại xứ. Này các thầy, mắt
 bị hủy hoại bởi các sắc đáng ưa và không đáng ưa; tai… mũi… lưỡi… thân…
 và ý bị hủy hoại bởi các pháp đáng ưa và không đáng ưa. Vùng nước lớn —
-đó là từ chỉ cho bốn dòng nước xoáy: dòng dục, dòng hữu, dòng kiến,
+đó là từ chỉ cho bốn dòng nước lũ: dòng dục, dòng hữu, dòng kiến,
 dòng vô minh. Bờ bên này đầy hiểm nguy, đáng sợ — đó là từ chỉ cho
 thân kiến (sự chấp thân này là ta). Bờ bên kia an toàn, không đáng sợ
 — đó là từ chỉ cho Niết-bàn. Chiếc bè — đó là từ chỉ cho Bát Thánh đạo,
@@ -6102,7 +6102,7 @@ Trong pháp và luật này, điều gì khó làm.
 
 == Tương ưng 39. Du sĩ Sa-man-đa-ca (Sāmaṇḍakasaṃyuttaṃ)
 
-==== Kinh 39.1. Niết-bàn (Sāmaṇḍakasuttaṃ)
+==== Kinh 39.1–15. Niết-bàn và các kinh khác (Sāmaṇḍakasuttaṃ)
 
 #super[1] Một thời, Tôn giả Xá-lợi-phất (Sāriputta) trú giữa dân chúng Bạt-kỳ (Vajji), tại
 U-ca-xê-la (Ukkacelā), trên bờ sông Hằng (Gaṅgā). Du sĩ Sāmaṇḍaka đi đến Tôn giả
@@ -6129,7 +6129,7 @@ minh, ái, dòng nước, chấp thủ, hữu, khổ, tự thân — đều đư
 đáp theo đúng cách thức như trong Tương Ưng Jambukhādaka ở trên, chỉ
 đổi tên người hỏi thành du sĩ Sāmaṇḍaka.)
 
-==== Kinh 39.2. Điều Khó Làm (Dukkarasuttaṃ)
+==== Kinh 39.16. Điều Khó Làm (Dukkarasuttaṃ)
 
 #super[1] "Này hiền giả Xá-lợi-phất (Sāriputta), điều gì khó làm trong pháp và luật
 này?" "Xuất gia khó làm, này hiền giả, trong pháp và luật này." "Nhưng

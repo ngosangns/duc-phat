@@ -41,7 +41,7 @@ Chư thiên ấy nói lên bài kệ: \
 một Bà-la-môn đã hoàn toàn tịch tĩnh, \
 không trụ lại, không gắng sức, \
 đã vượt qua sự dính mắc ở đời." \
-Thế Tôn nói như vậy…
+Vị chư thiên ấy nói như vậy. Bậc Đạo Sư chấp thuận. Rồi vị chư thiên ấy nghĩ: "Bậc Đạo Sư đã chấp thuận lời ta", đảnh lễ Thế Tôn, đi vòng quanh theo phía bên phải, rồi biến mất ngay tại đó.
 
 ==== Kinh 1.2. Giải Thoát (Nimokkhasuttaṃ)
 

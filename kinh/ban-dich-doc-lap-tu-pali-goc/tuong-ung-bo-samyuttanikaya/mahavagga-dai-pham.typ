@@ -824,7 +824,9 @@ chánh định y cứ viễn ly, y cứ ly tham, y cứ đoạn diệt, hướng
 bỏ. Như vậy, này các thầy, Tỷ-kheo đầy đủ như lý tác ý tu tập Bát Thánh
 đạo, làm cho Bát Thánh đạo sung mãn."
 
-#super[2] "Này các thầy, mặt trời mọc có điều đi trước, có điều báo
+==== Kinh 45.56. Bạn Lành Thứ Hai (Dutiyakalyāṇamittasuttaṃ)
+
+#super[1] "Này các thầy, mặt trời mọc có điều đi trước, có điều báo
 trước, đó là ánh hồng rạng đông; cũng vậy, này các thầy, sự sanh khởi
 của Bát Thánh đạo đối với Tỷ-kheo có điều đi trước, có điều báo trước,
 đó là có bạn lành. Với Tỷ-kheo có bạn lành, này các thầy, có thể chờ
@@ -836,7 +838,7 @@ kết thúc của si… tu tập chánh định với sự kết thúc của tha
 của sân, kết thúc của si. Như vậy, này các thầy, Tỷ-kheo có bạn lành tu
 tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn."
 
-#strong[Nhóm kinh 45.56–60 — Giới Và Các Pháp Khác (Tiếp) (Sīlasampadādisuttapañcakaṃ)]
+==== Kinh 45.57–61. Giới Và Các Pháp Khác (Tiếp) (Dutiyasīlasampadādisuttapañcakaṃ)
 
 #super[1] Nhân duyên tại Sāvatthi. "Này các thầy, mặt trời mọc có điều
 đi trước, có điều báo trước, đó là ánh hồng rạng đông; cũng vậy, này
@@ -847,7 +849,9 @@ theo cùng phương thức như trên, chỉ khác là với khung cảnh kết 
 tham, kết thúc của sân, kết thúc của si thay cho khung cảnh y cứ viễn
 ly."
 
-#super[2] "Này các thầy, mặt trời mọc có điều đi trước, có điều báo
+==== Kinh 45.62. Như Lý Tác Ý Thứ Hai (Dutiyayonisomanasikārasampadāsuttaṃ)
+
+#super[1] "Này các thầy, mặt trời mọc có điều đi trước, có điều báo
 trước, đó là ánh hồng rạng đông; cũng vậy, này các thầy, sự sanh khởi
 của Bát Thánh đạo đối với Tỷ-kheo có điều đi trước, có điều báo trước,
 đó là đầy đủ như lý tác ý. Với Tỷ-kheo đầy đủ như lý tác ý, này các
@@ -869,7 +873,21 @@ Tri kiến và không phóng dật, thứ bảy là như lý tác ý.
 
 === Phẩm 7 (nguồn ghi 7). Một Pháp (Ekadhammapeyyālavaggo)
 
-#strong[Nhóm kinh 45.61–65 — Giới Và Các Pháp Khác (Sīlasampadādisuttapañcakaṃ)]
+==== Kinh 45.63. Bạn Lành (Kalyāṇamittasuttaṃ)
+
+#super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, có một pháp này giúp
+ích rất nhiều cho sự sanh khởi của Bát Thánh đạo. Pháp ấy là gì? Tức
+là có bạn lành. Với Tỷ-kheo có bạn lành, này các thầy, có thể chờ đợi
+rằng vị ấy sẽ tu tập Bát Thánh đạo, sẽ làm cho Bát Thánh đạo được sung
+mãn. Và này các thầy, thế nào là Tỷ-kheo có bạn lành tu tập Bát Thánh
+đạo, làm cho Bát Thánh đạo sung mãn? Ở đây, này các thầy, Tỷ-kheo tu
+tập chánh kiến y cứ vào viễn ly, y cứ vào ly tham, y cứ vào đoạn diệt,
+hướng đến buông bỏ… tu tập chánh định y cứ vào viễn ly, y cứ vào ly
+tham, y cứ vào đoạn diệt, hướng đến buông bỏ. Như vậy, này các thầy,
+Tỷ-kheo có bạn lành tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung
+mãn."
+
+==== Kinh 45.64–68. Giới Và Các Pháp Khác (Sīlasampadādisuttapañcakaṃ)
 
 #super[1] Nhân duyên tại Sāvatthi. "Này các thầy, có một pháp này giúp
 ích rất nhiều cho sự sanh khởi của Bát Thánh đạo. Pháp ấy là gì? Tức
@@ -878,7 +896,9 @@ là đầy đủ giới… đầy đủ ước muốn… đầy đủ tự thân
 kinh trước, rằng với Tỷ-kheo đầy đủ điều ấy có thể chờ đợi vị ấy sẽ tu
 tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn."
 
-#super[2] "Tức là đầy đủ như lý tác ý. Với Tỷ-kheo đầy đủ như lý tác
+==== Kinh 45.69. Như Lý Tác Ý (Yonisomanasikārasampadāsuttaṃ)
+
+#super[1] "Tức là đầy đủ như lý tác ý. Với Tỷ-kheo đầy đủ như lý tác
 ý, này các thầy, có thể chờ đợi rằng vị ấy sẽ tu tập Bát Thánh đạo, sẽ
 làm cho Bát Thánh đạo được sung mãn. Và này các thầy, Tỷ-kheo đầy đủ
 như lý tác ý tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn như
@@ -888,7 +908,9 @@ cứ viễn ly, y cứ ly tham, y cứ đoạn diệt, hướng đến buông b�
 này các thầy, Tỷ-kheo đầy đủ như lý tác ý tu tập Bát Thánh đạo, làm
 cho Bát Thánh đạo sung mãn."
 
-#super[3] Nhân duyên tại Sāvatthi. "Này các thầy, có một pháp này giúp
+==== Kinh 45.70. Bạn Lành Thứ Hai (Dutiyakalyāṇamittasuttaṃ)
+
+#super[1] Nhân duyên tại Sāvatthi. "Này các thầy, có một pháp này giúp
 ích rất nhiều cho sự sanh khởi của Bát Thánh đạo. Pháp ấy là gì? Tức
 là có bạn lành. Với Tỷ-kheo có bạn lành, này các thầy, có thể chờ đợi
 rằng vị ấy sẽ tu tập Bát Thánh đạo, sẽ làm cho Bát Thánh đạo được sung
@@ -899,7 +921,7 @@ của si… tu tập chánh định với sự kết thúc của tham, kết th�
 kết thúc của si. Như vậy, này các thầy, Tỷ-kheo có bạn lành tu tập Bát
 Thánh đạo, làm cho Bát Thánh đạo sung mãn."
 
-#strong[Nhóm kinh 45.66–70 — Giới Và Các Pháp Khác (Tiếp) (Sīlasampadādisuttapañcakaṃ)]
+==== Kinh 45.71–75. Giới Và Các Pháp Khác (Tiếp) (Dutiyasīlasampadādisuttapañcakaṃ)
 
 #super[1] Nhân duyên tại Sāvatthi. "Này các thầy, có một pháp này giúp
 ích rất nhiều cho sự sanh khởi của Bát Thánh đạo. Pháp ấy là gì? Tức
@@ -908,7 +930,9 @@ là đầy đủ giới… đầy đủ ước muốn… đầy đủ tự thân
 trên, chỉ khác là với khung cảnh kết thúc của tham, kết thúc của sân,
 kết thúc của si thay cho khung cảnh y cứ viễn ly."
 
-#super[2] "Tức là đầy đủ như lý tác ý. Với Tỷ-kheo đầy đủ như lý tác
+==== Kinh 45.76. Như Lý Tác Ý Thứ Hai (Dutiyayonisomanasikārasampadāsuttaṃ)
+
+#super[1] "Tức là đầy đủ như lý tác ý. Với Tỷ-kheo đầy đủ như lý tác
 ý, này các thầy, có thể chờ đợi rằng vị ấy sẽ tu tập Bát Thánh đạo, sẽ
 làm cho Bát Thánh đạo được sung mãn. Và này các thầy, Tỷ-kheo đầy đủ
 như lý tác ý tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn như
@@ -927,7 +951,7 @@ Tri kiến và không phóng dật, thứ bảy là như lý tác ý.
 
 === Phẩm 8 (nguồn ghi 8). Một Pháp Trùng Tụng Thứ Hai (Dutiyaekadhammapeyyālavaggo)
 
-#strong[Nhóm kinh 45.71–77 — Bảy Pháp Thứ Nhất (Ekadhammapeyyālaṃ)]
+==== Kinh 45.77. Bạn Lành (Kalyāṇamittasuttaṃ)
 
 #super[1] Nhân duyên tại Sāvatthi. "Này các thầy, Ta không thấy một
 pháp nào khác mà do pháp ấy, Bát Thánh đạo chưa sanh được sanh khởi,
@@ -941,7 +965,9 @@ cứ vào viễn ly, y cứ vào ly tham, y cứ vào đoạn diệt, hướng �
 bỏ. Như vậy, này các thầy, Tỷ-kheo có bạn tốt tu tập Bát Thánh đạo,
 làm cho Bát Thánh đạo sung mãn."
 
-#super[2] "Này các thầy, Ta không thấy một pháp nào khác mà do pháp
+==== Kinh 45.78–82. Giới Và Các Pháp Khác (Sīlasampadādisuttapañcakaṃ)
+
+#super[1] "Này các thầy, Ta không thấy một pháp nào khác mà do pháp
 ấy, Bát Thánh đạo chưa sanh được sanh khởi, hoặc Bát Thánh đạo đã
 sanh đi đến tu tập viên mãn, như là, này các thầy, giới đầy đủ… như
 là dục đầy đủ… như là tự thân đầy đủ… như là kiến đầy đủ… như là
@@ -951,7 +977,9 @@ mong đợi vị ấy sẽ tu tập Bát Thánh đạo, làm cho Bát Thánh đ�
 mãn, y cứ vào viễn ly, y cứ vào ly tham, y cứ vào đoạn diệt, hướng
 đến buông bỏ)."
 
-#super[3] "Như là, này các thầy, như lý tác ý đầy đủ. Này các thầy,
+==== Kinh 45.83. Như Lý Tác Ý (Yonisomanasikārasampadāsuttaṃ)
+
+#super[1] "Như là, này các thầy, như lý tác ý đầy đủ. Này các thầy,
 đối với Tỷ-kheo thành tựu như lý tác ý, điều này có thể được mong
 đợi: vị ấy sẽ tu tập Bát Thánh đạo, sẽ làm cho Bát Thánh đạo sung
 mãn. Và này các thầy, thế nào là Tỷ-kheo thành tựu như lý tác ý tu
@@ -961,7 +989,7 @@ cứ vào viễn ly, y cứ vào ly tham, y cứ vào đoạn diệt, hướng �
 bỏ. Như vậy, này các thầy, Tỷ-kheo thành tựu như lý tác ý tu tập Bát
 Thánh đạo, làm cho Bát Thánh đạo sung mãn."
 
-#strong[Nhóm kinh 45.78–84 — Bảy Pháp Thứ Hai (Ekadhammapeyyālaṃ)]
+==== Kinh 45.84. Bạn Lành Thứ Hai (Dutiyakalyāṇamittasuttaṃ)
 
 #super[1] "Này các thầy, Ta không thấy một pháp nào khác mà do pháp
 ấy, Bát Thánh đạo chưa sanh được sanh khởi, hoặc Bát Thánh đạo đã
@@ -975,7 +1003,9 @@ cánh… tu tập chánh định với sự nhiếp phục tham, nhiếp phục 
 phục si là cứu cánh. Như vậy, này các thầy, Tỷ-kheo có bạn tốt tu tập
 Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn."
 
-#super[2] "Này các thầy, Ta không thấy một pháp nào khác mà do pháp
+==== Kinh 45.85–89. Giới Và Các Pháp Khác (Tiếp) (Dutiyasīlasampadādisuttapañcakaṃ)
+
+#super[1] "Này các thầy, Ta không thấy một pháp nào khác mà do pháp
 ấy, Bát Thánh đạo chưa sanh được sanh khởi, hoặc Bát Thánh đạo đã
 sanh đi đến tu tập viên mãn, như là, này các thầy, giới đầy đủ… như
 là dục đầy đủ… như là tự thân đầy đủ… như là kiến đầy đủ… như là
@@ -983,7 +1013,9 @@ không phóng dật đầy đủ — mỗi pháp này cũng theo phương thức
 nói ở kinh về tình bạn tốt (với sự nhiếp phục tham, nhiếp phục sân,
 nhiếp phục si là cứu cánh)."
 
-#super[3] "Như là, này các thầy, như lý tác ý đầy đủ. Này các thầy,
+==== Kinh 45.90. Như Lý Tác Ý Thứ Hai (Dutiyayonisomanasikārasampadāsuttaṃ)
+
+#super[1] "Như là, này các thầy, như lý tác ý đầy đủ. Này các thầy,
 đối với Tỷ-kheo thành tựu như lý tác ý, điều này có thể được mong
 đợi: vị ấy sẽ tu tập Bát Thánh đạo, sẽ làm cho Bát Thánh đạo sung
 mãn. Và này các thầy, thế nào là Tỷ-kheo thành tựu như lý tác ý tu
@@ -1005,7 +1037,7 @@ như lý tác ý là thứ bảy.
 
 === Phẩm 9 (nguồn ghi 1). Ví Dụ Sông Hằng (Gaṅgāpeyyālavaggo)
 
-==== Kinh 45.85. Sông Chảy Về Hướng Đông Thứ Nhất (Paṭhamapācīnaninnasuttaṃ)
+==== Kinh 45.91. Sông Chảy Về Hướng Đông Thứ Nhất (Paṭhamapācīnaninnasuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, ví như sông Hằng (Gaṅgā)
 chảy về hướng đông, xuôi về hướng đông, nghiêng về hướng đông; cũng
@@ -1020,7 +1052,7 @@ bỏ… tu tập chánh định y cứ vào viễn ly, y cứ vào ly tham, y c�
 Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn, hướng về Niết-bàn, xuôi
 về Niết-bàn, nghiêng về Niết-bàn."
 
-#strong[Nhóm kinh 45.86–89 — Bốn Sông Chảy Về Hướng Đông (Dutiyādipācīnaninnasuttacatukkaṃ)]
+#strong[Nhóm kinh 45.92–95 — Bốn Sông Chảy Về Hướng Đông (Dutiyādipācīnaninnasuttacatukkaṃ)]
 
 #super[1] "Này các thầy, ví như sông Diệm-mâu- na (Yamunā)… sông A-trí-la-phạt-để (Aciravatī)… sông
 Sa-la-bu (Sarabhū)… sông Ma-hi (Mahī) chảy về hướng đông, xuôi về hướng đông, nghiêng về
@@ -1029,7 +1061,7 @@ cho Bát Thánh đạo sung mãn, thì hướng về Niết-bàn, xuôi về Ni�
 nghiêng về Niết-bàn — mỗi sông này cũng theo phương thức như đã nói ở
 kinh về sông Gaṅgā."
 
-==== Kinh 45.90. Tất Cả Sông Chảy Về Hướng Đông (Chaṭṭhapācīnaninnasuttaṃ)
+==== Kinh 45.96. Tất Cả Sông Chảy Về Hướng Đông (Chaṭṭhapācīnaninnasuttaṃ)
 
 #super[1] "Này các thầy, ví như những con sông lớn nào — tức là sông
 Hằng (Gaṅgā), sông Diệm-mâu- na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông Sa-la-bu (Sarabhū), sông Ma-hi (Mahī) — tất cả
@@ -1044,7 +1076,7 @@ vào ly tham, y cứ vào đoạn diệt, hướng đến buông bỏ. Như vậ
 thầy, Tỷ-kheo tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn,
 hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn."
 
-==== Kinh 45.91. Sông Chảy Về Hướng Biển Thứ Nhất (Paṭhamasamuddaninnasuttaṃ)
+==== Kinh 45.97. Sông Chảy Về Hướng Biển Thứ Nhất (Paṭhamasamuddaninnasuttaṃ)
 
 #super[1] "Này các thầy, ví như sông Hằng (Gaṅgā) chảy về hướng biển, xuôi về
 hướng biển, nghiêng về hướng biển; cũng vậy, này các thầy, Tỷ-kheo tu
@@ -1058,7 +1090,7 @@ các thầy, Tỷ-kheo tu tập chánh kiến y cứ vào viễn ly… tu tập 
 làm cho Bát Thánh đạo sung mãn, hướng về Niết-bàn, xuôi về Niết-bàn,
 nghiêng về Niết-bàn."
 
-#strong[Nhóm kinh 45.92–96 — Các Sông Chảy Về Hướng Biển (Dutiyādisamuddaninnasuttapañcakaṃ)]
+#strong[Nhóm kinh 45.98–102 — Các Sông Chảy Về Hướng Biển (Dutiyādisamuddaninnasuttapañcakaṃ)]
 
 #super[1] "Này các thầy, ví như sông Diệm-mâu- na (Yamunā)… sông A-trí-la-phạt-để (Aciravatī)… sông
 Sa-la-bu (Sarabhū)… sông Ma-hi (Mahī), và những con sông lớn nào — tức là sông Gaṅgā,
@@ -1068,18 +1100,6 @@ vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo, làm cho Bát Th
 đạo sung mãn, thì hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về
 Niết-bàn — mỗi trường hợp này cũng theo phương thức như đã nói ở kinh
 về sông Gaṅgā chảy về hướng biển."
-
-#super[2] "Này các thầy, ví như sông Gaṅgā chảy về hướng đông, xuôi
-về hướng đông, nghiêng về hướng đông; cũng vậy, này các thầy, Tỷ-kheo
-tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn, thì hướng về
-Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn. Và này các thầy, thế
-nào là Tỷ-kheo tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn,
-hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn? Ở đây, này
-các thầy, Tỷ-kheo tu tập chánh kiến với sự nhiếp phục tham, nhiếp
-phục sân, nhiếp phục si là cứu cánh… tu tập chánh định với sự nhiếp
-phục tham, nhiếp phục sân, nhiếp phục si là cứu cánh. Như vậy, này
-các thầy, Tỷ-kheo tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung
-mãn, hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn."
 
 #strong[Hết phẩm Ví Dụ Sông Gaṅgā, thứ chín.]
 
@@ -1094,7 +1114,21 @@ viễn ly, phẩm thứ nhất.
 
 === Phẩm 10 (nguồn ghi 2). Ví Dụ Sông Hằng Thứ Hai (Dutiyagaṅgāpeyyālavaggo)
 
-#strong[Nhóm kinh 45.97–101 — Sông Chảy Về Hướng Đông Với Công Thức Nhiếp Phục Tham Sân Si (Dutiyādipācīnaninnasuttapañcakaṃ)]
+==== Kinh 45.103. Sông Chảy Về Hướng Đông (Paṭhamapācīnaninnasuttaṃ)
+
+#super[1] "Này các thầy, ví như sông Gaṅgā chảy về hướng đông, xuôi
+về hướng đông, nghiêng về hướng đông; cũng vậy, này các thầy, Tỷ-kheo
+tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn, thì hướng về
+Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn. Và này các thầy, thế
+nào là Tỷ-kheo tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn,
+hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn? Ở đây, này
+các thầy, Tỷ-kheo tu tập chánh kiến với sự nhiếp phục tham, nhiếp
+phục sân, nhiếp phục si là cứu cánh… tu tập chánh định với sự nhiếp
+phục tham, nhiếp phục sân, nhiếp phục si là cứu cánh. Như vậy, này
+các thầy, Tỷ-kheo tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung
+mãn, hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn."
+
+==== Kinh 45.104–108. Sông Chảy Về Hướng Đông Với Công Thức Nhiếp Phục Tham Sân Si (Dutiyādipācīnaninnasuttapañcakaṃ)
 
 #super[1] "Này các thầy, ví như sông Yamunā chảy về hướng đông, xuôi
 về hướng đông, nghiêng về hướng đông; cũng vậy, này các thầy, Tỷ-kheo
@@ -1120,7 +1154,9 @@ Gaṅgā, sông Yamunā, sông Aciravatī, sông Sarabhū, sông Mahī — tất
 cũng vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo hướng về
 Niết-bàn — theo cùng công thức như trên."
 
-#super[6] "Này các thầy, ví như sông Gaṅgā chảy về hướng biển, xuôi
+==== Kinh 45.109. Sông Chảy Về Hướng Biển (Paṭhamasamuddaninnasuttaṃ)
+
+#super[1] "Này các thầy, ví như sông Gaṅgā chảy về hướng biển, xuôi
 về hướng biển, nghiêng về hướng biển; cũng vậy, này các thầy, Tỷ-kheo
 tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn, thì hướng về
 Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn. Ở đây, này các thầy,
@@ -1130,7 +1166,7 @@ nhiếp phục sân, nhiếp phục si là cứu cánh. Như vậy, này các th
 Tỷ-kheo tu tập Bát Thánh đạo hướng về Niết-bàn, xuôi về Niết-bàn,
 nghiêng về Niết-bàn."
 
-#strong[Nhóm kinh 45.102–106 — Sông Chảy Về Hướng Biển Với Công Thức Nhiếp Phục Tham Sân Si (Dutiyādisamuddaninnasuttapañcakaṃ)]
+==== Kinh 45.110–114. Sông Chảy Về Hướng Biển Với Công Thức Nhiếp Phục Tham Sân Si (Dutiyādisamuddaninnasuttapañcakaṃ)
 
 #super[1] "Này các thầy, ví như sông Yamunā chảy về hướng biển… cũng
 vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo hướng về Niết-bàn —
@@ -1153,7 +1189,9 @@ Niết-bàn — theo cùng công thức như trên. (Nhóm mười hai kinh vớ
 thức nhiếp phục tham, sân, si — phần chảy về hướng biển — đến đây
 kết thúc.)
 
-#super[6] "Này các thầy, ví như sông Gaṅgā chảy về hướng đông, xuôi
+==== Kinh 45.115. Sông Chảy Về Hướng Đông (Paṭhamapācīnaninnasuttaṃ)
+
+#super[1] "Này các thầy, ví như sông Gaṅgā chảy về hướng đông, xuôi
 về hướng đông, nghiêng về hướng đông; cũng vậy, này các thầy, Tỷ-kheo
 tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn, thì hướng về
 Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn. Ở đây, này các thầy,
@@ -1163,7 +1201,7 @@ là chỗ cứu cánh… tu tập chánh định hướng đến bất tử, b�
 Bát Thánh đạo hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về
 Niết-bàn."
 
-#strong[Nhóm kinh 45.107–111 — Sông Chảy Về Hướng Đông Với Công Thức Hướng Đến Bất Tử (Dutiyādipācīnaninnasuttapañcakaṃ)]
+==== Kinh 45.116–120. Sông Chảy Về Hướng Đông Với Công Thức Hướng Đến Bất Tử (Dutiyādipācīnaninnasuttapañcakaṃ)
 
 #super[1] "Này các thầy, ví như sông Yamunā chảy về hướng đông… cũng
 vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo hướng về Niết-bàn —
@@ -1184,7 +1222,9 @@ Gaṅgā, sông Yamunā, sông Aciravatī, sông Sarabhū, sông Mahī — tất
 đều chảy về hướng đông; cũng vậy, này các thầy, Tỷ-kheo tu tập Bát
 Thánh đạo hướng về Niết-bàn — theo cùng công thức như trên."
 
-#super[6] "Này các thầy, ví như sông Gaṅgā chảy về hướng biển, xuôi
+==== Kinh 45.121. Sông Chảy Về Hướng Biển (Paṭhamasamuddaninnasuttaṃ)
+
+#super[1] "Này các thầy, ví như sông Gaṅgā chảy về hướng biển, xuôi
 về hướng biển, nghiêng về hướng biển; cũng vậy, này các thầy, Tỷ-kheo
 tu tập Bát Thánh đạo hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về
 Niết-bàn. Ở đây, này các thầy, Tỷ-kheo tu tập chánh kiến hướng đến
@@ -1193,7 +1233,7 @@ hướng đến bất tử, bất tử là chỗ đến, bất tử là chỗ c�
 này các thầy, Tỷ-kheo tu tập Bát Thánh đạo hướng về Niết-bàn, xuôi về
 Niết-bàn, nghiêng về Niết-bàn."
 
-#strong[Nhóm kinh 45.112–116 — Sông Chảy Về Hướng Biển Với Công Thức Hướng Đến Bất Tử (Dutiyādisamuddaninnasuttapañcakaṃ)]
+==== Kinh 45.122–126. Sông Chảy Về Hướng Biển Với Công Thức Hướng Đến Bất Tử (Dutiyādisamuddaninnasuttapañcakaṃ)
 
 #super[1] "Này các thầy, ví như sông Yamunā… sông Aciravatī… sông
 Sarabhū… sông Mahī, và những con sông lớn nào — tức là sông Gaṅgā,
@@ -1204,7 +1244,9 @@ mỗi trường hợp này theo công thức đã nói ở kinh trước (hướ
 tử, bất tử là chỗ đến, bất tử là chỗ cứu cánh). (Nhóm mười hai kinh
 với công thức hướng đến bất tử — đến đây kết thúc.)
 
-#super[2] "Này các thầy, ví như sông Gaṅgā chảy về hướng đông, xuôi
+==== Kinh 45.127. Sông Chảy Về Hướng Đông (Paṭhamapācīnaninnasuttaṃ)
+
+#super[1] "Này các thầy, ví như sông Gaṅgā chảy về hướng đông, xuôi
 về hướng đông, nghiêng về hướng đông; cũng vậy, này các thầy, Tỷ-kheo
 tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn, thì hướng về
 Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn. Ở đây, này các thầy,
@@ -1213,7 +1255,7 @@ về Niết-bàn… tu tập chánh định hướng về Niết-bàn, xuôi v�
 nghiêng về Niết-bàn. Như vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh
 đạo hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn."
 
-#strong[Nhóm kinh 45.117–121 — Sông Chảy Với Công Thức Hướng Về Niết-bàn Thứ Nhất (Dutiyādipācīnaninnasuttapañcakaṃ)]
+==== Kinh 45.128–132. Sông Chảy Với Công Thức Hướng Về Niết-bàn Thứ Nhất (Dutiyādipācīnaninnasuttapañcakaṃ)
 
 #super[1] "Này các thầy, ví như sông Yamunā… sông Aciravatī… sông
 Sarabhū… sông Mahī, và những con sông lớn nào — tức là sông Gaṅgā,
@@ -1224,7 +1266,9 @@ mỗi trường hợp này theo công thức đã nói ở kinh trước (chính
 thân chánh kiến… chánh định cũng được gọi là hướng về Niết-bàn, xuôi
 về Niết-bàn, nghiêng về Niết-bàn)."
 
-#super[2] "Này các thầy, ví như sông Gaṅgā chảy về hướng biển, xuôi
+==== Kinh 45.133. Sông Chảy Về Hướng Biển (Paṭhamasamuddaninnasuttaṃ)
+
+#super[1] "Này các thầy, ví như sông Gaṅgā chảy về hướng biển, xuôi
 về hướng biển, nghiêng về hướng biển; cũng vậy, này các thầy, Tỷ-kheo
 tu tập Bát Thánh đạo hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về
 Niết-bàn. Ở đây, này các thầy, Tỷ-kheo tu tập chánh kiến hướng về
@@ -1233,7 +1277,7 @@ hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn. Nh
 này các thầy, Tỷ-kheo tu tập Bát Thánh đạo hướng về Niết-bàn, xuôi về
 Niết-bàn, nghiêng về Niết-bàn."
 
-#strong[Nhóm kinh 45.122–126 — Sông Chảy Với Công Thức Hướng Về Niết-bàn Thứ Hai (Dutiyādisamuddaninnasuttapañcakaṃ)]
+==== Kinh 45.134–138. Sông Chảy Với Công Thức Hướng Về Niết-bàn Thứ Hai (Dutiyādisamuddaninnasuttapañcakaṃ)
 
 #super[1] "Này các thầy, ví như sông Yamunā… sông Aciravatī… sông
 Sarabhū… sông Mahī, và những con sông lớn nào — tức là sông Gaṅgā,
@@ -1257,7 +1301,7 @@ tư, phần thứ sáu và thứ chín của toàn bộ phẩm Ví Dụ Sông Ga
 
 === Phẩm 11 (nguồn ghi 5). Không Phóng Dật Viết Tắt (Appamādapeyyālavaggo)
 
-==== Kinh 45.127. Như Lai (Tathāgatasuttaṃ)
+==== Kinh 45.139. Như Lai (Tathāgatasuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, dù là chúng sanh
 không chân, hai chân, bốn chân, hay nhiều chân, có sắc hay không sắc,
@@ -1285,7 +1329,7 @@ về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn. Như vậy,
 thầy, Tỷ-kheo không phóng dật, với cả bốn công thức này, tu tập Bát
 Thánh đạo, làm cho Bát Thánh đạo sung mãn."
 
-==== Kinh 45.128. Dấu Chân (Padasuttaṃ)
+==== Kinh 45.140. Dấu Chân (Padasuttaṃ)
 
 #super[1] "Này các thầy, ví như bất cứ dấu chân nào của các loài thú
 sống trong rừng, tất cả đều gồm trong dấu chân voi, và dấu chân voi
@@ -1301,7 +1345,7 @@ y cứ vào ly tham, y cứ vào đoạn diệt, hướng đến buông bỏ… 
 chánh định cũng như vậy. Như vậy, này các thầy, Tỷ-kheo không phóng
 dật tu tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn."
 
-#strong[Nhóm kinh 45.129–133 — Nóc Nhà Và Các Ví Dụ Khác (Kūṭādisuttapañcakaṃ)]
+#strong[Nhóm kinh 45.141–145 — Nóc Nhà Và Các Ví Dụ Khác (Kūṭādisuttapañcakaṃ)]
 
 #super[1] "Này các thầy, ví như bất cứ rui mè nào của một ngôi nhà
 có nóc nhọn, tất cả đều hướng về nóc nhà, xuôi về nóc nhà, quy tụ nơi
@@ -1326,7 +1370,7 @@ thuộc hạ của vua Chuyển Luân, và vua Chuyển Luân được xem là t
 thắng trong các vị vua ấy; cũng vậy… (theo cùng phương thức). Thứ
 bảy.
 
-#strong[Nhóm kinh 45.134–136 — Ánh Trăng Và Các Ví Dụ Khác (Candimādisuttatatiyakaṃ)]
+#strong[Nhóm kinh 45.146–148 — Ánh Trăng Và Các Ví Dụ Khác (Candimādisuttatatiyakaṃ)]
 
 #super[1] "Này các thầy, ví như bất cứ ánh sáng của các vì tinh tú
 nào, tất cả đều không bằng một phần mười sáu ánh sáng của trăng, và
@@ -1364,7 +1408,7 @@ cùng vải dệt — mười ví dụ.
 
 === Phẩm 12 (nguồn ghi 6). Cần Dùng Sức Mạnh (Balakaraṇīyavaggo)
 
-==== Kinh 45.137. Sức Mạnh (Balasuttaṃ)
+==== Kinh 45.149. Sức Mạnh (Balasuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, ví như bất cứ công
 việc gì cần dùng sức mạnh, tất cả đều phải nhờ vào đất, an trú trên
@@ -1385,7 +1429,7 @@ thức thứ ba: hướng đến bất tử, bất tử là chỗ đến, bất 
 cánh. Và cũng theo phương thức như trên, đối với công thức thứ tư:
 hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về Niết-bàn."
 
-==== Kinh 45.138. Hạt Giống (Bījasuttaṃ)
+==== Kinh 45.150. Hạt Giống (Bījasuttaṃ)
 
 #super[1] "Này các thầy, ví như bất cứ loại hạt giống hay cây cỏ nào
 tăng trưởng, phát triển, lớn mạnh, tất cả đều phải nhờ vào đất, an
@@ -1399,7 +1443,7 @@ bỏ. Như vậy, này các thầy, Tỷ-kheo nhờ vào giới, an trú trên g
 tập Bát Thánh đạo, đạt đến sự tăng trưởng, phát triển, lớn mạnh
 trong các pháp."
 
-==== Kinh 45.139. Rồng (Nāgasuttaṃ)
+==== Kinh 45.151. Rồng (Nāgasuttaṃ)
 
 #super[1] "Này các thầy, ví như những con rồng lớn nhờ vào núi chúa
 Tuyết Sơn mà lớn thân, được sức mạnh; sau khi lớn thân, được sức
@@ -1414,7 +1458,7 @@ hướng đến buông bỏ… tu tập chánh định cũng như vậy. Như v�
 thầy, Tỷ-kheo nhờ vào giới, an trú trên giới, tu tập Bát Thánh đạo,
 đạt đến sự to lớn, đầy đủ trong các pháp."
 
-==== Kinh 45.140. Cây (Rukkhasuttaṃ)
+==== Kinh 45.152. Cây (Rukkhasuttaṃ)
 
 #super[1] "Này các thầy, ví như một cây nghiêng về hướng đông, xuôi
 về hướng đông, ngả về hướng đông. Nếu bị chặt đứt gốc, nó sẽ đổ về
@@ -1427,7 +1471,7 @@ tập chánh định cũng như vậy. Như vậy, này các thầy, Tỷ-kheo t
 Bát Thánh đạo hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng về
 Niết-bàn."
 
-==== Kinh 45.141. Cái Ghè (Kumbhasuttaṃ)
+==== Kinh 45.153. Cái Ghè (Kumbhasuttaṃ)
 
 #super[1] "Này các thầy, ví như cái ghè bị lật ngược thì đổ hết nước
 ra, không hút nước trở lại; cũng vậy, này các thầy, Tỷ-kheo tu tập
@@ -1437,7 +1481,7 @@ nào là… tu tập chánh kiến y cứ vào viễn ly… tu tập chánh đ�
 như vậy. Như vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo mửa ra
 hết các pháp ác bất thiện, không hút chúng trở lại."
 
-==== Kinh 45.142. Đầu Ngọn Lúa (Sūkasuttaṃ)
+==== Kinh 45.154. Đầu Ngọn Lúa (Sūkasuttaṃ)
 
 #super[1] "Này các thầy, ví như đầu ngọn lúa hay đầu ngọn mạch được
 đặt đúng hướng, nếu bị tay hay chân đè lên, chắc chắn sẽ đâm rách
@@ -1453,7 +1497,7 @@ tập chánh định cũng như vậy. Như vậy, này các thầy, Tỷ-kheo v
 kiến được đặt đúng hướng, với sự tu tập đạo được đặt đúng hướng, đâm
 phá vô minh, làm sanh khởi minh, chứng ngộ Niết-bàn."
 
-==== Kinh 45.143. Không Gian (Ākāsasuttaṃ)
+==== Kinh 45.155. Không Gian (Ākāsasuttaṃ)
 
 #super[1] "Này các thầy, ví như trong không gian có nhiều loại gió
 khác nhau thổi qua — gió từ hướng đông, gió từ hướng tây, gió từ
@@ -1471,7 +1515,7 @@ tập Bát Thánh đạo, làm cho Bát Thánh đạo sung mãn, thì bốn ni�
 bốn chánh cần, bốn thần túc, năm căn, năm lực, bảy giác chi đều đi
 đến tu tập viên mãn."
 
-==== Kinh 45.144. Mây Thứ Nhất (Paṭhamameghasuttaṃ)
+==== Kinh 45.156. Mây Thứ Nhất (Paṭhamameghasuttaṃ)
 
 #super[1] "Này các thầy, ví như vào tháng cuối mùa hạ, bụi bặm bốc
 lên, rồi một trận mưa trái mùa lớn liền làm cho biến mất, lắng
@@ -1483,7 +1527,7 @@ chánh định cũng như vậy. Như vậy, này các thầy, Tỷ-kheo tu tậ
 Thánh đạo làm cho các pháp ác bất thiện vừa sanh khởi liền biến mất,
 lắng xuống ngay tại chỗ."
 
-==== Kinh 45.145. Mây Thứ Hai (Dutiyameghasuttaṃ)
+==== Kinh 45.157. Mây Thứ Hai (Dutiyameghasuttaṃ)
 
 #super[1] "Này các thầy, ví như một đám mây lớn vừa sanh khởi liền
 bị một trận gió lớn làm cho biến mất, lắng xuống ngay giữa đường;
@@ -1495,7 +1539,7 @@ vậy. Như vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo làm 
 pháp ác bất thiện vừa sanh khởi liền biến mất, lắng xuống ngay giữa
 đường."
 
-==== Kinh 45.146. Chiếc Thuyền (Nāvāsuttaṃ)
+==== Kinh 45.158. Chiếc Thuyền (Nāvāsuttaṃ)
 
 #super[1] "Này các thầy, ví như một chiếc thuyền đi biển được buộc
 chặt bằng dây leo, ngâm trong nước sáu tháng, rồi được kéo lên bờ
@@ -1508,7 +1552,7 @@ thầy, thế nào là… tu tập chánh kiến y cứ vào viễn ly… tu t�
 Thánh đạo, làm cho Bát Thánh đạo sung mãn, thì các kiết sử liền dễ
 dàng lắng dịu, mục nát."
 
-==== Kinh 45.147. Nhà Khách (Āgantukasuttaṃ)
+==== Kinh 45.159. Nhà Khách (Āgantukasuttaṃ)
 
 #super[1] "Này các thầy, ví như một nhà khách. Từ phương đông người
 ta đến trú tại đó, từ phương tây người ta đến trú tại đó, từ phương
@@ -1546,7 +1590,7 @@ tri, đoạn trừ; các pháp cần được thắng tri, chứng ngộ bằng 
 — vị ấy thắng tri, chứng ngộ; các pháp cần được thắng tri, tu tập
 bằng thắng trí — vị ấy thắng tri, tu tập."
 
-==== Kinh 45.148. Sông (Nadīsuttaṃ)
+==== Kinh 45.160. Sông (Nadīsuttaṃ)
 
 #super[1] "Này các thầy, ví như sông Hằng (Gaṅgā) chảy về hướng đông, xuôi
 về hướng đông, nghiêng về hướng đông. Rồi một đám đông người mang
@@ -1592,7 +1636,7 @@ chiếc thuyền, nhà khách, và sông.
 
 === Phẩm 13 (nguồn ghi 7). Tầm Cầu (Esanāvaggo)
 
-==== Kinh 45.149. Tầm Cầu (Esanāsuttaṃ)
+==== Kinh 45.161. Tầm Cầu (Esanāsuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, có ba loại tầm cầu
 này. Ba loại nào? Tầm cầu dục, tầm cầu hữu, tầm cầu Phạm hạnh — này
@@ -1629,7 +1673,7 @@ từ bỏ ba loại tầm cầu này, cần tu tập Bát Thánh đạo ấy —
 khai triển đầy đủ với cả bốn công thức, như đối với 'thắng tri' ở
 trên."
 
-==== Kinh 45.150. Tự Đánh Giá (Vidhāsuttaṃ)
+==== Kinh 45.162. Tự Đánh Giá (Vidhāsuttaṃ)
 
 #super[1] "Này các thầy, có ba loại tự đánh giá này. Ba loại nào?
 Tự đánh giá 'ta hơn', tự đánh giá 'ta bằng', tự đánh giá 'ta kém' —
@@ -1642,28 +1686,28 @@ thắng tri, liễu tri, đoạn tận, từ bỏ ba loại tự đánh giá nà
 tập Bát Thánh đạo ấy." (Cũng nên khai triển đầy đủ như kinh về tầm
 cầu ở trên.)
 
-==== Kinh 45.151. Lậu Hoặc (Āsavasuttaṃ)
+==== Kinh 45.163. Lậu Hoặc (Āsavasuttaṃ)
 
 #super[1] "Này các thầy, có ba lậu hoặc này. Ba lậu hoặc nào? Dục
 lậu, hữu lậu, vô minh lậu — này các thầy, đó là ba lậu hoặc. Này các
 thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ ba lậu hoặc này…
 cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.152. Hữu (Bhavasuttaṃ)
+==== Kinh 45.164. Hữu (Bhavasuttaṃ)
 
 #super[1] "Này các thầy, có ba hữu này. Ba hữu nào? Dục hữu, sắc
 hữu, vô sắc hữu — này các thầy, đó là ba hữu. Này các thầy, vì muốn
 thắng tri, liễu tri, đoạn tận, từ bỏ ba hữu này… cần tu tập Bát
 Thánh đạo ấy."
 
-==== Kinh 45.153. Tánh Khổ (Dukkhatāsuttaṃ)
+==== Kinh 45.165. Tánh Khổ (Dukkhatāsuttaṃ)
 
 #super[1] "Này các thầy, có ba tánh khổ này. Ba tánh khổ nào? Khổ
 khổ tánh, hành khổ tánh, hoại khổ tánh — này các thầy, đó là ba tánh
 khổ. Này các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ ba
 tánh khổ này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.154. Chai Cứng (Khilasuttaṃ)
+==== Kinh 45.166. Chai Cứng (Khilasuttaṃ)
 
 #super[1] "Này các thầy, có ba sự chai cứng này. Ba sự nào? Tham là
 sự chai cứng, sân là sự chai cứng, si là sự chai cứng — này các
@@ -1671,26 +1715,28 @@ thầy, đó là ba sự chai cứng. Này các thầy, vì muốn thắng tri, 
 tri, đoạn tận, từ bỏ ba sự chai cứng này… cần tu tập Bát Thánh đạo
 ấy."
 
-==== Kinh 45.155. Cấu Uế (Malasuttaṃ)
+==== Kinh 45.167. Cấu Uế (Malasuttaṃ)
 
 #super[1] "Này các thầy, có ba cấu uế này. Ba cấu uế nào? Tham là
 cấu uế, sân là cấu uế, si là cấu uế — này các thầy, đó là ba cấu uế.
 Này các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ ba cấu uế
 này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.156. Não Hại (Nīghasuttaṃ)
+==== Kinh 45.168. Não Hại (Nīghasuttaṃ)
 
 #super[1] "Này các thầy, có ba não hại này. Ba não hại nào? Tham là
 não hại, sân là não hại, si là não hại — này các thầy, đó là ba não
 hại. Này các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ ba
 não hại này… cần tu tập Bát Thánh đạo ấy."
 
-#super[2] "Này các thầy, có ba loại thọ này. Ba loại nào? Thọ lạc,
+==== Kinh 45.169. Thọ (Vedanāsuttaṃ)
+
+#super[1] "Này các thầy, có ba loại thọ này. Ba loại nào? Thọ lạc,
 thọ khổ, thọ không khổ không lạc — này các thầy, đó là ba loại thọ.
 Này các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ ba loại
 thọ này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.157. Ái (Taṇhāsuttaṃ)
+==== Kinh 45.170. Ái (Taṇhāsuttaṃ)
 
 #super[1] "Này các thầy, có ba loại ái này. Ba loại nào? Ái dục, ái
 hữu, ái phi hữu — này các thầy, đó là ba loại ái. Này các thầy, vì
@@ -1701,7 +1747,7 @@ diệt, hướng đến buông bỏ… tu tập chánh định cũng như vậy.
 thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ ba loại ái này,
 cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.158. Khát Khao (Tasināsuttaṃ)
+#strong[Khát Khao (Tasināsuttaṃ), tiếp theo kinh 45.170]
 
 #super[1] "Này các thầy, có ba loại khát khao này. Ba loại nào? Khát
 khao dục, khát khao hữu, khát khao phi hữu. Này các thầy, vì muốn
@@ -1719,18 +1765,18 @@ hữu, và tánh khổ, chai cứng; \
 Cấu uế, não hại, và thọ, \
 hai loại ái, và khát khao.
 
-=== Phẩm 14 (nguồn ghi 8). Dòng Nước Xoáy (Oghavaggo)
+=== Phẩm 14 (nguồn ghi 8). Dòng Nước Lũ (Oghavaggo)
 
-==== Kinh 45.159. Dòng Nước Xoáy (Oghasuttaṃ)
+==== Kinh 45.171. Dòng Nước Lũ (Oghasuttaṃ)
 
-#super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, có bốn dòng nước
-xoáy này. Bốn dòng nào? Dòng dục, dòng hữu, dòng kiến, dòng vô minh
-— này các thầy, đó là bốn dòng nước xoáy. Này các thầy, vì muốn
-thắng tri, liễu tri, đoạn tận, từ bỏ bốn dòng nước xoáy này, cần tu
+#super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, có bốn dòng nước lũ
+này. Bốn dòng nào? Dòng lũ dục, dòng lũ hữu, dòng lũ kiến, dòng lũ vô minh
+— này các thầy, đó là bốn dòng nước lũ. Này các thầy, vì muốn
+thắng tri, liễu tri, đoạn tận, từ bỏ bốn dòng nước lũ này, cần tu
 tập Bát Thánh đạo." (Cũng như kinh về tầm cầu, tất cả nên được khai
 triển đầy đủ như vậy, với cả bốn công thức.)
 
-==== Kinh 45.160. Trói Buộc (Yogasuttaṃ)
+==== Kinh 45.172. Trói Buộc (Yogasuttaṃ)
 
 #super[1] "Này các thầy, có bốn sự trói buộc này. Bốn sự nào? Trói
 buộc bởi dục, trói buộc bởi hữu, trói buộc bởi kiến, trói buộc bởi
@@ -1738,14 +1784,14 @@ vô minh — này các thầy, đó là bốn sự trói buộc. Này các thầ
 muốn thắng tri, liễu tri, đoạn tận, từ bỏ bốn sự trói buộc này…
 cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.161. Thủ (Upādānasuttaṃ)
+==== Kinh 45.173. Thủ (Upādānasuttaṃ)
 
 #super[1] "Này các thầy, có bốn thủ này. Bốn thủ nào? Dục thủ, kiến
 thủ, giới cấm thủ, ngã luận thủ — này các thầy, đó là bốn thủ. Này
 các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ bốn thủ này…
 cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.162. Ràng Buộc (Ganthasuttaṃ)
+==== Kinh 45.174. Ràng Buộc (Ganthasuttaṃ)
 
 #super[1] "Này các thầy, có bốn sự ràng buộc này. Bốn sự nào? Tham
 lam là sự ràng buộc của thân, sân hận là sự ràng buộc của thân, chấp
@@ -1754,7 +1800,7 @@ sự ràng buộc của thân — này các thầy, đó là bốn sự ràng bu
 các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ bốn sự ràng
 buộc này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.163. Tùy Miên (Anusayasuttaṃ)
+==== Kinh 45.175. Tùy Miên (Anusayasuttaṃ)
 
 #super[1] "Này các thầy, có bảy tùy miên này. Bảy tùy miên nào? Tùy
 miên dục tham, tùy miên sân hận, tùy miên kiến, tùy miên nghi, tùy
@@ -1762,7 +1808,7 @@ miên mạn, tùy miên hữu tham, tùy miên vô minh — này các thầy, đ
 bảy tùy miên. Này các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ
 bỏ bảy tùy miên này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.164. Dục Công Đức (Kāmaguṇasuttaṃ)
+==== Kinh 45.176. Dục Công Đức (Kāmaguṇasuttaṃ)
 
 #super[1] "Này các thầy, có năm dục công đức này. Năm dục công đức
 nào? Các sắc do mắt nhận biết, khả ái, đáng ưa, hấp dẫn, dễ thương,
@@ -1773,7 +1819,7 @@ thích lòng tham — này các thầy, đó là năm dục công đức. Này c
 thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ năm dục công đức
 này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.165. Triền Cái (Nīvaraṇasuttaṃ)
+==== Kinh 45.177. Triền Cái (Nīvaraṇasuttaṃ)
 
 #super[1] "Này các thầy, có năm triền cái này. Năm triền cái nào?
 Triền cái dục tham, triền cái sân hận, triền cái hôn trầm thụy miên,
@@ -1781,14 +1827,14 @@ triền cái trạo hối, triền cái nghi — này các thầy, đó là năm
 cái. Này các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ bỏ năm
 triền cái này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.166. Các Uẩn (Upādānakkhandhasuttaṃ)
+==== Kinh 45.178. Các Uẩn (Upādānakkhandhasuttaṃ)
 
 #super[1] "Này các thầy, có năm thủ uẩn này. Năm thủ uẩn nào? Tức là
 sắc thủ uẩn, thọ thủ uẩn, tưởng thủ uẩn, hành thủ uẩn, thức thủ uẩn.
 Này các thầy, đó là năm thủ uẩn. Này các thầy, vì muốn thắng tri, liễu
 tri, đoạn tận, từ bỏ năm thủ uẩn này… cần tu tập Bát Thánh đạo ấy."
 
-==== Kinh 45.167. Hạ Phần Kiết Sử (Orambhāgiyasuttaṃ)
+==== Kinh 45.179. Hạ Phần Kiết Sử (Orambhāgiyasuttaṃ)
 
 #super[1] "Này các thầy, có năm hạ phần kiết sử này. Năm hạ phần
 kiết sử nào? Thân kiến, hoài nghi, giới cấm thủ, dục tham, sân hận —
@@ -1796,7 +1842,7 @@ này các thầy, đó là năm hạ phần kiết sử. Này các thầy, vì m
 tri, liễu tri, đoạn tận, từ bỏ năm hạ phần kiết sử này… cần tu tập
 Bát Thánh đạo ấy."
 
-==== Kinh 45.168. Thượng Phần Kiết Sử (Uddhambhāgiyasuttaṃ)
+==== Kinh 45.180. Thượng Phần Kiết Sử (Uddhambhāgiyasuttaṃ)
 
 #super[1] "Này các thầy, có năm thượng phần kiết sử này. Năm thượng
 phần kiết sử nào? Sắc tham, vô sắc tham, mạn, trạo cử, vô minh — này
@@ -1819,11 +1865,11 @@ bất tử là chỗ cứu cánh… hướng về Niết-bàn, xuôi về Niết
 về Niết-bàn. Này các thầy, vì muốn thắng tri, liễu tri, đoạn tận, từ
 bỏ năm thượng phần kiết sử này, cần tu tập Bát Thánh đạo ấy."
 
-#strong[Hết phẩm Dòng Nước Xoáy, thứ tám.]
+#strong[Hết phẩm Dòng Nước Lũ, thứ mười bốn.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Dòng nước xoáy, trói buộc, thủ, \
+Dòng nước lũ, trói buộc, thủ, \
 ràng buộc và tùy miên; \
 Dục công đức, triền cái, \
 các uẩn, và các hạ thượng phần kiết sử.
@@ -1839,7 +1885,7 @@ Phẩm Được Làm Nhiều là thứ bảy, và phẩm Sanh Khởi là thứ t
 Phẩm Ban Ngày là thứ chín, thứ mười là phẩm Không Phóng Dật; \
 Phẩm Sức Mạnh là thứ mười một, phẩm Tầm Cầu là thứ mười hai trong
 tập Pāḷi này; \
-Phẩm Dòng Nước Xoáy là thứ mười ba.
+Phẩm Dòng Nước Lũ là thứ mười bốn.
 
 Tương Ưng Đạo là tương ưng thứ nhất.
 
@@ -2688,14 +2734,14 @@ sanh, và trạo cử hối quá đã sanh được tăng trưởng, lớn mạn
 nghi chưa sanh được sanh, và hoài nghi đã sanh được tăng trưởng, lớn
 mạnh thêm."
 
-==== Kinh 46.36. Tác Ý Như Lý (Yonisomanasikārasuttaṃ)
+#strong[Tác Ý Như Lý (Yonisomanasikārasuttaṃ), tiếp theo kinh 46.35]
 
 #super[1] "Còn khi tác ý như lý, này các thầy, niệm giác chi chưa sanh
 được sanh, và niệm giác chi đã sanh đi đến sự tu tập sung mãn… xả giác
 chi chưa sanh được sanh, và xả giác chi đã sanh đi đến sự tu tập sung
 mãn."
 
-==== Kinh 46.37. Trí Tuệ (Buddhisuttaṃ)
+==== Kinh 46.36. Trí Tuệ (Buddhisuttaṃ)
 
 #super[1] "Này các thầy, bảy giác chi này, khi được tu tập, được làm
 cho sung mãn, đưa đến sự tăng trưởng, không thoái thất. Bảy giác chi
@@ -2703,7 +2749,7 @@ nào? Niệm giác chi… xả giác chi. Này các thầy, đó là bảy giác
 được tu tập, được làm cho sung mãn, đưa đến sự tăng trưởng, không
 thoái thất."
 
-==== Kinh 46.38. Ngăn Che Triền Cái (Āvaraṇanīvaraṇasuttaṃ)
+==== Kinh 46.37. Ngăn Che Triền Cái (Āvaraṇanīvaraṇasuttaṃ)
 
 #super[1] "Này các thầy, có năm sự ngăn che, che lấp, cấu uế của tâm,
 làm suy yếu tuệ này. Năm pháp ấy là gì? Dục tham, này các thầy, là sự
@@ -2727,7 +2773,9 @@ là bảy giác chi không ngăn che, không che lấp, không có cấu uế c�
 tâm, khi được tu tập, được làm cho sung mãn, đưa đến sự chứng ngộ quả
 của minh và giải thoát.
 
-Này các thầy, vào lúc nào Thánh đệ tử chuyên tâm, chú ý, tập trung
+==== Kinh 46.38. Không Triền Cái (Anīvaraṇasuttaṃ)
+
+#super[1] Này các thầy, vào lúc nào Thánh đệ tử chuyên tâm, chú ý, tập trung
 toàn bộ tâm ý, lóng tai nghe pháp, vào lúc đó năm triền cái không có
 mặt nơi vị ấy; bảy giác chi vào lúc đó đi đến sự tu tập sung mãn nơi vị
 ấy. Năm triền cái nào không có mặt vào lúc đó? Triền cái dục tham
@@ -3786,18 +3834,18 @@ cảm thọ, và ái luyến khát khao.
 (Phần trùng tụng về tìm cầu này của Tương Ưng Giác Chi cần được mở
 rộng theo hướng y cứ vào viễn ly.)
 
-=== Phẩm 13 (nguồn ghi 13). Trói Buộc (Oghavaggo)
+=== Phẩm 13 (nguồn ghi 13). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 46.121–128 — Trói Buộc Và Các Đề Mục Khác (Oghādisuttaṃ)]
+==== Nhóm kinh 46.121–129. Dòng Nước Lũ Và Các Đề Mục Khác (Oghādisuttaṃ)
 
-#super[1] Này các thầy, có bốn loại trói buộc này: trói buộc bởi dục,
-trói buộc bởi hữu, trói buộc bởi tà kiến, trói buộc bởi vô minh. Để
-thắng tri, liễu tri, đoạn tận, từ bỏ bốn loại trói buộc này, cần tu
+#super[1] Này các thầy, có bốn dòng nước lũ này: dòng nước lũ dục,
+dòng nước lũ hữu, dòng nước lũ kiến, dòng nước lũ vô minh. Để
+thắng tri, liễu tri, đoạn tận, từ bỏ bốn dòng nước lũ này, cần tu
 tập bảy giác chi — cứ theo cách này mà mở rộng đầy đủ cho cả tám đề
-mục: trói buộc, ràng buộc, chấp thủ, kiết sử cùng tùy miên, các dục
-công đức, các triền cái, và các uẩn là đề mục cuối.
+mục: trói buộc, ràng buộc, chấp thủ, tùy miên, các dục công đức, các
+triền cái, các uẩn, và hạ phần kiết sử là đề mục cuối.
 
-==== Kinh 46.129. Kiết Sử Thuộc Phần Trên (Uddhambhāgiyasuttaṃ)
+==== Kinh 46.130. Kiết Sử Thuộc Phần Trên (Uddhambhāgiyasuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, có năm kiết sử
 thuộc phần trên này. Những gì là năm? Sắc ái, vô sắc ái, mạn, trạo
@@ -3812,16 +3860,18 @@ Niết-bàn, đổ về Niết-bàn. Này các thầy, để thắng tri, liễu
 tận, từ bỏ năm kiết sử thuộc phần trên này, Tỷ-kheo cần tu tập bảy
 giác chi như vậy."
 
-#strong[Hết phẩm Trói Buộc, thứ mười ba.]
+#strong[Hết phẩm Dòng Nước Lũ, thứ mười ba.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Trói buộc, ràng buộc, chấp thủ, \
+Dòng nước lũ, ràng buộc, chấp thủ, \
 kiết sử cùng tùy miên; \
 Các dục công đức, triền cái, \
 các uẩn, và kiết sử thuộc phần trên.
 
-#strong[Nhóm kinh 312–323. Lại Nữa, Về Dòng Sông Hằng (Punagaṅgānadīādisuttaṃ)]
+=== Phẩm 14 (nguồn ghi 14). Lại Nữa, Về Dòng Sông Hằng (Punagaṅgāpeyyālavaggo)
+
+#strong[Nhóm kinh 46.131–142 — Lại Nữa, Về Dòng Sông Hằng (Punagaṅgānadīādisuttaṃ)]
 
 Phẩm thứ mười bốn.
 
@@ -3835,7 +3885,9 @@ do đó phẩm này được gọi tên như vậy.
 (Phần trùng tụng về dòng sông Hằng của Tương Ưng Giác Chi cần được mở
 rộng theo hướng tham ái.)
 
-#strong[Nhóm kinh 324–333. Lại Nữa, Như Lai (Tathāgatādisuttaṃ)]
+=== Phẩm 15 (nguồn ghi 15). Lại Nữa, Về Không Phóng Dật (Punaappamādavaggo)
+
+#strong[Nhóm kinh 46.143–152 — Lại Nữa, Như Lai (Tathāgatādisuttaṃ)]
 
 Thứ mười lăm.
 
@@ -3848,7 +3900,9 @@ và vải vóc là ví dụ thứ mười.
 
 (Phẩm Không Phóng Dật được mở rộng theo hướng tham ái.)
 
-#strong[Nhóm kinh 334–345. Lại Nữa, Về Sức Lực (Punabalādisuttaṃ)]
+=== Phẩm 16 (nguồn ghi 16). Lại Nữa, Về Sức Lực (Punabalakaraṇīyavaggo)
+
+#strong[Nhóm kinh 46.153–164 — Lại Nữa, Về Sức Lực (Punabalādisuttaṃ)]
 
 Thứ mười sáu.
 
@@ -3861,7 +3915,9 @@ thuyền, khách trọ, và dòng sông.
 
 (Phẩm Việc Cần Dùng Sức Lực được mở rộng theo hướng tham ái.)
 
-#strong[Nhóm kinh 346–356. Lại Nữa, Về Sự Tìm Cầu (Punaesanādisuttaṃ)]
+=== Phẩm 17 (nguồn ghi 17). Lại Nữa, Về Sự Tìm Cầu (Punaesanāvaggo)
+
+#strong[Nhóm kinh 46.165–174 — Lại Nữa, Về Sự Tìm Cầu (Punaesanādisuttaṃ)]
 
 #strong[Phẩm Tìm Cầu Lại, thứ mười bảy.]
 
@@ -3872,13 +3928,15 @@ hữu và ba loại khổ; \
 Chướng ngại, cấu uế, tổn hại, \
 cảm thọ, và ái luyến khát khao.
 
-#strong[Nhóm kinh 357–366. Lại Nữa, Về Trói Buộc (Punaoghādisuttaṃ)]
+=== Phẩm 18 (nguồn ghi 18). Lại Nữa, Về Dòng Nước Lũ (Punaoghavaggo)
 
-Phẩm Trói Buộc Lại của Tương Ưng Giác Chi, thứ mười tám.
+#strong[Nhóm kinh 46.175–184 — Lại Nữa, Về Dòng Nước Lũ (Punaoghādisuttaṃ)]
+
+Phẩm Dòng Nước Lũ Lại của Tương Ưng Giác Chi, thứ mười tám.
 
 #strong[Tổng thuyết]
 
-Trói buộc, ràng buộc, chấp thủ, \
+Dòng nước lũ, ràng buộc, chấp thủ, \
 kiết sử cùng tùy miên; \
 Các dục công đức, triền cái, \
 các uẩn, và kiết sử thuộc phần trên.
@@ -5151,7 +5209,9 @@ và những ai nghĩ rằng nên nghe lời các thầy — bạn bè, hay đồ
 bà con, hay huyết thống — thì các thầy cần khuyến khích, hướng dẫn, an
 lập những người ấy tu tập bốn niệm xứ này."
 
-#super[2] "Này các thầy, có ba loại cảm thọ này. Thế nào là ba? Thọ
+==== Kinh 47.49. Cảm Thọ (Vedanāsuttaṃ)
+
+#super[1] "Này các thầy, có ba loại cảm thọ này. Thế nào là ba? Thọ
 lạc, thọ khổ, thọ không khổ không lạc — này các thầy, đây là ba loại
 cảm thọ. Này các thầy, vì mục đích liễu tri ba loại cảm thọ này, cần
 tu tập bốn niệm xứ. Thế nào là bốn? Này các thầy, ở đây, Tỷ-kheo sống
@@ -5160,7 +5220,7 @@ quán thân trên thân, nhiệt tâm, tỉnh giác, chánh niệm, nhiếp ph�
 tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời. Này các thầy, vì mục
 đích liễu tri ba loại cảm thọ này, cần tu tập bốn niệm xứ này."
 
-==== Kinh 47.49. Lậu Hoặc (Āsavasuttaṃ)
+==== Kinh 47.50. Lậu Hoặc (Āsavasuttaṃ)
 
 #super[1] "Này các thầy, có ba lậu hoặc này. Thế nào là ba? Dục lậu,
 hữu lậu, vô minh lậu — này các thầy, đây là ba lậu hoặc. Này các thầy,
@@ -5182,7 +5242,7 @@ Bạn Bè Cùng Cảm Thọ, và Lậu Hoặc.
 
 === Phẩm 6 (nguồn ghi 6). Các Dòng Sông Hằng (Gaṅgāpeyyālavaggo)
 
-#strong[Nhóm kinh 47.50–61 — Các Dòng Sông (Gaṅgānadīādisuttadvādasakaṃ)]
+#strong[Nhóm kinh 47.51–62 — Các Dòng Sông (Gaṅgānadīādisuttadvādasakaṃ)]
 
 #super[1] "Này các thầy, ví như sông Hằng (Gaṅgā) chảy về hướng đông, xuôi
 về hướng đông, đổ về hướng đông; cũng vậy, này các thầy, Tỷ-kheo tu
@@ -5209,7 +5269,7 @@ do đó phẩm này được gọi tên như vậy.
 
 === Phẩm 7 (nguồn ghi 7). Không Phóng Dật (Appamādavaggo)
 
-#strong[Nhóm kinh 47.62–71 — Ví Dụ Dấu Chân Voi (Tathāgatādisuttadasakaṃ)]
+#strong[Nhóm kinh 47.63–72 — Ví Dụ Dấu Chân Voi (Tathāgatādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, bất cứ loài chúng sanh nào — không chân,
 hai chân, bốn chân, hay nhiều chân…" (cần được trình bày rộng ra theo
@@ -5231,7 +5291,7 @@ Tấm Vải là ví dụ thứ mười.
 
 === Phẩm 8 (nguồn ghi 8). Việc Cần Dùng Sức Mạnh (Balakaraṇīyavaggo)
 
-#strong[Nhóm kinh 47.72–83 — Ví Dụ Về Sức Mạnh (Balādisuttadvādasakaṃ)]
+#strong[Nhóm kinh 47.73–84 — Ví Dụ Về Sức Mạnh (Balādisuttadvādasakaṃ)]
 
 #super[1] "Này các thầy, ví như bất cứ công việc gì cần dùng đến sức
 mạnh để làm…" (cần được trình bày rộng ra theo thể thức quen thuộc:
@@ -5253,7 +5313,7 @@ Chiếc Thuyền, Nhà Khách, và Dòng Sông.
 
 === Phẩm 9 (nguồn ghi 9). Tìm Cầu (Esanāvaggo)
 
-#strong[Nhóm kinh 47.84–93 — Ba Sự Tìm Cầu (Esanādisuttadasakaṃ)]
+#strong[Nhóm kinh 47.85–94 — Ba Sự Tìm Cầu (Esanādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có ba sự tìm cầu này. Thế nào là ba? Tìm
 cầu dục, tìm cầu hữu, tìm cầu Phạm hạnh…" (cần được trình bày rộng ra
@@ -5275,10 +5335,10 @@ Thọ, và Ái — đủ mười đề mục.
 
 === Phẩm 10 (nguồn ghi 10). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 47.94–103 — Năm Thượng Phần Kiết Sử (Uddhambhāgiyādisuttadasakaṃ)]
+#strong[Nhóm kinh 47.95–104 — Năm Thượng Phần Kiết Sử (Uddhambhāgiyādisuttadasakaṃ)]
 
-#super[1] "Này các thầy, có năm hạ phần kiết sử này. Này các thầy,
-có năm thượng phần kiết sử này. Thế nào là năm? Sắc tham, vô sắc
+#super[1] "Này các thầy, có năm thượng phần kiết sử này. Thế nào là
+năm? Sắc tham, vô sắc
 tham, mạn, trạo cử, vô minh — này các thầy, đây là năm thượng phần
 kiết sử. Này các thầy, vì mục đích thắng tri, liễu tri, đoạn diệt hoàn
 toàn, đoạn tận năm thượng phần kiết sử này, cần tu tập bốn niệm xứ.
@@ -6655,7 +6715,9 @@ sáu kinh về hướng biển; \
 Cả hai gồm sáu, thành mười hai — \
 do đó phẩm này được gọi tên như vậy.
 
-#strong[Phẩm Không Phóng Dật, cần được khai triển đầy đủ (theo cùng
+=== Phẩm 9 (nguồn ghi 9). Không Phóng Dật (Appamādavaggo)
+
+#strong[Nhóm kinh 48.83–92 — Không Phóng Dật (Appamādavagga), cần được khai triển đầy đủ (theo cùng
 mẫu trùng tụng).]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
@@ -6666,7 +6728,9 @@ gốc rễ, tinh túy cây, mùa mưa;
 Vua, mặt trăng và mặt trời, \
 tấm vải là thứ mười — trọn mười đề mục.
 
-#strong[Phẩm Những Việc Cần Làm Bằng Sức Mạnh, cần được khai triển đầy
+=== Phẩm 10 (nguồn ghi 10). Những Việc Cần Làm Bằng Sức Mạnh (Balakaraṇīyavaggo)
+
+#strong[Nhóm kinh 48.93–104 — Những Việc Cần Làm Bằng Sức Mạnh (Balakaraṇīyavagga), cần được khai triển đầy
 đủ (theo cùng mẫu trùng tụng).]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
@@ -6676,7 +6740,9 @@ cây, cái ghè, cùng con dơi; \
 Hư không và hai đám mây, \
 con thuyền, khách lạ, dòng sông.
 
-#strong[Phẩm Tầm Cầu, cần được khai triển đầy đủ (theo cùng mẫu trùng
+=== Phẩm 11 (nguồn ghi 11). Tầm Cầu (Esanāvaggo)
+
+#strong[Nhóm kinh 48.105–114 — Tầm Cầu (Esanāvagga), cần được khai triển đầy đủ (theo cùng mẫu trùng
 tụng).]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
@@ -6686,9 +6752,9 @@ hữu và ba loại khổ; \
 Chai cứng, cấu uế, và chướng ngại, \
 cảm thọ, ái và khát khao.
 
-=== Phẩm 9 (nguồn ghi 12). Dòng Nước Lũ (Oghavaggo)
+=== Phẩm 12 (nguồn ghi 12). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 48.83–92 — Thượng Phần Kiết Sử (Oghādisuttadasakaṃ)]
+#strong[Nhóm kinh 48.115–124 — Thượng Phần Kiết Sử (Oghādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có năm thượng phần kiết sử này. Thế nào là
 năm? Sắc ái, vô sắc ái, mạn, trạo cử, vô minh — này các thầy, đó là
@@ -6705,7 +6771,7 @@ chấp thủ, gút mắc, tùy miên, năm dục công đức, năm triền cái
 và năm hạ phần kiết sử — cũng được khai triển theo đúng cùng một cách
 thức như vậy, giống như cách trình bày trong Tương Ưng Đạo.)
 
-#strong[Phẩm Dòng Nước Lũ, thứ chín.]
+#strong[Phẩm Dòng Nước Lũ, thứ mười hai.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -6714,9 +6780,9 @@ gút mắc cùng với tùy miên; \
 Năm dục công đức, năm triền cái, \
 năm uẩn, và thượng phần kiết sử.
 
-=== Phẩm 10 (nguồn ghi 13). Trùng Tụng Về Sông Hằng (Gaṅgāpeyyālavaggo)
+=== Phẩm 13 (nguồn ghi 13). Trùng Tụng Về Sông Hằng (Gaṅgāpeyyālavaggo)
 
-#strong[Nhóm kinh 48.93–104 — Chế Phục Tham Sân Si (Pācīnādisuttadvādasakaṃ)]
+#strong[Nhóm kinh 48.125–136 — Chế Phục Tham Sân Si (Pācīnādisuttadvādasakaṃ)]
 
 #super[1] "Này các thầy, ví như sông Gaṅgā chảy về hướng đông, xuôi về
 hướng đông, đổ về hướng đông; cũng vậy, này các thầy, vị Tỷ-kheo tu
@@ -6739,13 +6805,25 @@ sáu kinh về hướng biển; \
 Cả hai gồm sáu, thành mười hai — \
 do đó phẩm này được gọi tên như vậy.
 
+=== Phẩm 14 (nguồn ghi 14). Không Phóng Dật Lại (Punaappamādavaggo)
+
+#strong[Nhóm kinh 48.137–146 — Không Phóng Dật Lại (Punaappamādavagga), cần được khai triển đầy đủ.]
+
+=== Phẩm 15 (nguồn ghi 15). Những Việc Cần Làm Bằng Sức Mạnh Lại (Punabalakaraṇīyavaggo)
+
+#strong[Nhóm kinh 48.147–158 — Những Việc Cần Làm Bằng Sức Mạnh Lại (Punabalakaraṇīyavagga), cần được khai triển đầy đủ.]
+
+=== Phẩm 16 (nguồn ghi 16). Tầm Cầu Lại (Punaesanāvaggo)
+
+#strong[Nhóm kinh 48.159–168 — Tầm Cầu Lại (Punaesanāvagga), cần được khai triển đầy đủ.]
+
 (Ba phẩm — Không Phóng Dật, Những Việc Cần Làm Bằng Sức Mạnh, và Tầm
 Cầu — cũng cần được khai triển đầy đủ theo cùng cách thức như vậy,
 với cách kết thúc bằng sự chế phục tham, sân, si này.)
 
-=== Phẩm 11 (nguồn ghi 17). Dòng Nước Lũ (Oghavaggo)
+=== Phẩm 17 (nguồn ghi 17). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 48.105–114 — Thượng Phần Kiết Sử (Oghādisuttadasakaṃ)]
+#strong[Nhóm kinh 48.169–178 — Thượng Phần Kiết Sử (Oghādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có năm thượng phần kiết sử này. Thế nào là
 năm? Sắc ái, vô sắc ái, mạn, trạo cử, vô minh — này các thầy, đó là
@@ -6772,7 +6850,7 @@ Tương Ưng Căn là tương ưng thứ tư.
 
 == Tương ưng 49. Bốn chánh cần (Sammappadhānasaṃyuttaṃ)
 
-=== Phẩm 1. Sông Hằng
+=== Phẩm 1 (nguồn ghi 1). Sông Hằng (Gaṅgāpeyyālavaggo)
 
 #strong[Nhóm kinh 49.1–12 — Sông Hằng Và Các Sông Khác (Pācīnādisuttadvādasakaṃ)]
 
@@ -6815,8 +6893,10 @@ triển đầy đủ theo cách trên, thay "Bát Thánh đạo" bằng "bốn c
 Sáu sông chảy về hướng đông, sáu sông chảy về biển cả; \
 Hai bộ sáu ấy thành mười hai, do đó phẩm này được gọi tên như vậy.
 
-(Phẩm Không Phóng Dật cũng cần được khai triển đầy đủ theo cách chánh
-cần.)
+=== Phẩm 2 (nguồn ghi 2). Không Phóng Dật (Appamādavaggo)
+
+#strong[Nhóm kinh 49.13–22 — Không Phóng Dật (Appamādavagga), cần được khai triển đầy đủ theo cách chánh
+cần.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -6827,7 +6907,7 @@ và tấm vải là điều thứ mười.
 
 === Phẩm 3 (nguồn ghi 3). Cần Có Sức Mạnh (Balakaraṇīyavaggo)
 
-#strong[Nhóm kinh 49.13–24 — Cần Có Sức Mạnh Và Các Pháp Khác (Balakaraṇīyādisuttadvādasakaṃ)]
+#strong[Nhóm kinh 49.23–34 — Cần Có Sức Mạnh Và Các Pháp Khác (Balakaraṇīyādisuttadvādasakaṃ)]
 
 #super[1] "Ví như, này các thầy, những công việc cần sức mạnh nào được
 làm, tất cả đều phải dựa vào đất, an trú trên đất mới làm được các công
@@ -6855,7 +6935,7 @@ chiếc thuyền, người khách lạ, và dòng sông.
 
 === Phẩm 4 (nguồn ghi 4). Tìm Cầu (Esanāvaggo)
 
-#strong[Nhóm kinh 49.25–34 — Tìm Cầu Và Các Pháp Khác (Esanādisuttadasakaṃ)]
+#strong[Nhóm kinh 49.35–44 — Tìm Cầu Và Các Pháp Khác (Esanādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có ba sự tìm cầu này. Ba sự tìm cầu là gì? Tìm
 cầu dục, tìm cầu hữu, tìm cầu Phạm hạnh — này các thầy, đó là ba sự tìm
@@ -6878,9 +6958,9 @@ hữu và khổ tánh — ba loại; \
 Chai cứng, cấu uế, và tật đố, \
 thọ, ái, và khát khao.
 
-=== Phẩm 5 (nguồn ghi 5). Trói Buộc (Oghavaggo)
+=== Phẩm 5 (nguồn ghi 5). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 49.35–44 — Trói Buộc Và Các Pháp Khác (Oghādisuttadasakaṃ)]
+#strong[Nhóm kinh 49.45–54 — Dòng Nước Lũ Và Các Pháp Khác (Oghādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có năm kiết sử thuộc phần trên này. Năm kiết sử
 ấy là gì? Tham sắc, tham vô sắc, mạn, trạo cử, vô minh — này các thầy,
@@ -6895,11 +6975,11 @@ này cần được tu tập."
 
 (Cần được khai triển đầy đủ.)
 
-#strong[Hết phẩm Trói Buộc, thứ năm.]
+#strong[Hết phẩm Dòng Nước Lũ, thứ năm.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Trói buộc, ràng buộc, chấp thủ, \
+Dòng nước lũ, ràng buộc, chấp thủ, \
 kiết sử cùng với tùy miên; \
 Năm dục công đức, các triền cái, \
 và các uẩn thuộc phần trên.
@@ -6908,7 +6988,7 @@ Tương Ưng Chánh Cần đến đây là hết, thứ năm.
 
 == Tương ưng 50. Năm lực (Balasaṃyuttaṃ)
 
-=== Phẩm 1. Sông Hằng
+=== Phẩm 1 (nguồn ghi 1). Sông Hằng (Gaṅgāpeyyālavaggo)
 
 #strong[Nhóm kinh 50.1–12 — Năm Lực Và Các Sông Khác (Balādisuttadvādasakaṃ)]
 
@@ -6933,7 +7013,9 @@ nghiêng về Niết-bàn, hướng về Niết-bàn."
 Sáu sông chảy về hướng đông, sáu sông chảy về biển cả; \
 Hai bộ sáu ấy thành mười hai, do đó phẩm này được gọi tên như vậy.
 
-#strong[Phẩm Không Phóng Dật cần được khai triển đầy đủ.]
+=== Phẩm 2 (nguồn ghi 2). Không Phóng Dật (Appamādavaggo)
+
+#strong[Nhóm kinh 50.13–22 — Không Phóng Dật (Appamādavagga), cần được khai triển đầy đủ.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -6942,7 +7024,9 @@ gốc cây, cây có lõi cứng, mùa mưa; \
 Vua, mặt trăng, mặt trời, \
 và tấm vải là điều thứ mười.
 
-#strong[Phẩm Cần Có Sức Mạnh cần được khai triển đầy đủ.]
+=== Phẩm 3 (nguồn ghi 3). Cần Có Sức Mạnh (Balakaraṇīyavaggo)
+
+#strong[Nhóm kinh 50.23–34 — Cần Có Sức Mạnh (Balakaraṇīyavagga), cần được khai triển đầy đủ.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -6951,7 +7035,9 @@ cây cối, cái ghè, và cây kim; \
 Hư không cùng hai đám mây, \
 chiếc thuyền, người khách lạ, và dòng sông.
 
-#strong[Phẩm Tìm Cầu cần được khai triển đầy đủ.]
+=== Phẩm 4 (nguồn ghi 4). Tìm Cầu (Esanāvaggo)
+
+#strong[Nhóm kinh 50.35–44 — Tìm Cầu (Esanāvagga), cần được khai triển đầy đủ.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -6960,9 +7046,9 @@ hữu và khổ tánh — ba loại; \
 Chai cứng, cấu uế, và tật đố, \
 thọ, ái, và khát khao.
 
-=== Phẩm 2 (nguồn ghi 2). Trói Buộc (Appamādavaggo)
+=== Phẩm 5 (nguồn ghi 5). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 50.13–22 — Trói Buộc Và Năm Lực (Oghādisuttadasakaṃ)]
+#strong[Nhóm kinh 50.45–54 — Dòng Nước Lũ Và Năm Lực (Oghādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có năm kiết sử thuộc phần trên này. Năm kiết sử
 ấy là gì? Tham sắc, tham vô sắc, mạn, trạo cử, vô minh — này các thầy,
@@ -6976,18 +7062,18 @@ năm kiết sử thuộc phần trên này, năm lực này cần được tu t�
 
 (Cần được khai triển đầy đủ theo cách như trên.)
 
-#strong[Hết phẩm Trói Buộc, thứ năm.]
+#strong[Hết phẩm Dòng Nước Lũ, thứ năm.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Trói buộc, ràng buộc, chấp thủ, \
+Dòng nước lũ, ràng buộc, chấp thủ, \
 kiết sử cùng với tùy miên; \
 Năm dục công đức, các triền cái, \
 và các uẩn thuộc phần trên.
 
-=== Phẩm 3 (nguồn ghi 6). Sông Hằng (Gaṅgāpeyyālavaggo)
+=== Phẩm 6 (nguồn ghi 6). Sông Hằng (Gaṅgāpeyyālavaggo)
 
-#strong[Nhóm kinh 50.23–34 — Sông Hằng Và Năm Lực (Pācīnādisuttadvādasakaṃ)]
+#strong[Nhóm kinh 50.55–66 — Sông Hằng Và Năm Lực (Pācīnādisuttadvādasakaṃ)]
 
 #super[1] "Ví như, này các thầy, sông Hằng chảy về hướng đông, nghiêng
 về hướng đông, hướng về hướng đông; cũng vậy, này các thầy, Tỷ-kheo tu
@@ -7009,11 +7095,17 @@ Niết-bàn, nghiêng về Niết-bàn, hướng về Niết-bàn."
 Sáu sông chảy về hướng đông, sáu sông chảy về biển cả; \
 Hai bộ sáu ấy thành mười hai, do đó phẩm này được gọi tên như vậy.
 
-Hai phẩm Không Phóng Dật và Cần Có Sức Mạnh cần được khai triển đầy đủ.
+=== Phẩm 7 (nguồn ghi 7). Không Phóng Dật Lại (Punaappamādavaggo)
 
-=== Phẩm 4 (nguồn ghi 9). Tìm Cầu (Esanāvaggo)
+#strong[Nhóm kinh 50.67–76 — Không Phóng Dật Lại (Punaappamādavagga), cần được khai triển đầy đủ.]
 
-#strong[Nhóm kinh 50.35–46 — Tìm Cầu Và Năm Lực (Esanādisuttadvādasakaṃ)]
+=== Phẩm 8 (nguồn ghi 8). Cần Có Sức Mạnh Lại (Punabalakaraṇīyavaggo)
+
+#strong[Nhóm kinh 50.77–88 — Cần Có Sức Mạnh Lại (Punabalakaraṇīyavagga), cần được khai triển đầy đủ.]
+
+=== Phẩm 9 (nguồn ghi 9). Tìm Cầu (Esanāvaggo)
+
+#strong[Nhóm kinh 50.89–98 — Tìm Cầu Và Năm Lực (Esanādisuttadvādasakaṃ)]
 
 #super[1] Cứ như vậy, đoạn kinh về ba sự tìm cầu cần được khai triển đầy
 đủ, với phần kết là: có sự nhiếp phục tham làm chỗ chấm dứt, có sự nhiếp
@@ -7028,9 +7120,9 @@ hữu và khổ tánh — ba loại; \
 Chai cứng, cấu uế, và tật đố, \
 thọ, ái, và khát khao.
 
-=== Phẩm 5 (nguồn ghi 10). Trói Buộc (Oghavaggo)
+=== Phẩm 10 (nguồn ghi 10). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 50.47–56 — Trói Buộc Và Năm Lực (Oghādisuttadasakaṃ)]
+#strong[Nhóm kinh 50.99–108 — Dòng Nước Lũ Và Năm Lực (Oghādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có năm kiết sử thuộc phần trên này. Năm kiết sử
 ấy là gì? Tham sắc, tham vô sắc, mạn, trạo cử, vô minh — này các thầy,
@@ -7042,11 +7134,11 @@ dứt, có sự nhiếp phục si làm chỗ chấm dứt. Để thắng tri, li
 tận, từ bỏ năm kiết sử thuộc phần trên này, năm lực này cần được tu
 tập."
 
-#strong[Hết phẩm Trói Buộc, thứ mười.]
+#strong[Hết phẩm Dòng Nước Lũ, thứ mười.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Trói buộc, ràng buộc, chấp thủ, \
+Dòng nước lũ, ràng buộc, chấp thủ, \
 kiết sử cùng với tùy miên; \
 Năm dục công đức, các triền cái, \
 và các uẩn thuộc phần trên.
@@ -7793,7 +7885,9 @@ xuôi về Niết-bàn, nghiêng về Niết-bàn, hướng về Niết-bàn."
 Sáu sông chảy về hướng đông, sáu sông chảy về biển cả; \
 Hai bộ sáu ấy thành mười hai, do đó phẩm này được gọi tên như vậy.
 
-#strong[Phẩm Không Phóng Dật cần được khai triển đầy đủ.]
+=== Phẩm 5 (nguồn ghi 5). Không Phóng Dật (Appamādavaggo)
+
+#strong[Nhóm kinh 51.45–54 — Không Phóng Dật (Appamādavagga), cần được khai triển đầy đủ.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -7802,7 +7896,9 @@ gốc cây, cây có lõi cứng, mùa mưa; \
 Vua, mặt trăng, mặt trời, \
 và tấm vải là điều thứ mười.
 
-#strong[Phẩm Cần Có Sức Mạnh cần được khai triển đầy đủ.]
+=== Phẩm 6 (nguồn ghi 6). Cần Có Sức Mạnh (Balakaraṇīyavaggo)
+
+#strong[Nhóm kinh 51.55–66 — Cần Có Sức Mạnh (Balakaraṇīyavagga), cần được khai triển đầy đủ.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -7811,7 +7907,9 @@ cây cối, cái ghè, và cây kim; \
 Hư không cùng hai đám mây, \
 chiếc thuyền, người khách lạ, và dòng sông.
 
-#strong[Phẩm Tìm Cầu cần được khai triển đầy đủ.]
+=== Phẩm 7 (nguồn ghi 7). Tìm Cầu (Esanāvaggo)
+
+#strong[Nhóm kinh 51.67–76 — Tìm Cầu (Esanāvagga), cần được khai triển đầy đủ.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -7820,9 +7918,9 @@ hữu và khổ tánh — ba loại; \
 Chai cứng, cấu uế, và tật đố, \
 thọ, ái, và khát khao.
 
-=== Phẩm 5 (nguồn ghi 8). Trói Buộc (Oghavaggo)
+=== Phẩm 8 (nguồn ghi 8). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 51.45–54 — Trói Buộc Và Bốn Thần Túc (Oghādisuttadasakaṃ)]
+#strong[Nhóm kinh 51.77–86 — Dòng Nước Lũ Và Bốn Thần Túc (Oghādisuttadasakaṃ)]
 
 #super[1] "Này các thầy, có năm kiết sử thuộc phần trên này. Năm kiết sử
 ấy là gì? Tham sắc, tham vô sắc, mạn, trạo cử, vô minh — này các thầy,
@@ -7834,11 +7932,11 @@ các hành tinh cần. Để thắng tri, liễu tri, đoạn tận, từ bỏ n
 thuộc phần trên này, bốn thần túc này cần được tu tập." (Cần được khai
 triển đầy đủ như trong Tương Ưng Đạo.)
 
-#strong[Hết phẩm Trói Buộc, thứ tám.]
+#strong[Hết phẩm Dòng Nước Lũ, thứ tám.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Trói buộc, ràng buộc, chấp thủ, \
+Dòng nước lũ, ràng buộc, chấp thủ, \
 kiết sử cùng với tùy miên; \
 Năm dục công đức, các triền cái, \
 và các uẩn thuộc phần trên.
@@ -8201,7 +8299,7 @@ Tương Ưng A-na-luật-đà (Anuruddha) là tương ưng thứ tám.
 
 == Tương ưng 53. Các thiền (tĩnh) (Jhānasaṃyuttaṃ)
 
-=== Phẩm 1. 
+=== Phẩm 1 (nguồn ghi 1). Thiền Và Sông Hằng (Jhānādisuttadvādasakaṃ)
 
 #strong[Nhóm kinh 53.1–12 — Thiền Và Sông Hằng (Jhānādisuttadvādasakaṃ)]
 
@@ -8238,7 +8336,9 @@ và sáu con sông đổ ra biển; \
 Cả hai loại ấy gộp thành mười hai, \
 do đó phẩm này được gọi tên như vậy.
 
-#strong[Phẩm Không Phóng Dật cần được giảng rộng.]
+=== Phẩm 2 (nguồn ghi 2). Không Phóng Dật (Appamādavaggo)
+
+#strong[Nhóm kinh 53.13–22 — Không Phóng Dật (Appamādavagga), cần được giảng rộng.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -8247,7 +8347,9 @@ gốc cây, lõi cây và cây có mùa; \
 Vua, mặt trăng, mặt trời, \
 và tấm y là mười đề mục.
 
-#strong[Phẩm Những Việc Cần Sức Mạnh cần được giảng rộng.]
+=== Phẩm 3 (nguồn ghi 3). Những Việc Cần Sức Mạnh (Balakaraṇīyavaggo)
+
+#strong[Nhóm kinh 53.23–34 — Những Việc Cần Sức Mạnh (Balakaraṇīyavagga), cần được giảng rộng.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -8256,7 +8358,9 @@ cây, cái ghè và cây kim; \
 Hư không và hai đám mây, \
 con thuyền, khách lạ và con sông.
 
-#strong[Phẩm Tìm Cầu cần được giảng rộng.]
+=== Phẩm 4 (nguồn ghi 4). Tìm Cầu (Esanāvaggo)
+
+#strong[Nhóm kinh 53.35–44 — Tìm Cầu (Esanāvagga), cần được giảng rộng.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
@@ -8265,9 +8369,9 @@ hữu và ba loại khổ tánh; \
 Chai cứng, cấu uế và tật đố, \
 cảm thọ, ái và khát ái.
 
-=== Phẩm 2. Dòng Nước Cuốn Trôi
+=== Phẩm 5 (nguồn ghi 5). Dòng Nước Lũ (Oghavaggo)
 
-#strong[Nhóm kinh 53.13–22 — Dòng Nước Cuốn Trôi Và Chín Đề Mục Khác (Oghādisuttaṃ)]
+#strong[Nhóm kinh 53.45–54 — Dòng Nước Lũ (Oghādisuttaṃ)]
 
 #super[1] "Này các thầy, có năm kiết sử thuộc phần trên này. Năm kiết sử
 nào? Sắc tham, vô sắc tham, mạn, trạo cử, vô minh — này các thầy, đó là
@@ -8280,17 +8384,17 @@ thiền thứ hai… thiền thứ ba… thiền thứ tư. Này các thầy, đ
 để liễu tri, để đoạn tận, để từ bỏ năm kiết sử thuộc phần trên này, bốn
 thiền này cần được tu tập." (Theo cách này cần được giảng rộng, như
 trong Tương Ưng Đạo — nghĩa là cùng công thức bốn thiền này áp dụng
-lần lượt cho chín đề mục còn lại: dòng nước cuốn trôi (ogha), sự trói
+lần lượt cho chín đề mục còn lại: dòng nước lũ (ogha), sự trói
 buộc (yoga), sự chấp thủ (upādāna), sự trói cột (gantha), tùy miên
 (anusaya), năm dục công đức (kāmaguṇa), năm triền cái (nīvaraṇa), năm
 thủ uẩn (khandha), và kiết sử thuộc phần trên đã nói ở trên — thành
 mười bài kinh cả thảy.)
 
-#strong[Hết phẩm Dòng Nước Cuốn Trôi, thứ năm.]
+#strong[Hết phẩm Dòng Nước Lũ, thứ năm.]
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Dòng nước cuốn trôi, sự trói buộc, sự chấp thủ, \
+Dòng nước lũ, sự trói buộc, sự chấp thủ, \
 sự trói cột cùng với tùy miên; \
 Năm dục công đức, các triền cái, \
 các uẩn, và kiết sử thuộc phần trên.
