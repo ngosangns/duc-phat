@@ -41,27 +41,42 @@ function parseLeaf(leaf) {
   return { n: num ? Number(num[1]) : null, name };
 }
 
-/** vagga = the second path segment under the volume for pali/new; vn has none. */
-function vaggaOf(leaf) {
+/** Book (paṇṇāsa) of an MN leaf; DN and vn DN have none. vn uses long slugs mapped in the canon. */
+function bookOf(leaf, nikaya, canon) {
+  if (nikaya !== "mn") return null;
+  const seg = leaf.route.split("/")[2] ?? null;
+  return canon?.books?.find((b) => b.id === seg || b.vn === seg)?.id ?? seg;
+}
+
+/** vagga = the second path segment under the volume for dn; for mn "<book>/<ordinal>"; vn has none. */
+function vaggaOf(leaf, nikaya, canon) {
   const parts = leaf.route.split("/");
+  if (nikaya === "mn") {
+    if (parts[0] === "pali") return parts[3] ? `${parts[2]}/${Number(parts[3])}` : null;
+    if (parts[0] === "new" || parts[0] === "vn") {
+      const m = parts[3]?.match(/^pham-(\d+)/);
+      return m ? `${bookOf(leaf, nikaya, canon)}/${Number(m[1])}` : null;
+    }
+    return null;
+  }
   return parts.length > 3 ? parts[2] : null;
 }
 
-export function collect(catalog, nikaya) {
+export function collect(catalog, nikaya, canon = null) {
   const out = {};
   for (const ed of ["pali", "vn", "new"]) {
     const vol = catalog.collections.find((c) => c.id === ed)?.volumes.find((v) => v.id === nikaya);
     out[ed] = vol
       ? leaves(vol)
           .filter((l) => !isFront(l))
-          .map((l) => ({ ...parseLeaf(l), route: l.route, title: l.title, vagga: vaggaOf(l) }))
+          .map((l) => ({ ...parseLeaf(l), route: l.route, title: l.title, vagga: vaggaOf(l, nikaya, canon), book: bookOf(l, nikaya, canon) }))
       : [];
   }
   return out;
 }
 
 export function audit(catalog, nikaya, canon) {
-  const eds = collect(catalog, nikaya);
+  const eds = collect(catalog, nikaya, canon);
   const issues = [];
   const add = (kind, ed, where, detail, severity = "error") => issues.push({ kind, ed, where, detail, severity });
   const canonByN = new Map((canon?.suttas ?? []).map((s) => [s.n, s]));
@@ -83,24 +98,38 @@ export function audit(catalog, nikaya, canon) {
     for (const n of seen) if (!reference.includes(n)) add("extra", ed, String(n), `sutta ${n} not in ${canon ? "canon" : "new"}`);
     // The catalog lists vagga folders alphabetically; the site re-sorts them by canon order (editions.ts CANON_GROUPS).
     // Compare in that order so "ascending" means reading order.
-    const rank = (l) => (canon?.vaggaOrder ?? []).indexOf(l.vagga);
-    const reading = canon?.vaggaOrder ? list.map((l, i) => [l, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([l]) => l) : list;
+    const rank = (l) => {
+      const i = (canon?.vaggaOrder ?? []).indexOf(l.vagga);
+      if (i >= 0) return i;
+      const b = (canon?.books ?? []).findIndex((x) => x.id === l.book);
+      if (b >= 0) return b;
+      return -1;
+    };
+    const reading = canon ? list.map((l, i) => [l, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([l]) => l) : list;
     const known = reading.map((l) => l.n).filter((n) => n != null && reference.includes(n));
     if (known.some((n, i) => i && n < known[i - 1])) add("order", ed, nikaya, `numbers not ascending in reading order: ${known.join(",")}`);
-    if (canon && ed !== "vn") {
+    if (canon && (ed !== "vn" || nikaya === "mn")) {
       for (const l of list) {
         const c = canonByN.get(l.n);
+        if (c && c.book && l.book !== c.book) add("book", ed, l.route, `sutta ${l.n} sits in book "${l.book}", canon says "${c.book}"`);
         if (c && l.vagga !== c.vagga) add("vagga", ed, l.route, `sutta ${l.n} sits in "${l.vagga}", canon says "${c.vagga}"`);
-        if (!(canon.vaggaOrder ?? []).includes(l.vagga)) add("vagga-unknown", ed, l.route, `vagga "${l.vagga}" is not in canon vaggaOrder`);
+        if (canon.vaggaOrder && !canon.vaggaOrder.includes(l.vagga)) add("vagga-unknown", ed, l.route, `vagga "${l.vagga}" is not in canon vaggaOrder`);
+      }
+    }
+    if (canon?.books?.length && ed === "vn") {
+      for (const l of list) {
+        const c = canonByN.get(l.n);
+        if (c && l.book !== c.book) add("book", ed, l.route, `sutta ${l.n} sits in book "${l.book}", canon says "${c.book}"`);
       }
     }
     if (canon) {
       for (const l of list) {
         const c = canonByN.get(l.n);
         if (!c) continue;
+        const expected = [c.pali, c.altPali].filter(Boolean).map(fold);
         if (ed === "pali" || ed === "new") {
-          if (fold(l.name) !== fold(c.pali)) add("name", ed, l.route, `"${l.name}" vs SuttaCentral "${c.pali}"`);
-        } else if (fold(l.name) !== fold(c.pali)) {
+          if (!expected.includes(fold(l.name))) add("name", ed, l.route, `"${l.name}" vs SuttaCentral "${c.pali}"`);
+        } else if (!expected.includes(fold(l.name))) {
           add("alt-name", ed, l.route, `"${l.name}" vs SuttaCentral "${c.pali}" (older spelling or alternate title)`, "info");
         }
       }
@@ -162,7 +191,12 @@ function markdown(nikaya, eds, issues) {
   const all = [...new Set(Object.values(eds).flatMap((l) => l.map((x) => x.n)))].sort((a, b) => a - b);
   const by = Object.fromEntries(Object.entries(eds).map(([ed, l]) => [ed, new Map(l.map((x) => [x.n, x]))]));
   for (const n of all) {
-    const cell = (ed) => (by[ed].get(n) ? `${by[ed].get(n).name} (${by[ed].get(n).vagga ?? "-"})` : "—");
+    const cell = (ed) => {
+      const l = by[ed].get(n);
+      if (!l) return "—";
+      const where = l.vagga ?? l.book ?? "-";
+      return `${l.title.replaceAll("|", "\\|")} (${where})`;
+    };
     lines.push(`| ${n} | ${cell("pali")} | ${cell("vn")} | ${cell("new")} |`);
   }
   lines.push("", `## Findings (${issues.length})`, "");
@@ -185,7 +219,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const { eds, issues } = audit(catalog, nikaya, canon);
   const dist = flag("--dist");
   if (dist) issues.push(...auditLinks(eds, resolve(root, dist), nikaya));
-  if (args.includes("--json")) console.log(JSON.stringify({ nikaya, counts: Object.fromEntries(Object.entries(eds).map(([k, v]) => [k, v.length])), issues }, null, 2));
+  if (args.includes("--json")) console.log(JSON.stringify({ nikaya, counts: Object.fromEntries(Object.entries(eds).map(([k, v]) => [k, v.length])), editions: eds, issues }, null, 2));
   else console.log(markdown(nikaya, eds, issues));
   process.exit(issues.some((i) => i.severity === "error") ? 1 : 0);
 }

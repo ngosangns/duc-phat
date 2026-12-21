@@ -1,5 +1,5 @@
 == 1. Gahapativaggo
-=== 1. Kandarakasuttaṃ
+=== 51. Kandarakasuttaṃ
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā campāyaṃ viharati gaggarāya
   pokkharaṇiyā tīre mahatā bhikkhusaṅghena saddhiṃ. Atha kho pesso
   \[peyo (ka.)\] ca hatthārohaputto kandarako ca paribbājako yena
@@ -384,7 +384,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Kandarakasuttaṃ niṭṭhitaṃ paṭhamaṃ.
 
-=== 2. Aṭṭhakanāgarasuttaṃ
+=== 52. Aṭṭhakanāgarasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 17)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ āyasmā ānando vesāliyaṃ viharati
@@ -472,7 +472,7 @@ tiriyaṃ sabbadhi sabbattatāya sabbāvantaṃ lokaṃ upekkhāsahagatena cetas
 vipulena mahaggatena appamāṇena averena abyābajjhena pharitvā viharati.
 So iti paṭisañcikkhati -- ‘ayampi kho upekkhācetovimutti abhisaṅkhatā
 abhisañcetayitā. Yaṃ kho pana kiñci abhisaṅkhataṃ abhisañcetayitaṃ
-tadaniccaṃ nirodhadhamma'ntntti pajānāti. So tattha ṭhito… anuttaraṃ
+tadaniccaṃ nirodhadhamma'nti pajānāti. So tattha ṭhito… anuttaraṃ
 yogakkhemaṃ anupāpuṇāti.
 
 ‘‘Puna caparaṃ, gahapati, bhikkhu sabbaso rūpasaññānaṃ samatikkamā
@@ -526,7 +526,7 @@ acchādesi, āyasmantañca ānandaṃ ticīvarena acchādesi, āyasmato ca
 
 Aṭṭhakanāgarasuttaṃ niṭṭhitaṃ dutiyaṃ.
 
-=== 3. Sekhasuttaṃ
+=== 53. Sekhasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 22)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sakkesu viharati
@@ -680,7 +680,7 @@ adhigamāya.
   kukkuṭacchāpakasseva aṇḍakosamhā.
 ]
 
-‘‘Sa kho so, mahānāma, ariyasāvako imaṃye anuttaraṃ
+‘‘Sa kho so, mahānāma, ariyasāvako imaṃyeva anuttaraṃ
 upekkhāsatipārisuddhiṃ āgamma dibbena cakkhunā visuddhena
 atikkantamānusakena satte passati cavamāne upapajjamāne hīne paṇīte
 suvaṇṇe dubbaṇṇe sugate duggate…pe… yathākammūpage satte pajānāti,
@@ -741,7 +741,7 @@ sakyā āyasmato ānandassa bhāsitaṃ abhinandunti.
 
 Sekhasuttaṃ niṭṭhitaṃ tatiyaṃ.
 
-=== 4. Potaliyasuttaṃ
+=== 54. Potaliyasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 31)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā aṅguttarāpesu viharati āpaṇaṃ
@@ -1108,7 +1108,7 @@ bhagavā dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gata''nti.
 
 Potaliyasuttaṃ niṭṭhitaṃ catutthaṃ.
 
-=== 5. Jīvakasuttaṃ
+=== 55. Jīvakasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 51)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati jīvakassa
@@ -1233,7 +1233,7 @@ pāṇupetaṃ saraṇaṃ gata''nti.
 
 Jīvakasuttaṃ niṭṭhitaṃ pañcamaṃ.
 
-=== 6. Upālisuttaṃ
+=== 56. Upālisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 56)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā nāḷandāyaṃ viharati
@@ -1859,7 +1859,7 @@ tassa sāvakohamasmī''ti.
 
 Upālisuttaṃ niṭṭhitaṃ chaṭṭhaṃ.
 
-=== 7. Kukkuravatikasuttaṃ
+=== 57. Kukkuravatikasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 78)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā koliyesu viharati haliddavasanaṃ
@@ -1981,7 +1981,7 @@ ekacco sabyābajjhampi abyābajjhampi kāyasaṅkhāraṃ abhisaṅkharoti,
 sabyābajjhampi abyābajjhampi vacīsaṅkhāraṃ abhisaṅkharoti,
 sabyābajjhampi abyābajjhampi manosaṅkhāraṃ abhisaṅkharoti. So
 sabyābajjhampi abyābajjhampi kāyasaṅkhāraṃ abhisaṅkharitvā,
-sabyābajjhampi abyābajjhampi vacīsaṅkhāraṃ abhiṅkharitvā, sabyābajjhampi
+sabyābajjhampi abyābajjhampi vacīsaṅkhāraṃ abhisaṅkharitvā, sabyābajjhampi
 abyābajjhampi manosaṅkhāraṃ abhisaṅkharitvā sabyābajjhampi abyābajjhampi
 lokaṃ upapajjati. Tamenaṃ sabyābajjhampi abyābajjhampi lokaṃ upapannaṃ
 samānaṃ sabyābajjhāpi abyābajjhāpi phassā phusanti. So sabyābajjhehipi
@@ -2034,7 +2034,7 @@ panāyasmā seniyo arahataṃ ahosīti.
 
 Kukkuravatikasuttaṃ niṭṭhitaṃ sattamaṃ.
 
-=== 8. Abhayarājakumārasuttaṃ
+=== 58. Abhayarājakumārasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 83)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -2175,7 +2175,7 @@ bhante, abhikkantaṃ, bhante…pe… ajjatagge pāṇupetaṃ saraṇaṃ gata'
 
 Abhayarājakumārasuttaṃ niṭṭhitaṃ aṭṭhamaṃ.
 
-=== 9. Bahuvedanīyasuttaṃ
+=== 59. Bahuvedanīyasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 88)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -2320,7 +2320,7 @@ abhinandīti.
 
 Bahuvedanīyasuttaṃ niṭṭhitaṃ navamaṃ.
 
-=== 10. Apaṇṇakasuttaṃ
+=== 60. Apaṇṇakasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 92)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kosalesu cārikaṃ caramāno mahatā
@@ -2809,7 +2809,7 @@ Kandaranāgarasekhavato ca, potaliyo puna jīvakabhacco; Upālidamatho
 kukkuraabhayo, bahuvedanīyāpaṇṇakato dasamo.
 
 == 2. Bhikkhuvaggo
-=== 1. Ambalaṭṭhikarāhulovādasuttaṃ
+=== 61. Ambalaṭṭhikarāhulovādasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 107)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -3047,7 +3047,7 @@ abhinandīti.
 
 Ambalaṭṭhikarāhulovādasuttaṃ niṭṭhitaṃ paṭhamaṃ.
 
-=== 2. Mahārāhulovādasuttaṃ
+=== 62. Mahārāhulovādasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 113)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -3247,7 +3247,7 @@ abhinandīti.
 
 Mahārāhulovādasuttaṃ niṭṭhitaṃ dutiyaṃ.
 
-=== 3. Cūḷamālukyasuttaṃ
+=== 63. Cūḷamālukyasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 122)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -3446,7 +3446,7 @@ abhinandīti.
 
 Cūḷamālukyasuttaṃ niṭṭhitaṃ tatiyaṃ.
 
-=== 4. Mahāmālukyasuttaṃ
+=== 64. Mahāmālukyasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 129)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -3627,7 +3627,7 @@ abhinandīti.
 
 Mahāmālukyasuttaṃ niṭṭhitaṃ catutthaṃ.
 
-=== 5. Bhaddālisuttaṃ
+=== 65. Bhaddālisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 134)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -3998,7 +3998,7 @@ abhinandīti.
 
 Bhaddālisuttaṃ niṭṭhitaṃ pañcamaṃ.
 
-=== 6. Laṭukikopamasuttaṃ
+=== 66. Laṭukikopamasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 148)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā aṅguttarāpesu viharati āpaṇaṃ
@@ -4307,7 +4307,7 @@ Idamavoca bhagavā. Attamano āyasmā udāyī bhagavato bhāsitaṃ abhinandīti
 
 Laṭukikopamasuttaṃ niṭṭhitaṃ chaṭṭhaṃ.
 
-=== 7. Cātumasuttaṃ
+=== 67. Cātumasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 157)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā cātumāyaṃ viharati āmalakīvane.
@@ -4518,7 +4518,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Cātumasuttaṃ niṭṭhitaṃ sattamaṃ.
 
-=== 8. Naḷakapānasuttaṃ
+=== 68. Naḷakapānasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 166)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kosalesu viharati naḷakapāne
@@ -4779,7 +4779,7 @@ abhinandīti.
 
 Naḷakapānasuttaṃ niṭṭhitaṃ aṭṭhamaṃ.
 
-=== 9. Goliyānisuttaṃ
+=== 69. Goliyānisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 173)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -4937,7 +4937,7 @@ vattitabbā pageva gāmantavihārinā''ti.
 
 Goliyānisuttaṃ niṭṭhitaṃ navamaṃ.
 
-=== 10. Kīṭāgirisuttaṃ
+=== 70. Kīṭāgirisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 174)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kāsīsu cārikaṃ carati mahatā
@@ -5107,7 +5107,7 @@ vedanaṃ upasampajja viharathā'ti vadāmi.
   hetu? Kataṃ tesaṃ appamādena. Abhabbā te pamajjituṃ. Ye ca kho te,
   bhikkhave, bhikkhū sekkhā appattamānasā anuttaraṃ yogakkhemaṃ
   patthayamānā viharanti, tathārūpānāhaṃ, bhikkhave, bhikkhūnaṃ
-  ‘appamādena karaṇīya'ntntti vadāmi. Taṃ kissa hetu? Appeva nāmime
+  ‘appamādena karaṇīya'nti vadāmi. Taṃ kissa hetu? Appeva nāmime
   āyasmanto anulomikāni senāsanāni paṭisevamānā kalyāṇamitte bhajamānā
   indriyāni samannānayamānā -- yassatthāya kulaputtā sammadeva agārasmā
   anagāriyaṃ pabbajanti tadanuttaraṃ -- brahmacariyapariyosānaṃ diṭṭheva
@@ -5115,7 +5115,7 @@ vedanaṃ upasampajja viharathā'ti vadāmi.
   ahaṃ, bhikkhave, imesaṃ bhikkhūnaṃ appamādaphalaṃ sampassamāno
 ]
 
-‘appamādena karaṇīya'ntntti vadāmi.
+‘appamādena karaṇīya'nti vadāmi.
 
 #block[
 #set enum(numbering: "1.", start: 182)
@@ -5148,7 +5148,7 @@ indriyāni samannānayamāno -- yassatthāya kulaputtā sammadeva agārasmā
 anagāriyaṃ pabbajanti tadanuttaraṃ -- brahmacariyapariyosānaṃ diṭṭheva
 dhamme sayaṃ abhiññā sacchikatvā upasampajja vihareyyāti! Imaṃ kho ahaṃ,
 bhikkhave, imassa bhikkhuno appamādaphalaṃ sampassamāno ‘appamādena
-karaṇīya'ntntti vadāmi.
+karaṇīya'nti vadāmi.
 
 ‘‘Katamo ca, bhikkhave, puggalo diṭṭhippatto? Idha, bhikkhave, ekacco
 puggalo ye te santā vimokkhā atikkamma rūpe āruppā te na kāyena phusitvā
@@ -5161,20 +5161,20 @@ indriyāni samannānayamāno -- yassatthāya kulaputtā sammadeva agārasmā
 anagāriyaṃ pabbajanti tadanuttaraṃ -- brahmacariyapariyosānaṃ diṭṭheva
 dhamme sayaṃ abhiññā sacchikatvā upasampajja vihareyyāti! Imaṃ kho ahaṃ,
 bhikkhave, imassa bhikkhuno appamādaphalaṃ sampassamāno ‘appamādena
-karaṇīya'ntntti vadāmi.
+karaṇīya'nti vadāmi.
 
 ‘‘Katamo ca, bhikkhave, puggalo saddhāvimutto. Idha, bhikkhave, ekacco
 puggalo ye te santā vimokkhā atikkamma rūpe āruppā te na kāyena phusitvā
 viharati, paññāya cassa disvā ekacce āsavā parikkhīṇā honti, tathāgate
 cassa saddhā niviṭṭhā hoti mūlajātā patiṭṭhitā. Ayaṃ vuccati, bhikkhave,
 puggalo saddhāvimutto. Imassapi kho ahaṃ, bhikkhave, bhikkhuno
-‘appamādena karaṇīya'ntntti vadāmi. Taṃ kissa hetu? Appeva nāma
+‘appamādena karaṇīya'nti vadāmi. Taṃ kissa hetu? Appeva nāma
 ayamāyasmā anulomikāni senāsanāni paṭisevamāno kalyāṇamitte bhajamāno
 indriyāni samannānayamāno -- yassatthāya kulaputtā sammadeva agārasmā
 anagāriyaṃ pabbajanti tadanuttaraṃ -- brahmacariyapariyosānaṃ diṭṭheva
 dhamme sayaṃ abhiññā sacchikatvā upasampajja vihareyyāti! Imaṃ kho ahaṃ,
 bhikkhave, imassa bhikkhuno appamādaphalaṃ sampassamāno ‘appamādena
-karaṇīya'ntntti vadāmi.
+karaṇīya'nti vadāmi.
 
 ‘‘Katamo ca, bhikkhave, puggalo dhammānusārī? Idha, bhikkhave, ekacco
 puggalo ye te santā vimokkhā atikkamma rūpe āruppā te na kāyena phusitvā
@@ -5199,13 +5199,13 @@ aparikkhīṇā (sī. pī.)\] honti, tathāgate cassa saddhāmattaṃ hoti
 pemamattaṃ, api cassa ime dhammā honti, seyyathidaṃ -- saddhindriyaṃ,
 vīriyindriyaṃ, satindriyaṃ, samādhindriyaṃ, paññindriyaṃ. Ayaṃ vuccati,
 bhikkhave, puggalo saddhānusārī. Imassapi kho ahaṃ, bhikkhave, bhikkhuno
-‘appamādena karaṇīya'ntntti vadāmi. Taṃ kissa hetu? Appeva nāma
+‘appamādena karaṇīya'nti vadāmi. Taṃ kissa hetu? Appeva nāma
 ayamāyasmā anulomikāni senāsanāni paṭisevamāno kalyāṇamitte bhajamāno
 indriyāni samannānayamāno -- yassatthāya kulaputtā sammadeva agārasmā
 anagāriyaṃ pabbajanti tadanuttaraṃ -- brahmacariyapariyosānaṃ diṭṭheva
 dhamme sayaṃ abhiññā sacchikatvā upasampajja vihareyyāti! Imaṃ kho ahaṃ,
 bhikkhave, imassa bhikkhuno appamādaphalaṃ sampassamāno ‘appamādena
-karaṇīya'ntntti vadāmi.
+karaṇīya'nti vadāmi.
 
 #block[
 #set enum(numbering: "1.", start: 183)
@@ -5265,7 +5265,7 @@ Kuñjara-rāhula-sassataloko, mālukyaputto ca bhaddāli-nāmo;
 Khudda-dijātha-sahampatiyācaṃ, nāḷaka-raññikiṭāgirināmo.
 
 == 3. Paribbājakavaggo
-=== 1. Tevijjavacchasuttaṃ
+=== 71. Tevijjavacchasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 185)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā vesāliyaṃ viharati mahāvane
@@ -5347,7 +5347,7 @@ abhinandīti.
 
 Tevijjavacchasuttaṃ niṭṭhitaṃ paṭhamaṃ.
 
-=== 2. Aggivacchasuttaṃ
+=== 72. Aggivacchasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 187)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -5586,7 +5586,7 @@ pāṇupetaṃ saraṇaṃ gata''nti.
 
 Aggivacchasuttaṃ niṭṭhitaṃ dutiyaṃ.
 
-=== 3. Mahāvacchasuttaṃ
+=== 73. Mahāvacchasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 193)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -5684,7 +5684,7 @@ vigatakathaṃkathā vesārajjappattā aparappaccayā satthusāsane
 viharatī''ti? ‘‘Na kho, vaccha, ekaṃyeva sataṃ na dve satāni na tīṇi
 satāni na cattāri satāni na pañca satāni, atha kho bhiyyova yā upāsikā
 mama sāvikā gihiniyo odātavasanā kāmabhoginiyo sāsanakarā ovādappaṭikarā
-tiṇṇavicchikicchā vigatakathaṃkathā vesārajjappattā aparappaccayā
+tiṇṇavicikicchā vigatakathaṃkathā vesārajjappattā aparappaccayā
 satthusāsane viharantī''ti.
 
 #block[
@@ -5883,7 +5883,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Mahāvacchasuttaṃ niṭṭhitaṃ tatiyaṃ.
 
-=== 4. Dīghanakhasuttaṃ
+=== 74. Dīghanakhasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 201)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati gijjhakūṭe
@@ -5995,7 +5995,7 @@ ariyasāvako sukhāyapi vedanāya nibbindati, dukkhāyapi vedanāya
 nibbindati, adukkhamasukhāyapi vedanāya nibbindati; nibbindaṃ virajjati,
 virāgā vimuccati. Vimuttasmiṃ, vimuttamiti ñāṇaṃ hoti. ‘Khīṇā jāti,
 vusitaṃ brahmacariyaṃ, kataṃ karaṇīyaṃ, nāparaṃ itthattāyā'ti pajānāti.
-Eṃ vimuttacitto kho, aggivessana, bhikkhu na kenaci saṃvadati, na kenaci
+Evaṃ vimuttacitto kho, aggivessana, bhikkhu na kenaci saṃvadati, na kenaci
 vivadati, yañca loke vuttaṃ tena voharati, aparāmasa''nti.
 
 #block[
@@ -6022,7 +6022,7 @@ vivadati, yañca loke vuttaṃ tena voharati, aparāmasa''nti.
 
 Dīghanakhasuttaṃ niṭṭhitaṃ catutthaṃ.
 
-=== 5. Māgaṇḍiyasuttaṃ
+=== 75. Māgaṇḍiyasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 207)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kurūsu viharati kammāsadhammaṃ
@@ -6426,7 +6426,7 @@ arahataṃ ahosīti.
 
 Māgaṇḍiyasuttaṃ niṭṭhitaṃ pañcamaṃ.
 
-=== 6. Sandakasuttaṃ
+=== 76. Sandakasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 223)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kosambiyaṃ viharati ghositārāme.
@@ -6895,7 +6895,7 @@ sammadaññā vimutto abhabbo so imāni pañcaṭṭhānāni ajjhācaritu''nti.
 
 Sandakasuttaṃ niṭṭhitaṃ chaṭṭhaṃ.
 
-=== 7. Mahāsakuludāyisuttaṃ
+=== 77. Mahāsakuludāyisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 237)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -7612,7 +7612,7 @@ abhinandīti.
 
 Mahāsakuludāyisuttaṃ niṭṭhitaṃ sattamaṃ.
 
-=== 8. Samaṇamuṇḍikasuttaṃ
+=== 78. Samaṇamuṇḍikasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 260)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -7865,7 +7865,7 @@ abhinandīti.
 
 Samaṇamuṇḍikasuttaṃ niṭṭhitaṃ aṭṭhamaṃ.
 
-=== 9. Cūḷasakuludāyisuttaṃ
+=== 79. Cūḷasakuludāyisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 269)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -8231,7 +8231,7 @@ antarāyamakāsi bhagavati brahmacariyeti.
 
 Cūḷasakuludāyisuttaṃ niṭṭhitaṃ navamaṃ.
 
-=== 10. Vekhanasasuttaṃ
+=== 80. Vekhanasasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 278)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -8376,7 +8376,7 @@ uttānaseyyako kaṇṭhapañcamehi bandhanehi baddho assa suttabandhanehi;
 tassa vuddhimanvāya indriyānaṃ paripākamanvāya tāni bandhanāni
 mucceyyuṃ; so mokkhomhīti kho jāneyya no ca bandhanaṃ. Evameva kho,
 kaccāna, etu viññū puriso asaṭho amāyāvī ujujātiko, ahamanusāsāmi, ahaṃ
-dhammaṃ desemi; yathānusiṭṭhaṃ tathā paṭipajjamāno nacirasseva sāmaññe
+dhammaṃ desemi; yathānusiṭṭhaṃ tathā paṭipajjamāno nacirasseva sāmaññeva
 ñassati, sāmaṃ dakkhiti -- ‘evaṃ kira sammā bandhanā vippamokkho hoti,
 yadidaṃ avijjā bandhanā'''ti.
 
@@ -8394,7 +8394,7 @@ Puṇḍarī-aggisaha-kathināmo, dīghanakho puna bhāradvājagotto;
 Sandakaudāyimuṇḍikaputto, maṇiko tathākaccāno varavaggo.
 
 == 4. Rājavaggo
-=== 1. Ghaṭikārasuttaṃ
+=== 81. Ghaṭikārasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 282)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kosalesu cārikaṃ carati mahatā
@@ -8701,7 +8701,7 @@ abhinandīti.
 
 Ghaṭikārasuttaṃ niṭṭhitaṃ paṭhamaṃ.
 
-=== 2. Raṭṭhapālasuttaṃ
+=== 82. Raṭṭhapālasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 293)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kurūsu cārikaṃ caramāno mahatā
@@ -9289,7 +9289,7 @@ rāja, Apaṇṇakaṃ sāmaññameva seyyo''ti.
 
 Raṭṭhapālasuttaṃ niṭṭhitaṃ dutiyaṃ.
 
-=== 3. Maghadevasuttaṃ
+=== 83. Maghadevasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 308)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā mithilāyaṃ viharati
@@ -9545,7 +9545,7 @@ anuppavatteyyāsi, mā kho me tvaṃ antimapuriso ahosī'ti.
   caturāsītivassasahassāni imasmiṃyeva maghadevaambavane agārasmā
   anagāriyaṃ pabbajito brahmacariyamacari. So cattāro brahmavihāre
   bhāvetvā kāyassa bhedā paraṃ maraṇā brahmalokūpago ahosi. Nimissa kho
-  panānananda, rañño kaḷārajanako nāma putto ahosi. Na so agārasmā
+  panānanda, rañño kaḷārajanako nāma putto ahosi. Na so agārasmā
   anagāriyaṃ pabbaji. So taṃ kalyāṇaṃ vattaṃ samucchindi. So tesaṃ
   antimapuriso ahosi.
 
@@ -9580,7 +9580,7 @@ abhinandīti.
 
 Maghadevasuttaṃ niṭṭhitaṃ tatiyaṃ.
 
-=== 4. Madhurasuttaṃ
+=== 84. Madhurasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 317)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ āyasmā mahākaccāno madhurāyaṃ viharati
@@ -9816,7 +9816,7 @@ pāṇupetaṃ saraṇaṃ gata''nti.
 
 Madhurasuttaṃ niṭṭhitaṃ catutthaṃ.
 
-=== 5. Bodhirājakumārasuttaṃ
+=== 85. Bodhirājakumārasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 324)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā bhaggesu viharati susumāragire
@@ -10000,10 +10000,10 @@ analaṅkaritvā tasmā dhammā nibbijja apakkamiṃ.
 + ‘‘So kho ahaṃ, rājakumāra, kiṃkusalagavesī anuttaraṃ santivarapadaṃ
   pariyesamāno, magadhesu anupubbena cārikaṃ caramāno, yena uruvelā
   senānigamo tadavasariṃ. Tatthaddasaṃ ramaṇīyaṃ bhūmibhāgaṃ,
-  pāsādikañca vanasaṇḍaṃ, nadīñca sandantiṃ setakaṃ supatitthaṃ,
+  pāsādikañca vanasaṇḍaṃ, nadiñca sandantiṃ setakaṃ supatitthaṃ,
   ramaṇīyaṃ samantā ca gocaragāmaṃ. Tassa mayhaṃ, rājakumāra, etadahosi
-  -- ‘ramaṇīyo vata, bho, bhūmibhāgo, pāsādiko ca vanasaṇḍo, nadiñca
-  sandantiṃ setakā supatitthā, ramaṇīyā samantā \[sāmantā (?)
+  -- ‘ramaṇīyo vata, bho, bhūmibhāgo, pāsādiko ca vanasaṇḍo, nadī ca
+  sandati setakā supatitthā, ramaṇīyā samantā \[sāmantā (?)
   purimapiṭṭhepi\] ca gocaragāmo. Alaṃ vatidaṃ kulaputtassa
   padhānatthikassa padhānāyā'ti. So kho ahaṃ, rājakumāra, tattheva
   nisīdiṃ -- ‘alamidaṃ padhānāyā'ti. Apissu maṃ, rājakumāra, tisso upamā
@@ -10625,7 +10625,7 @@ adhigamissatī''ti!
 
 Bodhirājakumārasuttaṃ niṭṭhitaṃ pañcamaṃ.
 
-=== 6. Aṅgulimālasuttaṃ
+=== 86. Aṅgulimālasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 347)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -10882,11 +10882,11 @@ savibhattesu (sī. ka.), paṭibhattesu (pī.)\] dhammesu, yaṃ seṭṭhaṃ
 tadupāgamaṃ.
 
 ‘‘Svāgataṃ nāpagataṃ, nayidaṃ dummantitaṃ mama; Tisso vijjā anuppattā,
-kataṃ buddhassa sāsana''ntntti.
+kataṃ buddhassa sāsana''nti.
 
 Aṅgulimālasuttaṃ niṭṭhitaṃ chaṭṭhaṃ.
 
-=== 7. Piyajātikasuttaṃ
+=== 87. Piyajātikasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 353)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -11082,7 +11082,7 @@ tassa bhagavato arahato sammāsambuddhassā''ti.
 
 Piyajātikasuttaṃ niṭṭhitaṃ sattamaṃ.
 
-=== 8. Bāhitikasuttaṃ
+=== 88. Bāhitikasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 358)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -11289,7 +11289,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Bāhitikasuttaṃ niṭṭhitaṃ aṭṭhamaṃ.
 
-=== 9. Dhammacetiyasuttaṃ
+=== 89. Dhammacetiyasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 364)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sakkesu viharati medāḷupaṃ
@@ -11515,7 +11515,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Dhammacetiyasuttaṃ niṭṭhitaṃ navamaṃ.
 
-=== 10. Kaṇṇakatthalasuttaṃ
+=== 90. Kaṇṇakatthalasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 375)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā uruññāyaṃ \[ujuññāyaṃ (sī. pī.),
@@ -11670,7 +11670,7 @@ māyāvī kusīto duppañño pāpuṇissatīti -- netaṃ ṭhānaṃ vijjatī''
   sabyābajjhā te devā āgantāro itthattaṃ, ye te devā abyābajjhā te devā
   anāgantāro itthatta''nti.
 
-+ Evaṃ vutte, viṭṭūbho senāpati bhagavantaṃ etadavoca -- ‘‘ye te,
++ Evaṃ vutte, viṭaṭūbho senāpati bhagavantaṃ etadavoca -- ‘‘ye te,
   bhante, devā sabyābajjhā āgantāro itthattaṃ te devā, ye te devā
   abyābajjhā anāgantāro itthattaṃ te deve tamhā ṭhānā cāvessanti vā
   pabbājessanti vā''ti?
@@ -11757,7 +11757,7 @@ Ghaṭikāro raṭṭhapālo, maghadevo madhuriyaṃ; Bodhi aṅgulimālo ca,
 piyajātaṃ bāhitikaṃ; Dhammacetiyasuttañca, dasamaṃ kaṇṇakatthalaṃ.
 
 == 5. Brāhmaṇavaggo
-=== 1. Brahmāyusuttaṃ
+=== 91. Brahmāyusuttaṃ
 #block[
 #set enum(numbering: "1.", start: 383)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā videhesu cārikaṃ carati mahatā
@@ -12245,7 +12245,7 @@ Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.
 
 Brahmāyusuttaṃ niṭṭhitaṃ paṭhamaṃ.
 
-=== 2. Selasuttaṃ
+=== 92. Selasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 396)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā aṅguttarāpesu cārikaṃ caramāno
@@ -12500,7 +12500,7 @@ vandantu satthuno''ti.
 
 Selasuttaṃ niṭṭhitaṃ dutiyaṃ.
 
-=== 3. Assalāyanasuttaṃ
+=== 93. Assalāyanasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 401)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -12519,7 +12519,7 @@ Selasuttaṃ niṭṭhitaṃ dutiyaṃ.
   asmiṃ vacane paṭimantetu''nti.
 ]
 
-Atha kho te brāhmaṇā yena assalāyano māṇavo tenupaṅkamiṃsu;
+Atha kho te brāhmaṇā yena assalāyano māṇavo tenupasaṅkamiṃsu;
 upasaṅkamitvā assalāyanaṃ māṇavaṃ etadavocuṃ -- ‘‘ayaṃ, bho assalāyana,
 samaṇo gotamo cātuvaṇṇiṃ suddhiṃ paññapeti. Etu bhavaṃ assalāyano
 samaṇena gotamena saddhiṃ asmiṃ vacane paṭimantetū''ti \[paṭimantetunti
@@ -12840,7 +12840,7 @@ saraṇaṃ gata''nti.
 
 Assalāyanasuttaṃ niṭṭhitaṃ tatiyaṃ.
 
-=== 4. Ghoṭamukhasuttaṃ
+=== 94. Ghoṭamukhasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 412)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ āyasmā udeno bārāṇasiyaṃ viharati
@@ -13098,7 +13098,7 @@ paṭisaṃvedeti.
   abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ tassa saṃvarāya
   paṭipajjati, rakkhati cakkhundriyaṃ, cakkhundriye saṃvaraṃ āpajjati.
   Sotena saddaṃ sutvā…pe… ghānena gandhaṃ ghāyitvā… jivhāya rasaṃ
-  sāyitvā… kāyena phoṭṭhabbaṃ phusitvā… manasā dhammaṃ viññāyana na
+  sāyitvā… kāyena phoṭṭhabbaṃ phusitvā… manasā dhammaṃ viññāya na
   nimittaggāhī hoti nānubyañjanaggāhī. Yatvādhikaraṇamenaṃ manindriyaṃ
   asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā
   anvāssaveyyuṃ tassa saṃvarāya paṭipajjati, rakkhati manindriyaṃ,
@@ -13237,7 +13237,7 @@ upaṭṭhānasālaṃ kārāpesi. Sā etarahi ‘ghoṭamukhī'ti vuccatīti.
 
 Ghoṭamukhasuttaṃ niṭṭhitaṃ catutthaṃ.
 
-=== 5. Caṅkīsuttaṃ
+=== 95. Caṅkīsuttaṃ
 #block[
 #set enum(numbering: "1.", start: 422)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kosalesu cārikaṃ caramāno mahatā
@@ -13547,10 +13547,10 @@ ca mayaṃ saccānubodhaṃ paññapema; na tveva tāva saccānuppatti hotī''ti
 
 #block[
 #set enum(numbering: "1.", start: 433)
-+ ‘‘Ettāvattā, bho gotama, saccānubodho hoti, ettāvatā
++ ‘‘Ettāvatā, bho gotama, saccānubodho hoti, ettāvatā
   saccamanubujjhati, ettāvatā ca mayaṃ saccānubodhaṃ pekkhāma. Kittāvatā
   pana, bho gotama, saccānuppatti hoti, kittāvatā saccamanupāpuṇāti?
-  Saccānuppattiṃ mayaṃ bhavantaṃ gotamaṃ pucchāmā''ti. ‘‘Tesaṃye,
+  Saccānuppattiṃ mayaṃ bhavantaṃ gotamaṃ pucchāmā''ti. ‘‘Tesaṃyeva,
   bhāradvāja, dhammānaṃ āsevanā bhāvanā bahulīkammaṃ saccānuppatti hoti.
   Ettāvatā kho, bhāradvāja, saccānuppatti hoti, ettāvatā
   saccamanupāpuṇāti, ettāvatā ca mayaṃ saccānuppattiṃ paññapemā''ti.
@@ -13657,7 +13657,7 @@ dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gata''nti.
 
 Caṅkīsuttaṃ niṭṭhitaṃ pañcamaṃ.
 
-=== 6. Esukārīsuttaṃ
+=== 96. Esukārīsuttaṃ
 #block[
 #set enum(numbering: "1.", start: 436)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -13907,7 +13907,7 @@ ajjatagge pāṇupetaṃ saraṇaṃ gata''nti.
 
 Esukārīsuttaṃ niṭṭhitaṃ chaṭṭhaṃ.
 
-=== 7. Dhanañjānisuttaṃ
+=== 97. Dhanañjānisuttaṃ
 #block[
 #set enum(numbering: "1.", start: 445)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā rājagahe viharati veḷuvane
@@ -14287,7 +14287,7 @@ sahabyatāya maggo''.
 
 Dhanañjānisuttaṃ niṭṭhitaṃ sattamaṃ.
 
-=== 8. Vāseṭṭhasuttaṃ
+=== 98. Vāseṭṭhasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 454)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā icchānaṅgale \[icchānaṅkale (sī.
@@ -14548,7 +14548,7 @@ brahmā sakko vijānata''nti.
 
 Vāseṭṭhasuttaṃ niṭṭhitaṃ aṭṭhamaṃ.
 
-=== 9. Subhasuttaṃ
+=== 99. Subhasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 462)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane
@@ -14814,7 +14814,7 @@ dhammehi.
   ārādhanāyā''ti.
 ]
 
-‘‘Taṃ ki maññasi, māṇava, idha aññatarassa brāhmaṇassa mahāyañño
+‘‘Taṃ kiṃ maññasi, māṇava, idha aññatarassa brāhmaṇassa mahāyañño
 paccupaṭṭhito assa. Atha dve brāhmaṇā āgaccheyyuṃ -- ‘itthannāmassa
 brāhmaṇassa mahāyaññaṃ anubhavissāmā'ti. Tatrekassa \[tatthekassa
 (pī.)\] brāhmaṇassa evamassa -- ‘aho vata! Ahameva labheyyaṃ bhattagge
@@ -14971,7 +14971,7 @@ kosalassa yassa vijite tathāgato viharati arahaṃ sammāsambuddho''ti.
 
 Subhasuttaṃ niṭṭhitaṃ navamaṃ.
 
-=== 10. Saṅgāravasuttaṃ
+=== 100. Saṅgāravasuttaṃ
 #block[
 #set enum(numbering: "1.", start: 473)
 + Evaṃ me sutaṃ -- ekaṃ samayaṃ bhagavā kosalesu cārikaṃ carati mahatā
@@ -15175,7 +15175,7 @@ kāyena ceva cittena ca kāmehi avūpakaṭṭhā viharanti, yo ca nesaṃ kāme
 kāmacchando kāmasneho kāmamucchā kāmapipāsā kāmapariḷāho so ca ajjhattaṃ
 na suppahīno hoti na suppaṭippassaddho, opakkamikā cepi te bhonto
 samaṇabrāhmaṇā dukkhā tibbā kharā kaṭukā vedanā vedayanti, abhabbāva te
-ñāṇāya dassanāya anuttarāya sambodhāya. No capi te bhonto samaṇabrāhmaṇā
+ñāṇāya dassanāya anuttarāya sambodhāya. No cepi te bhonto samaṇabrāhmaṇā
 opakkamikā dukkhā tibbā kharā kaṭukā vedanā vedayanti abhabbāva te
 ñāṇāya dassanāya anuttarāya sambodhāya. Ayaṃ kho maṃ, bhāradvāja,
 paṭhamā upamā paṭibhāsi anacchariyā pubbe assutapubbā.

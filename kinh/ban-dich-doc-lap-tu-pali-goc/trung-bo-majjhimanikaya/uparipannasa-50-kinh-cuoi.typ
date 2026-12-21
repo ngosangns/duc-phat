@@ -1441,8 +1441,7 @@ dao rạch miệng vết thương. Sau khi dùng dao rạch miệng vết thươ
 ông dò tìm mũi tên bằng que dò. Sau khi dò tìm mũi tên bằng que dò,
 ông rút mũi tên ra, trừ bỏ chất độc, không còn dư tàn. Biết rằng
 không còn dư tàn, ông nói như vầy: 'Này người kia, mũi tên của
-ngươi đã được rút ra, chất độc đã được trừ bỏ, không còn dư tàn.
-Chừng ấy chưa đủ để ngươi yên ổn. Ngươi hãy ăn những món ăn thích
+ngươi đã được rút ra, chất độc đã được trừ bỏ, không còn dư tàn. Vết thương ấy không còn có thể gây hại cho ngươi. Ngươi hãy ăn những món ăn thích
 hợp, chớ để vì ăn những món ăn không thích hợp mà vết thương của
 ngươi rỉ nước. Ngươi hãy rửa vết thương đúng lúc, thoa miệng vết
 thương đúng lúc, chớ để vì không rửa vết thương đúng lúc, không
@@ -2073,8 +2072,7 @@ pháp ấy' đó sao?"
 Đông Viên (Pubbārāma), tại lầu của bà Lộc Mẫu (Migāramātā). Bấy giờ, nhằm ngày bố-tát
 mười lăm, đêm trăng tròn, Thế Tôn ngồi giữa trời, được chúng Tỷ-kheo vây
 quanh. Rồi một Tỷ-kheo đứng dậy khỏi chỗ ngồi, đắp y một bên vai, chắp tay
-hướng về Thế Tôn và bạch: "Bạch Thế Tôn, con muốn hỏi Thế Tôn một điều, nếu
-Thế Tôn cho con được phép để trả lời câu hỏi." — "Vậy này Tỷ-kheo, thầy hãy
+hướng về Thế Tôn và bạch: "Bạch Thế Tôn, con muốn hỏi Thế Tôn một điều, nếu Thế Tôn cho con cơ hội để Ngài giải đáp câu hỏi." — "Vậy này Tỷ-kheo, thầy hãy
 ngồi lại chỗ của mình và hỏi điều gì thầy muốn."
 
 #super[2] Rồi Tỷ-kheo ấy ngồi lại chỗ của mình và bạch Thế Tôn: "Bạch Thế Tôn,
@@ -2775,16 +2773,14 @@ nếu vị ấy hành trì pháp tùy pháp, hành trì đúng cách, sống tù
 đáng được cung kính, đáng được tán thán ở đây.' Vị ấy lấy sự hành trì làm
 trọng, nên không vì sự sống dưới gốc cây ấy mà tự khen mình, chê người. Này
 các Tỷ-kheo, đây cũng là pháp của bậc thiện nhân. Lại nữa, này các Tỷ-kheo, kẻ
-bất thiện nhân là người sống ở nghĩa địa… là người sống ngoài trời… là người
-không ngồi… là người ngồi theo chỗ được chỉ định… là người chỉ ngồi một chỗ.
-Vị ấy suy nghĩ như vầy: 'Ta chỉ ngồi một chỗ, còn các Tỷ-kheo khác không chỉ
-ngồi một chỗ.' Do sự chỉ ngồi một chỗ ấy, vị ấy tự khen mình, chê người. Này
+bất thiện nhân là người sống ở nghĩa địa… là người sống ngoài trời… là người không nằm… là người ngồi theo chỗ được chỉ định… là người chỉ ăn một lần ngồi.
+Vị ấy suy nghĩ như vầy: 'Ta chỉ ăn một lần ngồi, còn các Tỷ-kheo khác không chỉ ăn một lần ngồi.' Do sự chỉ ăn một lần ngồi ấy, vị ấy tự khen mình, chê người. Này
 các Tỷ-kheo, đây cũng là pháp của kẻ bất thiện nhân. Còn bậc thiện nhân, này
-các Tỷ-kheo, suy nghĩ như vầy: 'Không phải do chỉ ngồi một chỗ mà các pháp
+các Tỷ-kheo, suy nghĩ như vầy: 'Không phải do chỉ ăn một lần ngồi mà các pháp
 tham được đoạn tận, các pháp sân được đoạn tận, các pháp si được đoạn tận. Dù
-không chỉ ngồi một chỗ, nhưng nếu vị ấy hành trì pháp tùy pháp, hành trì đúng
+không chỉ ăn một lần ngồi, nhưng nếu vị ấy hành trì pháp tùy pháp, hành trì đúng
 cách, sống tùy pháp, thì vị ấy đáng được cung kính, đáng được tán thán ở đây.'
-Vị ấy lấy sự hành trì làm trọng, nên không vì sự chỉ ngồi một chỗ ấy mà tự
+Vị ấy lấy sự hành trì làm trọng, nên không vì sự chỉ ăn một lần ngồi ấy mà tự
 khen mình, chê người. Này các Tỷ-kheo, đây cũng là pháp của bậc thiện nhân.
 
 #super[4] "Lại nữa, này các Tỷ-kheo, kẻ bất thiện nhân ly dục, ly các pháp bất
@@ -2897,8 +2893,7 @@ lòng thương đối với các loài hữu tình; người ấy lấy của kh
 vật của người khác, ở làng hay ở rừng, người ấy lấy những thứ không được cho,
 với ý trộm cắp; người ấy hành dâm phi pháp: với những người nữ được mẹ che
 chở, được cha che chở, được cha mẹ che chở, được anh che chở, được chị che
-chở, được bà con che chở, được dòng họ che chở, được pháp che chở, có chồng,
-có người bảo vệ, cho đến những người đã được đeo vòng hoa hứa hôn — người ấy
+chở, được bà con che chở, được dòng họ che chở, được pháp che chở, có chồng, có người mà việc xâm phạm bị pháp luật trừng phạt, cho đến những người đã được đeo vòng hoa hứa hôn — người ấy
 hành dâm với những người nữ như vậy. Bạch Thế Tôn, thân hành như vậy mà khi
 được thân cận khiến các pháp bất thiện tăng trưởng, các pháp thiện giảm thiểu.
 Bạch Thế Tôn, thân hành như thế nào mà khi được thân cận khiến các pháp bất
@@ -2910,7 +2905,7 @@ khác, ở làng hay ở rừng, người ấy không lấy những thứ không
 ý trộm cắp; người ấy từ bỏ hành dâm phi pháp, xa lìa hành dâm phi pháp: với
 những người nữ được mẹ che chở, được cha che chở, được cha mẹ che chở, được
 anh che chở, được chị che chở, được bà con che chở, được dòng họ che chở, được
-pháp che chở, có chồng, có người bảo vệ, cho đến những người đã được đeo vòng
+pháp che chở, có chồng, có người mà việc xâm phạm bị pháp luật trừng phạt, cho đến những người đã được đeo vòng
 hoa hứa hôn — người ấy không hành dâm với những người nữ như vậy. Bạch Thế
 Tôn, thân hành như vậy mà khi được thân cận khiến các pháp bất thiện giảm
 thiểu, các pháp thiện tăng trưởng. 'Này các Tỷ-kheo, Ta nói thân hành có hai
@@ -3094,8 +3089,7 @@ chém, không có lòng thương đối với các loài hữu tình; người �
 cho: những tài vật của người khác, ở làng hay ở rừng, người ấy lấy những thứ
 không được cho, với ý trộm cắp; người ấy hành dâm phi pháp: với những người nữ
 được mẹ che chở, được cha che chở, được cha mẹ che chở, được anh che chở, được
-chị che chở, được bà con che chở, được dòng họ che chở, được pháp che chở, có
-chồng, có người bảo vệ, cho đến những người đã được đeo vòng hoa hứa hôn —
+chị che chở, được bà con che chở, được dòng họ che chở, được pháp che chở, có chồng, có người mà việc xâm phạm bị pháp luật trừng phạt, cho đến những người đã được đeo vòng hoa hứa hôn —
 người ấy hành dâm với những người nữ như vậy. Này Xá-lợi-phất, thân hành như
 vậy mà khi được thân cận khiến các pháp bất thiện tăng trưởng, các pháp thiện
 giảm thiểu. Này Xá-lợi-phất, thân hành như thế nào mà khi được thân cận khiến
@@ -3107,7 +3101,7 @@ những tài vật của người khác, ở làng hay ở rừng, người ấy
 không được cho, không có ý trộm cắp; người ấy từ bỏ hành dâm phi pháp, xa lìa
 hành dâm phi pháp: với những người nữ được mẹ che chở, được cha che chở, được
 cha mẹ che chở, được anh che chở, được chị che chở, được bà con che chở, được
-dòng họ che chở, được pháp che chở, có chồng, có người bảo vệ, cho đến những
+dòng họ che chở, được pháp che chở, có chồng, có người mà việc xâm phạm bị pháp luật trừng phạt, cho đến những
 người đã được đeo vòng hoa hứa hôn — người ấy không hành dâm với những người
 nữ như vậy. Này Xá-lợi-phất, thân hành như vậy mà khi được thân cận khiến các
 pháp bất thiện giảm thiểu, các pháp thiện tăng trưởng. 'Này các Tỷ-kheo, Ta
@@ -5886,10 +5880,8 @@ chuẩn bị nước uống và nước dùng, chuẩn bị chậu đựng đồ
 thực ở làng về sau, thì nếu còn đồ ăn thừa và nếu muốn, vị ấy dùng; nếu không
 muốn, vị ấy đổ bỏ chỗ không có cỏ xanh, hay thả xuống nước không có chúng sanh
 — rồi vị ấy thu dọn chỗ ngồi, thu dọn nước uống và nước dùng, rửa chậu đựng đồ
-ăn thừa và cất đi, quét dọn nhà ăn. Vị nào thấy lu nước uống, lu nước dùng hay
-lu nước rửa trống không, thì vị ấy châm đầy. Nếu việc ấy vượt quá sức mình, vị
-ấy ra hiệu bằng tay gọi người thứ hai, rồi cùng nhau châm đầy bằng dấu hiệu
-của tay — chúng con không vì thế mà nói lên lời. Bạch Thế Tôn, hơn nữa, cứ năm
+ăn thừa và cất đi, quét dọn nhà ăn. Vị nào thấy lu nước uống, lu nước dùng hay lu nước nhà vệ sinh trống không, thì vị ấy châm đầy. Nếu việc ấy vượt quá sức mình, vị
+ấy ra hiệu bằng tay gọi người thứ hai, rồi cùng nhau góp sức nâng lu lên — chúng con không vì thế mà nói lên lời. Bạch Thế Tôn, hơn nữa, cứ năm
 ngày một lần, chúng con ngồi lại suốt đêm để nói chuyện về pháp. Bạch Thế Tôn,
 như vậy chúng con sống không phóng dật, nhiệt tâm, tinh cần."
 
@@ -6806,8 +6798,7 @@ nói lên tổng thuyết cùng biệt thuyết của Kinh Nhất Dạ Hiền Gi
 truy tìm quá khứ, chớ mong cầu tương lai; quá khứ đã bị bỏ lại, tương
 lai thì chưa đến. Pháp hiện tại, hãy quán sát từng nơi; bất động, bất
 lay chuyển, bậc trí hãy tu tập như vậy. Hôm nay phải tinh tấn, ai biết
-cái chết đến ngày mai; vì ta không thể kết giao với Thần Chết, vị tướng
-quân vĩ đại. Vị sống như vậy, nhiệt tâm, ngày đêm không biếng nhác — bậc
+cái chết đến ngày mai; vì ta không thể kết giao với Thần Chết cùng đạo quân hùng mạnh. Vị sống như vậy, nhiệt tâm, ngày đêm không biếng nhác — bậc
 hiền trí gọi đó là Nhất Dạ Hiền Giả.'"
 
 #super[2] "Này các Hiền giả, thế nào là truy tìm quá khứ? Vị nghĩ: 'Ta đã
@@ -6854,8 +6845,7 @@ Hiền giả, như vậy là không bị cuốn theo các pháp hiện tại. 'C
 quá khứ, chớ mong cầu tương lai; quá khứ đã bị bỏ lại, tương lai thì
 chưa đến. Pháp hiện tại, hãy quán sát từng nơi; bất động, bất lay
 chuyển, bậc trí hãy tu tập như vậy. Hôm nay phải tinh tấn, ai biết cái
-chết đến ngày mai; vì ta không thể kết giao với Thần Chết, vị tướng quân
-vĩ đại. Vị sống như vậy, nhiệt tâm, ngày đêm không biếng nhác — bậc hiền
+chết đến ngày mai; vì ta không thể kết giao với Thần Chết cùng đạo quân hùng mạnh. Vị sống như vậy, nhiệt tâm, ngày đêm không biếng nhác — bậc hiền
 trí gọi đó là Nhất Dạ Hiền Giả.' Bạch Thế Tôn, con đã dùng pháp thoại
 khai thị, khích lệ, tán thán, làm hoan hỷ các Tỷ-kheo, và đã nói lên tổng
 thuyết cùng biệt thuyết của Kinh Nhất Dạ Hiền Giả như vậy."

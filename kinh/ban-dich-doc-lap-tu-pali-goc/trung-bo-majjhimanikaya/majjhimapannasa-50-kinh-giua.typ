@@ -144,8 +144,7 @@ mình, không nhận lời mời; không nhận từ miệng nồi, không nhậ
 không nhận qua ngưỡng cửa, không nhận qua cây gậy, không nhận qua cối giã,
 không nhận từ hai người đang ăn, không nhận từ người đàn bà mang thai, không
 nhận từ người đàn bà đang cho con bú, không nhận từ người đàn bà đang giao hợp
-với đàn ông, không nhận ở nơi có tin đồn, không nhận ở nơi có ruồi bu từng
-đàn; không uống rượu, không uống men, không uống bã rượu. Người ấy hoặc chỉ ăn
+với đàn ông, không nhận ở nơi có chó đứng chờ, không nhận ở nơi có ruồi bu từng đàn; không nhận cá, không nhận thịt, không uống rượu, không uống men, không uống bã rượu. Người ấy hoặc chỉ ăn
 ở một nhà, một miếng; hoặc chỉ ăn ở hai nhà, hai miếng… hoặc chỉ ăn ở bảy nhà,
 bảy miếng; nuôi sống bằng một phần ăn, bằng hai phần ăn… bằng bảy phần ăn;
 hoặc ăn mỗi ngày một bữa, ăn mỗi hai ngày một bữa… ăn mỗi bảy ngày một bữa;
@@ -242,7 +241,7 @@ việc mua bán; từ bỏ việc gian lận cân, gian lận tiền, gian lận
 việc lừa đảo, man trá, gian xảo, quanh co; từ bỏ việc chặt tay, giết hại, trói
 buộc, cướp đoạt, trấn lột, hành hung. Vị ấy sống biết đủ với y phục che thân
 và thức ăn khất thực nuôi bụng. Đi đến đâu, vị ấy chỉ mang theo bấy nhiêu. Ví
-như con chim, dù bay đến đâu, cũng chỉ bay với cái thân đầy lông của nó; cũng
+như con chim, dù bay đến đâu, cũng chỉ mang đôi cánh làm gánh nặng; cũng
 vậy, Tỷ-kheo sống biết đủ với y phục che thân và thức ăn khất thực nuôi bụng.
 Đi đến đâu, vị ấy chỉ mang theo bấy nhiêu. Vị ấy thành tựu khối giới hạnh
 thuộc bậc Thánh này nên cảm thọ niềm an lạc không lỗi lầm bên trong.
@@ -1887,7 +1886,7 @@ mình, sự không chê người ấy — như vậy, nhiều pháp thiện kh�
 người ấy do duyên chánh kiến."
 "Này các gia chủ, ở đây người trí suy xét như vầy: 'Nếu thật có đời sau,
 thì người này khi thân hoại mạng chung sẽ sanh vào thiện thú, thiên giới,
-cõi đời. Dù cho có người nói có đời sau, hãy để lời của các Sa-môn,
+cõi đời. Dù cho có người nói không có đời sau, hãy để lời của các Sa-môn,
 Bà-la-môn ấy là thật đi nữa — thì ngay trong đời này, người này vẫn được
 người trí tán thán: "Người có giới hạnh, có chánh kiến, chủ trương có
 nghiệp báo". Còn nếu thật có đời sau, thì người này gặp điều lợi cả hai
@@ -2004,7 +2003,7 @@ mình, sự không chê người ấy — như vậy, nhiều pháp thiện kh�
 người ấy do duyên chánh kiến."
 "Này các gia chủ, ở đây người trí suy xét như vầy: 'Nếu thật có hành động,
 thì người này khi thân hoại mạng chung sẽ sanh vào thiện thú, thiên giới,
-cõi đời. Dù cho có người nói có hành động, hãy để lời của các Sa-môn,
+cõi đời. Dù cho có người nói không có hành động, hãy để lời của các Sa-môn,
 Bà-la-môn ấy là thật đi nữa — thì ngay trong đời này, người này vẫn được
 người trí tán thán: "Người có giới hạnh, có chánh kiến, chủ trương có
 hành động". Còn nếu thật có hành động, thì người này gặp điều lợi cả hai
@@ -2099,7 +2098,7 @@ chánh pháp, sự không tự khen mình, sự không chê người ấy — nh
 pháp thiện khởi lên nơi người ấy do duyên chánh kiến."
 "Này các gia chủ, ở đây người trí suy xét như vầy: 'Nếu thật có nhân, thì
 người này khi thân hoại mạng chung sẽ sanh vào thiện thú, thiên giới, cõi
-đời. Dù cho có người nói có nhân, hãy để lời của các Sa-môn, Bà-la-môn ấy
+đời. Dù cho có người nói không có nhân, hãy để lời của các Sa-môn, Bà-la-môn ấy
 là thật đi nữa — thì ngay trong đời này, người này vẫn được người trí tán
 thán: "Người có giới hạnh, có chánh kiến, chủ trương có nhân". Còn nếu
 thật có nhân, thì người này gặp điều lợi cả hai mặt: ngay trong đời này
@@ -2679,7 +2678,7 @@ hay Như Lai không có cũng không không có tồn tại sau khi chết'; và
 cũng không nói với Ta: 'Bạch Thế Tôn, con sẽ sống đời Phạm hạnh dưới Thế
 Tôn, Thế Tôn sẽ trả lời cho con — thế giới là thường hằng, hay thế giới
 là vô thường … hay Như Lai không có cũng không không có tồn tại sau khi
-chết'. Sự thể là như vậy, này kẻ ngu, ngươi từ bỏ ai vậy?
+chết'. Sự thể là như vậy, này kẻ ngu, ngươi là ai mà từ bỏ ai vậy?
 
 #super[5] "Này Mālukyaputta, nếu có ai nói như vầy: 'Ta sẽ không sống đời
 Phạm hạnh dưới Thế Tôn cho đến khi Thế Tôn trả lời cho ta — thế giới là
@@ -3978,11 +3977,9 @@ Tỷ-kheo sống trong làng!"
 === 70. KINH CI-THA-GI-LI (Kīṭāgirisuttaṃ)
 
 #super[1] Tôi nghe như vầy. Một thời, Thế Tôn du hành ở xứ Ca-thi (Kāsi) cùng với đại
-chúng Tỷ-kheo. Tại đó, Thế Tôn gọi các Tỷ-kheo: "Này các Tỷ-kheo, Ta ăn chỉ
-một bữa, không ăn ban đêm. Này các Tỷ-kheo, vì Ta ăn chỉ một bữa, không ăn ban
-đêm, nên Ta cảm thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và an lạc trú. Này
-các Tỷ-kheo, các thầy hãy đến, hãy ăn chỉ một bữa, không ăn ban đêm. Này các
-Tỷ-kheo, vì các thầy ăn chỉ một bữa, không ăn ban đêm, các thầy cũng sẽ cảm
+chúng Tỷ-kheo. Tại đó, Thế Tôn gọi các Tỷ-kheo: "Này các Tỷ-kheo, Ta không ăn ban đêm. Này các Tỷ-kheo, vì Ta không ăn ban đêm, nên Ta cảm thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và an lạc trú. Này
+các Tỷ-kheo, các thầy hãy đến, hãy tránh ăn ban đêm. Này các
+Tỷ-kheo, vì các thầy không ăn ban đêm, các thầy cũng sẽ cảm
 thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và an lạc trú." — "Bạch Thế Tôn,
 vâng." Các Tỷ-kheo ấy vâng lời Thế Tôn. Rồi Thế Tôn tuần tự du hành ở xứ Kāsi,
 đi đến thị trấn Ci-tha-gi-li (Kīṭāgiri) của xứ Kāsi. Tại đó, Thế Tôn ngự ở thị trấn Kīṭāgiri
@@ -3990,11 +3987,10 @@ của xứ Kāsi.
 
 #super[2] Lúc bấy giờ, các Tỷ-kheo Assaji và Punabbasuka trú tại Kīṭāgiri. Rồi
 nhiều Tỷ-kheo đi đến các Tỷ-kheo Assaji và Punabbasuka, nói rằng: "Này các
-hiền giả, Thế Tôn ăn chỉ một bữa, không ăn ban đêm, và chúng Tỷ-kheo cũng vậy.
-Này các hiền giả, vì ăn chỉ một bữa, không ăn ban đêm, nên các vị ấy cảm thấy
+hiền giả, Thế Tôn không ăn ban đêm, và chúng Tỷ-kheo cũng vậy.
+Này các hiền giả, vì không ăn ban đêm, nên các vị ấy cảm thấy
 ít bệnh, ít não, nhẹ nhàng, có sức lực và an lạc trú. Này các hiền giả, các vị
-hãy đến, hãy ăn chỉ một bữa, không ăn ban đêm. Này các hiền giả, vì các vị ăn
-chỉ một bữa, không ăn ban đêm, các vị cũng sẽ cảm thấy ít bệnh, ít não, nhẹ
+hãy đến, hãy tránh ăn ban đêm. Này các hiền giả, vì các vị không ăn ban đêm, các vị cũng sẽ cảm thấy ít bệnh, ít não, nhẹ
 nhàng, có sức lực và an lạc trú." Nghe vậy, các Tỷ-kheo Assaji và Punabbasuka
 nói với các Tỷ-kheo ấy: "Này các hiền giả, chúng tôi ăn cả buổi chiều, cả buổi
 sáng, cả ban ngày và cả phi thời. Vì ăn cả buổi chiều, cả buổi sáng, cả ban
@@ -4004,12 +4000,9 @@ cái cần có thời gian? Chúng tôi sẽ ăn cả buổi chiều, cả buổ
 và cả phi thời." Vì các Tỷ-kheo ấy không thể thuyết phục được các Tỷ-kheo
 Assaji và Punabbasuka, họ đi đến Thế Tôn, đảnh lễ Ngài rồi ngồi xuống một bên.
 Ngồi một bên, các Tỷ-kheo ấy bạch Thế Tôn: "Bạch Thế Tôn, ở đây chúng con đi
-đến các Tỷ-kheo Assaji và Punabbasuka và nói: 'Này các hiền giả, Thế Tôn ăn
-chỉ một bữa, không ăn ban đêm, và chúng Tỷ-kheo cũng vậy. Này các hiền giả, vì
-ăn chỉ một bữa, không ăn ban đêm, nên các vị ấy cảm thấy ít bệnh, ít não, nhẹ
-nhàng, có sức lực và an lạc trú. Này các hiền giả, các vị hãy đến, hãy ăn chỉ
-một bữa, không ăn ban đêm. Này các hiền giả, vì các vị ăn chỉ một bữa, không
-ăn ban đêm, các vị cũng sẽ cảm thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và
+đến các Tỷ-kheo Assaji và Punabbasuka và nói: 'Này các hiền giả, Thế Tôn không ăn ban đêm, và chúng Tỷ-kheo cũng vậy. Này các hiền giả, vì
+không ăn ban đêm, nên các vị ấy cảm thấy ít bệnh, ít não, nhẹ
+nhàng, có sức lực và an lạc trú. Này các hiền giả, các vị hãy đến, hãy tránh ăn ban đêm. Này các hiền giả, vì các vị không ăn ban đêm, các vị cũng sẽ cảm thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và
 an lạc trú.' Nghe vậy, bạch Thế Tôn, các Tỷ-kheo Assaji và Punabbasuka nói với
 chúng con: 'Này các hiền giả, chúng tôi ăn cả buổi chiều, cả buổi sáng, cả ban
 ngày và cả phi thời. Vì ăn cả buổi chiều, cả buổi sáng, cả ban ngày và cả phi
@@ -4026,11 +4019,10 @@ và Punabbasuka và nói: "Bậc Đạo Sư cho gọi các Tôn giả." — "Vâ
 Các Tỷ-kheo Assaji và Punabbasuka vâng lời Tỷ-kheo ấy, đi đến Thế Tôn, đảnh lễ
 Ngài rồi ngồi xuống một bên. Khi các Tỷ-kheo Assaji và Punabbasuka đã ngồi một
 bên, Thế Tôn nói: "Này các Tỷ-kheo, có thật chăng, nhiều Tỷ-kheo đã đến gặp
-các thầy và nói: 'Này các hiền giả, Thế Tôn ăn chỉ một bữa, không ăn ban đêm,
-và chúng Tỷ-kheo cũng vậy. Này các hiền giả, vì ăn chỉ một bữa, không ăn ban
-đêm, nên các vị ấy cảm thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và an lạc
-trú. Này các hiền giả, các vị hãy đến, hãy ăn chỉ một bữa, không ăn ban đêm.
-Này các hiền giả, vì các vị ăn chỉ một bữa, không ăn ban đêm, các vị cũng sẽ
+các thầy và nói: 'Này các hiền giả, Thế Tôn không ăn ban đêm,
+và chúng Tỷ-kheo cũng vậy. Này các hiền giả, vì không ăn ban đêm, nên các vị ấy cảm thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và an lạc
+trú. Này các hiền giả, các vị hãy đến, hãy tránh ăn ban đêm.
+Này các hiền giả, vì các vị không ăn ban đêm, các vị cũng sẽ
 cảm thấy ít bệnh, ít não, nhẹ nhàng, có sức lực và an lạc trú.' Nghe vậy, này
 các Tỷ-kheo, có thật chăng các thầy đã nói với các Tỷ-kheo ấy: 'Này các hiền
 giả, chúng tôi ăn cả buổi chiều, cả buổi sáng, cả ban ngày và cả phi thời. Vì
@@ -6325,14 +6317,12 @@ thượng, là Sa-môn bất khả chiến bại.
 
 #super[4] Này thợ mộc, tôi tuyên bố rằng một hạng người thành tựu bốn pháp thì
 không phải là bậc thiện toàn diện, không phải là bậc chí thiện, không phải đã
-đạt đến cứu cánh tối thượng, không phải là Sa-môn bất khả chiến bại, mà đứa
-trẻ nhỏ còn nằm ngửa, ngây ngô này còn vượt hơn nó. Bốn pháp ấy là gì? Ở đây,
+đạt đến cứu cánh tối thượng, không phải là Sa-môn bất khả chiến bại, mà chỉ ngang bằng một đứa trẻ nhỏ còn nằm ngửa, ngây ngô. Bốn pháp ấy là gì? Ở đây,
 này thợ mộc, người ấy không làm ác nghiệp về thân, không nói lời ác, không suy
 nghĩ ác ý, không sống bằng nghề ác. Này thợ mộc, tôi tuyên bố rằng một hạng
 người thành tựu bốn pháp ấy thì không phải là bậc thiện toàn diện, không phải
 là bậc chí thiện, không phải đã đạt đến cứu cánh tối thượng, không phải là
-Sa-môn bất khả chiến bại, mà đứa trẻ nhỏ còn nằm ngửa, ngây ngô này còn vượt
-hơn nó. Này thợ mộc, tôi tuyên bố rằng một hạng người thành tựu mười pháp là
+Sa-môn bất khả chiến bại, mà chỉ ngang bằng một đứa trẻ nhỏ còn nằm ngửa, ngây ngô. Này thợ mộc, tôi tuyên bố rằng một hạng người thành tựu mười pháp là
 bậc thiện toàn diện, là bậc chí thiện, đã đạt đến cứu cánh tối thượng, là
 Sa-môn bất khả chiến bại. Đây là các giới bất thiện; điều ấy, này thợ mộc, cần
 được biết như vậy, Ta nói như vậy. Các giới bất thiện này phát sinh từ đây;
@@ -6466,7 +6456,7 @@ tầm phào — như chuyện vua, chuyện giặc, chuyện quan lớn, chuyệ
 chuyện sợ hãi, chuyện chiến trận, chuyện ăn uống, chuyện y phục, chuyện giường
 nằm, chuyện vòng hoa, chuyện hương liệu, chuyện thân tộc, chuyện xe cộ, chuyện
 làng, chuyện thị trấn, chuyện thành phố, chuyện xứ sở, chuyện đàn bà, chuyện
-dũng sĩ, chuyện đường phố, chuyện ngã ba đường, chuyện người đã khuất, chuyện
+dũng sĩ, chuyện đường phố, chuyện nơi lấy nước, chuyện người đã khuất, chuyện
 tạp nhạp, chuyện thế gian, chuyện biển khơi, chuyện hữu và phi hữu như vậy. Du
 sĩ Sakuludāyī thấy Thế Tôn từ xa đi đến. Thấy vậy, ông giữ hội chúng của mình
 yên lặng: "Chư Hiền giả hãy im lặng, chư Hiền giả đừng gây tiếng ồn. Sa-môn
@@ -6498,8 +6488,7 @@ thiện xảo về các pháp ấy! Ôi, Thiện Thệ thật là bậc thiện 
 ấy!'" "Này Udāyī, ai là kẻ tự nhận là toàn tri, toàn kiến, có tri kiến không
 thiếu sót: 'Tri kiến luôn thường trực nơi ta khi ta đi, đứng, ngủ, thức', mà
 khi được ông hỏi về quá khứ lại trả lời loanh quanh, hướng câu chuyện ra
-ngoài, để lộ sự giận dữ, sân hận và bất mãn?" "Bạch Thế Tôn, là Ni kiền tử (Nigaṇṭha)
-Ni-kiền-tử (Nātaputta)." "Này Udāyī, ai nhớ lại nhiều đời sống quá khứ — như một đời, hai
+ngoài, để lộ sự giận dữ, sân hận và bất mãn?" "Bạch Thế Tôn, là Ni kiền tử Nātaputta (Nigaṇṭha Nātaputta)." "Này Udāyī, ai nhớ lại nhiều đời sống quá khứ — như một đời, hai
 đời… nhớ lại nhiều đời sống quá khứ với các đặc điểm và chi tiết — người ấy có
 thể hỏi Ta về quá khứ, hoặc Ta có thể hỏi người ấy về quá khứ; người ấy có thể
 làm hài lòng tâm Ta bằng sự giải đáp câu hỏi về quá khứ, hoặc Ta có thể làm
@@ -6627,14 +6616,13 @@ pháp để chứng nghiệm thế giới hoàn toàn an lạc ấy.' Nhưng khi
 vấn, chất vấn, đối chất về giáo thuyết của thầy chúng con, chúng con trở thành
 trống rỗng, rỗng tuếch, thất bại.
 
-#super[7] Này Udāyī, có một thế giới hoàn toàn an lạc, có con đường có phương
+#super[7] "Bạch Thế Tôn, có một thế giới hoàn toàn an lạc và có con đường để chứng nghiệm thế giới ấy chăng?" "Này Udāyī, có một thế giới hoàn toàn an lạc, có con đường có phương
 pháp để chứng nghiệm thế giới hoàn toàn an lạc ấy." "Bạch Thế Tôn, con đường
 có phương pháp để chứng nghiệm thế giới hoàn toàn an lạc ấy là gì?" "Ở đây,
 này Udāyī, Tỷ-kheo ly dục… chứng và trú thiền thứ nhất; do tầm và tứ lắng dịu…
 chứng và trú thiền thứ hai; do hỷ ly tham… chứng và trú thiền thứ ba — này
 Udāyī, đây là con đường có phương pháp để chứng nghiệm thế giới hoàn toàn an
-lạc ấy." "Bạch Thế Tôn, con đường có phương pháp ấy để chứng nghiệm thế giới
-hoàn toàn an lạc sao? Bạch Thế Tôn, chỉ với bấy nhiêu thì thế giới hoàn toàn
+lạc ấy." "Bạch Thế Tôn, đó không phải là con đường có phương pháp để chứng nghiệm thế giới hoàn toàn an lạc. Bạch Thế Tôn, chỉ với bấy nhiêu thì thế giới hoàn toàn
 an lạc đã được chứng nghiệm rồi." "Này Udāyī, không phải chỉ với bấy nhiêu mà
 thế giới hoàn toàn an lạc đã được chứng nghiệm; đó chỉ là con đường có phương
 pháp để chứng nghiệm thế giới hoàn toàn an lạc mà thôi." Khi nghe vậy, hội
@@ -7798,32 +7786,33 @@ Ngồi một bên, vua Avantiputta xứ Madhurā bạch Tôn giả Mahākaccāna
 "Bạch Tôn giả Kaccāna, các Bà-la-môn nói như vầy: 'Chỉ Bà-la-môn là
 giai cấp tối thắng, các giai cấp khác là hạ liệt; chỉ Bà-la-môn là
 giai cấp trong sáng, các giai cấp khác là đen tối; chỉ Bà-la-môn mới
-thanh tịnh, không phải những ai không phải Bà-la-môn; Bà-la-môn là
-con chính thống của Phạm thiên, sinh từ miệng Phạm thiên, do Phạm
+thanh tịnh, không phải những ai không phải Bà-la-môn; chỉ Bà-la-môn là con chính thống của Phạm thiên, sinh từ miệng Phạm thiên, do Phạm
 thiên sinh ra, do Phạm thiên hoá hiện, là người thừa kế của Phạm
 thiên.' Ở đây, Tôn giả Kaccāna nói thế nào?"
 
 "Tâu đại vương, đó chỉ là tiếng đồn trong đời: 'Chỉ Bà-la-môn là
 giai cấp tối thắng, các giai cấp khác là hạ liệt; chỉ Bà-la-môn là
 giai cấp trong sáng, các giai cấp khác là đen tối; chỉ Bà-la-môn mới
-thanh tịnh, không phải những ai không phải Bà-la-môn; Bà-la-môn là
-con chính thống của Phạm thiên, sinh từ miệng Phạm thiên, do Phạm
+thanh tịnh, không phải những ai không phải Bà-la-môn; chỉ Bà-la-môn là con chính thống của Phạm thiên, sinh từ miệng Phạm thiên, do Phạm
 thiên sinh ra, do Phạm thiên hoá hiện, là người thừa kế của Phạm
 thiên.' Tâu đại vương, cũng nhờ cách này cần hiểu rằng đó chỉ là
 tiếng đồn trong đời…"
 
 #super[2] "Đại vương nghĩ sao? Nếu một người Sát-đế-lỵ (khattiya)
-thành tựu về tài sản, lúa gạo, bạc, vàng, thì Bà-la-môn, Vệ-xá
-(vessa), Thủ-đà (sudda) cũng dậy trước, ngủ sau, làm theo ý muốn,
-chiều theo ý, nói lời dễ nghe với người ấy? Nếu một người Bà-la-môn
-thành tựu về tài sản, lúa gạo, bạc, vàng, thì Vệ-xá, Thủ-đà,
-Sát-đế-lỵ cũng dậy trước, ngủ sau, làm theo ý muốn, chiều theo ý,
-nói lời dễ nghe với người ấy? Nếu một người Vệ-xá thành tựu về tài
-sản, lúa gạo, bạc, vàng, thì Thủ-đà, Sát-đế-lỵ, Bà-la-môn cũng dậy
-trước, ngủ sau, làm theo ý muốn, chiều theo ý, nói lời dễ nghe với
-người ấy? Nếu một người Thủ-đà thành tựu về tài sản, lúa gạo, bạc,
-vàng, thì Sát-đế-lỵ, Bà-la-môn, Vệ-xá cũng dậy trước, ngủ sau, làm
-theo ý muốn, chiều theo ý, nói lời dễ nghe với người ấy? Đại vương
+thành tựu về tài sản, lúa gạo, bạc, vàng, thì người thuộc cả bốn giai cấp
+có dậy trước, ngủ sau, làm theo ý muốn, chiều theo ý, nói lời dễ nghe với
+người ấy không?" "Thưa Tôn giả Kaccāna, có."
+
+"Nếu một người Bà-la-môn thành tựu về tài sản, lúa gạo, bạc, vàng, thì
+người thuộc cả bốn giai cấp có làm như vậy không?" "Thưa Tôn giả, có."
+
+"Nếu một người Vệ-xá (vessa) thành tựu về tài sản, lúa gạo, bạc, vàng,
+thì người thuộc cả bốn giai cấp có làm như vậy không?" "Thưa Tôn giả, có."
+
+"Nếu một người Thủ-đà (sudda) thành tựu về tài sản, lúa gạo, bạc, vàng,
+thì người thuộc cả bốn giai cấp có làm như vậy không?" "Thưa Tôn giả, có."
+
+"Đại vương
 nghĩ sao, nếu vậy thì bốn giai cấp này có bình đẳng như nhau không,
 hay không? Đại vương nghĩ thế nào về điều này?"
 
@@ -7910,8 +7899,7 @@ A-la-hán. Đại vương nghĩ sao, nếu vậy thì bốn giai cấp này có 
 trong đời: 'Chỉ Bà-la-môn là giai cấp tối thắng, các giai cấp khác
 là hạ liệt… là người thừa kế của Phạm thiên'."
 
-#super[5] "Đại vương nghĩ sao? Ở đây, nếu một người Sát-đế-lỵ bẻ gãy
-thành quách, cướp phá làng mạc, làm kẻ cướp một nhà, đón đường cướp
+#super[5] "Đại vương nghĩ sao? Ở đây, nếu một người Sát-đế-lỵ đục tường khoét vách, cướp phá làng mạc, làm kẻ cướp một nhà, đón đường cướp
 của, thông dâm với vợ người khác, và người ta bắt được y, dẫn đến
 trước mặt đại vương và tâu: 'Tâu đại vương, đây là tên cướp phạm tội
 cho đại vương. Đại vương muốn hình phạt nào thì xử y hình phạt ấy.'
@@ -7923,7 +7911,7 @@ Kaccāna, vì trước kia y mang tiếng 'Sát-đế-lỵ', nay danh xưng ấy
 y đã biến mất; y chỉ còn được gọi là 'kẻ cướp'."
 
 "Đại vương nghĩ sao? Ở đây, nếu một người Bà-la-môn, một người
-Vệ-xá, một người Thủ-đà bẻ gãy thành quách, cướp phá làng mạc, làm
+Vệ-xá, một người Thủ-đà đục tường khoét vách, cướp phá làng mạc, làm
 kẻ cướp một nhà, đón đường cướp của, thông dâm với vợ người khác, và
 người ta bắt được y, dẫn đến trước mặt đại vương và tâu: 'Tâu đại
 vương, đây là tên cướp phạm tội cho đại vương. Đại vương muốn hình
@@ -7980,7 +7968,7 @@ nhau không, hay không? Đại vương nghĩ thế nào về điều này?"
 trong đời: 'Chỉ Bà-la-môn là giai cấp tối thắng, các giai cấp khác
 là hạ liệt; chỉ Bà-la-môn là giai cấp trong sáng, các giai cấp khác
 là đen tối; chỉ Bà-la-môn mới thanh tịnh, không phải những ai không
-phải Bà-la-môn; Bà-la-môn là con chính thống của Phạm thiên, sinh từ
+phải Bà-la-môn; chỉ Bà-la-môn là con chính thống của Phạm thiên, sinh từ
 miệng Phạm thiên, do Phạm thiên sinh ra, do Phạm thiên hoá hiện, là
 người thừa kế của Phạm thiên'."
 
@@ -8157,7 +8145,7 @@ nhàm chán, không dẫn đến ly tham, không dẫn đến đoạn diệt, kh
 đến an tịnh, không dẫn đến thắng trí, không dẫn đến giác ngộ, không
 dẫn đến Niết-bàn, mà chỉ dẫn đến sự sinh vào Vô sở hữu xứ.'
 
-Này hoàng tử, Ta không tôn trọng Pháp ấy, nhàm chán Pháp ấy mà bỏ đi.
+Này hoàng tử, Ta thấy Pháp ấy chưa đầy đủ, nhàm chán Pháp ấy mà bỏ đi.
 
 #super[5] Này hoàng tử, Ta lại đi tìm cầu điều gì là thiện, tìm cầu
 con đường an tịnh vô thượng tối thắng. Ta đến chỗ Udaka La-ma-phù-tử (Rāmaputta)
@@ -8214,7 +8202,7 @@ dẫn đến ly tham, không dẫn đến đoạn diệt, không dẫn đến an
 không dẫn đến thắng trí, không dẫn đến giác ngộ, không dẫn đến
 Niết-bàn, mà chỉ dẫn đến sự sinh vào Phi tưởng phi phi tưởng xứ.'
 
-Này hoàng tử, Ta không tôn trọng Pháp ấy, nhàm chán Pháp ấy mà bỏ đi.
+Này hoàng tử, Ta thấy Pháp ấy chưa đầy đủ, nhàm chán Pháp ấy mà bỏ đi.
 
 #super[6] Này hoàng tử, Ta lại đi tìm cầu điều gì là thiện, tìm cầu
 con đường an tịnh vô thượng tối thắng. Ta tuần tự du hành trong xứ
@@ -8564,8 +8552,7 @@ thiên và vì lòng thương xót chúng sinh, Ta dùng Phật nhãn nhìn kh�
 thế gian. Này hoàng tử, trong khi Ta dùng Phật nhãn nhìn khắp thế
 gian, Ta thấy những chúng sinh ít bụi, nhiều bụi, với các căn bén
 nhạy, với các căn chậm lụt, với tánh khí tốt, với tánh khí xấu, dễ
-được hiểu, khó được hiểu; một số người sống thấy sự nguy hiểm trong
-sự vượt qua thế gian khác, một số người không sống thấy như vậy.
+được hiểu, khó được hiểu; một số người sống thấy sự nguy hiểm của lỗi lầm liên quan đến đời sau, một số người không sống thấy như vậy.
 
 Này hoàng tử, ví như trong một hồ sen xanh, một hồ sen hồng, một hồ
 sen trắng, có những hoa sen xanh, hoa sen hồng, hoa sen trắng sinh
@@ -8577,13 +8564,13 @@ nước, không bị nước thấm ướt. Cũng vậy, này hoàng tử, trong
 dùng Phật nhãn nhìn khắp thế gian, Ta thấy những chúng sinh ít bụi,
 nhiều bụi, với các căn bén nhạy, với các căn chậm lụt, với tánh khí
 tốt, với tánh khí xấu, dễ được hiểu, khó được hiểu; một số người
-sống thấy sự nguy hiểm trong sự vượt qua thế gian khác, một số người
+sống thấy sự nguy hiểm của lỗi lầm liên quan đến đời sau, một số người
 không sống thấy như vậy.
 
 Này hoàng tử, rồi Ta dùng kệ đáp lại Phạm thiên Sahampati:
 
 'Cửa bất tử đã được mở ra cho những ai có tai để nghe; hy vọng họ
-buông bỏ lòng tin. Vì thương xót, Ta không nói lên Pháp tối thắng
+buông bỏ lòng tin. Vì nghĩ đến sự phiền nhọc, Ta không nói lên Pháp tối thắng
 đã được chuẩn bị đầy đủ, hỡi Phạm thiên, giữa loài người.'
 
 #super[17] "Này hoàng tử, rồi Phạm thiên Sahampati nghĩ: 'Thế Tôn đã
@@ -8819,13 +8806,13 @@ tố tinh tấn này, được Thế Tôn làm bậc dẫn đường, thì đư�
 vào buổi chiều sẽ chứng đạt sự thù thắng vào buổi sáng, được chỉ dạy
 vào buổi sáng sẽ chứng đạt sự thù thắng vào buổi chiều."
 
-Nghe vậy, hoàng tử Bodhi bạch Thế Tôn: "Ôi Phật pháp! Ôi Chánh
+Nghe vậy, hoàng tử Bodhi bạch Thế Tôn: "Ôi Đức Phật! Ôi Chánh
 pháp! Ôi sự khéo thuyết của Chánh pháp! Vì được chỉ dạy vào buổi
 chiều sẽ chứng đạt sự thù thắng vào buổi sáng, được chỉ dạy vào buổi
 sáng sẽ chứng đạt sự thù thắng vào buổi chiều!"
 
 #super[23] Nghe vậy, thanh niên Sañjikāputta nói với hoàng tử Bodhi:
-"Thế mà Tôn giả Bodhi lại nói: 'Ôi Phật pháp! Ôi Chánh pháp! Ôi sự
+"Thế mà Tôn giả Bodhi lại nói: 'Ôi Đức Phật! Ôi Chánh pháp! Ôi sự
 khéo thuyết của Chánh pháp!' Nhưng Tôn giả Bodhi lại không quy y
 Tôn giả Gotama ấy, cùng với Pháp và Tăng đoàn Tỷ-kheo."
 
@@ -10363,10 +10350,10 @@ thể đối đáp lại Sa-môn Gotama trong vấn đề này?" Lúc bấy gi�
 Assalāyana (Assalāyana) đang trú tại Xá-vệ, còn trẻ, đầu cạo, mới mười sáu
 tuổi, thông đạt ba Vệ-đà cùng với ngữ pháp, nghi thức tế tự, âm vận, từ
 nguyên và sử thi là thứ năm; tinh thông văn cú và văn phạm, không hề thua
-kém về khoa chiêm tinh và tướng mạo của bậc đại nhân. Rồi các Bà-la-môn ấy
+kém về thuận thế luận và tướng mạo của bậc đại nhân. Rồi các Bà-la-môn ấy
 suy nghĩ: "Thanh niên Assalāyana này đang trú tại Xá-vệ, còn trẻ, đầu cạo,
 mới mười sáu tuổi, thông đạt ba Vệ-đà, cùng với ngữ pháp, nghi thức tế tự,
-âm vận, từ nguyên và sử thi là thứ năm, không hề thua kém về khoa chiêm tinh
+âm vận, từ nguyên và sử thi là thứ năm, không hề thua kém về thuận thế luận
 và tướng mạo của bậc đại nhân. Người ấy có thể đối đáp lại Sa-môn Gotama
 trong vấn đề này." Rồi các Bà-la-môn ấy đi đến thanh niên Assalāyana. Đến
 rồi, họ nói với thanh niên Assalāyana: "Này Tôn giả Assalāyana, Sa-môn
@@ -10501,30 +10488,30 @@ làm lễ quán đảnh có thể tập hợp một trăm người thuộc các 
 và bảo: 'Này các vị, những ai trong đây sanh từ gia đình Sát-đế-lợi, gia
 đình Bà-la-môn, gia đình quý tộc, hãy đến đây, lấy que củi trên của bộ quay
 lửa làm bằng gỗ sāka, hoặc gỗ sāla, hoặc gỗ salaḷa, hoặc gỗ chiên-đàn, hoặc
-gỗ sen, mà đốt lên lửa, làm cho sức nóng xuất hiện. Còn những ai trong đây
+gỗ anh đào, mà đốt lên lửa, làm cho sức nóng xuất hiện. Còn những ai trong đây
 sanh từ gia đình Chiên-đà-la, gia đình săn bắn, gia đình đan lát, gia đình
 thợ đóng xe, gia đình hốt phân, hãy đến đây, lấy que củi trên của bộ quay
 lửa làm bằng máng ăn của chó, hoặc máng ăn của heo, hoặc máng của thợ giặt,
-hoặc gỗ cây đu đủ gai, mà đốt lên lửa, làm cho sức nóng xuất hiện.' Này
+hoặc gỗ cây thầu dầu, mà đốt lên lửa, làm cho sức nóng xuất hiện.' Này
 Assalāyana, ông nghĩ thế nào? Ngọn lửa được đốt lên do những người sanh từ
 gia đình Sát-đế-lợi, gia đình Bà-la-môn, gia đình quý tộc lấy que củi trên
 của bộ quay lửa bằng gỗ sāka, hoặc gỗ sāla, hoặc gỗ salaḷa, hoặc gỗ
-chiên-đàn, hoặc gỗ sen mà làm cho xuất hiện, chỉ ngọn lửa ấy mới có ngọn, có
+chiên-đàn, hoặc gỗ anh đào mà làm cho xuất hiện, chỉ ngọn lửa ấy mới có ngọn, có
 màu, có ánh sáng, và chỉ với ngọn lửa ấy mới có thể làm được các việc của
 lửa; còn ngọn lửa được đốt lên do những người sanh từ gia đình Chiên-đà-la,
 gia đình săn bắn, gia đình đan lát, gia đình thợ đóng xe, gia đình hốt phân
 lấy que củi trên của bộ quay lửa bằng máng ăn của chó, hoặc máng ăn của heo,
-hoặc máng của thợ giặt, hoặc gỗ cây đu đủ gai mà làm cho xuất hiện thì không
+hoặc máng của thợ giặt, hoặc gỗ cây thầu dầu mà làm cho xuất hiện thì không
 có ngọn, không có màu, không có ánh sáng, và không thể dùng ngọn lửa ấy để
 làm các việc của lửa?" "Thưa Tôn giả Gotama, không phải vậy! Ngọn lửa được
 đốt lên do những người sanh từ gia đình Sát-đế-lợi, gia đình Bà-la-môn, gia
 đình quý tộc lấy que củi trên của bộ quay lửa bằng gỗ sāka, hoặc gỗ sāla,
-hoặc gỗ salaḷa, hoặc gỗ chiên-đàn, hoặc gỗ sen mà làm cho xuất hiện, thì
+hoặc gỗ salaḷa, hoặc gỗ chiên-đàn, hoặc gỗ anh đào mà làm cho xuất hiện, thì
 ngọn lửa ấy có ngọn, có màu, có ánh sáng, và có thể dùng ngọn lửa ấy để làm
 các việc của lửa. Còn ngọn lửa được đốt lên do những người sanh từ gia đình
 Chiên-đà-la, gia đình săn bắn, gia đình đan lát, gia đình thợ đóng xe, gia
 đình hốt phân lấy que củi trên của bộ quay lửa bằng máng ăn của chó, hoặc
-máng ăn của heo, hoặc máng của thợ giặt, hoặc gỗ cây đu đủ gai mà làm cho
+máng ăn của heo, hoặc máng của thợ giặt, hoặc gỗ cây thầu dầu mà làm cho
 xuất hiện, thì ngọn lửa ấy cũng có ngọn, có màu, có ánh sáng, và cũng có thể
 dùng ngọn lửa ấy để làm các việc của lửa. Vì thưa Tôn giả Gotama, mọi ngọn
 lửa đều có ngọn, có màu, có ánh sáng, và với mọi ngọn lửa đều có thể làm

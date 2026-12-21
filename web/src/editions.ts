@@ -217,8 +217,6 @@ export function buildIndex(cat: Catalog): Index {
   const hit = cache.get(cat);
   if (hit) return hit;
   const index: Index = { bridge: new Map(), keysOf: new Map(), covered: new Map() };
-  const mnStem = new Map<string, number>();
-  const paliMn: CatNode[] = [];
   const anNew = new Map<string, { num: number; stem: string; route: string }[]>();
   const anPali = new Map<string, CatNode[]>();
   for (const col of cat.collections) {
@@ -416,17 +414,8 @@ export function buildIndex(cat: Catalog): Index {
         const num = lead(n);
         if (nik === "dn") {
           if (num) put(index, `dn/${num}`, ed, n.route);
-        } else if (nik === "mn" && ed === "pali") {
-          paliMn.push(n);
-        } else if (nik === "mn" && (ed === "new" || ed === "vn") && num) {
-          put(index, `mn/${num}`, ed, n.route);
-          if (ed === "new") {
-            // Selasuttaṃ folds to four letters, under the usual stem floor.
-            for (const m of n.title.matchAll(/\(([^)]+)\)/g)) {
-              const stem = fold(m[1]);
-              if (stem.length >= 4 && !mnStem.has(stem)) mnStem.set(stem, num);
-            }
-          }
+        } else if (nik === "mn") {
+          if (num) put(index, `mn/${num}`, ed, n.route);
         } else if (nik === "sn") {
           const m = n.title.match(/(\d+)\.(\d+)/);
           if (m) put(index, `sn/${Number(m[1])}.${Number(m[2])}`, ed, n.route);
@@ -516,10 +505,6 @@ export function buildIndex(cat: Catalog): Index {
         }
       }
     }
-  }
-  for (const n of paliMn) {
-    const num = mnStem.get(discourseStem(n.title));
-    if (num) put(index, `mn/${num}`, "pali", n.route);
   }
   for (const [book, group] of anPali) {
     const nip = AN_NIP[book];

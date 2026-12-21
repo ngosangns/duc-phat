@@ -49,9 +49,14 @@ rmSync(join(dist, "data/texts"), { recursive: true, force: true });
 // /note/<route> is a placeholder view of a real sutta. A worker keeps fake note URLs at 404
 // without prerendering 9,000 more files.
 const noindexShell = shell.replace("</head>", '    <meta name="robots" content="noindex" />\n  </head>');
+const noteRedirects = Object.fromEntries(readFileSync(join(dist, "_redirects"), "utf8").split("\n")
+  .map((line) => line.trim().split(/\s+/))
+  .filter(([from, to, status]) => from?.startsWith("/note/") && to?.startsWith("/note/") && status === "301")
+  .map(([from, to]) => [from, to]));
 const worker = `const SHELL = ${JSON.stringify(noindexShell)};
 const NOT_FOUND = ${JSON.stringify(site.notFound)};
 const ROUTES = new Set(${JSON.stringify(site.noteRoutes.join("\n"))}.split("\\n"));
+const REDIRECTS = ${JSON.stringify(noteRedirects)};
 const html = (body, status) =>
   new Response(body, {
     status,
@@ -69,6 +74,7 @@ export default {
     if (path.length > 6 && path.endsWith("/")) {
       return Response.redirect(url.origin + url.pathname.replace(/\\/+$/, "") + url.search, 301);
     }
+    if (REDIRECTS[path]) return Response.redirect(url.origin + REDIRECTS[path] + url.search, 301);
     const route = path.replace(/^\\/note\\//, "");
     if (path.startsWith("/note/") && ROUTES.has(route)) return html(SHELL, 200);
     return html(NOT_FOUND, 404);

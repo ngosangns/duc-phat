@@ -1,0 +1,1300 @@
+{
+ "nikaya": "mn",
+ "source": "https://suttacentral.net/mn (Mahāsaṅgīti root text and suttaplex titles, Bhikkhu Sujato English titles)",
+ "books": [
+  {
+   "id": "mulapannasa",
+   "title": "Mūlapaṇṇāsa",
+   "vaggas": [
+    "Mūlapariyāyavagga",
+    "Sīhanādavagga",
+    "Opammavagga",
+    "Mahāyamakavagga",
+    "Cūḷayamakavagga"
+   ],
+   "vn": "nam-muoi-kinh-can-ban-mulapannasa"
+  },
+  {
+   "id": "majjhimapannasa",
+   "title": "Majjhimapaṇṇāsa",
+   "vaggas": [
+    "Gahapativagga",
+    "Bhikkhuvagga",
+    "Paribbājakavagga",
+    "Rājavagga",
+    "Brāhmaṇavagga"
+   ],
+   "vn": "nam-muoi-kinh-trung-phan-majjhimapannasa"
+  },
+  {
+   "id": "uparipannasa",
+   "title": "Uparipaṇṇāsa",
+   "vaggas": [
+    "Devadahavagga",
+    "Anupadavagga",
+    "Suññatavagga",
+    "Vibhaṅgavagga",
+    "Saḷāyatanavagga"
+   ],
+   "vn": "nam-muoi-hai-kinh-cuoi-uparipannasa"
+  }
+ ],
+ "vaggaOrder": [
+  "mulapannasa/1",
+  "mulapannasa/2",
+  "mulapannasa/3",
+  "mulapannasa/4",
+  "mulapannasa/5",
+  "majjhimapannasa/1",
+  "majjhimapannasa/2",
+  "majjhimapannasa/3",
+  "majjhimapannasa/4",
+  "majjhimapannasa/5",
+  "uparipannasa/1",
+  "uparipannasa/2",
+  "uparipannasa/3",
+  "uparipannasa/4",
+  "uparipannasa/5"
+ ],
+ "suttas": [
+  {
+   "n": 1,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Mūlapariyāyasutta",
+   "en": "The Root of All Things",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 2,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Sabbāsavasutta",
+   "en": "All the Defilements",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 3,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Dhammadāyādasutta",
+   "en": "Heirs in the Teaching",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 4,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Bhayabheravasutta",
+   "en": "Fear and Dread",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 5,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Anaṅgaṇasutta",
+   "en": "Unblemished",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 6,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Ākaṅkheyyasutta",
+   "en": "One Might Wish",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 7,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Vatthasutta",
+   "en": "The Simile of the Cloth",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 8,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Sallekhasutta",
+   "en": "Self-Effacement",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 9,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Sammādiṭṭhisutta",
+   "en": "Right View",
+   "vaggaName": "Mūlapariyāyavagga"
+  },
+  {
+   "n": 10,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/1",
+   "pali": "Mahāsatipaṭṭhānasutta",
+   "en": "The Discourse on Mindfulness Meditation",
+   "vaggaName": "Mūlapariyāyavagga",
+   "altPali": "Satipaṭṭhānasutta",
+   "note": "SuttaCentral lists this discourse as Satipaṭṭhānasutta (its Pali root lacks the Dukkhasaccaniddesa); the Chaṭṭha Saṅgayāna/VRI text in this repo is titled Mahāsatipaṭṭhānasutta and includes the Four Noble Truths analysis."
+  },
+  {
+   "n": 11,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Cūḷasīhanādasutta",
+   "en": "The Shorter Discourse on the Lion’s Roar",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 12,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Mahāsīhanādasutta",
+   "en": "The Longer Discourse on the Lion’s Roar",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 13,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Mahādukkhakkhandhasutta",
+   "en": "The Longer Discourse on the Mass of Suffering",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 14,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Cūḷadukkhakkhandhasutta",
+   "en": "The Shorter Discourse on the Mass of Suffering",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 15,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Anumānasutta",
+   "en": "Measuring Up",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 16,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Cetokhilasutta",
+   "en": "Emotional Barrenness",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 17,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Vanapatthasutta",
+   "en": "Jungle Thickets",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 18,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Madhupiṇḍikasutta",
+   "en": "The Honey-Cake",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 19,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Dvedhāvitakkasutta",
+   "en": "Two Kinds of Thought",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 20,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/2",
+   "pali": "Vitakkasaṇṭhānasutta",
+   "en": "How to Stop Thinking",
+   "vaggaName": "Sīhanādavagga"
+  },
+  {
+   "n": 21,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Kakacūpamasutta",
+   "en": "The Simile of the Saw",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 22,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Alagaddūpamasutta",
+   "en": "The Simile of the Snake",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 23,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Vammikasutta",
+   "en": "The Ant-Hill",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 24,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Rathavinītasutta",
+   "en": "Prepared Chariots",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 25,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Nivāpasutta",
+   "en": "Fodder",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 26,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Pāsarāsisutta",
+   "en": "The Noble Search",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 27,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Cūḷahatthipadopamasutta",
+   "en": "The Shorter Elephant’s Footprint Simile",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 28,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Mahāhatthipadopamasutta",
+   "en": "The Longer Simile of the Elephant’s Footprint",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 29,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Mahāsāropamasutta",
+   "en": "The Longer Simile of the Heartwood",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 30,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/3",
+   "pali": "Cūḷasāropamasutta",
+   "en": "The Shorter Simile of the Heartwood",
+   "vaggaName": "Opammavagga"
+  },
+  {
+   "n": 31,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Cūḷagosiṅgasutta",
+   "en": "The Shorter Discourse at Gosiṅga",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 32,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Mahāgosiṅgasutta",
+   "en": "The Longer Discourse at Gosiṅga",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 33,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Mahāgopālakasutta",
+   "en": "The Longer Discourse on the Cowherd",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 34,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Cūḷagopālakasutta",
+   "en": "The Shorter Discourse on the Cowherd",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 35,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Cūḷasaccakasutta",
+   "en": "The Shorter Discourse With Saccaka",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 36,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Mahāsaccakasutta",
+   "en": "The Longer Discourse With Saccaka",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 37,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Cūḷataṇhāsaṅkhayasutta",
+   "en": "The Shorter Discourse on the Ending of Craving",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 38,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Mahātaṇhāsaṅkhayasutta",
+   "en": "The Longer Discourse on the Ending of Craving",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 39,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Mahāassapurasutta",
+   "en": "The Longer Discourse at Assapura",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 40,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/4",
+   "pali": "Cūḷaassapurasutta",
+   "en": "The Shorter Discourse at Assapura",
+   "vaggaName": "Mahāyamakavagga"
+  },
+  {
+   "n": 41,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Sāleyyakasutta",
+   "en": "The People of Sālā",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 42,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Verañjakasutta",
+   "en": "The People of Verañja",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 43,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Mahāvedallasutta",
+   "en": "The Great Classification",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 44,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Cūḷavedallasutta",
+   "en": "The Shorter Classification",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 45,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Cūḷadhammasamādānasutta",
+   "en": "The Shorter Discourse on Taking Up Practices",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 46,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Mahādhammasamādānasutta",
+   "en": "The Great Discourse on Taking Up Practices",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 47,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Vīmaṁsakasutta",
+   "en": "The Inquirer",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 48,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Kosambiyasutta",
+   "en": "The Mendicants of Kosambī",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 49,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Brahmanimantanikasutta",
+   "en": "On the Invitation of Divinity",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 50,
+   "book": "mulapannasa",
+   "vagga": "mulapannasa/5",
+   "pali": "Māratajjanīyasutta",
+   "en": "The Rebuke of Māra",
+   "vaggaName": "Cūḷayamakavagga"
+  },
+  {
+   "n": 51,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Kandarakasutta",
+   "en": "With Kandaraka",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 52,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Aṭṭhakanāgarasutta",
+   "en": "The Man From the City of Aṭṭhaka",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 53,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Sekhasutta",
+   "en": "A Trainee",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 54,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Potaliyasutta",
+   "en": "With Potaliya the Householder",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 55,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Jīvakasutta",
+   "en": "With Jīvaka",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 56,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Upālisutta",
+   "en": "With Upāli",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 57,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Kukkuravatikasutta",
+   "en": "The Ascetic Who Behaved Like a Dog",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 58,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Abhayarājakumārasutta",
+   "en": "With Prince Abhaya",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 59,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Bahuvedanīyasutta",
+   "en": "The Many Kinds of Feeling",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 60,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/1",
+   "pali": "Apaṇṇakasutta",
+   "en": "Unfailing",
+   "vaggaName": "Gahapativagga"
+  },
+  {
+   "n": 61,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Ambalaṭṭhikarāhulovādasutta",
+   "en": "Advice to Rāhula at Ambalaṭṭhika",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 62,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Mahārāhulovādasutta",
+   "en": "The Longer Advice to Rāhula",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 63,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Cūḷamālukyasutta",
+   "en": "The Shorter Discourse With Māluṅkya",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 64,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Mahāmālukyasutta",
+   "en": "The Longer Discourse With Māluṅkya",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 65,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Bhaddālisutta",
+   "en": "With Bhaddāli",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 66,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Laṭukikopamasutta",
+   "en": "The Simile of the Quail",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 67,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Cātumasutta",
+   "en": "At Cātumā",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 68,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Naḷakapānasutta",
+   "en": "At Naḷakapāna",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 69,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Goliyānisutta",
+   "en": "With Gulissāni",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 70,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/2",
+   "pali": "Kīṭāgirisutta",
+   "en": "At Kīṭāgiri",
+   "vaggaName": "Bhikkhuvagga"
+  },
+  {
+   "n": 71,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Tevijjavacchasutta",
+   "en": "To Vacchagotta on the Three Knowledges",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 72,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Aggivacchasutta",
+   "en": "With Vacchagotta on Fire",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 73,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Mahāvacchasutta",
+   "en": "The Longer Discourse With Vacchagotta",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 74,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Dīghanakhasutta",
+   "en": "With Dīghanakha",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 75,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Māgaṇḍiyasutta",
+   "en": "With Māgaṇḍiya",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 76,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Sandakasutta",
+   "en": "With Sandaka",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 77,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Mahāsakuludāyisutta",
+   "en": "The Longer Discourse with Sakuludāyī",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 78,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Samaṇamuṇḍikasutta",
+   "en": "With Uggāhamāna Samaṇamaṇḍikāputta",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 79,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Cūḷasakuludāyisutta",
+   "en": "The Shorter Discourse With Sakuludāyī",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 80,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/3",
+   "pali": "Vekhanasasutta",
+   "en": "With Vekhanasa",
+   "vaggaName": "Paribbājakavagga"
+  },
+  {
+   "n": 81,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Ghaṭikārasutta",
+   "en": "With Ghaṭīkāra",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 82,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Raṭṭhapālasutta",
+   "en": "With Raṭṭhapāla",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 83,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Maghadevasutta",
+   "en": "About King Maghadeva",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 84,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Madhurasutta",
+   "en": "At Madhurā",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 85,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Bodhirājakumārasutta",
+   "en": "With Prince Bodhi",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 86,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Aṅgulimālasutta",
+   "en": "With Aṅgulimāla",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 87,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Piyajātikasutta",
+   "en": "Born From the Beloved",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 88,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Bāhitikasutta",
+   "en": "The Foreign Cloth",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 89,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Dhammacetiyasutta",
+   "en": "Shrines to the Teaching",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 90,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/4",
+   "pali": "Kaṇṇakatthalasutta",
+   "en": "At Kaṇṇakatthala",
+   "vaggaName": "Rājavagga"
+  },
+  {
+   "n": 91,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Brahmāyusutta",
+   "en": "With Brahmāyu",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 92,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Selasutta",
+   "en": "With Sela",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 93,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Assalāyanasutta",
+   "en": "With Assalāyana",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 94,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Ghoṭamukhasutta",
+   "en": "With Ghoṭamukha",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 95,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Caṅkīsutta",
+   "en": "With Caṅkī",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 96,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Esukārīsutta",
+   "en": "With Esukārī",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 97,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Dhanañjānisutta",
+   "en": "With Dhanañjāni",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 98,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Vāseṭṭhasutta",
+   "en": "With Vāseṭṭha",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 99,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Subhasutta",
+   "en": "With Subha",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 100,
+   "book": "majjhimapannasa",
+   "vagga": "majjhimapannasa/5",
+   "pali": "Saṅgāravasutta",
+   "en": "With Saṅgārava",
+   "vaggaName": "Brāhmaṇavagga"
+  },
+  {
+   "n": 101,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Devadahasutta",
+   "en": "At Devadaha",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 102,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Pañcattayasutta",
+   "en": "The Five and Three",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 103,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Kintisutta",
+   "en": "Is This What You Think Of Me?",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 104,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Sāmagāmasutta",
+   "en": "At Sāmagāma",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 105,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Sunakkhattasutta",
+   "en": "With Sunakkhatta",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 106,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Āneñjasappāyasutta",
+   "en": "Conducive to the Imperturbable",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 107,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Gaṇakamoggallānasutta",
+   "en": "With Moggallāna the Accountant",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 108,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Gopakamoggallānasutta",
+   "en": "With Moggallāna the Guardian",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 109,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Mahāpuṇṇamasutta",
+   "en": "The Longer Discourse on the Full-Moon Night",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 110,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/1",
+   "pali": "Cūḷapuṇṇamasutta",
+   "en": "The Shorter Discourse on the Full-Moon Night",
+   "vaggaName": "Devadahavagga"
+  },
+  {
+   "n": 111,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Anupadasutta",
+   "en": "One by One",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 112,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Chabbisodhanasutta",
+   "en": "The Sixfold Purification",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 113,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Sappurisasutta",
+   "en": "A True Person",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 114,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Sevitabbāsevitabbasutta",
+   "en": "What Should and Should Not Be Cultivated",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 115,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Bahudhātukasutta",
+   "en": "Many Elements",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 116,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Isigilisutta",
+   "en": "At Isigili",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 117,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Mahācattārīsakasutta",
+   "en": "The Great Forty",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 118,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Ānāpānassatisutta",
+   "en": "Mindfulness of Breathing",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 119,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Kāyagatāsatisutta",
+   "en": "Mindfulness of the Body",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 120,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/2",
+   "pali": "Saṅkhārupapattisutta",
+   "en": "Rebirth by Choice",
+   "vaggaName": "Anupadavagga"
+  },
+  {
+   "n": 121,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Cūḷasuññatasutta",
+   "en": "The Shorter Discourse on Emptiness",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 122,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Mahāsuññatasutta",
+   "en": "The Longer Discourse on Emptiness",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 123,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Acchariyaabbhutasutta",
+   "en": "Incredible and Amazing",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 124,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Bākulasutta",
+   "en": "With Bakkula",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 125,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Dantabhūmisutta",
+   "en": "The Level of the Tamed",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 126,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Bhūmijasutta",
+   "en": "With Bhūmija",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 127,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Anuruddhasutta",
+   "en": "With Anuruddha",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 128,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Upakkilesasutta",
+   "en": "Corruptions",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 129,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Bālapaṇḍitasutta",
+   "en": "The Foolish and the Astute",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 130,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/3",
+   "pali": "Devadūtasutta",
+   "en": "Messengers of the Gods",
+   "vaggaName": "Suññatavagga"
+  },
+  {
+   "n": 131,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Bhaddekarattasutta",
+   "en": "One Fine Night",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 132,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Ānandabhaddekarattasutta",
+   "en": "Ānanda and One Fine Night",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 133,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Mahākaccānabhaddekarattasutta",
+   "en": "Mahākaccāna and One Fine Night",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 134,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Lomasakaṅgiyabhaddekarattasutta",
+   "en": "Lomasakaṅgiya and One Fine Night",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 135,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Cūḷakammavibhaṅgasutta",
+   "en": "The Shorter Analysis of Deeds",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 136,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Mahākammavibhaṅgasutta",
+   "en": "The Longer Analysis of Deeds",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 137,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Saḷāyatanavibhaṅgasutta",
+   "en": "The Analysis of the Six Sense Fields",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 138,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Uddesavibhaṅgasutta",
+   "en": "A Summary Recital and its Analysis",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 139,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Araṇavibhaṅgasutta",
+   "en": "The Analysis of No Strife",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 140,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Dhātuvibhaṅgasutta",
+   "en": "The Analysis of the Elements",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 141,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Saccavibhaṅgasutta",
+   "en": "The Analysis of the Truths",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 142,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/4",
+   "pali": "Dakkhiṇāvibhaṅgasutta",
+   "en": "The Analysis of Religious Donations",
+   "vaggaName": "Vibhaṅgavagga"
+  },
+  {
+   "n": 143,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Anāthapiṇḍikovādasutta",
+   "en": "Advice to Anāthapiṇḍika",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 144,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Channovādasutta",
+   "en": "Advice to Channa",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 145,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Puṇṇovādasutta",
+   "en": "Advice to Puṇṇa",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 146,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Nandakovādasutta",
+   "en": "Advice from Nandaka",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 147,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Cūḷarāhulovādasutta",
+   "en": "The Shorter Advice to Rāhula",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 148,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Chachakkasutta",
+   "en": "Six By Six",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 149,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Mahāsaḷāyatanikasutta",
+   "en": "The Great Discourse on What Relates to the Six Sense Fields",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 150,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Nagaravindeyyasutta",
+   "en": "With the People of Nagaravinda",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 151,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Piṇḍapātapārisuddhisutta",
+   "en": "The Purification of Alms",
+   "vaggaName": "Saḷāyatanavagga"
+  },
+  {
+   "n": 152,
+   "book": "uparipannasa",
+   "vagga": "uparipannasa/5",
+   "pali": "Indriyabhāvanāsutta",
+   "en": "The Development of the Faculties",
+   "vaggaName": "Saḷāyatanavagga"
+  }
+ ],
+ "vaggaNames": {
+  "mulapannasa/1": "Mūlapariyāyavagga",
+  "mulapannasa/2": "Sīhanādavagga",
+  "mulapannasa/3": "Opammavagga",
+  "mulapannasa/4": "Mahāyamakavagga",
+  "mulapannasa/5": "Cūḷayamakavagga",
+  "majjhimapannasa/1": "Gahapativagga",
+  "majjhimapannasa/2": "Bhikkhuvagga",
+  "majjhimapannasa/3": "Paribbājakavagga",
+  "majjhimapannasa/4": "Rājavagga",
+  "majjhimapannasa/5": "Brāhmaṇavagga",
+  "uparipannasa/1": "Devadahavagga",
+  "uparipannasa/2": "Anupadavagga",
+  "uparipannasa/3": "Suññatavagga",
+  "uparipannasa/4": "Vibhaṅgavagga",
+  "uparipannasa/5": "Saḷāyatanavagga"
+ },
+ "notes": [
+  "MN 10: SuttaCentral title and root text use Satipaṭṭhānasutta (no Dukkhasaccaniddesa); VRI/Mahāsaṅgīti and this repo use Mahāsatipaṭṭhānasutta with the four truths analysis.",
+  "Titles are SuttaCentral suttaplex original titles (Mahāsaṅgīti); Thai/Chaṭṭha spelling variants such as ṁ/ṃ are folded."
+ ]
+}
