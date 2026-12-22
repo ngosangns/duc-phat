@@ -154,9 +154,15 @@ export function Comments() {
   });
 
   return (
-    <section id="comments" class="comments" aria-labelledby="comments-heading">
-      <h2 id="comments-heading">Bình luận</h2>
-      <div id={SLOT_ID} ref={slot} />
+    <section
+      id="comments"
+      class="comments mx-auto mb-16 w-full max-w-2xl px-4 md:px-6"
+      aria-labelledby="comments-heading"
+    >
+      <h2 id="comments-heading" class="mb-3 mt-8 font-sans text-lg font-semibold tracking-wide">
+        Bình luận
+      </h2>
+      <div id={SLOT_ID} class="min-h-16" ref={slot} />
     </section>
   );
 }

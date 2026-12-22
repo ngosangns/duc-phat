@@ -50,7 +50,7 @@ function Root(props: { children?: JSX.Element }) {
     if (!stayed) window.scrollTo(0, 0);
   });
 
-  return <div class="stage">{props.children}</div>;
+  return <div class="stage min-h-dvh">{props.children}</div>;
 }
 
 export function App() {

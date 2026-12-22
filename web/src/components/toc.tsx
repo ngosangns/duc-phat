@@ -36,9 +36,16 @@ function TocMarks(props: { href: string | null }) {
   });
   const hint = () => (saved() ? placeLabel(saved()!) : marked() ? "có dấu" : "");
   return (
-    <span class="toc-slot">
+    <span class="toc-slot flex w-5 shrink-0 justify-center pt-1.5">
       <Show when={saved() || marked()}>
-        <span class="mark" classList={{ "is-pin": marked() }} title={hint()} />
+        <span
+          class="mark inline-block size-2 rounded-full bg-primary opacity-85"
+          classList={{
+            "is-pin": marked(),
+            "ring-2 ring-paper outline outline-1 outline-primary": marked(),
+          }}
+          title={hint()}
+        />
       </Show>
     </span>
   );
@@ -49,21 +56,38 @@ function TocLeaf(props: { node: CatNode; href: string | null; query: string; for
   const num = () => tocNum(props.node.id);
   const body = () => (
     <>
-      <span class="toc-num">{num()}</span>
-      <span class="toc-body">
-        <span class="toc-title">{displayTitle(props.node)}</span>
+      <span class="toc-num pt-0.5 text-right font-sans text-sm font-semibold tabular-nums text-primary">
+        {num()}
+      </span>
+      <span class="toc-body min-w-0">
+        <span class="toc-title block font-serif text-[1.06rem] leading-snug [overflow-wrap:anywhere]">
+          {displayTitle(props.node)}
+        </span>
         <Show when={props.node.pali}>
-          <span class="toc-en">{props.node.pali}</span>
+          <span class="toc-en mt-0.5 block font-serif text-sm italic leading-snug text-muted">
+            {props.node.pali}
+          </span>
         </Show>
       </span>
       <TocMarks href={props.href} />
     </>
   );
   return (
-    <li hidden={!show()}>
-      <Show when={props.href} fallback={<span class="is-missing">{body()}</span>}>
+    <li hidden={!show()} class="border-t border-base-300 first:border-t-0">
+      <Show
+        when={props.href}
+        fallback={
+          <span class="is-missing grid min-h-11 grid-cols-[2.25rem_minmax(0,1fr)_1.25rem] items-start gap-x-2 px-3 py-3 opacity-40">
+            {body()}
+          </span>
+        }
+      >
         {(href) => (
-          <AppLink href={pathOf(href())} end>
+          <AppLink
+            class="grid min-h-11 grid-cols-[2.25rem_minmax(0,1fr)_1.25rem] items-start gap-x-2 rounded-none px-3 py-3 hover:bg-primary/10"
+            href={pathOf(href())}
+            end
+          >
             {body()}
           </AppLink>
         )}
@@ -72,7 +96,12 @@ function TocLeaf(props: { node: CatNode; href: string | null; query: string; for
   );
 }
 
-function TocGroup(props: { node: CatNode; hrefOf: (leaf: CatNode) => string | null; query: string; force: boolean }) {
+function TocGroup(props: {
+  node: CatNode;
+  hrefOf: (leaf: CatNode) => string | null;
+  query: string;
+  force: boolean;
+}) {
   let details: HTMLDetailsElement | undefined;
   let opened = false;
   const show = () => props.force || visible(props.node, props.query);
@@ -87,26 +116,29 @@ function TocGroup(props: { node: CatNode; hrefOf: (leaf: CatNode) => string | nu
   });
   const num = () => tocNum(props.node.id);
   return (
-    <li class="toc-group" hidden={!show()}>
-      <details ref={details}>
-        <summary>
-          <span class="toc-summary">
-            <span class="toc-chevron" aria-hidden="true" />
-            <span class="toc-body">
-              <span class="toc-title">
-                <Show when={num()}>
-                  <span class="toc-num">{num()}</span>
-                </Show>
-                {displayTitle(props.node)}
-              </span>
-              <Show when={props.node.pali}>
-                <span class="toc-en">{props.node.pali}</span>
+    <li class="toc-group border-t border-base-300 first:border-t-0" hidden={!show()}>
+      <details ref={details} class="group">
+        <summary class="toc-summary grid min-h-11 cursor-pointer grid-cols-[minmax(0,1fr)_auto_1rem] items-center gap-2 px-3 py-3 hover:bg-base-200/70">
+          <span class="toc-body min-w-0">
+            <span class="toc-title block font-serif text-[1.12rem] font-semibold leading-snug [overflow-wrap:anywhere]">
+              <Show when={num()}>
+                <span class="toc-num mr-1.5 inline-block min-w-6 font-sans text-sm font-semibold text-primary">
+                  {num()}
+                </span>
               </Show>
+              {displayTitle(props.node)}
             </span>
-            <span class="toc-count">{countLeaves(props.node)}</span>
+            <Show when={props.node.pali}>
+              <span class="toc-en mt-0.5 block font-serif text-sm italic leading-snug text-muted">
+                {props.node.pali}
+              </span>
+            </Show>
+          </span>
+          <span class="toc-count badge badge-outline badge-sm font-sans font-semibold tabular-nums text-muted">
+            {countLeaves(props.node)}
           </span>
         </summary>
-        <ul class="toc-list">
+        <ul class="toc-list whitespace-normal">
           <For each={props.node.children ?? []}>
             {(child) => (
               <TocNode node={child} hrefOf={props.hrefOf} query={props.query} force={openKids()} />
@@ -118,7 +150,12 @@ function TocGroup(props: { node: CatNode; hrefOf: (leaf: CatNode) => string | nu
   );
 }
 
-function TocNode(props: { node: CatNode; hrefOf: (leaf: CatNode) => string | null; query: string; force: boolean }) {
+function TocNode(props: {
+  node: CatNode;
+  hrefOf: (leaf: CatNode) => string | null;
+  query: string;
+  force: boolean;
+}) {
   const group = () => Boolean(props.node.children?.length) && !props.node.path;
   return (
     <Show
@@ -141,7 +178,10 @@ export function VolumeToc(props: { view: VolumeView; query: string }) {
   const app = useApp();
   const hrefOf = (leaf: CatNode) => volumeHref(app.catalog, props.view, leaf);
   return (
-    <ul class="toc-list" id="toc-list">
+    <ul
+      class="toc-list menu w-full rounded-box border border-base-300 bg-base-100 p-0 shadow-sm"
+      id="toc-list"
+    >
       <For each={props.view.shown.children ?? []}>
         {(child) => <TocNode node={child} hrefOf={hrefOf} query={props.query} force={false} />}
       </For>
@@ -165,22 +205,27 @@ function ReaderGroup(props: {
     if (covers(props.node, props.active()) && details) details.open = true;
   });
   return (
-    <details class="rtoc-group" ref={details}>
-      <summary>
-        <span class="rtoc-sum">
-          <span class="rtoc-chev" aria-hidden="true" />
-          <span class="rtoc-title">{displayTitle(props.node)}</span>
-          <span class="rtoc-count">{countLeaves(props.node)}</span>
-        </span>
-      </summary>
-      <div class="rtoc-kids">
-        <For each={props.node.children ?? []}>
-          {(child) => (
-            <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} current={props.current} />
-          )}
-        </For>
-      </div>
-    </details>
+    <li>
+      <details class="rtoc-group" ref={details}>
+        <summary class="rtoc-sum grid min-h-11 cursor-pointer grid-cols-[minmax(0,1fr)_1rem] items-center gap-1 px-2 py-2 hover:bg-base-200/80">
+          <span class="flex min-w-0 items-center gap-1.5">
+            <span class="rtoc-title min-w-0 font-serif text-sm font-semibold leading-snug [overflow-wrap:anywhere]">
+              {displayTitle(props.node)}
+            </span>
+            <span class="rtoc-count ml-auto font-sans text-xs font-medium tabular-nums text-muted">
+              {countLeaves(props.node)}
+            </span>
+          </span>
+        </summary>
+        <ul class="rtoc-kids whitespace-normal">
+          <For each={props.node.children ?? []}>
+            {(child) => (
+              <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} current={props.current} />
+            )}
+          </For>
+        </ul>
+      </details>
+    </li>
   );
 }
 
@@ -205,26 +250,35 @@ function ReaderLeaf(props: { node: CatNode; href: string | null; current: () => 
   const num = () => tocNum(props.node.id);
   const inner = () => (
     <>
-      <span class="rtoc-num">{num()}</span>
-      <span class="rtoc-title">{displayTitle(props.node)}</span>
+      <span class="rtoc-num text-right font-sans text-xs font-semibold tabular-nums text-primary">
+        {num()}
+      </span>
+      <span class="rtoc-title min-w-0 font-serif text-[0.92rem] leading-snug [overflow-wrap:anywhere]">
+        {displayTitle(props.node)}
+      </span>
     </>
   );
   const active = () => props.current() === props.node.route;
   return (
-    <Show when={props.href} fallback={<span class="rtoc-link is-missing">{inner()}</span>}>
-      {(href) => (
-        <a
-          class="rtoc-link"
-          classList={{ active: active() }}
-          href={pathOf(href())}
-          aria-current={active() ? "page" : undefined}
-          ref={(el) => el.setAttribute("noscroll", "")}
-          onClick={() => arm("fade")}
-        >
-          {inner()}
-        </a>
-      )}
-    </Show>
+    <li>
+      <Show
+        when={props.href}
+        fallback={<span class="rtoc-link is-missing grid min-h-11 grid-cols-[1.5rem_minmax(0,1fr)] items-center gap-1.5 px-2 py-2 opacity-40">{inner()}</span>}
+      >
+        {(href) => (
+          <a
+            class="rtoc-link grid min-h-11 grid-cols-[1.5rem_minmax(0,1fr)] items-center gap-1.5 rounded-md px-2 py-2 aria-[current=page]:rounded-r-md aria-[current=page]:shadow-[inset_3px_0_0_var(--color-saffron)]"
+            classList={{ active: active() }}
+            href={pathOf(href())}
+            aria-current={active() ? "page" : undefined}
+            ref={(el) => el.setAttribute("noscroll", "")}
+            onClick={() => arm("fade")}
+          >
+            {inner()}
+          </a>
+        )}
+      </Show>
+    </li>
   );
 }
 
@@ -235,12 +289,17 @@ export function ReaderToc(props: {
   current: () => string | null;
 }) {
   return (
-    <nav class="rtoc" aria-label="Mục lục">
-      <For each={props.outline.children ?? []}>
-        {(child) => (
-          <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} current={props.current} />
-        )}
-      </For>
+    <nav
+      class="rtoc menu menu-sm w-full min-h-0 flex-1 overflow-y-auto p-2 [--menu-active-bg:color-mix(in_oklab,var(--color-primary)_14%,transparent)] [--menu-active-fg:var(--color-ink)]"
+      aria-label="Mục lục"
+    >
+      <ul class="w-full whitespace-normal">
+        <For each={props.outline.children ?? []}>
+          {(child) => (
+            <ReaderNode node={child} active={props.active} hrefOf={props.hrefOf} current={props.current} />
+          )}
+        </For>
+      </ul>
     </nav>
   );
 }

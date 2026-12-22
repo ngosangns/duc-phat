@@ -24,23 +24,37 @@ function Crumbs(props: { view: VolumeView }) {
     return map;
   };
   return (
-    <nav class="crumb">
-      <AppLink href="/">Kệ sách</AppLink>
-      <For each={crumbParts(node().route)}>
-        {(part) => {
-          const id = part.split("/").pop() ?? part;
-          const label = labels()[id] ?? id;
-          const here = () => part === node().route;
-          return (
-            <>
-              <span aria-hidden="true"> · </span>
-              <Show when={here()} fallback={<AppLink href={pathOf(part)}>{label}</AppLink>}>
-                <span class="here">{label}</span>
-              </Show>
-            </>
-          );
-        }}
-      </For>
+    <nav class="crumb breadcrumbs text-sm text-muted" aria-label="Vị trí">
+      <ul>
+        <li>
+          <AppLink class="inline-flex min-h-11 items-center hover:text-primary" href="/">
+            Kệ sách
+          </AppLink>
+        </li>
+        <For each={crumbParts(node().route)}>
+          {(part) => {
+            const id = part.split("/").pop() ?? part;
+            const label = labels()[id] ?? id;
+            const here = () => part === node().route;
+            return (
+              <li>
+                <Show
+                  when={here()}
+                  fallback={
+                    <AppLink class="inline-flex min-h-11 items-center hover:text-primary" href={pathOf(part)}>
+                      {label}
+                    </AppLink>
+                  }
+                >
+                  <span class="here inline-flex min-h-11 items-center font-medium text-ink" aria-current="page">
+                    {label}
+                  </span>
+                </Show>
+              </li>
+            );
+          }}
+        </For>
+      </ul>
     </nav>
   );
 }
@@ -67,17 +81,21 @@ export function Volume(props: { view: VolumeView }) {
   return (
     <>
       <TopBar brand={app.catalog.title} sub={props.view.col.title} />
-      <main class="wrap toc-page" ref={pane}>
+      <main class="wrap toc-page mx-auto w-full max-w-3xl px-4 pb-20 pt-6 md:px-6" ref={pane}>
         <Crumbs view={props.view} />
-        <header class="toc-head">
-          <h1>{props.view.shown.title || props.view.vol.title}</h1>
+        <header class="toc-head mt-4">
+          <h1 class="font-serif text-3xl font-semibold tracking-tight md:text-4xl">
+            {props.view.shown.title || props.view.vol.title}
+          </h1>
           <Show when={props.view.shown.pali}>
-            <p class="pali">{props.view.shown.pali}</p>
+            <p class="pali mt-1 font-serif italic text-muted">{props.view.shown.pali}</p>
           </Show>
-          <p class="toc-meta">{countLeaves(props.view.shown)} mục</p>
+          <p class="toc-meta mt-2 text-xs font-semibold uppercase tracking-[0.08em] text-muted">
+            {countLeaves(props.view.shown)} mục
+          </p>
         </header>
         <input
-          class="filter"
+          class="filter input input-bordered my-4 min-h-11 w-full rounded-full px-4 text-base"
           type="search"
           placeholder="Lọc tên kinh trong tập này…"
           aria-label="Lọc mục lục"

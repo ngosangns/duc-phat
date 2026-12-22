@@ -72,8 +72,8 @@ function url(route: string): string {
   return route ? `${SITE}/${route}` : `${SITE}/`;
 }
 
-function link(route: string, label: string): string {
-  return `<a href="/${esc(route)}">${esc(label)}</a>`;
+function link(route: string, label: string, cls = ""): string {
+  return `<a${cls ? ` class="${cls}"` : ""} href="/${esc(route)}">${esc(label)}</a>`;
 }
 
 type Head = {
@@ -136,40 +136,53 @@ function crumbs(cat: Catalog, route: string): string {
   const parts = route.split("/").filter(Boolean);
   const col = findCollection(cat, parts[0]);
   const nodes = chain(cat, route);
-  const items = [`<a href="/">Kệ sách</a>`];
-  if (col) items.push(`<span>${esc(col.title)}</span>`);
+  const items = [`<li><a class="inline-flex min-h-11 items-center" href="/">Kệ sách</a></li>`];
+  if (col) items.push(`<li><span class="inline-flex min-h-11 items-center">${esc(col.title)}</span></li>`);
   const paths = crumbParts(route);
   nodes.forEach((node, i) => {
     const label = esc(displayTitle(node) || node.title);
-    items.push(i === nodes.length - 1 ? `<span>${label}</span>` : `<a href="/${esc(paths[i + 1])}">${label}</a>`);
+    items.push(
+      i === nodes.length - 1
+        ? `<li><span class="inline-flex min-h-11 items-center" aria-current="page">${label}</span></li>`
+        : `<li><a class="inline-flex min-h-11 items-center" href="/${esc(paths[i + 1])}">${label}</a></li>`,
+    );
   });
-  return `<nav class="crumb" aria-label="Vị trí">${items.join(" · ")}</nav>`;
+  return `<nav class="crumb breadcrumbs text-sm text-muted" aria-label="Vị trí"><ul>${items.join("")}</ul></nav>`;
 }
 
-function tree(node: CatNode): string {
+function tree(node: CatNode, root = false): string {
   const kids = node.children ?? [];
   if (!kids.length) return "";
   const items = kids.map((kid) => {
     const label = esc(displayTitle(kid) || kid.title);
     return `<li><a href="/${esc(kid.route)}">${label}</a>${tree(kid)}</li>`;
   });
-  return `<ul>${items.join("")}</ul>`;
+  const cls = root
+    ? ' class="menu menu-sm w-full whitespace-normal rounded-box border border-base-300 bg-base-100 p-2"'
+    : ' class="whitespace-normal"';
+  return `<ul${cls}>${items.join("")}</ul>`;
 }
 
 function chrome(): string {
-  return `<header><a href="/">Thư viện Kinh điển</a></header>`;
+  return `<header class="navbar sticky top-0 z-30 border-b border-rule bg-paper/90 px-4 backdrop-blur-md"><a class="font-serif text-[1.05rem]" href="/">Thư viện Kinh điển</a></header>`;
 }
 
 function readerBody(cat: Catalog, view: ReaderView, fragment: string): string {
   const route = view.node.route;
   const frame = readingFrame(cat, view.col, view.vol, view.node, false);
+  const tabClass =
+    "flex min-h-11 shrink-0 items-center justify-center rounded-full border border-rule bg-base-100/80 px-3 py-2 text-center text-[0.78rem] leading-tight text-muted";
   const tabs = EDITIONS.map((id) => {
     const dest = id === view.col.id ? route : parallelEdition(cat, view.node, view.vol.id, id);
-    return dest ? link(dest, EDITION_LABEL[id]) : "";
+    return dest ? link(dest, EDITION_LABEL[id], tabClass) : "";
   }).filter(Boolean);
-  tabs.push(link(`note/${route}`, "Giải nghĩa"));
+  tabs.push(link(`note/${route}`, "Giải nghĩa", tabClass));
+  const hopClass =
+    "flex min-h-11 min-w-0 flex-1 items-center px-2 py-2 text-sm leading-snug [overflow-wrap:anywhere]";
   const hop = (rel: string, h: { href: string; title: string } | undefined, arrow: string) =>
-    h ? `<a rel="${rel}" href="/${esc(h.href)}">${rel === "prev" ? `${arrow} ${esc(h.title)}` : `${esc(h.title)} ${arrow}`}</a>` : "";
+    h
+      ? `<a class="${hopClass}${rel === "next" ? " justify-end text-right" : ""}" rel="${rel}" href="/${esc(h.href)}">${rel === "prev" ? `${arrow} ${esc(h.title)}` : `${esc(h.title)} ${arrow}`}</a>`
+      : "";
   const lang = view.col.id === "pali" ? ' lang="pi"' : "";
   const heading = /<h1[\s>]/i.test(fragment)
     ? ""
@@ -177,10 +190,10 @@ function readerBody(cat: Catalog, view: ReaderView, fragment: string): string {
   return [
     chrome(),
     crumbs(cat, route),
-    `<nav class="edition-tabs" aria-label="Bản đọc">${tabs.join(" ")}</nav>`,
+    `<nav class="edition-tabs flex flex-wrap gap-2 px-4 py-3" aria-label="Bản đọc">${tabs.join(" ")}</nav>`,
     `<p class="edition-note"><strong>${esc(EDITION_SHORT[view.col.id] ?? "")}.</strong> ${esc(EDITION_NOTE[view.col.id] ?? "")}</p>`,
     `<article class="paper sutta" id="sutta"${lang}><div class="sutta-body">${heading}${SUTTA_OPEN}${fragment}${SUTTA_CLOSE}</div></article>`,
-    `<nav class="nav-sutta">${hop("prev", frame.prev, "←")} <span class="pos">${esc(frame.pos)}</span> ${hop("next", frame.next, "→")}</nav>`,
+    `<nav class="nav-sutta sticky bottom-0 flex items-center justify-between gap-2 border-t border-rule bg-paper/90 px-4 py-2 backdrop-blur-md">${hop("prev", frame.prev, "←")} <span class="pos hidden shrink-0 text-xs text-muted md:block">${esc(frame.pos)}</span> ${hop("next", frame.next, "→")}</nav>`,
   ].join("\n");
 }
 
@@ -195,12 +208,7 @@ function volumeBody(cat: Catalog, view: VolumeView): string {
     .filter(Boolean);
   return [
     chrome(),
-    crumbs(cat, node.route),
-    others.length
-      ? `<nav class="edition-tabs" aria-label="Bản khác">${EDITION_LABEL[view.col.id]}: ${others.join(" ")}</nav>`
-      : "",
-    `<p class="edition-note">${esc(EDITION_NOTE[view.col.id] ?? "")}</p>`,
-    `<main class="wrap toc-page"><header class="toc-head"><h1>${esc(title)}</h1>${node.pali ? `<p class="pali">${esc(node.pali)}</p>` : ""}<p class="toc-meta">${countLeaves(node)} mục</p></header>${tree(node)}</main>`,
+    `<main class="wrap toc-page mx-auto w-full max-w-3xl px-4 pb-20 pt-6 [&_h1]:font-serif [&_h1]:text-3xl [&_h1]:font-semibold [&_h1]:tracking-tight [&_.pali]:mt-1 [&_.pali]:font-serif [&_.pali]:italic [&_.pali]:text-muted [&_.toc-meta]:mt-2 [&_.toc-meta]:text-xs [&_.toc-meta]:font-semibold [&_.toc-meta]:uppercase [&_.toc-meta]:tracking-[0.08em] [&_.toc-meta]:text-muted">${crumbs(cat, node.route)}${others.length ? `<nav class="edition-tabs flex flex-wrap gap-2 py-3" aria-label="Bản khác">${EDITION_LABEL[view.col.id]}: ${others.join(" ")}</nav>` : ""}<p class="edition-note">${esc(EDITION_NOTE[view.col.id] ?? "")}</p><header class="toc-head mt-4"><h1>${esc(title)}</h1>${node.pali ? `<p class="pali">${esc(node.pali)}</p>` : ""}<p class="toc-meta">${countLeaves(node)} mục</p></header>${tree(node, true)}</main>`,
   ].join("\n");
 }
 
@@ -209,11 +217,11 @@ function homeBody(cat: Catalog): string {
     .filter((c) => EDITIONS.includes(c.id as Edition))
     .map(
       (col) =>
-        `<section><h2>${esc(col.title)}</h2><p>${esc(col.blurb)}</p><ul>${col.volumes
-          .map((vol) => `<li>${link(vol.route, displayTitle(vol) || vol.title)} <span>(${countLeaves(vol)} mục)</span></li>`)
+        `<section class="mt-6 rounded-box border border-base-300 bg-base-100 p-4"><h2>${esc(col.title)}</h2><p>${esc(col.blurb)}</p><ul class="menu menu-sm mt-2 w-full p-0">${col.volumes
+          .map((vol) => `<li>${link(vol.route, displayTitle(vol) || vol.title)} <span class="text-xs text-muted">(${countLeaves(vol)} mục)</span></li>`)
           .join("")}</ul></section>`,
     );
-  return `${chrome()}\n<main class="wrap"><h1>${esc(cat.title)}</h1><p>${esc(cat.subtitle)}</p>${cols.join("")}</main>`;
+  return `${chrome()}\n<main class="wrap mx-auto w-full max-w-4xl px-4 py-8 [&_h1]:font-serif [&_h1]:text-3xl [&_h1]:font-semibold [&_h2]:mt-1 [&_h2]:font-serif [&_h2]:text-xl [&_h2]:font-semibold [&_p]:mt-1 [&_p]:text-sm [&_p]:text-muted"><h1>${esc(cat.title)}</h1><p>${esc(cat.subtitle)}</p>${cols.join("")}</main>`;
 }
 
 export const NOT_FOUND_HTML = `<!DOCTYPE html>

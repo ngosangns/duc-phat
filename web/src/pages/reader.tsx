@@ -204,7 +204,7 @@ export function Reader(props: { view: ReaderView }) {
       app.tocOpen,
       (open, wasOpen) => {
         if (open || !wasOpen) return;
-        if (!window.matchMedia("(max-width: 860px)").matches) return;
+        if (!window.matchMedia("(max-width: 1024px)").matches) return;
         const focused = document.activeElement;
         const drawer = document.getElementById("reader-toc");
         if (!focused || !drawer?.contains(focused)) return;
@@ -224,7 +224,7 @@ export function Reader(props: { view: ReaderView }) {
     setReady(false);
     setSession({ route: view.node.route, title: displayTitle(view.node), root, ready: false });
     const first = !el.dataset.live;
-    if (first && !view.commentary) el.innerHTML = `<p class="loading">Đang mở sách…</p>`;
+    if (first && !view.commentary) el.innerHTML = `<p class="p-8 text-center text-muted">Đang mở sách…</p>`;
     const htmlPromise = view.commentary ? Promise.resolve(NOTE_HTML) : loadSutta(view.node.route, view.node.path ?? "");
     if (!first && motionOk()) {
       anim = el.animate(outFrames(dir), { duration: 150, easing: "ease", fill: "forwards" });
@@ -237,7 +237,7 @@ export function Reader(props: { view: ReaderView }) {
     } catch (err) {
       if (job !== token) return;
       const title = displayTitle(view.node) || view.node.title;
-      el.innerHTML = `<h1 class="sr-only">${escapeHtml(title)}</h1><p class="err">${escapeHtml((err as Error).message)}</p>`;
+      el.innerHTML = `<h1 class="sr-only">${escapeHtml(title)}</h1><p class="mx-auto max-w-xl p-12 text-center text-muted">${escapeHtml((err as Error).message)}</p>`;
       setSession(null);
       return;
     }
@@ -289,16 +289,29 @@ export function Reader(props: { view: ReaderView }) {
         marked={marked()}
         onMark={toggleMark}
       />
-      <div class="reader" classList={{ "toc-open": app.tocOpen() }}>
+      <div
+        class="reader grid min-h-[calc(100dvh-var(--top-h,3.5rem))] lg:grid-cols-[minmax(16rem,22rem)_minmax(0,1fr)]"
+        classList={{ "toc-open": app.tocOpen() }}
+      >
         <button
-          class="toc-scrim"
+          class={`toc-scrim fixed inset-x-0 bottom-0 top-[var(--top-h,3.5rem)] z-20 cursor-pointer border-0 bg-ink/30 transition-opacity duration-300 lg:hidden ${
+            app.tocOpen() ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
+          }`}
           type="button"
           tabindex={-1}
           aria-label="Đóng mục lục"
           onClick={() => app.setTocOpen(false)}
         />
-        <aside class="reader-toc" classList={{ open: app.tocOpen() }} id="reader-toc">
-          <p class="rtoc-kicker">Mục lục</p>
+        <aside
+          class={`reader-toc fixed bottom-0 right-0 top-[var(--top-h,3.5rem)] z-30 flex w-[min(22rem,86vw)] flex-col overflow-hidden border-l border-rule bg-paper shadow-2xl transition-[transform,visibility] duration-300 lg:sticky lg:top-[var(--top-h,3.5rem)] lg:z-auto lg:h-[calc(100dvh-var(--top-h,3.5rem))] lg:w-auto lg:translate-x-0 lg:visible lg:border-l-0 lg:border-r lg:bg-base-200/40 lg:shadow-none ${
+            app.tocOpen() ? "visible translate-x-0" : "invisible translate-x-full"
+          }`}
+          classList={{ open: app.tocOpen() }}
+          id="reader-toc"
+        >
+          <p class="rtoc-kicker px-4 pb-1 pt-4 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-muted">
+            Mục lục
+          </p>
           <ReaderToc
             outline={frame().outline}
             active={() => frame().here}
@@ -306,11 +319,11 @@ export function Reader(props: { view: ReaderView }) {
             current={() => frame().current}
           />
         </aside>
-        <div class="reader-main">
-          <div class="reading-row">
+        <div class="reader-main min-w-0">
+          <div class="reading-row lg:mx-auto lg:mt-5 lg:grid lg:w-[min(52rem,calc(100%-1.5rem))] lg:grid-cols-[8.6rem_minmax(0,1fr)] lg:items-start lg:gap-4">
             <EditionTabs view={props.view} />
             <article
-              class="paper sutta"
+              class="paper sutta mb-20 mt-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
               classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
               id="sutta"
               role="tabpanel"
@@ -322,18 +335,28 @@ export function Reader(props: { view: ReaderView }) {
               <div class="sutta-body" ref={body} />
             </article>
           </div>
-          <nav class="nav-sutta">
+          <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t border-rule bg-paper/90 px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur-md">
             <Show when={frame().prev} fallback={<span />}>
               {(hop) => (
-                <AppLink href={pathOf(hop().href)} rel="prev" onClick={() => arm("back")}>
+                <AppLink
+                  class="flex min-h-11 min-w-0 flex-1 items-center justify-start rounded-lg px-2 py-2 text-left text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
+                  href={pathOf(hop().href)}
+                  rel="prev"
+                  onClick={() => arm("back")}
+                >
                   ← {hop().title}
                 </AppLink>
               )}
             </Show>
-            <span class="pos">{frame().pos}</span>
+            <span class="pos hidden shrink-0 text-xs text-muted md:block">{frame().pos}</span>
             <Show when={frame().next} fallback={<span />}>
               {(hop) => (
-                <AppLink href={pathOf(hop().href)} rel="next" onClick={() => arm("forward")}>
+                <AppLink
+                  class="flex min-h-11 min-w-0 flex-1 items-center justify-end rounded-lg px-2 py-2 text-right text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
+                  href={pathOf(hop().href)}
+                  rel="next"
+                  onClick={() => arm("forward")}
+                >
                   {hop().title} →
                 </AppLink>
               )}
@@ -387,7 +410,7 @@ function EditionTabs(props: { view: ReaderView }) {
   };
   return (
     <nav
-      class="edition-tabs"
+      class="edition-tabs sticky top-[var(--top-h,3.5rem)] z-20 flex flex-row gap-1.5 overflow-x-auto bg-paper/90 px-2 py-2 backdrop-blur-md lg:top-[calc(var(--top-h,3.5rem)+1.2rem)] lg:z-auto lg:flex-col lg:overflow-visible lg:bg-transparent lg:p-0 lg:backdrop-blur-none"
       role="tablist"
       aria-label="Phiên bản"
       ref={nav}
@@ -402,7 +425,13 @@ function EditionTabs(props: { view: ReaderView }) {
             <Show
               when={href()}
               fallback={
-                <span class="is-missing" role="tab" aria-selected="false" aria-disabled="true" tabindex={-1}>
+                <span
+                  class="is-missing flex min-h-11 shrink-0 items-center justify-center rounded-full border border-rule bg-base-100/80 px-3 py-2 text-center text-[0.78rem] leading-tight text-muted opacity-40 lg:w-full lg:shrink lg:justify-start lg:rounded-xl lg:text-left"
+                  role="tab"
+                  aria-selected="false"
+                  aria-disabled="true"
+                  tabindex={-1}
+                >
                   {label}
                 </span>
               }
@@ -410,6 +439,7 @@ function EditionTabs(props: { view: ReaderView }) {
               {(dest) => (
                 <a
                   id={tabId(id)}
+                  class="flex min-h-11 shrink-0 items-center justify-center rounded-full border border-rule bg-base-100/80 px-3 py-2 text-center text-[0.78rem] leading-tight text-muted transition hover:border-primary hover:text-ink aria-selected:border-primary aria-selected:bg-primary/15 aria-selected:text-ink lg:w-full lg:shrink lg:justify-start lg:rounded-xl lg:text-left"
                   href={pathOf(dest())}
                   role="tab"
                   aria-selected={selected(id) ? "true" : "false"}

@@ -31,5 +31,5 @@ loadCatalog()
     );
   })
   .catch((err: Error) => {
-    root.innerHTML = `<p class="err">${escapeHtml(err.message)} Hãy chạy <code>python3 scripts/build-web.py</code>.</p>`;
+    root.innerHTML = `<p class="mx-auto max-w-xl p-12 text-center text-muted">${escapeHtml(err.message)} Hãy chạy <code>python3 scripts/build-web.py</code>.</p>`;
   });

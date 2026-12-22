@@ -20,7 +20,7 @@ const AppContext = createContext<AppState>();
 export function applySettings(settings: Settings): void {
   document.documentElement.dataset.theme = settings.theme;
   document.documentElement.style.setProperty("--font-size", `${settings.fontSize}rem`);
-  const themeColor = settings.theme === "night" ? "#1b1814" : settings.theme === "sepia" ? "#ead7b2" : "#f3ead6";
+  const themeColor = settings.theme === "night" ? "#1b1814" : settings.theme === "sepia" ? "#ecd9b4" : "#f5ecd8";
   document.querySelector('meta[name="theme-color"]')?.setAttribute("content", themeColor);
 }
 
@@ -57,7 +57,7 @@ export function AppProvider(props: ParentProps<{ catalog: Catalog }>) {
   };
   createEffect(() => applySettings(settings()));
   createEffect(() => {
-    document.body.classList.toggle("toc-lock", tocOpen());
+    document.body.classList.toggle("overflow-hidden", tocOpen());
   });
   return <AppContext.Provider value={api}>{props.children}</AppContext.Provider>;
 }
