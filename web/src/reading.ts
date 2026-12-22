@@ -1,6 +1,5 @@
 import { displayTitle, leaves } from "./catalog";
-import { canonRoutesFor, isFrontMatter, parallelEdition, type Edition } from "./editions";
-import { sharedVolume } from "./resolve";
+import { editionVolume, isFrontMatter, type Edition } from "./editions";
 import type { Catalog, CatNode, Collection } from "./types";
 
 export type Hop = { href: string; title: string };
@@ -18,25 +17,17 @@ export function readingFrame(
   commentary: boolean,
 ) {
   const edition: Edition = col.id === "vn" || col.id === "pali" ? col.id : "new";
-  const outline = sharedVolume(cat, vol.id) ?? vol;
+  // Each edition lists its own pages, so grouped pages never collapse several
+  // sidebar rows onto one route and every row links to a distinct page.
+  const outline = editionVolume(cat, col.id, vol.id) ?? vol;
   const reading = leaves(outline).filter((leaf) => leaf.path && !isFrontMatter(leaf));
-  const here = new Set(canonRoutesFor(cat, node.route));
-  const matched = reading.flatMap((leaf, i) => (here.has(leaf.route) ? [i] : []));
-  const textOf = (leaf: CatNode): string | null =>
-    edition === "new" ? leaf.route : parallelEdition(cat, leaf, vol.id, edition);
-  const hrefOf = (leaf: CatNode): string | null => {
-    const dest = textOf(leaf);
-    if (!dest) return null;
-    return commentary ? `note/${dest}` : dest;
-  };
+  const matched = reading.flatMap((leaf, i) => (leaf.route === node.route ? [i] : []));
+  const here = new Set(matched.length ? [node.route] : []);
+  const hrefOf = (leaf: CatNode): string | null => (commentary ? `note/${leaf.route}` : leaf.route);
   let prev: Hop | undefined;
   let next: Hop | undefined;
   let pos: string;
-  // Several canon suttas can share one collected/Pali page. Mark only the
-  // first outline leaf that links to the current page, so one sidebar row is current.
-  const currentHref = commentary ? `note/${node.route}` : node.route;
-  const linked = reading.filter((leaf) => hrefOf(leaf) === currentHref);
-  const current = (linked.find((leaf) => here.has(leaf.route)) ?? linked[0])?.route ?? null;
+  const current = matched.length ? node.route : null;
   if (matched.length) {
     const lo = matched[0];
     const hi = matched[matched.length - 1];
@@ -44,8 +35,8 @@ export function readingFrame(
     const step = (dir: number): Hop | undefined => {
       const start = dir < 0 ? lo : hi;
       for (let i = start + dir; i >= 0 && i < reading.length; i += dir) {
-        const dest = textOf(reading[i]);
-        if (!dest || dest === node.route) continue;
+        const dest = reading[i].route;
+        if (dest === node.route) continue;
         return { href: commentary ? `note/${dest}` : dest, title: shortTitle(reading[i]) };
       }
       return undefined;

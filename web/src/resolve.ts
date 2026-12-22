@@ -1,5 +1,5 @@
 import { findByRoute, findCollection, findVolume, displayTitle } from "./catalog";
-import { canonVolume, collapseEcho, type Edition } from "./editions";
+import { collapseEcho, editionVolume, type Edition } from "./editions";
 import type { Catalog, CatNode, Collection } from "./types";
 
 export type VolumeView = {
@@ -37,7 +37,7 @@ export function sharedVolume(cat: Catalog, nikaya: string): CatNode | null {
     map = new Map();
     canonCache.set(cat, map);
   }
-  if (!map.has(nikaya)) map.set(nikaya, canonVolume(cat, nikaya));
+  if (!map.has(nikaya)) map.set(nikaya, editionVolume(cat, "new", nikaya));
   return map.get(nikaya) ?? null;
 }
 

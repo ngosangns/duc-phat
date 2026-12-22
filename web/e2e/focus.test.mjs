@@ -411,3 +411,113 @@ test("comments mount the native giscusflare module instead of an iframe", async 
     await page.close();
   }
 });
+
+function visibleSidebarLinks(page) {
+  return page.evaluate(() =>
+    [...document.querySelectorAll("#reader-toc .rtoc a")]
+      .filter((el) => {
+        const rect = el.getBoundingClientRect();
+        return rect.width > 0 && rect.height > 0;
+      })
+      .map((el) => ({
+        href: el.getAttribute("href"),
+        text: el.textContent.replace(/\s+/g, " ").trim(),
+      })),
+  );
+}
+
+async function pickSecondSidebarItem(page) {
+  const path = await page.evaluate(() => location.pathname);
+  const links = await visibleSidebarLinks(page);
+  assert.ok(links.length >= 3, "sidebar has at least three visible items");
+  const target = links[1];
+  assert.ok(target.href, "second sidebar item links to a page");
+  assert.notEqual(target.href, path, "second sidebar item points at its own page, not the current page");
+  const before = await page.evaluate(() => ({
+    title: document.title,
+    heading: document.querySelector("#sutta h1")?.textContent.trim(),
+  }));
+  await page.locator(`#reader-toc .rtoc a[href="${target.href}"]`).first().click();
+  await waitPath(page, target.href);
+  await page.waitForFunction(
+    ([href, oldHeading]) => {
+      const active = [...document.querySelectorAll('#reader-toc .rtoc a[aria-current="page"]')];
+      const heading = document.querySelector("#sutta h1")?.textContent.trim();
+      return active.length === 1 && active[0]?.getAttribute("href") === href && !!heading && heading !== oldHeading;
+    },
+    [target.href, before.heading],
+  );
+  const state = await tabState(page);
+  const after = await page.evaluate(() => ({
+    title: document.title,
+    heading: document.querySelector("#sutta h1")?.textContent.trim(),
+  }));
+  assert.notEqual(after.title, before.title, "page title changes with the selected sidebar item");
+  assert.notEqual(after.heading, before.heading, "article heading changes with the selected sidebar item");
+  assert.deepEqual(state.sideActive.map((el) => el.href), [target.href]);
+  assert.deepEqual(state.sideCurrent.map((el) => el.href), [target.href]);
+  assert.equal(state.focus?.tag !== "BODY", true, "sidebar click does not drop focus to body");
+}
+
+test("grouped Pali edition page keeps an own-page sidebar and selects another item", async () => {
+  const page = await open("/new/an/ekakanipata/1/an-1-5");
+  try {
+    await page.locator('.edition-tabs [role="tab"]', { hasText: "Tiếng Pali gốc" }).click();
+    await waitPath(page, "/pali/an/ekakanipata/1");
+    let state = await tabState(page);
+    assert.deepEqual(state.selected, ["Tiếng Pali gốc"]);
+    assert.deepEqual(state.sideActive.map((el) => el.href), ["/pali/an/ekakanipata/1"]);
+    assert.deepEqual(state.sideCurrent.map((el) => el.href), ["/pali/an/ekakanipata/1"]);
+    await pickSecondSidebarItem(page);
+    state = await tabState(page);
+    assert.deepEqual(state.selected, ["Tiếng Pali gốc"]);
+  } finally {
+    await page.close();
+  }
+});
+
+test("grouped collected edition page keeps an own-page sidebar and selects another item", async () => {
+  const page = await open("/new/an/ekakanipata/1/an-1-5");
+  try {
+    await page.locator('.edition-tabs [role="tab"]', { hasText: "Bản dịch sưu tầm" }).click();
+    await waitPath(page, "/vn/an/chuong-i-chuong-mot-phap/i");
+    let state = await tabState(page);
+    assert.deepEqual(state.selected, ["Bản dịch sưu tầm"]);
+    assert.deepEqual(state.sideActive.map((el) => el.href), ["/vn/an/chuong-i-chuong-mot-phap/i"]);
+    assert.deepEqual(state.sideCurrent.map((el) => el.href), ["/vn/an/chuong-i-chuong-mot-phap/i"]);
+    await pickSecondSidebarItem(page);
+    state = await tabState(page);
+    assert.deepEqual(state.selected, ["Bản dịch sưu tầm"]);
+  } finally {
+    await page.close();
+  }
+});
+
+test("commentary tab keeps its sidebar items clickable and marks the chosen item", async () => {
+  const page = await open("/new/an/ekakanipata/1/an-1-5");
+  try {
+    await page.locator('.edition-tabs [role="tab"]', { hasText: "Giải nghĩa" }).click();
+    await waitPath(page, "/note/new/an/ekakanipata/1/an-1-5");
+    let state = await tabState(page);
+    assert.deepEqual(state.selected, ["Giải nghĩa"]);
+    assert.deepEqual(state.sideActive.map((el) => el.href), ["/note/new/an/ekakanipata/1/an-1-5"]);
+    assert.deepEqual(state.sideCurrent.map((el) => el.href), ["/note/new/an/ekakanipata/1/an-1-5"]);
+    const path = await page.evaluate(() => location.pathname);
+    const links = await visibleSidebarLinks(page);
+    assert.ok(links.length >= 3);
+    assert.notEqual(links[1].href, path);
+    const beforeTitle = await page.evaluate(() => document.title);
+    await page.locator(`#reader-toc .rtoc a[href="${links[1].href}"]`).first().click();
+    await waitPath(page, links[1].href);
+    await page.waitForFunction(
+      ([href, oldTitle]) => location.pathname === href && document.title !== oldTitle,
+      [links[1].href, beforeTitle],
+    );
+    state = await tabState(page);
+    assert.deepEqual(state.selected, ["Giải nghĩa"]);
+    assert.deepEqual(state.sideActive.map((el) => el.href), [links[1].href]);
+    assert.deepEqual(state.sideCurrent.map((el) => el.href), [links[1].href]);
+  } finally {
+    await page.close();
+  }
+});

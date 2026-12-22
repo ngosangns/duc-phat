@@ -939,13 +939,24 @@ function pruneFront(node: CatNode): CatNode | null {
   return { ...node, children: next, leafCount: undefined };
 }
 
-/** Independent outline in canon order, without book introductions. Shared by every edition. */
-export function canonVolume(cat: Catalog, nikaya: string): CatNode | null {
-  const vol = cat.collections.find((col) => col.id === "new")?.volumes.find((item) => item.id === nikaya);
-  if (!vol) return null;
-  const children = canonOrder(nikaya, vol.children ?? [])
-    .map(pruneFront)
-    .filter((child): child is CatNode => child !== null)
-    .map(collapseEcho);
-  return { ...vol, children, leafCount: undefined };
+const outlineCache = new WeakMap<Catalog, Map<string, CatNode>>();
+
+/** One edition's own volume outline in canon order, without book introductions. */
+export function editionVolume(cat: Catalog, collection: string, nikaya: string): CatNode | null {
+  let map = outlineCache.get(cat);
+  if (!map) {
+    map = new Map();
+    outlineCache.set(cat, map);
+  }
+  const key = `${collection}/${nikaya}`;
+  if (!map.has(key)) {
+    const vol = cat.collections.find((col) => col.id === collection)?.volumes.find((item) => item.id === nikaya);
+    if (!vol) return null;
+    const children = canonOrder(nikaya, vol.children ?? [])
+      .map(pruneFront)
+      .filter((child): child is CatNode => child !== null)
+      .map(collapseEcho);
+    map.set(key, { ...vol, children, leafCount: undefined });
+  }
+  return map.get(key) ?? null;
 }
