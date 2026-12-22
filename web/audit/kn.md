@@ -20,13 +20,13 @@ Số trong bảng là số mục được công cụ nhận diện, theo thứ t
 | Sở Hạnh Tạng | 35/3 | 35/35 |
 | Tổng | 531/319 | 500/500 |
 
-Báo cáo máy ban đầu có 1.404 mục cảnh báo, sau còn 3 cảnh báo thiếu liên kết (bảy chuyện Thiên Cung và hai bộ không có bản sưu tầm trong tuyển tập); các cảnh báo không phải 1.404 lỗi độc lập vì một nguyên nhân có thể tạo nhiều cảnh báo. Sai lệch mục lục về số mục/tên/cấu trúc còn 0 sau khi tính các dị bản có nguồn nêu bên dưới.
+Báo cáo máy ban đầu có 1.404 mục cảnh báo, sau còn 2 cảnh báo thiếu liên kết (Phật Sử và Sở Hạnh Tạng không có bản sưu tầm trong tuyển tập); các cảnh báo không phải 1.404 lỗi độc lập vì một nguyên nhân có thể tạo nhiều cảnh báo. Sai lệch mục lục về số mục/tên/cấu trúc còn 0 sau khi tính các dị bản có nguồn nêu bên dưới.
 
 Trong 84 mẫu, 37 mẫu có ít nhất một chỗ nội dung đã sửa (ít nhất 37 chỗ; nhiều mẫu có nhiều chỗ), 20 mẫu khớp ở phần được đọc, 27 mẫu còn nghi vấn; đây là số mẫu, không phải số lỗi độc lập. Ngoài ra có 35 dòng sửa chính tả Pāli được liệt kê trong bảng riêng, một số dòng ghi cùng một lỗi ở nhiều nơi. Các nghi vấn gồm dị bản, khác cách hiểu và thiếu bản sưu tầm; xem từng mục trong bảng kết quả.
 
 Hai nhan đề Itivuttaka 35–36 `Paṭhamanakuhana` và `Dutiyanakuhana` là tên trong [VRI, Itivuttaka](https://github.com/sarbanandabhikkhu/tipitaka-xml/blob/main/cscd/s0504m.mul1.xml); SuttaCentral dùng `Paṭhamajananakuhana` và `Dutiyajananakuhana`. Cariyāpiṭaka 16 được VRI gọi là [`Rururājacariyā`](https://github.com/sarbanandabhikkhu/tipitaka-xml/blob/main/cscd/s0512m.mul1.xml), SuttaCentral gọi `Rurumigarājacariya`. Pháp Cú được so theo tên phẩm (heading trước tên tích), thay vì nhầm tên tích đầu phẩm với tên phẩm.
 
-Tuyển tập tiếng Việt lưu tại `kinh/kinh-tieng-viet-suu-tam/kinh-tieu-bo-tuyen-tap-7-phan.typ` gồm bản dịch và lời giải Trần Phương Lan cho Chuyện Thiên Cung và Chuyện Ngạ Quỷ, dẫn nguồn [Budsas, tập 2](https://budsas.net/uni/u-kinh-tieubo2/tb2-00.htm). Công đoạn dựng đánh dấu các chuyện để liên kết, giữ nguyên tệp nguồn: 78/85 chuyện Thiên Cung có liên kết, 11–17 vắng trong tệp, 25–26 dùng chung một đoạn; 51/51 chuyện Ngạ Quỷ có liên kết. Tập tuyển này không có Phật Sử và Sở Hạnh Tạng. Các mục chưa có nguồn không được bổ sung bản dịch.
+Tuyển tập tiếng Việt lưu tại `kinh/kinh-tieng-viet-suu-tam/kinh-tieu-bo-tuyen-tap-7-phan.typ` gồm bản dịch và lời giải Trần Phương Lan cho Chuyện Thiên Cung và Chuyện Ngạ Quỷ, dẫn nguồn [Budsas, tập 2](https://budsas.net/uni/u-kinh-tieubo2/tb2-00.htm). Công đoạn dựng đánh dấu các chuyện để liên kết: cả 85 chuyện Thiên Cung có liên kết (11–17 đã bổ sung), 25–26 dùng chung một đoạn nên có 84 mục; 51/51 chuyện Ngạ Quỷ có liên kết. Tập tuyển này không có Phật Sử và Sở Hạnh Tạng. Các mục chưa có nguồn không được bổ sung bản dịch.
 
 Bản Trần Phương Lan trong tuyển tập chứa cả phần chú giải, nên thông báo ở thẻ Giải nghĩa được sửa thành chưa có bản giải nghĩa *riêng*, tránh nói sai rằng trang đọc chỉ chứa lời kinh. Nội dung trong tuyển tập được giữ nguyên.
 

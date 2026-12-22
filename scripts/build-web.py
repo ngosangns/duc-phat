@@ -545,7 +545,7 @@ def mark_collected_kn(text: str) -> str:
             raise RuntimeError(f"Collected KN story headings changed: {seen}")
         return result
 
-    vv = mark(vv, list(range(1, 11)) + list(range(18, 26)) + list(range(27, 86)), True)
+    vv = mark(vv, list(range(1, 26)) + list(range(27, 86)), True)
     pv = mark(pv, list(range(1, 52)))
     return before + "\n=== Vimanavatthu\nPhẩm I :" + vv + "\n=== Petavatthu\nPhẩm I :" + pv
 

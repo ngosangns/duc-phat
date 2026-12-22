@@ -17,22 +17,26 @@ const volume = (ed) => catalog.collections.find(c => c.id === ed).volumes.find(v
 const all = Object.fromEntries(['new', 'pali', 'vn'].map(ed => [ed, [...walk(volume(ed))]]));
 const byRoute = new Map(Object.values(all).flat().map(n => [n.route, n]));
 
-test('collected Thiên Cung links preserve the missing stories and the combined 25–26', () => {
+test('collected Thiên Cung links every story and keeps the combined 25–26', () => {
   const book = all.new.filter(n => n.route.startsWith('new/kn/vimanavatthu/') && /^\d+\./.test(n.title));
   assert.equal(book.length, 85);
   assert.match(book.find(n => /^20\./.test(n.title)).title, /Cúng Nước Cơm/);
   const collected = all.vn.filter(n => /\/vimanavatthu\/\d+$/.test(n.route));
-  assert.equal(collected.length, 77);
+  assert.equal(collected.length, 84);
   for (const n of collected) assert.match(n.title, /\([^)]+\)/, `collected title ${n.route}`);
   assert.match(collected.find(n => /^71\./.test(n.title)).title, /Yavapàlaka-Vimàna/);
   const grouped = all.vn.find(n => n.route.endsWith('/vimanavatthu/25'));
   assert.match(grouped.title, /Suniddà/);
   assert.match(all.vn.find(n => n.route.endsWith('/vimanavatthu/20')).title, /Acàmadàyikà/);
+  for (const num of [11, 12, 13, 14, 15, 16, 17]) {
+    const found = collected.find(n => new RegExp(`^${num}\\.`).test(n.title));
+    assert.ok(found, `collected story ${num}`);
+    assert.match(found.title, /Vimàna/, `collected story ${num} title`);
+  }
   assert.deepEqual(canonRoutesFor(catalog, grouped.route).map(route => Number(byRoute.get(route).title.match(/^\d+/)[0])), [25, 26]);
   for (const n of book) {
     const num = Number(n.title.match(/^\d+/)[0]);
     const route = parallelEdition(catalog, n, 'kn', 'vn');
-    if (num >= 11 && num <= 17) { assert.equal(route, null, `story ${num} is absent from the source`); continue; }
     assert.ok(route, `story ${num} missing`);
     assert.equal(Number(byRoute.get(route).title.match(/^\d+/)[0]), num === 26 ? 25 : num, `story ${num}`);
     const back = parallelEdition(catalog, byRoute.get(route), 'kn', 'new');
