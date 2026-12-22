@@ -459,3 +459,37 @@ test("AN 4-11 repeated formulas keep corrected Pali terminology", async () => {
   assert.ok(eleven.includes("biết sự thỏa mãn"));
   assert.ok(!eleven.includes("chỗ uống"));
 });
+
+test("AN 4-11 nikamalabhi and anupada formulas match Pali and Sujato", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const four = read("catukkanipata-bon-phap.typ");
+  const five = read("pancakanipata-nam-phap.typ");
+  const six = read("chakkanipata-sau-phap.typ");
+  const seven = read("sattakanipata-bay-phap.typ");
+  const eight = read("atthakanipata-tam-phap.typ");
+  const nine = read("navakanipata-chin-phap.typ");
+  const ten = read("dasakanipata-muoi-phap.typ");
+  assert.ok(four.includes("không bỏ sót, không trì hoãn"));
+  assert.ok(!four.includes("không thiếu, không kéo dài"));
+  assert.ok(five.includes("tùy ý chứng được, không khó khăn, không mệt nhọc"));
+  assert.ok(five.includes("không thể tùy ý chứng được, không thể chứng được không khó khăn, không thể chứng được không mệt nhọc"));
+  assert.ok(!five.includes("không phí sức"));
+  assert.ok(six.includes("không thể tùy ý có được lạc xuất ly"));
+  assert.ok(!six.includes("không dễ dàng, không khó nhọc"));
+  assert.ok(seven.includes("tùy ý có được bốn thiền thuộc tăng thượng tâm"));
+  assert.ok(seven.includes("tùy ý có được bốn loại lương thực"));
+  assert.ok(!seven.includes("dễ dàng có được, không khó, không thiếu"));
+  assert.ok(!seven.includes("không thiếu bốn"));
+  assert.ok(eight.includes("không thể tùy ý chứng được bốn thiền"));
+  assert.ok(eight.includes("tùy ý chứng được bốn thiền"));
+  assert.ok(!eight.includes("không dễ dàng, không khó nhọc"));
+  assert.ok(!eight.includes("dễ dàng, không khó nhọc, không mệt sức"));
+  assert.ok(eight.includes("không thể tùy ý có được lạc xuất ly"));
+  assert.ok(nine.includes("tùy ý có được, không khó có được, không mệt nhọc"));
+  assert.ok(!nine.includes("dễ được, không khó được"));
+  assert.ok(ten.includes("không thể tùy ý chứng được bốn thiền"));
+  assert.ok(ten.includes("giải thoát nhờ không chấp thủ"));
+  assert.ok(ten.includes("Niết-bàn nhờ không chấp thủ"));
+  assert.ok(!ten.includes("không phí sức"));
+});

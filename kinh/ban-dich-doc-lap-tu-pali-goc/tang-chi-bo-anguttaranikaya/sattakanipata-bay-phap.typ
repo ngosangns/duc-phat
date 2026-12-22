@@ -1490,7 +1490,7 @@ bậc Có Mắt đã hoàn toàn Niết-bàn."
 
 === AN 7.67. Ví Dụ Thành Lũy (Nagaropamasuttaṃ)
 
-#super[1] "Này các thầy, khi thành biên thùy của vua được trang bị đầy đủ bảy vật phòng thành, và dễ dàng có được, không khó, không thiếu bốn loại lương thực, thành ấy được gọi là thành biên thùy của vua, kẻ thù bên ngoài, kẻ đối địch không làm gì được.
+#super[1] "Này các thầy, khi thành biên thùy của vua được trang bị đầy đủ bảy vật phòng thành, và tùy ý có được bốn loại lương thực, không khó khăn, không mệt nhọc, thành ấy được gọi là thành biên thùy của vua, kẻ thù bên ngoài, kẻ đối địch không làm gì được.
 
 Được trang bị đầy đủ bảy vật phòng thành nào? Ở đây, này các thầy, trong thành biên thùy của vua có cột trụ, đế sâu, được chôn chắc, không lay, không chuyển. Đó là vật phòng thành thứ nhất, thành biên thùy của vua được trang bị đầy đủ, để bảo vệ bên trong, để đẩy lui bên ngoài.
 
@@ -1506,17 +1506,17 @@ Lại nữa, này các thầy, trong thành biên thùy của vua có người g
 
 Lại nữa, này các thầy, trong thành biên thùy của vua có tường thành cao và rộng, được trát vữa đầy đủ. Đó là vật phòng thành thứ bảy, thành biên thùy của vua được trang bị đầy đủ, để bảo vệ bên trong, để đẩy lui bên ngoài. Thành được trang bị đầy đủ bảy vật phòng thành ấy.
 
-Dễ dàng có được, không khó, không thiếu bốn loại lương thực nào? Ở đây, này các thầy, trong thành biên thùy của vua có nhiều cỏ, củi, nước được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài.
+Tùy ý có được bốn loại lương thực nào, không khó khăn, không mệt nhọc? Ở đây, này các thầy, trong thành biên thùy của vua có nhiều cỏ, củi, nước được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài.
 
 Lại nữa, này các thầy, trong thành biên thùy của vua có nhiều gạo tẻ, lúa mạch được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài.
 
 Lại nữa, này các thầy, trong thành biên thùy của vua có nhiều mè, đậu xanh, đậu đen và các loại đậu được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài.
 
-Lại nữa, này các thầy, trong thành biên thùy của vua có nhiều thuốc được tích trữ: đề hồ, bơ tươi, dầu, mật ong, đường mía, muối, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Bốn loại lương thực ấy được dễ dàng có được, không khó, không thiếu.
+Lại nữa, này các thầy, trong thành biên thùy của vua có nhiều thuốc được tích trữ: đề hồ, bơ tươi, dầu, mật ong, đường mía, muối, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Bốn loại lương thực ấy được tùy ý có được, không khó khăn, không mệt nhọc.
 
-Này các thầy, khi thành biên thùy của vua được trang bị đầy đủ bảy vật phòng thành này, và dễ dàng có được, không khó, không thiếu bốn loại lương thực này, thành ấy được gọi là thành biên thùy của vua, kẻ thù bên ngoài, kẻ đối địch không làm gì được.
+Này các thầy, khi thành biên thùy của vua được trang bị đầy đủ bảy vật phòng thành này, và tùy ý có được bốn loại lương thực, không khó khăn, không mệt nhọc này, thành ấy được gọi là thành biên thùy của vua, kẻ thù bên ngoài, kẻ đối địch không làm gì được.
 
-Cũng vậy, này các thầy, khi Thánh đệ tử thành tựu bảy diệu pháp, và dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, vị ấy được gọi là Thánh đệ tử, Ác ma không làm gì được, ma vương không làm gì được. Thành tựu bảy diệu pháp nào?
+Cũng vậy, này các thầy, khi Thánh đệ tử thành tựu bảy diệu pháp, và tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc, vị ấy được gọi là Thánh đệ tử, Ác ma không làm gì được, ma vương không làm gì được. Thành tựu bảy diệu pháp nào?
 
 Này các thầy, ví như trong thành biên thùy của vua có cột trụ, đế sâu, được chôn chắc, không lay, không chuyển, để bảo vệ bên trong, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử có lòng tin, tin tưởng sự giác ngộ của Như Lai: 'Thế Tôn ấy là bậc A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn.' Này các thầy, Thánh đệ tử lấy tín làm cột trụ, đoạn trừ bất thiện, tu tập thiện; đoạn trừ có tội, tu tập không tội; tự giữ mình trong sạch. Đó là diệu pháp thứ nhất vị ấy thành tựu.
 
@@ -1532,15 +1532,15 @@ Này các thầy, ví như trong thành biên thùy của vua có người giữ
 
 Này các thầy, ví như trong thành biên thùy của vua có tường thành cao và rộng, được trát vữa đầy đủ, để bảo vệ bên trong, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử có tuệ, thành tựu tuệ hướng đến sanh diệt, thuộc Thánh, thể nhập, đưa đến chánh diệt khổ. Này các thầy, Thánh đệ tử lấy tuệ làm lớp vữa tường thành, đoạn trừ bất thiện, tu tập thiện; đoạn trừ có tội, tu tập không tội; tự giữ mình trong sạch. Đó là diệu pháp thứ bảy vị ấy thành tựu. Vị ấy thành tựu bảy diệu pháp ấy.
 
-Dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú nào? Này các thầy, ví như trong thành biên thùy của vua có nhiều cỏ, củi, nước được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử ly dục, ly pháp bất thiện, chứng đạt và an trú sơ thiền, có tầm có tứ, có hỷ lạc do viễn ly sinh — để vui thích cho mình, không dao động, an trú thoải mái, để đi vào Niết-bàn.
+Tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú nào, không khó khăn, không mệt nhọc? Này các thầy, ví như trong thành biên thùy của vua có nhiều cỏ, củi, nước được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử ly dục, ly pháp bất thiện, chứng đạt và an trú sơ thiền, có tầm có tứ, có hỷ lạc do viễn ly sinh — để vui thích cho mình, không dao động, an trú thoải mái, để đi vào Niết-bàn.
 
 Này các thầy, ví như trong thành biên thùy của vua có nhiều gạo tẻ, lúa mạch được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử do sự lắng dịu của tầm và tứ, chứng đạt và an trú nhị thiền, có nội tĩnh, nhất tâm, không tầm không tứ, có hỷ lạc do định sinh — để vui thích cho mình, không dao động, an trú thoải mái, để đi vào Niết-bàn.
 
 Này các thầy, ví như trong thành biên thùy của vua có nhiều mè, đậu xanh, đậu đen và các loại đậu được tích trữ, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử do ly hỷ mà trú xả, chánh niệm tỉnh giác, thân cảm nhận lạc thọ, điều mà các bậc Thánh gọi là 'người có xả, có niệm, an trú lạc', chứng đạt và an trú tam thiền — để vui thích cho mình, không dao động, an trú thoải mái, để đi vào Niết-bàn.
 
-Này các thầy, ví như trong thành biên thùy của vua có nhiều thuốc được tích trữ: đề hồ, bơ tươi, dầu, mật ong, đường mía, muối, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử do đoạn lạc, đoạn khổ, do sự diệt trừ hỷ ưu đã có từ trước, chứng đạt và an trú tứ thiền, không khổ không lạc, xả niệm thanh tịnh — để vui thích cho mình, không dao động, an trú thoải mái, để đi vào Niết-bàn. Bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú ấy được dễ dàng có được, không khó, không thiếu.
+Này các thầy, ví như trong thành biên thùy của vua có nhiều thuốc được tích trữ: đề hồ, bơ tươi, dầu, mật ong, đường mía, muối, để vui thích bên trong, không dao động, an trú thoải mái, để đẩy lui bên ngoài. Cũng vậy, này các thầy, Thánh đệ tử do đoạn lạc, đoạn khổ, do sự diệt trừ hỷ ưu đã có từ trước, chứng đạt và an trú tứ thiền, không khổ không lạc, xả niệm thanh tịnh — để vui thích cho mình, không dao động, an trú thoải mái, để đi vào Niết-bàn. Bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú ấy được tùy ý có được, không khó khăn, không mệt nhọc.
 
-Này các thầy, khi Thánh đệ tử thành tựu bảy diệu pháp này, và dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú này, vị ấy được gọi là Thánh đệ tử, Ác ma không làm gì được, ma vương không làm gì được."
+Này các thầy, khi Thánh đệ tử thành tựu bảy diệu pháp này, và tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc này, vị ấy được gọi là Thánh đệ tử, Ác ma không làm gì được, ma vương không làm gì được."
 
 === AN 7.68. Biết Pháp (Dhammaññūsuttaṃ)
 
@@ -1748,15 +1748,15 @@ Những lần gián đoạn bữa ăn ấy: ngủ say như khỉ thì không ăn
 
 === AN 7.75. Trì Luật (1) (Paṭhamavinayadharasuttaṃ)
 
-#super[1] "Này các thầy, vị Tỷ-kheo thành tựu bảy pháp thì là vị trì Luật. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; có giới, sống chế ngự với sự chế ngự của Ba-la-đề-mộc-xoa, đầy đủ oai nghi chánh hạnh, thấy sự đáng sợ trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới; dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị Tỷ-kheo thành tựu bảy pháp này thì là vị trì Luật."
+#super[1] "Này các thầy, vị Tỷ-kheo thành tựu bảy pháp thì là vị trì Luật. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; có giới, sống chế ngự với sự chế ngự của Ba-la-đề-mộc-xoa, đầy đủ oai nghi chánh hạnh, thấy sự đáng sợ trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới; tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị Tỷ-kheo thành tựu bảy pháp này thì là vị trì Luật."
 
 === AN 7.76. Trì Luật (2) (Dutiyavinayadharasuttaṃ)
 
-#super[1] "Này các thầy, vị Tỷ-kheo thành tựu bảy pháp thì là vị trì Luật. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; cả hai Ba-la-đề-mộc-xoa được vị ấy thọ trì rộng rãi, khéo phân tích, khéo vận hành, khéo quyết trạch, theo kinh, theo văn; dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị Tỷ-kheo thành tựu bảy pháp này thì là vị trì Luật."
+#super[1] "Này các thầy, vị Tỷ-kheo thành tựu bảy pháp thì là vị trì Luật. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; cả hai Ba-la-đề-mộc-xoa được vị ấy thọ trì rộng rãi, khéo phân tích, khéo vận hành, khéo quyết trạch, theo kinh, theo văn; tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị Tỷ-kheo thành tựu bảy pháp này thì là vị trì Luật."
 
 === AN 7.77. Trì Luật (3) (Tatiyavinayadharasuttaṃ)
 
-#super[1] "Này các thầy, vị Tỷ-kheo thành tựu bảy pháp thì là vị trì Luật. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; an trú trong Luật, không bị lay chuyển; dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị Tỷ-kheo thành tựu bảy pháp này thì là vị trì Luật."
+#super[1] "Này các thầy, vị Tỷ-kheo thành tựu bảy pháp thì là vị trì Luật. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; an trú trong Luật, không bị lay chuyển; tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị Tỷ-kheo thành tựu bảy pháp này thì là vị trì Luật."
 
 === AN 7.78. Trì Luật (4) (Catutthavinayadharasuttaṃ)
 
@@ -1764,15 +1764,15 @@ Những lần gián đoạn bữa ăn ấy: ngủ say như khỉ thì không ăn
 
 === AN 7.79. Trì Luật Rực Rỡ (1) (Paṭhamavinayadharasobhanasuttaṃ)
 
-#super[1] "Này các thầy, vị thành tựu bảy pháp thì trì Luật rực rỡ. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; có giới, sống chế ngự với sự chế ngự của Ba-la-đề-mộc-xoa, đầy đủ oai nghi chánh hạnh, thấy sự đáng sợ trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới; dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị thành tựu bảy pháp này thì trì Luật rực rỡ."
+#super[1] "Này các thầy, vị thành tựu bảy pháp thì trì Luật rực rỡ. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; có giới, sống chế ngự với sự chế ngự của Ba-la-đề-mộc-xoa, đầy đủ oai nghi chánh hạnh, thấy sự đáng sợ trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới; tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị thành tựu bảy pháp này thì trì Luật rực rỡ."
 
 === AN 7.80. Trì Luật Rực Rỡ (2) (Dutiyavinayadharasobhanasuttaṃ)
 
-#super[1] "Này các thầy, vị thành tựu bảy pháp thì trì Luật rực rỡ. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; cả hai Ba-la-đề-mộc-xoa được vị ấy thọ trì rộng rãi, khéo phân tích, khéo vận hành, khéo quyết trạch, theo kinh, theo văn; dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị thành tựu bảy pháp này thì trì Luật rực rỡ."
+#super[1] "Này các thầy, vị thành tựu bảy pháp thì trì Luật rực rỡ. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; cả hai Ba-la-đề-mộc-xoa được vị ấy thọ trì rộng rãi, khéo phân tích, khéo vận hành, khéo quyết trạch, theo kinh, theo văn; tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị thành tựu bảy pháp này thì trì Luật rực rỡ."
 
 === AN 7.81. Trì Luật Rực Rỡ (3) (Tatiyavinayadharasobhanasuttaṃ)
 
-#super[1] "Này các thầy, vị thành tựu bảy pháp thì trì Luật rực rỡ. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; an trú trong Luật, không bị lay chuyển; dễ dàng có được, không khó, không thiếu bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị thành tựu bảy pháp này thì trì Luật rực rỡ."
+#super[1] "Này các thầy, vị thành tựu bảy pháp thì trì Luật rực rỡ. Thế nào là bảy? Biết tội, biết không tội, biết tội nhẹ, biết tội nặng; an trú trong Luật, không bị lay chuyển; tùy ý có được bốn thiền thuộc tăng thượng tâm, hiện pháp lạc trú, không khó khăn, không mệt nhọc; do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc. Này các thầy, vị thành tựu bảy pháp này thì trì Luật rực rỡ."
 
 === AN 7.82. Trì Luật Rực Rỡ (4) (Catutthavinayadharasobhanasuttaṃ)
 

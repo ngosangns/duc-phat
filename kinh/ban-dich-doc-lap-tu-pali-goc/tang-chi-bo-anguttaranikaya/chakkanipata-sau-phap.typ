@@ -710,11 +710,11 @@ Lúc bấy giờ Tôn giả Na-gi-đa (Nāgita) là thị giả của Thế Tôn
 
 "Bạch Thế Tôn, đó là các gia chủ Bà-la-môn ở Icchānaṅgala, mang theo nhiều đồ ăn cứng, đồ ăn mềm, đang đứng ngoài cửa, vì Thế Tôn và chúng Tỷ-kheo."
 
-"Này Nāgita, Ta chớ gặp danh vọng, danh vọng chớ gặp Ta. Này Nāgita, ai không dễ dàng, không khó nhọc, không vất vả mà được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ này — mà Ta thì dễ dàng, không khó nhọc, không vất vả được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ ấy — người ấy mới thọ hưởng lạc phẩn uế, lạc ngủ gà, lạc lợi dưỡng cung kính danh tiếng ấy."
+"Này Nāgita, Ta chớ gặp danh vọng, danh vọng chớ gặp Ta. Này Nāgita, ai không thể tùy ý có được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ này, không thể có được không khó khăn, không thể có được không mệt nhọc — mà Ta thì tùy ý có được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ ấy, có được không khó khăn, có được không mệt nhọc — người ấy mới thọ hưởng lạc phẩn uế, lạc ngủ gà, lạc lợi dưỡng cung kính danh tiếng ấy."
 
 "Bạch Thế Tôn, nay xin Thế Tôn hãy nhận; xin Thiện Thệ hãy nhận; bạch Thế Tôn, nay đã đến lúc Thế Tôn nhận. Bạch Thế Tôn, Thế Tôn đi đến đâu, các gia chủ Bà-la-môn, dân thành, dân quê sẽ hướng về đó. Bạch Thế Tôn, ví như khi trời mưa hạt lớn, nước chảy theo chỗ thấp; cũng vậy, bạch Thế Tôn, Thế Tôn đi đến đâu, các gia chủ Bà-la-môn, dân thành, dân quê sẽ hướng về đó. Vì sao? Bạch Thế Tôn, vì giới và tuệ của Thế Tôn là như vậy."
 
-"Này Nāgita, Ta chớ gặp danh vọng, danh vọng chớ gặp Ta. Này Nāgita, ai không dễ dàng, không khó nhọc, không vất vả mà được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ này — mà Ta thì dễ dàng, không khó nhọc, không vất vả được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ ấy — người ấy mới thọ hưởng lạc phẩn uế, lạc ngủ gà, lạc lợi dưỡng cung kính danh tiếng ấy.
+"Này Nāgita, Ta chớ gặp danh vọng, danh vọng chớ gặp Ta. Này Nāgita, ai không thể tùy ý có được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ này, không thể có được không khó khăn, không thể có được không mệt nhọc — mà Ta thì tùy ý có được lạc xuất ly, lạc viễn ly, lạc tịch tịnh, lạc giác ngộ ấy, có được không khó khăn, có được không mệt nhọc — người ấy mới thọ hưởng lạc phẩn uế, lạc ngủ gà, lạc lợi dưỡng cung kính danh tiếng ấy.
 
 Ở đây, này Nāgita, Ta thấy một Tỷ-kheo trú gần làng, ngồi định tĩnh. Này Nāgita, Ta nghĩ: 'Nay người giữ vườn hay sa-di sẽ hầu vị Tôn giả này, sẽ làm vị ấy xuất khỏi định ấy.' Này Nāgita, vì vậy Ta không vừa lòng với sự trú gần làng của vị Tỷ-kheo ấy.
 

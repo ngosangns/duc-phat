@@ -38,7 +38,7 @@ _Trạng thái: đã dịch 83/83 kinh/nhóm; đã trọn tập._
 
 Lại nữa, này hiền giả, vị Tỷ-kheo có giới, sống hộ trì với sự hộ trì của Ba-la-đề-mộc-xoa, đầy đủ oai nghi và hành xứ, thấy sợ hãi trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới. Này hiền giả, đây là cận nhân thứ hai để tu tập các pháp đưa đến chánh giác.
 
-Lại nữa, này hiền giả, đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy dễ được, không khó được, không mệt nhọc mà được những câu chuyện như vậy. Này hiền giả, đây là cận nhân thứ ba để tu tập các pháp đưa đến chánh giác.
+Lại nữa, này hiền giả, đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy tùy ý có được, không khó có được, không mệt nhọc mà có được những câu chuyện như vậy. Này hiền giả, đây là cận nhân thứ ba để tu tập các pháp đưa đến chánh giác.
 
 Lại nữa, này hiền giả, vị Tỷ-kheo sống tinh tấn dõng mãnh để đoạn trừ các pháp bất thiện, để thành tựu các pháp thiện, có sức mạnh, kiên trì, không bỏ gánh đối với các pháp thiện. Này hiền giả, đây là cận nhân thứ tư để tu tập các pháp đưa đến chánh giác.
 
@@ -46,7 +46,7 @@ Lại nữa, này hiền giả, vị Tỷ-kheo có tuệ, thành tựu tuệ đi
 
 Này các thầy, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: vị ấy sẽ có giới, sẽ sống hộ trì với sự hộ trì của Ba-la-đề-mộc-xoa, đầy đủ oai nghi và hành xứ, thấy sợ hãi trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới.
 
-Này các thầy, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy sẽ dễ được, không khó được, không mệt nhọc mà được những câu chuyện như vậy.
+Này các thầy, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy sẽ tùy ý có được, không khó có được, không mệt nhọc mà có được những câu chuyện như vậy.
 
 Này các thầy, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: vị ấy sẽ sống tinh tấn dõng mãnh để đoạn trừ các pháp bất thiện, để thành tựu các pháp thiện, có sức mạnh, kiên trì, không bỏ gánh đối với các pháp thiện.
 
@@ -94,7 +94,7 @@ Này Meghiya, ở đây vị Tỷ-kheo là thiện hữu, thiện bạn, thiện
 
 Lại nữa, này Meghiya, vị Tỷ-kheo có giới, sống hộ trì với sự hộ trì của Ba-la-đề-mộc-xoa, đầy đủ oai nghi và hành xứ, thấy sợ hãi trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới. Này Meghiya, khi tâm giải thoát chưa chín muồi, đây là pháp thứ hai đưa đến sự chín muồi.
 
-Lại nữa, này Meghiya, đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy dễ được, không khó được, không mệt nhọc mà được những câu chuyện như vậy. Này Meghiya, khi tâm giải thoát chưa chín muồi, đây là pháp thứ ba đưa đến sự chín muồi.
+Lại nữa, này Meghiya, đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy tùy ý có được, không khó có được, không mệt nhọc mà có được những câu chuyện như vậy. Này Meghiya, khi tâm giải thoát chưa chín muồi, đây là pháp thứ ba đưa đến sự chín muồi.
 
 Lại nữa, này Meghiya, vị Tỷ-kheo sống tinh tấn dõng mãnh để đoạn trừ các pháp bất thiện, để thành tựu các pháp thiện, có sức mạnh, kiên trì, không bỏ gánh đối với các pháp thiện. Này Meghiya, khi tâm giải thoát chưa chín muồi, đây là pháp thứ tư đưa đến sự chín muồi.
 
@@ -102,7 +102,7 @@ Lại nữa, này Meghiya, vị Tỷ-kheo có tuệ, thành tựu tuệ đi đ�
 
 Này Meghiya, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: vị ấy sẽ có giới, sẽ sống hộ trì với sự hộ trì của Ba-la-đề-mộc-xoa, đầy đủ oai nghi và hành xứ, thấy sợ hãi trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới.
 
-Này Meghiya, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy sẽ dễ được, không khó được, không mệt nhọc mà được những câu chuyện như vậy.
+Này Meghiya, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: đối với những câu chuyện dẫn đến xuất ly, thích hợp để mở tâm — tức là luận về thiểu dục, luận về tri túc, luận về viễn ly, luận về không tụ hội, luận về phát cần, luận về giới, luận về định, luận về tuệ, luận về giải thoát, luận về tri kiến giải thoát — vị ấy sẽ tùy ý có được, không khó có được, không mệt nhọc mà có được những câu chuyện như vậy.
 
 Này Meghiya, đối với vị Tỷ-kheo là thiện hữu, thiện bạn, thiện đồng hành, điều này có thể trông đợi: vị ấy sẽ sống tinh tấn dõng mãnh để đoạn trừ các pháp bất thiện, để thành tựu các pháp thiện, có sức mạnh, kiên trì, không bỏ gánh đối với các pháp thiện.
 
