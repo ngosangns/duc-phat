@@ -534,3 +534,24 @@ Nghi vấn chưa sửa: 9.38 Pali Mahāsaṅgīti ghi `anantaṃ lokaṃ` cho c�
 | 10.217 | `apaṇṇako maṇi` dịch “viên ngọc tròn”; `apaṇṇaka` là không sai lệch/chắc chắn, không phải tròn | Pāli `an10.217:17.1`, `34.1`; Sujato “sure-bet dice”; bản Việt sưu tầm “hòn ngọc ma-ni viên mãn” | Sửa thành “viên ngọc không sai lệch” (2 chỗ) |
 
 Ghi chú chưa sửa: Pali 11.12 `attano sīlāni` khác Mahāsaṅgīti `attano sīlaṃ`; Pali 11.17 `bhikkhuṃ` ở đoạn tích cực khác Mahāsaṅgīti `bhikkhu`; đây là dị bản/khác biệt ngữ pháp, chưa đủ căn cứ đổi. Các khác biệt `pe`, mức rút gọn, tên phẩm và sandhi (`yaṃnūna`/`yannūna`, `tyāssa`/`tyassa`, `dussīlya`/`dussilya`) giữ theo bản nguồn. Còn mở: các bài dài chương 9–11 chưa đọc thủ công (gồm 9.6–9.8, 9.20, 9.36, 9.41, các nhóm 11.22–11.29 và các nhóm peyyāla), và các nghi vấn 9.38, 10.75, 8.42 đã ghi ở lượt trước.
+
+## Rà soát nốt các bài dài, peyyāla và quyết định dị bản chương 9–11 (lượt 2026-12-22, tiếp 18)
+
+Đọc thủ công 9.6–9.8, 9.20, 9.36, 9.41; 11.22–11.29 và toàn bộ các nhóm viết tắt/peyyāla chương 9–11 (9.74–9.81, 9.84–9.91, 9.95–9.112, 9.113–9.432; 10.156–10.166, 10.199–10.210, 10.225–10.228, 10.229–10.232, 10.233–10.236, 10.240–10.266, 10.267–10.746; 11.15, 11.30–11.501, 11.502–11.981, 11.982–11.1151). Đối chiếu Pali Mahāsaṅgīti (`root/pli/ms/sutta/an`), bản Anh Sujato và bản Việt sưu tầm (Minh Châu).
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 9.20 | `kaṇājakaṃ biḷaṅgadutiyan` dịch “cơm tấm với nước tương”; `biḷaṅga` là cháo chua/vị chua, không phải nước tương | Pāli `an9.20:2.3`; Sujato “coarse sour gruel with false black pepper”; Minh Châu “món ăn thô tệ làm bằng hột gạo bể, và cháo chua” | Sửa thành “cơm tấm với cháo chua” (1 chỗ) |
+| 10.156–10.166, 10.199–10.210 | `agāravo` / `sagāravo` dịch “không đáng kính” / “đáng kính”, hiểu thành phẩm chất của người được kính trọng thay vì thái độ kính trọng của người ấy | Pāli `an10.156-166:1.9–1.10`, `an10.199-210:3.9–3.10`; Sujato “you should not respect … you should respect” | Sửa thành “không kính trọng, kính trọng” (2 chỗ) |
+| 10.156–10.166, 10.199–10.210 | `appatisso` / `sappatisso` dịch “không thuận theo” / “thuận theo”; theo quy ước AN 4.21 và nghĩa `appaṭissava` là không vâng lời | Pāli `an10.156-166:1.11–1.12`, `an10.199-210:3.11–3.12`; Sujato “revere”; AN 4.21 | Sửa thành “không vâng lời, vâng lời” (2 chỗ) |
+
+Quyết định giữ nguyên:
+
+- 9.38: Mahāsaṅgīti và bản Pali nguồn đều ghi `anantaṃ lokaṃ` cho cả Pūraṇa Kassapa lẫn Nigaṇṭha Nātaputta; giữ “thế giới vô biên” ở cả hai câu dù Sujato dịch câu sau là “finite” và bản Việt Minh Châu ghi “hữu biên”.
+- 10.75: Pali `pitāmaho` là ông nội (Sujato và Minh Châu dùng “cậu” theo cách hiểu khác); giữ “Ông nội con” theo Pali.
+- 8.42: Mahāsaṅgīti chính văn ghi `pahūtarattaratanānaṃ`; bản Pali có ghi chú dị bản `pahūtasattaratanānaṃ` (Sujato dịch “seven treasures”); giữ “nhiều châu báu” theo chính văn Mahāsaṅgīti.
+- Pali 11.12: bản nguồn ghi `attano sīlāni`, Mahāsaṅgīti ghi `attano sīlaṃ`; 11.11 dùng công thức đầy đủ `sīlāni` với các tính từ số nhiều, nên giữ bản nguồn và ghi dị bản.
+- Pali 11.17: bản nguồn dùng `bhikkhuṃ` ở cả đoạn tích cực và tiêu cực (đối cách của `pavārenti`), Mahāsaṅgīti đoạn tích cực ghi `bhikkhu`; giữ `bhikkhuṃ` vì hợp ngữ pháp và không phải lỗi chắc chắn.
+- 9.7–9.8: `chandāgati`, `dosāgati`, `mohāgati`, `bhayāgati` được dịch “hành động vì tham ái, sân, si, sợ hãi”; giữ cách dịch sát Pali, dù Sujato dùng “favoritism, hostility, stupidity, cowardice”.
+
+Còn mở: không còn bài dài nào trong phạm vi chương 9–11 chưa đọc thủ công theo danh sách của lượt này; còn các nghi vấn về dịch thuật đã ghi quyết định ở trên và các khác biệt sandhi/peyyāla thuần hình thức giữa bản Pali nguồn và Mahāsaṅgīti.

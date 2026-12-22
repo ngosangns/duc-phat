@@ -2149,7 +2149,7 @@ Hai lễ xuống, \
 
 === AN 10.156–10.166 (nhóm kinh viết tắt trùng tụng)
 
-#super[1] "Này các thầy, hạng người thành tựu mười pháp thì không nên thân cận, nên thân cận; không nên hầu hạ, nên hầu hạ; không đáng cúng dường, đáng cúng dường; không đáng khen, đáng khen; không đáng kính, đáng kính; không thuận theo, thuận theo; không làm hài lòng, làm hài lòng; không được thanh tịnh, được thanh tịnh; không thắng được mạn, thắng được mạn; tuệ không tăng trưởng, tuệ tăng trưởng; tạo nhiều bất thiện, tạo nhiều phước. Mười pháp nào? Người ấy có chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định, chánh trí, chánh giải thoát — này các thầy, hạng người thành tựu mười pháp ấy thì tạo nhiều phước."
+#super[1] "Này các thầy, hạng người thành tựu mười pháp thì không nên thân cận, nên thân cận; không nên hầu hạ, nên hầu hạ; không đáng cúng dường, đáng cúng dường; không đáng khen, đáng khen; không kính trọng, kính trọng; không vâng lời, vâng lời; không làm hài lòng, làm hài lòng; không được thanh tịnh, được thanh tịnh; không thắng được mạn, thắng được mạn; tuệ không tăng trưởng, tuệ tăng trưởng; tạo nhiều bất thiện, tạo nhiều phước. Mười pháp nào? Người ấy có chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định, chánh trí, chánh giải thoát — này các thầy, hạng người thành tựu mười pháp ấy thì tạo nhiều phước."
 
 #strong[(Hết phẩm Hạng Người.)]
 
@@ -2349,7 +2349,7 @@ Họ tịch tịnh ở đời.
 
 #super[1] "Này các thầy, hạng người thành tựu mười pháp thì không nên thân cận. Mười pháp nào? Người ấy sát sanh, lấy của không cho, tà hạnh trong các dục, nói dối, nói hai lưỡi, nói lời thô ác, nói lời phù phiếm, tham lam, tâm sân, tà kiến — này các thầy, hạng người thành tựu mười pháp ấy thì không nên thân cận. Này các thầy, hạng người thành tựu mười pháp thì nên thân cận. Mười pháp nào? Người ấy từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ nói hai lưỡi, từ bỏ nói lời thô ác, từ bỏ nói lời phù phiếm, không tham lam, không sân, chánh kiến — này các thầy, hạng người thành tựu mười pháp ấy thì nên thân cận."
 
-#super[2] "Này các thầy, hạng người thành tựu mười pháp thì không nên thân cận, nên thân cận; không nên hầu hạ, nên hầu hạ; không đáng cúng dường, đáng cúng dường; không đáng khen, đáng khen; không đáng kính, đáng kính; không thuận theo, thuận theo; không làm hài lòng, làm hài lòng; không được thanh tịnh, được thanh tịnh; không thắng được mạn, thắng được mạn; tuệ không tăng trưởng, tuệ tăng trưởng."
+#super[2] "Này các thầy, hạng người thành tựu mười pháp thì không nên thân cận, nên thân cận; không nên hầu hạ, nên hầu hạ; không đáng cúng dường, đáng cúng dường; không đáng khen, đáng khen; không kính trọng, kính trọng; không vâng lời, vâng lời; không làm hài lòng, làm hài lòng; không được thanh tịnh, được thanh tịnh; không thắng được mạn, thắng được mạn; tuệ không tăng trưởng, tuệ tăng trưởng."
 
 #super[3] "Này các thầy, hạng người thành tựu mười pháp thì tạo nhiều bất thiện, tạo nhiều phước. Mười pháp nào? Người ấy từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ nói hai lưỡi, từ bỏ nói lời thô ác, từ bỏ nói lời phù phiếm, không tham lam, không sân, chánh kiến — này các thầy, hạng người thành tựu mười pháp ấy thì tạo nhiều phước."
 

@@ -497,7 +497,7 @@ Này các thầy, đây là những gốc cây, đây là những ngôi nhà tr�
 
 #super[1] Một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Kỳ-đà Lâm (Jetavana), khu vườn ông Cấp Cô Độc (Anāthapiṇḍika). Rồi cư sĩ Anāthapiṇḍika đi đến chỗ Thế Tôn; đến nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn nói với cư sĩ Anāthapiṇḍika đang ngồi một bên: "Này cư sĩ, trong gia đình ông có bố thí không?"
 
-"Bạch Thế Tôn, trong gia đình con có bố thí; nhưng đó là đồ thô, cơm tấm với nước tương."
+"Bạch Thế Tôn, trong gia đình con có bố thí; nhưng đó là đồ thô, cơm tấm với cháo chua."
 
 "Này cư sĩ, dù bố thí đồ thô hay đồ ngon, nếu cho không kính cẩn, không trân trọng, không tự tay cho, cho như quăng bỏ, cho không có tri kiến về quả sẽ đến — thì chỗ nào quả của bố thí ấy sinh ra, tâm không hướng đến sự thọ hưởng đồ ăn cao sang, không hướng đến sự thọ hưởng y phục cao sang, không hướng đến sự thọ hưởng xe cộ cao sang, không hướng đến sự thọ hưởng năm dục công đức cao sang. Con cái, vợ, nô tỳ, người đưa tin, người làm công của người ấy cũng không vâng lời, không lắng tai, không chú tâm hiểu. Vì sao? Này cư sĩ, quả của những nghiệp làm không kính cẩn là như vậy.
 

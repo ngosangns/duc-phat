@@ -131,3 +131,16 @@ test('AN 9.35, 10.24, 10.116 và 10.217 sửa lỗi nghĩa và lặp từ', () =
   assert.match(an10217, /viên ngọc không sai lệch/);
   assert.doesNotMatch(an10217, /viên ngọc tròn/);
 });
+
+test('AN 9.20 và peyyāla AN 10.156–166, 10.199–210 dịch đúng kính trọng và vâng lời', () => {
+  const an920 = an9.split('=== AN 9.20.')[1].split('\n=== AN ')[0];
+  assert.match(an920, /cơm tấm với cháo chua/);
+  assert.doesNotMatch(an920, /nước tương/);
+  for (const heading of ['AN 10.156–10.166', 'AN 10.199–10.210']) {
+    const passage = an10.split(`=== ${heading}`)[1].split('\n=== ')[0];
+    assert.match(passage, /không kính trọng, kính trọng/);
+    assert.doesNotMatch(passage, /không đáng kính, đáng kính/);
+    assert.match(passage, /không vâng lời, vâng lời/);
+    assert.doesNotMatch(passage, /không thuận theo, thuận theo/);
+  }
+});
