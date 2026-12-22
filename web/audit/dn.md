@@ -194,7 +194,8 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 13 đoạn 35 | `āsīditvā` dịch “khi bước xuống” | `dn13:36.2`; Sujato “having dived in” | Sửa thành “khi lội xuống nước” |
 | DN 19 đoạn 2 | `deve purakkhatvā` dịch “nhường chỗ cho chư thiên” | `dn19:2.3`–`2.6`; Sujato “in front of his gods” | Sửa thành “ngồi trước mặt chư thiên” |
 | DN 21 đoạn 22 | `ekantaajjhosānā` dịch “mục đích tối hậu”; lặp cụm “cùng một chủ trương” trong câu trả lời | `dn21:2.6.2`, `2.6.8`, `2.6.9`; Sujato “desire, and attachment” | Sửa thành “cùng một ước muốn, cùng một khuynh hướng”; bỏ cụm lặp |
-| DN 21 đoạn 25 | `disvāna ... vītabhayo` và kệ Sakka bị thêm “người bạn của ánh mặt trời” cho `ādiccabandhu`; `itthittaṁ virājetvā purisattaṁ bhāvetvā` dịch “tâm tính nữ nhân/nam nhân” | `dn21:2.8.20`, `2.11.?` (`ādiccabandhunaṁ` = Kinsman of the Sun); `dn21:1.11.6`; Sujato “Losing her attachment to femininity, she developed masculinity” | Sửa “bậc thân quyến của mặt trời” và “tính nữ/tính nam”; “con của chúng con” giữ nguyên |
+| DN 21 đoạn 10 | “con của chúng con” cho `amhākaṁ puttattaṁ` | `dn21:1.11.7`; Sujato “she became one of my sons”; Minh Châu “sanh ra làm con của chúng con” | Giữ nguyên |
+| DN 21 đoạn 25 | `disvāna ... vītabhayo` và kệ Sakka bị thêm “người bạn của ánh mặt trời” cho `ādiccabandhu`; `itthittaṁ virājetvā purisattaṁ bhāvetvā` dịch “tâm tính nữ nhân/nam nhân” | `dn21:2.8.20`, `2.11.?` (`ādiccabandhunaṁ` = Kinsman of the Sun); `dn21:1.11.6`; Sujato “Losing her attachment to femininity, she developed masculinity” | Sửa “bậc thân quyến của mặt trời” và “tính nữ/tính nam” |
 | DN 25 đoạn 5, 27 | `suññāgārahatā ... paññā` dịch “chỉ quen với nhà trống” (hiểu sai: nhập định trong nhà trống làm mất trí tuệ) | `dn25:5.3`, `20.6`; Sujato “Staying in empty huts has destroyed the ascetic Gotama’s wisdom” | Sửa thành “Sống trong nhà trống đã làm hư trí tuệ của Sa-môn Gotama” |
 | DN 32 đoạn 7, 17 | `Navanavutiyo ambaraambaravatiyo` bị gộp thành “chín mươi chín ngàn thành (Ambara-ambaravatī)” | `dn32:7.38`–`7.39`; Sujato “Navanavutiya, Ambara-ambaravatiya, and the royal capital named Āḷakamandā” | Sửa thành “thành Navanavutiyā, thành Ambara-ambaravatī” |
 | DN 15 đoạn 18 | “cùng hội tụ tại một điểm là thọ” cho `dvayena vedanāya ekasamosaraṇā` (cùng gặp nhau ở hai mặt của thọ) | `dn15:18.6`; Sujato “meet at the two aspects of feeling” | Sửa thành “cùng gặp nhau ở hai mặt của thọ” |
@@ -258,6 +259,15 @@ Kiểm toàn bộ cấu trúc: số đoạn từng bài (liên tục, không tr�
 | DN 34 đoạn 9 | `umāpuppha` dịch “hoa gai” | `dn34:2.1.174`; Sujato “flax flower” | Sửa thành “hoa lanh” |
 | DN 34 đoạn 10 | `pariḷāha` dịch “sự nhiệt tình” | `dn34:2.2.60`; Sujato “passions” | Sửa thành “sự nung nau” |
 | DN 34 đoạn 11 | `samavayasaṭṭhesano` dịch “đều đặn mọi tìm cầu”; `suvimuttapañño` dịch “tuệ đã khéo giải thoát” | `dn34:2.3.66`, `2.3.87`–`2.3.105`; Sujato “totally given up searching”, “well freed by wisdom” | Sửa thành “hoàn toàn dứt bỏ mọi tìm cầu”; “đã được khéo giải thoát bằng tuệ” |
+| DN 20 đoạn 5 | `silokamanukassāmi` dịch “ứng khẩu”; `sallīnā` dịch “quy tụ”; `anāvila` dịch “không vướng bận”; thêm “quán sát” cho `ātappamakaruṁ` | `dn20:5.1`, `5.5`, `5.8`, `5.15`; Sujato “paean of praise”, “like lonely lions”, “unclouded”, “grew keen”; Minh Châu “Bài kệ Ta sẽ giảng”, “Như sư tử, tuy nằm” | Sửa thành “đọc lên bài kệ tán thán”, “ẩn mình”, “không vẩn đục”, “tinh tấn nỗ lực” |
+| DN 20 đoạn 7, 9, 13–18 | `jutimanto` dịch “uy đức” (nghĩa là rực sáng) | `dn20:7.3`, `9.7`, `13.9`, `14.13`, `15.11`, `16.11`, `17.11`, `18.9`; Sujato “brilliant” | Sửa thành “hào quang” |
+| DN 20 đoạn 10 | `māyāvino` dịch “biến hóa” | `dn20:10.1`; Sujato “deceitful” | Sửa thành “gian dối” |
+| DN 20 đoạn 11 | Thiếu `dijā` (nhị sanh) và tên `Citrā`; `sahasā` dịch “thường bắt”; thêm “Nhưng trước đó” | `dn20:11.9`–`11.14`; Sujato “twice-born birds with piercing vision”, “their name is ‘Rainbow Phoenix’”, “seize … by force”, “Buddha kept them safe”; Minh Châu “thiên điểu nhị sanh”, “Tên chúng là Citrà, Và tên Supannà” | Bổ sung “nhị sanh”, “Citrā”; sửa “cưỡng bắt”; bỏ “Nhưng trước đó” |
+| DN 20 đoạn 13 | `kāyika` dịch thừa “thuộc thân chúng (kāyika)” | `dn20:13.5`; Sujato “gods of love and compassion” | Ghi “nhóm Từ (Mettā) và nhóm Bi (Karuṇā)” |
+| DN 20 đoạn 15 | `umāpuppha` dịch “hoa Umā” | `dn20:15.4`; Sujato “flax flowers”; DN 34 đoạn 9 sửa cùng từ thành “hoa lanh” | Sửa thành “hoa lanh” |
+| DN 20 đoạn 19 | `pavuṭṭhajātimakhilaṁ` và `oghataraṁ nāgaṁ` là đối cách số ít (bậc ấy), không phải nhiều vị; `oghataraṁ` bị hiểu là “đưa các vị ấy vượt qua”; `asita` dịch “bóng tối” | `dn20:19.5`–`19.8`; Sujato “the kindly ones”; Minh Châu “Chúng con thấy vị ấy, Như voi vượt bộc lưu, Như trăng thoát mây tối”; Pali `oghatara` = người đã vượt dòng lũ | Sửa thành “bậc đã dứt tái sinh, hiền lành, không còn lậu hoặc, đã vượt dòng nước lũ — bậc đại tượng đã vượt dòng nước lũ, sáng như vầng trăng thoát khỏi mây tối” |
+| DN 20 đoạn 20 | `Upapanno jutimanto, bhismākāyo yasassiso` bị thêm “đầy đủ thần thông, uy đức” | `dn20:20.7`–`20.8`; Sujato “He has arisen, brilliant, his formidable body so glorious” | Sửa thành “sinh ra ở đó, có hào quang, thân hình phi thường, danh tiếng lẫy lừng” |
+| DN 20 đoạn 21 | `kaṇhassa mandiyaṁ` dịch “sự khốn cùng” | `dn20:21.4`; Sujato “stupidity”; Minh Châu “ngu si” | Sửa thành “sự ngu dại” |
 
 Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc lại: DN 1 đoạn 57, 92; DN 17 đoạn 24; DN 24 đoạn 20; DN 26 đoạn 17; DN 19 đoạn 22, 24; DN 16 đoạn 51, 52; DN 24 đoạn 33 (`kāmabhogīn`); DN 29 đoạn 29–32 (đã sửa trước, nay đọc lại xác nhận); DN 30 đoạn 10–15, 20, 22, 25–30, 33–35, 37–43 (kệ tóm tắt, đối chiếu Pali khớp). Riêng DN 3 đoạn 38 đợt này đọc lại với Pali thấy lời mắng bị hiểu sai nên đã sửa (xem bảng trên).
 
@@ -265,9 +275,12 @@ Các đoạn mô hình đánh dấu nhưng không phải lỗi sau khi đọc l�
 
 - Đợt mẫu thứ hai (62 đoạn khác, tổng 194 đoạn, 14%): 6 đoạn bị đánh dấu. Sau khi đọc lại, DN 5 đoạn 5 bỏ cụm "ở Magadha" và "cùng năm trăm Tỷ-kheo" so với Pali (đã bổ sung). Các đoạn DN 4 đoạn 9, DN 10 đoạn 7, DN 12 đoạn 8, DN 26 đoạn 18, DN 32 đoạn 14 là rút gọn công thức hoặc kệ dịch ý, không sai nghĩa.
 
-- DN 20 đoạn 5 và các đoạn kệ diễn giải tự do khác vẫn cần đối chiếu toàn văn. DN 17 đoạn 24 và DN 30 đoạn 16 đã sửa các chi tiết nêu trên.
+- Đã đối chiếu toàn văn DN 20 đoạn 5–22 (bản kệ diễn giải) với Pali, Sujato và Minh Châu ngày 2026-12-22; các chỗ sửa ở đoạn 5, 7, 9–11, 13–21 ghi trong bảng trên. Không còn đoạn DN 20 nào để ngỏ. DN 17 đoạn 24 và DN 30 đoạn 16 đã sửa các chi tiết nêu trên.
+- DN 21 đoạn 10: `amhākaṁ puttattaṁ ajjhupagatā` (`dn21:1.11.7`; Sujato “she became one of my sons”; Minh Châu “sanh ra làm con của chúng con”) là “con của chúng con”; giữ nguyên, không sửa.
+- DN 34 (vn): Pali `dn34:1.1.1`–`1.1.2` và Sujato gộp cả “Evaṁ me sutaṁ” với “ekaṁ samayaṁ” vào đoạn 1.1; bản Minh Châu/budsas để “Như vầy tôi nghe.” ngoài số đoạn rồi mới đánh “1.”, và đánh lại “1.” ở đầu Tụng Phẩm II (Tám pháp; Chín pháp, Mười pháp không có số). Vn trong repo giữ đúng theo Minh Châu/budsas nên không đổi; bản AI theo SuttaCentral có 11 đoạn 1–11. Ghi nhận khác biệt này, không sửa.
 - Đã đọc toàn bộ đoạn còn lại của DN 1, 2, 3, 5, 6, 7, 16, 33, 34 và các đoạn DN 4 có `lokāyatamahāpurisalakkhaṇa`; toàn bộ 34 bài đã được đối chiếu đoạn. Vẫn nên để người đọc Pali kiểm lại các chỗ đã sửa.
 - DN 19, DN 33, DN 34 đã được đọc toàn bộ đoạn trong các đợt sau; vẫn cần người đọc Pali kiểm lại các chỗ đã sửa.
 - Sau khi build, `web/lastmod.json` không đổi; không cần tạo lại.
-- vn: DN 34 còn một đoạn đầu lệch nhãn "1" của budsas; giữ nguyên.
+- Kiểm lại ngày 2026-12-22: không sửa vn; chỉ sửa bản AI DN 20.
+- vn: DN 34 giữ nhãn “1.” của budsas ở đầu Tụng Phẩm II; quyết định và nguồn ở mục trên.
 - Sau khi push cần build và deploy lại (không làm trong lượt này). URL pali cũ đã có 301.
