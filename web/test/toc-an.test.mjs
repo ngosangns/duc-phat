@@ -532,3 +532,22 @@ test("AN 1, 2, 3, 5, 6, 9 and 10 root sweep fixes keep corrected wording", async
   assert.ok(!ten.includes("bỏ qua thân,"));
   assert.ok(!ten.includes("mọi cõi dữ khác"));
 });
+
+test("AN 4 aggañña, sense-faculty restraint and tiracchānagata wording match Pali and Sujato", async () => {
+  const { readFileSync } = await import("node:fs");
+  const four = readFileSync(new URL("../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/catukkanipata-bon-phap.typ", import.meta.url), "utf8");
+  assert.ok(four.includes("có bốn dòng Thánh này, tối sơ"));
+  assert.ok(four.includes("dòng Thánh tối sơ, cổ xưa"));
+  assert.ok(!four.includes("dòng Thánh này, tối thượng"));
+  assert.ok(four.includes("có bốn pháp cú này, tối sơ"));
+  assert.ok(four.includes("không tham là pháp cú tối sơ"));
+  assert.ok(!four.includes("pháp cú tối thượng"));
+  assert.ok(four.includes("Không sân là pháp cú tối sơ"));
+  assert.ok(four.includes("Chánh niệm là pháp cú tối sơ"));
+  assert.ok(!four.includes("Không sân là pháp cú; chánh niệm là pháp cú;"));
+  assert.ok(four.includes("không chế ngự các căn ấy"));
+  assert.ok(!four.includes("không chế ngự ý căn thì các pháp ác"));
+  assert.ok(four.includes("những loài bàng sinh nào nghe tiếng sư tử"));
+  assert.ok(four.includes("đối với các loài bàng sinh"));
+  assert.ok(!four.includes("loài thú đi trên bụng"));
+});
