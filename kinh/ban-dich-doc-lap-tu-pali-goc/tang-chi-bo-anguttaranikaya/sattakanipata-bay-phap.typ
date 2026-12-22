@@ -319,7 +319,7 @@ Niết-bàn, sự thù diệu.
 
 "Thưa vâng, bạch Thế Tôn." Những người Licchavi ấy đáp lại Thế Tôn. Thế Tôn nói như vầy:
 
-"Này các Licchavi, thế nào là bảy pháp không thối đọa? Này các Licchavi, khi nào người Bạt-kỳ (Vajji) thường xuyên tụ họp, tụ họp đông đảo, thì tăng trưởng mới đáng trông đợi cho người Vajji, chứ không phải thối đọa.
+"Này các Licchavi, thế nào là bảy pháp không thối đọa? Này các Licchavi, khi nào người Bạt-kỳ (Vajji) thường xuyên tụ họp, nhiều buổi tụ họp, thì tăng trưởng mới đáng trông đợi cho người Vajji, chứ không phải thối đọa.
 
 Này các Licchavi, khi nào người Vajji tụ họp trong hòa hợp, giải tán trong hòa hợp, làm các công việc của người Vajji trong hòa hợp, thì tăng trưởng mới đáng trông đợi cho người Vajji, chứ không phải thối đọa.
 
@@ -345,11 +345,11 @@ Rồi vua Māgadha Ajātasattu, con bà Videhi, gọi Bà-la-môn Vũ-xá (Vassa
 
 Lúc bấy giờ Tôn giả A-nan (Ānanda) đứng sau Thế Tôn, đang quạt Thế Tôn. Thế Tôn gọi Tôn giả Ānanda:
 
-"Này Ānanda, ông có nghe: 'Người Vajji thường xuyên tụ họp, tụ họp đông đảo' không?"
+"Này Ānanda, ông có nghe: 'Người Vajji thường xuyên tụ họp, nhiều buổi tụ họp' không?"
 
-"Bạch Thế Tôn, con có nghe: 'Người Vajji thường xuyên tụ họp, tụ họp đông đảo.'"
+"Bạch Thế Tôn, con có nghe: 'Người Vajji thường xuyên tụ họp, nhiều buổi tụ họp.'"
 
-"Này Ānanda, khi nào người Vajji thường xuyên tụ họp, tụ họp đông đảo, thì tăng trưởng mới đáng trông đợi cho người Vajji, chứ không phải thối đọa.
+"Này Ānanda, khi nào người Vajji thường xuyên tụ họp, nhiều buổi tụ họp, thì tăng trưởng mới đáng trông đợi cho người Vajji, chứ không phải thối đọa.
 
 Này Ānanda, ông có nghe: 'Người Vajji tụ họp trong hòa hợp, giải tán trong hòa hợp, làm các công việc của người Vajji trong hòa hợp' không?"
 
@@ -403,7 +403,7 @@ Rồi Bà-la-môn Vassakāra, đại thần nước Māgadha, hoan hỷ, tùy h�
 
 "Thưa vâng, bạch Thế Tôn." Các Tỷ-kheo ấy đáp lại Thế Tôn. Thế Tôn nói như vầy:
 
-"Này các thầy, thế nào là bảy pháp không thối đọa? Này các thầy, khi nào các Tỷ-kheo thường xuyên tụ họp, tụ họp đông đảo, thì tăng trưởng mới đáng trông đợi cho các Tỷ-kheo, chứ không phải thối đọa.
+"Này các thầy, thế nào là bảy pháp không thối đọa? Này các thầy, khi nào các Tỷ-kheo thường xuyên tụ họp, nhiều buổi tụ họp, thì tăng trưởng mới đáng trông đợi cho các Tỷ-kheo, chứ không phải thối đọa.
 
 Này các thầy, khi nào các Tỷ-kheo tụ họp trong hòa hợp, giải tán trong hòa hợp, làm các công việc Tăng sự trong hòa hợp, thì tăng trưởng mới đáng trông đợi cho các Tỷ-kheo, chứ không phải thối đọa.
 

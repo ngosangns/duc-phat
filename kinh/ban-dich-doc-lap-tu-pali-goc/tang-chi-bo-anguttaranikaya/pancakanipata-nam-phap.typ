@@ -1645,11 +1645,11 @@ Thế nào là năm? Ở đây, này các thầy, nội tâm Tỷ-kheo niệm đ
 
 === AN 5.125. Không Sống Lâu (1) (Paṭhamaanāyussāsuttaṃ)
 
-#super[1] "Này các thầy, có năm pháp này không đưa đến sống lâu. Thế nào là năm? Làm điều không thích hợp; không biết mức độ điều thích hợp; ăn khi chưa tiêu; đi không đúng thời; không sống Phạm hạnh. Này các thầy, đó là năm pháp không đưa đến sống lâu. Này các thầy, có năm pháp này đưa đến sống lâu. Thế nào là năm? Làm điều thích hợp; biết mức độ điều thích hợp; ăn khi đã tiêu; đi đúng thời; sống Phạm hạnh. Này các thầy, đó là năm pháp đưa đến sống lâu."
+#super[1] "Này các thầy, có năm pháp này không đưa đến sống lâu. Thế nào là năm? Làm điều không thích hợp; không biết mức độ điều thích hợp; ăn khi chưa tiêu hóa; đi không đúng thời; không sống Phạm hạnh. Này các thầy, đó là năm pháp không đưa đến sống lâu. Này các thầy, có năm pháp này đưa đến sống lâu. Thế nào là năm? Làm điều thích hợp; biết mức độ điều thích hợp; ăn khi đã tiêu hóa; đi đúng thời; sống Phạm hạnh. Này các thầy, đó là năm pháp đưa đến sống lâu."
 
 === AN 5.126. Không Sống Lâu (2) (Dutiyaanāyussāsuttaṃ)
 
-#super[1] "Này các thầy, có năm pháp này không đưa đến sống lâu. Thế nào là năm? Làm điều không thích hợp; không biết mức độ điều thích hợp; ăn khi chưa tiêu; phá giới; có bạn xấu. Này các thầy, đó là năm pháp không đưa đến sống lâu. Này các thầy, có năm pháp này đưa đến sống lâu. Thế nào là năm? Làm điều thích hợp; biết mức độ điều thích hợp; ăn khi đã tiêu; có giới; có bạn lành. Này các thầy, đó là năm pháp đưa đến sống lâu."
+#super[1] "Này các thầy, có năm pháp này không đưa đến sống lâu. Thế nào là năm? Làm điều không thích hợp; không biết mức độ điều thích hợp; ăn khi chưa tiêu hóa; phá giới; có bạn xấu. Này các thầy, đó là năm pháp không đưa đến sống lâu. Này các thầy, có năm pháp này đưa đến sống lâu. Thế nào là năm? Làm điều thích hợp; biết mức độ điều thích hợp; ăn khi đã tiêu hóa; có giới; có bạn lành. Này các thầy, đó là năm pháp đưa đến sống lâu."
 
 === AN 5.127. Sống Tách (Vapakāsasuttaṃ)
 
@@ -1746,7 +1746,7 @@ Thế nào là không kham nhẫn được tiếng? Khi ra trận, nghe tiếng 
 
 Thế nào là không kham nhẫn được mùi? Khi ra trận, ngửi mùi phân, nước tiểu của những con voi trận thiện chủng khác thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được mùi.
 
-Thế nào là không kham nhẫn được vị? Khi ra trận, bị bỏ đói một, hai, ba, bốn hay năm phần cỏ nước thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được vị.
+Thế nào là không kham nhẫn được vị? Khi ra trận, bị thiếu một, hai, ba, bốn hay năm phần cỏ nước thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được vị.
 
 Thế nào là không kham nhẫn được xúc chạm? Khi ra trận, bị một, hai, ba, bốn hay năm mũi tên bắn trúng thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được xúc chạm.
 
@@ -1758,7 +1758,7 @@ Thế nào là Tỷ-kheo không kham nhẫn được sắc? Ở đây, Tỷ-kheo
 
 Tỷ-kheo hội đủ năm pháp này thì không đáng được cung kính, không đáng được đón tiếp, không đáng được cúng dường, không đáng được chắp tay lễ bái, không phải là ruộng phước vô thượng ở đời.
 
-Này các thầy, con voi của vua hội đủ năm yếu tố thì xứng đáng làm voi vua, đáng vua dùng, được kể là thuộc về vua. Thế nào là năm? Ở đây, con voi của vua kham nhẫn được sắc, kham nhẫn được tiếng, kham nhẫn được mùi, kham nhẫn được vị, kham nhẫn được xúc chạm — nghĩa là ngược hẳn với năm điều vừa nói: dù ra trận gặp cảnh, nghe tiếng, ngửi mùi, bị đói khát, hay bị tên bắn trúng, nó đều không hoảng sợ, không chùn bước, đứng vững và xông vào trận được. Con voi của vua hội đủ năm yếu tố này thì xứng đáng làm voi vua, đáng vua dùng, được kể là thuộc về vua.
+Này các thầy, con voi của vua hội đủ năm yếu tố thì xứng đáng làm voi vua, đáng vua dùng, được kể là thuộc về vua. Thế nào là năm? Ở đây, con voi của vua kham nhẫn được sắc, kham nhẫn được tiếng, kham nhẫn được mùi, kham nhẫn được vị, kham nhẫn được xúc chạm — nghĩa là ngược hẳn với năm điều vừa nói: dù ra trận gặp cảnh, nghe tiếng, ngửi mùi, bị thiếu một, hai, ba, bốn hay năm phần cỏ nước, hay bị tên bắn trúng, nó đều không hoảng sợ, không chùn bước, đứng vững và xông vào trận được. Con voi của vua hội đủ năm yếu tố này thì xứng đáng làm voi vua, đáng vua dùng, được kể là thuộc về vua.
 
 Cũng vậy, này các thầy, Tỷ-kheo hội đủ năm pháp thì đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời. Thế nào là năm? Ở đây, Tỷ-kheo kham nhẫn được sắc, kham nhẫn được tiếng, kham nhẫn được mùi, kham nhẫn được vị, kham nhẫn được xúc chạm — nghĩa là mắt thấy sắc, tai nghe tiếng, mũi ngửi mùi, lưỡi nếm vị, thân xúc chạm mà không tham đắm nơi những gì đáng tham, vẫn định tâm được. Tỷ-kheo hội đủ năm pháp này thì đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời.
 

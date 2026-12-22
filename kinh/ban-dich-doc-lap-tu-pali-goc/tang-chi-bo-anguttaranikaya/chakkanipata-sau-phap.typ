@@ -696,7 +696,7 @@ Này các thầy, có ba nhân duyên này cho sự tập khởi của các nghi
 
 "Thưa hiền giả, có thấy."
 
-"Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Vì sao? Này các hiền giả, trong khối gỗ ấy có địa giới, nương địa giới ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là nước; có thể quyết định là lửa; có thể quyết định là gió; có thể quyết định là đẹp; có thể quyết định là bất tịnh. Vì sao? Này các hiền giả, trong khối gỗ ấy có bất tịnh giới, nương bất tịnh giới ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là bất tịnh."
+"Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Vì sao? Này các hiền giả, trong khối gỗ ấy có địa giới, nương địa giới ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là nước; có thể quyết định là lửa; có thể quyết định là gió; có thể quyết định là đẹp; có thể quyết định là xấu. Vì sao? Này các hiền giả, trong khối gỗ ấy có giới xấu, nương giới xấu ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là xấu."
 
 === AN 6.42. Na-gi-đa (Nāgitasuttaṃ)
 

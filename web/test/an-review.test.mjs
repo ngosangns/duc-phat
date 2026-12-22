@@ -144,3 +144,55 @@ test('AN 9.20 và peyyāla AN 10.156–166, 10.199–210 dịch đúng kính tr�
     assert.doesNotMatch(passage, /không thuận theo, thuận theo/);
   }
 });
+
+const an5 = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/pancakanipata-nam-phap.typ', import.meta.url), 'utf8');
+const an6 = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/chakkanipata-sau-phap.typ', import.meta.url), 'utf8');
+const an7 = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/sattakanipata-bay-phap.typ', import.meta.url), 'utf8');
+
+test('AN 9.17 dịch manāpena là niềm nở', () => {
+  const passage = an9.split('=== AN 9.17.')[1].split('\n=== AN ')[0];
+  assert.match(passage, /Không niềm nở đứng dậy đón, không niềm nở chào hỏi, không niềm nở mời chỗ ngồi/);
+  assert.match(passage, /Niềm nở đứng dậy đón, niềm nở chào hỏi, niềm nở mời chỗ ngồi/);
+  assert.doesNotMatch(passage, /một cách dễ chịu/);
+});
+
+test('AN 9.7 dịch chandāgati là thiên lệch vì tham muốn', () => {
+  const passage = an9.split('=== AN 9.7.')[1].split('\n=== AN ')[0];
+  assert.match(passage, /không thể thiên lệch vì tham muốn/);
+  assert.match(passage, /không thể thiên lệch vì sân/);
+  assert.match(passage, /không thể thiên lệch vì si/);
+  assert.match(passage, /không thể thiên lệch vì sợ hãi/);
+  assert.doesNotMatch(passage, /hành động vì tham ái/);
+});
+
+test('AN 7.21–7.23 dịch sannipātabahulā là nhiều buổi tụ họp', () => {
+  for (const s of ['7.21', '7.22', '7.23']) {
+    const passage = an7.split(`=== AN ${s}.`)[1].split('\n=== AN ')[0];
+    assert.match(passage, /nhiều buổi tụ họp/);
+    assert.doesNotMatch(passage, /tụ họp đông đảo/);
+  }
+});
+
+test('AN 6.41 dịch asubhadhātu là xấu, không phải bất tịnh', () => {
+  const passage = an6.split('=== AN 6.41.')[1].split('\n=== AN ')[0];
+  assert.match(passage, /có thể quyết định là đẹp; có thể quyết định là xấu/);
+  assert.match(passage, /có giới xấu, nương giới xấu ấy/);
+  assert.doesNotMatch(passage, /bất tịnh/);
+});
+
+test('AN 5.125 và 5.126 dịch apariṇatabhojī là chưa tiêu hóa', () => {
+  for (const s of ['5.125', '5.126']) {
+    const passage = an5.split(`=== AN ${s}.`)[1].split('\n=== AN ')[0];
+    assert.match(passage, /ăn khi chưa tiêu hóa/);
+    assert.match(passage, /ăn khi đã tiêu hóa/);
+    assert.doesNotMatch(passage, /ăn khi chưa tiêu[;.]/);
+    assert.doesNotMatch(passage, /ăn khi đã tiêu[;.]/);
+  }
+});
+
+test('AN 5.139 dịch vimānito là thiếu phần cỏ nước, không phải bỏ đói', () => {
+  const passage = an5.split('=== AN 5.139.')[1].split('\n=== AN ')[0];
+  assert.match(passage, /bị thiếu một, hai, ba, bốn hay năm phần cỏ nước/);
+  assert.match(passage, /bị thiếu một, hai, ba, bốn hay năm phần cỏ nước, hay bị tên bắn trúng/);
+  assert.doesNotMatch(passage, /bị bỏ đói|đói khát/);
+});
