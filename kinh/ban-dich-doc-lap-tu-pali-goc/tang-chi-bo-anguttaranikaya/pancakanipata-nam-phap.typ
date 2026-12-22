@@ -2239,7 +2239,7 @@ Trong bất cứ loại nào, người đã thuần, giữ giới hạnh cũng s
 Trú pháp, thành tựu giới, nói thật, có tàm; \
 Đã đoạn sanh tử, viên mãn Phạm hạnh; \
 Đã đặt gánh xuống, đã ly hệ, việc làm đã xong, không còn lậu hoặc; \
-Đã đến bờ kia của mọi pháp, không chấp thủ, đã tịch diệt; \
+Đã đến bờ kia của mọi pháp, nhờ không chấp thủ, đã tịch diệt; \
 Nơi ruộng không bụi ấy, sự cúng dường mới rộng lớn. \
 Kẻ ngu không hiểu, kém trí, không nghe; \
 Bố thí ra ngoài, không thân cận bậc tịch tịnh. \

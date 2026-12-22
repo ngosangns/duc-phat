@@ -1127,7 +1127,7 @@ viên mãn Phạm hạnh; \
 đã làm xong việc, không còn lậu hoặc.
 
 Đã đến bờ kia của tất cả pháp, \
-không chấp thủ, đã tịch diệt; \
+nhờ không chấp thủ, đã tịch diệt; \
 chính trên ruộng không cấu ấy, \
 sự cúng dường trở nên rộng lớn.
 

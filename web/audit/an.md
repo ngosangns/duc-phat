@@ -171,3 +171,13 @@ Nghi vấn chưa sửa: 8.30, 9.36, 9.41 đối chiếu Pali/Sujato chưa thấy
 | 3.31 | `pubbācariyā` dịch thành “bậc thầy đầu tiên” (3 chỗ), lệch quy ước `pubba` = “thuở trước” đã sửa ở AN 4.63 | Pāli `an3.31:1.2`, `1.5`, `2.2`, Sujato “first tutors”; AN 4.63 dùng “bậc thầy thuở trước” | Sửa thành “bậc thầy thuở trước” (3 chỗ) |
 
 Nghi vấn chưa sửa: 10.217–10.218, 10.223–10.224 có bản dịch rút gọn mục lặp theo quy ước `docs/independent-translation-guide.md` mục 4, nội dung liệt kê vẫn đủ; 8.11–8.12, 8.19, 10.27, 10.29–10.30, 10.106 không thấy lỗi nghĩa chắc chắn. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 7)
+
+Đối chiếu thêm các đơn vị: 3.57; 5.179; 6.45; 10.117–10.118, 10.169–10.170. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an`; đối chiếu chéo `anupādāya nibbuto` và `sabbaso anupādāya`.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 3.57, 5.179, 6.45 | `anupādāya nibbuto` / `sabbaso anupādāya` dịch thành “không chấp thủ, đã tịch diệt” / “hoàn toàn không chấp thủ”, làm “không chấp thủ” thành kết quả thay vì phương cách | Pāli `an3.57:11.2`, `an5.179:19.2`, `an6.45:26.3`, Sujato “quenched by not grasping” / “by not grasping in any way” | Sửa thành “nhờ không chấp thủ” (3 chỗ) |
+
+Nghi vấn chưa sửa: 10.117–10.118, 10.169–10.170 đã dùng “ưa thích từ bỏ chấp thủ, không chấp thủ” theo công thức thi kệ, chưa đủ căn cứ sửa; còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.

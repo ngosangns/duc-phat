@@ -956,7 +956,7 @@ chứng đạt các thiền, \
 nhất tâm, sáng suốt, có niệm. \
 Biết như vậy đúng như thật, \
 trong sự diệt tận mọi kiết sử; \
-hoàn toàn không chấp thủ, \
+hoàn toàn nhờ không chấp thủ, \
 tâm được giải thoát chân chánh. \
 Với vị đã giải thoát chân chánh, \
 có trí của bậc như vậy; \
