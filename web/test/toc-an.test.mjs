@@ -654,3 +654,20 @@ test("AN 5-7 long-sutta and peyyala review keeps corrected Pali wording", async 
   assert.ok(titles.includes("7\t42\tSự Thù Diệu (1)"));
   assert.ok(titles.includes("7\t43\tSự Thù Diệu (2)"));
 });
+
+test("AN 5-7 remaining short units and Pali sweep fixes keep corrected wording", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const five = read("pancakanipata-nam-phap.typ");
+  const six = read("chakkanipata-sau-phap.typ");
+  const seven = read("sattakanipata-bay-phap.typ");
+  assert.ok(five.includes("Nghe pháp với tâm chê bai, bị chê bai chi phối"));
+  assert.ok(five.includes("Nghe pháp không với tâm chê bai, không bị chê bai chi phối"));
+  assert.ok(!five.includes("tâm che giấu"));
+  assert.ok(six.includes("Chồi non của nó không được viên mãn, vỏ cây không được viên mãn, giác cây không được viên mãn, lõi cây không được viên mãn."));
+  assert.ok(six.includes("Chồi non của nó được viên mãn, vỏ cây được viên mãn, giác cây được viên mãn, lõi cây được viên mãn."));
+  assert.ok(!six.includes("Vỏ cây của nó không được viên mãn, giác cây không được viên mãn, lõi cây không được viên mãn."));
+  assert.ok(seven.includes("dự phần đen hay dự phần trắng"));
+  assert.equal(seven.split("dự phần đen hay dự phần trắng").length - 1, 2);
+  assert.ok(!seven.includes("đen và trắng tương đối"));
+});

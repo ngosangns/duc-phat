@@ -1930,9 +1930,9 @@ Này các thầy, thành tựu năm pháp thì khi nghe Chánh pháp có thể n
 
 === AN 5.153. Nhập Chánh Tánh (3) (Tatiyasammattaniyāmasuttaṃ)
 
-#super[1] Này các thầy, thành tựu năm pháp thì dù nghe Chánh pháp cũng không thể nhập vào định tánh chánh xác trong các thiện pháp. Thế nào là năm? Nghe pháp với tâm che giấu, bị che giấu chi phối; nghe pháp với tâm bắt bẻ, tìm chỗ hở; đối với người thuyết pháp thì tâm bị tổn thương, sinh gai góc; kém tuệ, đần độn, ngu si; đối với điều mình chưa biết lại mang tăng thượng mạn cho là đã biết. Thành tựu năm pháp này thì dù nghe Chánh pháp cũng không thể nhập vào định tánh chánh xác trong các thiện pháp.
+#super[1] Này các thầy, thành tựu năm pháp thì dù nghe Chánh pháp cũng không thể nhập vào định tánh chánh xác trong các thiện pháp. Thế nào là năm? Nghe pháp với tâm chê bai, bị chê bai chi phối; nghe pháp với tâm bắt bẻ, tìm chỗ hở; đối với người thuyết pháp thì tâm bị tổn thương, sinh gai góc; kém tuệ, đần độn, ngu si; đối với điều mình chưa biết lại mang tăng thượng mạn cho là đã biết. Thành tựu năm pháp này thì dù nghe Chánh pháp cũng không thể nhập vào định tánh chánh xác trong các thiện pháp.
 
-Này các thầy, thành tựu năm pháp thì khi nghe Chánh pháp có thể nhập vào định tánh chánh xác trong các thiện pháp. Thế nào là năm? Nghe pháp không với tâm che giấu, không bị che giấu chi phối; nghe pháp không với tâm bắt bẻ, không tìm chỗ hở; đối với người thuyết pháp thì tâm không bị tổn thương, không sinh gai góc; có tuệ, không đần độn, không ngu si; không đối với điều mình chưa biết lại mang tăng thượng mạn cho là đã biết. Thành tựu năm pháp này thì khi nghe Chánh pháp có thể nhập vào định tánh chánh xác trong các thiện pháp.
+Này các thầy, thành tựu năm pháp thì khi nghe Chánh pháp có thể nhập vào định tánh chánh xác trong các thiện pháp. Thế nào là năm? Nghe pháp không với tâm chê bai, không bị chê bai chi phối; nghe pháp không với tâm bắt bẻ, không tìm chỗ hở; đối với người thuyết pháp thì tâm không bị tổn thương, không sinh gai góc; có tuệ, không đần độn, không ngu si; không đối với điều mình chưa biết lại mang tăng thượng mạn cho là đã biết. Thành tựu năm pháp này thì khi nghe Chánh pháp có thể nhập vào định tánh chánh xác trong các thiện pháp.
 
 === AN 5.154. Chánh Pháp Hủy Hoại (1) (Paṭhamasaddhammasammosasuttaṃ)
 
