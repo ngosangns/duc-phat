@@ -91,7 +91,7 @@ export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
   return (
     <nav
       {...api().getListProps()}
-      class="edition-tabs sticky top-[var(--top-h,3.5rem)] z-20 flex flex-row gap-1.5 overflow-x-auto bg-paper/90 px-2 py-2 backdrop-blur-md lg:top-[calc(var(--top-h,3.5rem)+1.2rem)] lg:z-auto lg:flex-col lg:overflow-visible lg:bg-transparent lg:p-0 lg:backdrop-blur-none"
+      class="edition-tabs tabs tabs-box sticky top-[var(--top-h,4rem)] z-20 grid grid-cols-4 gap-1 rounded-none bg-paper/90 p-2 shadow-none backdrop-blur-md lg:top-[calc(var(--top-h,4rem)+1.2rem)] lg:z-auto lg:flex lg:flex-col lg:flex-nowrap lg:rounded-box lg:bg-base-200/60 lg:p-1.5 lg:backdrop-blur-none"
       aria-label="Phiên bản"
     >
       <For each={EDITIONS}>
@@ -102,7 +102,7 @@ export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
               when={href()}
               fallback={
                 <span
-                  class="is-missing flex min-h-11 shrink-0 items-center justify-center rounded-full border border-rule bg-base-100/80 px-3 py-2 text-center text-[0.78rem] leading-tight text-muted opacity-40 lg:w-full lg:shrink lg:justify-start lg:rounded-xl lg:text-left"
+                  class="is-missing tab h-auto min-h-11 whitespace-normal px-1 py-1 text-center text-[0.78rem] leading-tight text-muted opacity-40 lg:w-full lg:justify-start lg:px-3 lg:text-left"
                   role="tab"
                   aria-selected="false"
                   aria-disabled="true"
@@ -115,7 +115,7 @@ export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
               {(dest) => (
                 <a
                   {...linkProps(id)}
-                  class="flex min-h-11 shrink-0 items-center justify-center rounded-full border border-rule bg-base-100/80 px-3 py-2 text-center text-[0.78rem] leading-tight text-muted transition hover:border-primary hover:text-ink aria-selected:border-primary aria-selected:bg-primary/15 aria-selected:text-ink lg:w-full lg:shrink lg:justify-start lg:rounded-xl lg:text-left"
+                  class="tab h-auto min-h-11 whitespace-normal px-1 py-1 text-center text-[0.78rem] leading-tight text-muted hover:text-ink aria-selected:bg-primary/15 aria-selected:font-semibold aria-selected:text-ink lg:w-full lg:justify-start lg:px-3 lg:text-left"
                   href={pathOf(dest())}
                   aria-controls="sutta"
                   tabindex={tabStop() === id ? 0 : -1}

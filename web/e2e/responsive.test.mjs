@@ -141,7 +141,7 @@ function layoutState(page) {
       drawerButton: rect(".toc-drawer"),
       cover: rect("a.cover"),
       tocList: rect("#toc-list"),
-      filter: rect(".filter"),
+      filter: rect(".toc-filter"),
       smallTargets,
     };
   });
@@ -262,6 +262,7 @@ test("mobile and tablet use the drawer, return focus to its button and never ove
       await page.locator(`#reader-toc .rtoc a[href="${nextHref}"]`).click();
       await waitPath(page, nextHref);
       await page.waitForFunction(() => !document.querySelector(".reader-toc")?.classList.contains("open"));
+      await page.waitForFunction(() => document.activeElement?.classList.contains("toc-drawer"));
       state = await layoutState(page);
       assert.ok(state.docWidth <= state.width + 1, `${viewport.name}: after navigation scrollWidth`);
       const focus = await page.evaluate(() => ({

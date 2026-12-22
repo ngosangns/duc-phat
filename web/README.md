@@ -35,7 +35,7 @@ Cũng sinh `robots.txt`, `sitemap.xml` (tự tách index khi quá 45.000 URL), `
 
 - `scripts/build-web.py` — Typst HTML export, cắt theo heading, ghi `public/data/`
 - `src/` — kệ sách, mục lục tập, mặt đọc (SolidJS, Vite)
-- Thư viện giao diện: Tailwind CSS + daisyUI (bố cục: `drawer`, `navbar`, `menu`, `breadcrumbs`, `list`) và [Zag.js](https://zagjs.com) (`@zag-js/solid`) cho hành vi: ngăn mục lục trên màn hẹp là `dialog` (giữ focus, Esc, khóa cuộn), tab bản đọc là `tabs` kích hoạt thủ công. Cả hai giấy phép MIT.
+- Thư viện giao diện: Tailwind CSS + daisyUI (bố cục và kiểu: `navbar`, `drawer`, `menu`, `breadcrumbs`, `list`, `tabs`, `input`, `join`, `card`, `hero`, `btn`), [Zag.js](https://zagjs.com) (`@zag-js/solid`) cho hành vi: ngăn mục lục trên màn hẹp là `dialog` (giữ focus, Esc, khóa cuộn), tab bản đọc là `tabs` kích hoạt thủ công, bảng cỡ chữ và nền giấy là `popover`. Icon [Lucide](https://lucide.dev) (`lucide-solid`), font tự host qua Fontsource, thanh cuộn của trình duyệt.
 - `public/data/` — artifact (gitignore)
 
 Đường dẫn đọc: `/new/dn/silakkhandhavagga/gioi-uan-silakkhandhavaggo/1` (Trường Bộ, kinh Phạm võng). Địa chỉ hash cũ (`#/…`) được mở thành đường dẫn này.

@@ -1,5 +1,6 @@
 import * as dialog from "@zag-js/dialog";
 import { normalizeProps, useMachine } from "@zag-js/solid";
+import X from "lucide-solid/icons/x";
 import { createEffect, createMemo, type JSX } from "solid-js";
 import { useApp } from "../app-state";
 import { createMediaQuery, NARROW } from "../media";
@@ -60,11 +61,11 @@ export function ReaderShell(props: { sidebar: JSX.Element; children: JSX.Element
             <p class="rtoc-kicker text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-muted">Mục lục</p>
             <button
               {...api().getCloseTriggerProps()}
-              class="toc-close btn btn-circle btn-ghost -mr-2 min-h-11 min-w-11 text-lg lg:hidden"
+              class="toc-close btn btn-circle btn-ghost -mr-2 size-11 lg:hidden"
               aria-label="Đóng mục lục"
               title="Đóng mục lục (Esc)"
             >
-              ×
+              <X class="size-5" aria-hidden="true" />
             </button>
           </div>
           {props.sidebar}

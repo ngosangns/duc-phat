@@ -224,22 +224,29 @@ function homeBody(cat: Catalog): string {
   return `${chrome()}\n<main class="wrap mx-auto w-full max-w-4xl px-4 py-8 [&_h1]:font-serif [&_h1]:text-3xl [&_h1]:font-semibold [&_h2]:mt-1 [&_h2]:font-serif [&_h2]:text-xl [&_h2]:font-semibold [&_p]:mt-1 [&_p]:text-sm [&_p]:text-muted"><h1>${esc(cat.title)}</h1><p>${esc(cat.subtitle)}</p>${cols.join("")}</main>`;
 }
 
-export const NOT_FOUND_HTML = `<!DOCTYPE html>
+/** Pages serves this without the app script, so it only needs the built stylesheet. */
+function notFoundHtml(shell: string): string {
+  const styles = (shell.match(/<link rel="stylesheet"[^>]*>/g) ?? []).join("\n    ");
+  return `<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>Không tìm thấy — Thư viện Kinh điển</title>
+    ${styles}
   </head>
   <body>
-    <main>
-      <h1>Không tìm thấy trang này</h1>
-      <p><a href="/">Về kệ sách</a></p>
+    <main class="hero min-h-dvh px-4">
+      <div class="hero-content flex-col gap-4 text-center">
+        <h1 class="font-serif text-2xl font-semibold">Không tìm thấy trang này</h1>
+        <p><a class="btn btn-primary min-h-11" href="/">Về kệ sách</a></p>
+      </div>
     </main>
   </body>
 </html>
 `;
+}
 
 function* nodes(root: CatNode): Generator<CatNode> {
   yield root;
@@ -400,7 +407,7 @@ export function buildSite(
     }
     sitemaps["sitemap.xml"] = sitemapIndexXml(names);
   }
-  return { pages, sitemaps, notFound: NOT_FOUND_HTML, noteRoutes, lastmods };
+  return { pages, sitemaps, notFound: notFoundHtml(shell), noteRoutes, lastmods };
 }
 
 export function robotsTxt(): string {

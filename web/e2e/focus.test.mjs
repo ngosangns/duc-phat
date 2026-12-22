@@ -267,15 +267,15 @@ test("grouped edition pages highlight one sidebar item and keep sidebar focus ac
     state = await tabState(page);
     assert.equal(state.sideActive.length, 1, "grouped pali page must highlight one sidebar item");
     assert.equal(state.sideCurrent.length, 1);
-    const visible = await page.evaluate(() => {
+    // The sidebar scrolls to the row one frame after the route changes.
+    await page.waitForFunction(() => {
       const scroller = document.querySelector("#reader-toc .rtoc");
       const active = document.querySelector("#reader-toc .rtoc a.active");
       if (!scroller || !active) return false;
       const pane = scroller.getBoundingClientRect();
       const row = active.getBoundingClientRect();
       return row.top >= pane.top && row.bottom <= pane.bottom;
-    });
-    assert.equal(visible, true, "the single active sidebar item sits inside the sidebar viewport");
+    }, undefined, { timeout: 5000 });
 
     await page.goto(base + "/new/an/catukkanipata/1/an-4-1-chung-ngo-anubuddhasuttam", { waitUntil: "domcontentloaded" });
     await page.waitForSelector('#sutta[role="tabpanel"]');
@@ -327,6 +327,8 @@ test("mobile drawer moves focus to the drawer button after keyboard navigation c
     const nextHref = await page.evaluate(() => document.activeElement?.getAttribute("href"));
     await page.keyboard.press("Enter");
     await waitPath(page, nextHref);
+    // The drawer closes and hands focus back after the route has changed.
+    await waitClosed(page);
     const state = await tabState(page);
     assert.equal(state.sideActive.length, 1);
     assert.equal(state.sideActive[0].href, nextHref);
@@ -641,10 +643,31 @@ test("mobile drawer is a modal dialog: current row focused, focus trapped, Escap
 
     // The top bar stays usable above the open drawer, including its toggle.
     await openDrawer(page);
+    await page.locator(".appearance-toggle").click();
     await page.locator('.top button[aria-label="Chữ lớn hơn"]').click();
     assert.equal((await drawerState(page)).open, true);
+    await page.keyboard.press("Escape");
+    await page.locator(".appearance [data-part=content]").waitFor({ state: "hidden" });
+    assert.equal((await drawerState(page)).open, true, "Escape closes the popover first");
     await page.locator(".toc-drawer").click();
     await page.waitForFunction(() => !document.getElementById("reader-toc").classList.contains("open"));
+  } finally {
+    await page.close();
+  }
+});
+
+test("reading shortcuts keep working after the display popover closes", async () => {
+  const page = await open(DN2_NEW);
+  try {
+    await page.locator(".appearance-toggle").click();
+    await page.getByRole("button", { name: "Đêm" }).click();
+    await page.keyboard.press("Escape");
+    await page.waitForFunction(() => document.activeElement?.classList.contains("appearance-toggle"));
+    assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), "night");
+    await page.keyboard.press("1");
+    await page.waitForFunction(() => document.documentElement.dataset.theme === "paper");
+    await page.keyboard.press("b");
+    await page.waitForFunction(() => document.querySelector(".mark-toggle").getAttribute("aria-pressed") === "true");
   } finally {
     await page.close();
   }

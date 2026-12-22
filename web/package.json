@@ -25,8 +25,10 @@
     "@fontsource/gentium-book-plus": "^5.3.0",
     "@solidjs/router": "^1.0.0",
     "@zag-js/dialog": "^1.49.5",
+    "@zag-js/popover": "~1.49.5",
     "@zag-js/solid": "^1.49.5",
     "@zag-js/tabs": "^1.49.5",
+    "lucide-solid": "^1.95.0",
     "solid-js": "^1.9.15"
   }
 }

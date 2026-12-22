@@ -1,6 +1,5 @@
 import { createEffect, onCleanup, onMount, type JSX } from "solid-js";
 import { Route, Router, useBeforeLeave, useLocation, useNavigate } from "@solidjs/router";
-import { installFloatingScrollbars } from "./scrollbar";
 import { useApp } from "./app-state";
 import { installTransitions } from "./nav";
 import { legacyPath } from "./paths";
@@ -16,7 +15,6 @@ function Root(props: { children?: JSX.Element }) {
   useBeforeLeave(installTransitions(app.catalog));
 
   onMount(() => {
-    installFloatingScrollbars();
     const onHash = () => {
       const next = legacyPath();
       if (!next || next === location.pathname) return;

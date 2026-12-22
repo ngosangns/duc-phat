@@ -1,7 +1,9 @@
 import { onCleanup, onMount, Show } from "solid-js";
-import { themeLabel, useApp } from "../app-state";
+import Bookmark from "lucide-solid/icons/bookmark";
+import List from "lucide-solid/icons/list";
+import { useApp } from "../app-state";
 import { AppLink } from "./link";
-import { IconBookmark, IconList } from "./icons";
+import { Appearance } from "./appearance";
 
 export function TopBar(props: {
   brand: string;
@@ -25,12 +27,12 @@ export function TopBar(props: {
   });
   return (
     <header
-      class="top navbar sticky top-0 z-30 flex flex-wrap items-center gap-2 border-b border-rule bg-paper/90 px-3 pb-2 pt-[calc(0.5rem+env(safe-area-inset-top))] backdrop-blur-md md:px-4"
+      class="top navbar sticky top-0 z-40 gap-1 border-b border-rule bg-paper/90 py-2 pt-[calc(0.5rem+env(safe-area-inset-top))] backdrop-blur-md"
       style={{ "padding-left": "max(0.75rem, env(safe-area-inset-left))", "padding-right": "max(0.75rem, env(safe-area-inset-right))" }}
       ref={bar}
     >
       <AppLink
-        class="brand flex min-h-11 w-full min-w-0 flex-col justify-center font-serif text-[1.05rem] leading-tight tracking-[0.02em] md:w-auto md:flex-1"
+        class="brand flex min-h-11 min-w-0 flex-1 flex-col justify-center font-serif text-[0.92rem] leading-tight min-[430px]:text-base tracking-[0.02em] md:text-[1.05rem]"
         href="/"
       >
         <span class="truncate">{props.brand}</span>
@@ -40,10 +42,10 @@ export function TopBar(props: {
           </small>
         </Show>
       </AppLink>
-      <Show when={props.reader}>
-        <nav class="flex w-full flex-wrap items-center gap-1.5 md:ml-auto md:w-auto">
+      <div class="flex shrink-0 items-center gap-1">
+        <Show when={props.reader}>
           <button
-            class="icon-btn icon-only toc-drawer btn btn-circle btn-ghost min-h-11 min-w-11 border border-rule bg-base-200/70 hover:border-primary lg:hidden"
+            class="toc-drawer btn btn-circle btn-ghost size-11 lg:hidden"
             type="button"
             title="Mục lục (T)"
             aria-label="Mục lục"
@@ -52,51 +54,22 @@ export function TopBar(props: {
             aria-expanded={app.tocOpen() ? "true" : "false"}
             onClick={() => app.toggleToc()}
           >
-            <IconList />
+            <List class="size-5" aria-hidden="true" />
           </button>
           <button
-            class="icon-btn icon-only btn btn-circle btn-ghost min-h-11 min-w-11 border border-rule bg-base-200/70 hover:border-primary"
-            classList={{
-              "is-on": Boolean(props.marked),
-              "border-primary bg-primary/15 text-primary": Boolean(props.marked),
-            }}
+            class="mark-toggle btn btn-circle btn-ghost size-11"
+            classList={{ "bg-primary/15 text-primary": Boolean(props.marked) }}
             type="button"
             title={label()}
             aria-label={label()}
             aria-pressed={props.marked ? "true" : "false"}
             onClick={() => props.onMark?.()}
           >
-            <IconBookmark filled={Boolean(props.marked)} />
+            <Bookmark class="size-5" classList={{ "fill-current": Boolean(props.marked) }} aria-hidden="true" />
           </button>
-          <button
-            class="icon-btn type-size btn btn-ghost min-h-11 min-w-11 border border-rule bg-base-200/70 px-3 text-sm hover:border-primary"
-            type="button"
-            title="Chữ nhỏ hơn"
-            aria-label="Chữ nhỏ hơn"
-            onClick={() => app.bumpFont(-0.05)}
-          >
-            A−
-          </button>
-          <button
-            class="icon-btn type-size btn btn-ghost min-h-11 min-w-11 border border-rule bg-base-200/70 px-3 text-sm hover:border-primary"
-            type="button"
-            title="Chữ lớn hơn"
-            aria-label="Chữ lớn hơn"
-            onClick={() => app.bumpFont(0.05)}
-          >
-            A+
-          </button>
-          <button
-            class="icon-btn btn btn-ghost min-h-11 min-w-11 border border-rule bg-base-200/70 px-3 text-sm hover:border-primary"
-            type="button"
-            title="Đổi nền giấy"
-            aria-label={`Đổi nền giấy, đang dùng nền ${themeLabel(app.settings().theme)}`}
-            onClick={() => app.cycleTheme()}
-          >
-            {themeLabel(app.settings().theme)}
-          </button>
-        </nav>
-      </Show>
+        </Show>
+        <Appearance reader={props.reader} />
+      </div>
     </header>
   );
 }

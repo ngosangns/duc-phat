@@ -1,5 +1,7 @@
 import { createEffect, createMemo, createSignal, on, onCleanup, onMount, Show } from "solid-js";
 import { useNavigate } from "@solidjs/router";
+import ArrowLeft from "lucide-solid/icons/arrow-left";
+import ArrowRight from "lucide-solid/icons/arrow-right";
 import { displayTitle } from "../catalog";
 import { useApp } from "../app-state";
 import { arm, inFrames, motionOk, navDir, outFrames, type Dir } from "../nav";
@@ -137,7 +139,7 @@ export function Reader(props: { view: ReaderView }) {
       if (tag === "INPUT" || tag === "TEXTAREA") return;
       if (event.metaKey || event.ctrlKey || event.altKey) return;
       // Arrow keys inside the edition tablist move focus between tabs.
-      if (target?.closest?.(".edition-tabs")) return;
+      if (target?.closest?.(".edition-tabs, .appearance [data-part=content]")) return;
       const current = frame();
       if (event.key === "ArrowLeft" && current.prev) {
         event.preventDefault();
@@ -291,7 +293,7 @@ export function Reader(props: { view: ReaderView }) {
           <Show when={frame().prev} fallback={<span />}>
             {(hop) => (
               <AppLink
-                class="flex min-h-11 min-w-0 flex-1 items-center justify-start rounded-lg px-2 py-2 text-left text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
+                class="btn btn-ghost h-auto min-h-11 min-w-0 flex-1 flex-nowrap justify-start text-left gap-2 px-2 py-2 text-sm font-normal leading-snug [overflow-wrap:anywhere]"
                 href={pathOf(hop().href)}
                 rel="prev"
                 onClick={() => {
@@ -299,7 +301,8 @@ export function Reader(props: { view: ReaderView }) {
                   arm("back");
                 }}
               >
-                ← {hop().title}
+                <ArrowLeft class="size-4 shrink-0" aria-hidden="true" />
+                <span class="min-w-0">{hop().title}</span>
               </AppLink>
             )}
           </Show>
@@ -307,7 +310,7 @@ export function Reader(props: { view: ReaderView }) {
           <Show when={frame().next} fallback={<span />}>
             {(hop) => (
               <AppLink
-                class="flex min-h-11 min-w-0 flex-1 items-center justify-end rounded-lg px-2 py-2 text-right text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
+                class="btn btn-ghost h-auto min-h-11 min-w-0 flex-1 flex-nowrap justify-end text-right gap-2 px-2 py-2 text-sm font-normal leading-snug [overflow-wrap:anywhere]"
                 href={pathOf(hop().href)}
                 rel="next"
                 onClick={() => {
@@ -315,7 +318,8 @@ export function Reader(props: { view: ReaderView }) {
                   arm("forward");
                 }}
               >
-                {hop().title} →
+                <span class="min-w-0">{hop().title}</span>
+                <ArrowRight class="size-4 shrink-0" aria-hidden="true" />
               </AppLink>
             )}
           </Show>

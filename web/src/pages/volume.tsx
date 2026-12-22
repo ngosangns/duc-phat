@@ -1,3 +1,4 @@
+import Search from "lucide-solid/icons/search";
 import { createEffect, createSignal, For, Show } from "solid-js";
 import { countLeaves, crumbParts } from "../catalog";
 import { useApp } from "../app-state";
@@ -94,14 +95,17 @@ export function Volume(props: { view: VolumeView }) {
             {countLeaves(props.view.shown)} mục
           </p>
         </header>
-        <input
-          class="filter input input-bordered my-4 min-h-11 w-full rounded-full px-4 text-base"
-          type="search"
-          placeholder="Lọc tên kinh trong tập này…"
-          aria-label="Lọc mục lục"
-          value={query()}
-          onInput={(event) => setQuery(event.currentTarget.value)}
-        />
+        <label class="input toc-filter my-4 h-12 w-full gap-2 rounded-full text-base">
+          <Search class="size-4 shrink-0 text-muted" aria-hidden="true" />
+          <input
+            type="search"
+            class="h-full"
+            placeholder="Lọc tên kinh trong tập này…"
+            aria-label="Lọc mục lục"
+            value={query()}
+            onInput={(event) => setQuery(event.currentTarget.value)}
+          />
+        </label>
         <VolumeToc view={props.view} query={query().trim().toLowerCase()} />
       </main>
     </>

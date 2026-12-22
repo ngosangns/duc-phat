@@ -1,3 +1,4 @@
+import SearchX from "lucide-solid/icons/search-x";
 import { createEffect, createMemo, For, Show } from "solid-js";
 import { countLeaves, displayNum, displayTitle } from "../catalog";
 import { parallelEdition } from "../editions";
@@ -178,15 +179,25 @@ export function volumeHref(cat: Catalog, view: VolumeView, leaf: CatNode): strin
 export function VolumeToc(props: { view: VolumeView; query: string }) {
   const app = useApp();
   const hrefOf = (leaf: CatNode) => volumeHref(app.catalog, props.view, leaf);
+  const empty = () => !(props.view.shown.children ?? []).some((child) => visible(child, props.query));
   return (
-    <ul
-      class="toc-list menu w-full rounded-box border border-base-300 bg-base-100 p-0 shadow-sm"
-      id="toc-list"
-    >
-      <For each={props.view.shown.children ?? []}>
-        {(child) => <TocNode node={child} hrefOf={hrefOf} query={props.query} force={false} />}
-      </For>
-    </ul>
+    <>
+      <Show when={props.query && empty()}>
+        <p class="alert justify-center text-muted" role="status">
+          <SearchX class="size-5" aria-hidden="true" />
+          Không có kinh nào khớp “{props.query}”.
+        </p>
+      </Show>
+      <ul
+        class="toc-list menu w-full rounded-box border border-base-300 bg-base-100 p-0 shadow-sm"
+        classList={{ hidden: Boolean(props.query) && empty() }}
+        id="toc-list"
+      >
+        <For each={props.view.shown.children ?? []}>
+          {(child) => <TocNode node={child} hrefOf={hrefOf} query={props.query} force={false} />}
+        </For>
+      </ul>
+    </>
   );
 }
 

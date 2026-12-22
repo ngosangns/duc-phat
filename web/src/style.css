@@ -173,13 +173,11 @@ html[data-theme="night"] {
     font-synthesis: none;
     text-rendering: optimizeLegibility;
     overflow-x: clip;
-    scrollbar-width: none;
   }
 
-  *::-webkit-scrollbar {
-    width: 0;
-    height: 0;
-    display: none;
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklab, var(--color-saffron) 45%, transparent) transparent;
   }
 
   body {
@@ -367,29 +365,10 @@ html[data-theme="night"] {
 
 }
 
-/* Floating scrollbar geometry is driven by src/scrollbar.ts. */
-.vscroll {
-  position: fixed;
-  z-index: 40;
-  border-radius: 99px;
-  background: color-mix(in oklab, var(--color-saffron) 55%, var(--color-faint));
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.2s ease;
-}
-
-html[data-theme="night"] .vscroll {
-  background: color-mix(in oklab, var(--color-saffron) 70%, #5a4a38);
-}
-
-.vscroll.is-on {
-  opacity: 0.9;
-  pointer-events: auto;
-}
-
-.vscroll.is-drag,
-.vscroll.is-on:hover {
-  background: var(--color-saffron);
+/* daisyUI animates <details> open. The sidebar opens the group being read on load and then
+   scrolls to the current row, which needs that row laid out in the same frame. */
+.rtoc details::details-content {
+  transition: none;
 }
 
 @media (max-width: 640px) {

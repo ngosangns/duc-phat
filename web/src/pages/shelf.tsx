@@ -1,3 +1,4 @@
+import X from "lucide-solid/icons/x";
 import { For, Show } from "solid-js";
 import { countLeaves } from "../catalog";
 import { useApp } from "../app-state";
@@ -6,6 +7,7 @@ import { armPlace } from "../session";
 import { loadBookmarks, mostRecent, placeLabel, removeBookmark, type Place } from "../store";
 import type { CatNode } from "../types";
 import { AppLink } from "../components/link";
+import { TopBar } from "../components/top-bar";
 
 function finePointer(): boolean {
   return (
@@ -46,7 +48,7 @@ function Cover(props: { vol: CatNode }) {
         <Show when={props.vol.pali}>
           <span class="cover-pali text-xs italic tracking-wide opacity-80">{props.vol.pali}</span>
         </Show>
-        <span class="cover-title mt-1.5 font-serif text-[1.05rem] leading-tight md:text-[1.15rem]">
+        <span class="cover-title mt-1.5 font-serif text-[1.05rem] leading-tight md:text-xl">
           {props.vol.title}
         </span>
         <span class="cover-meta mt-auto text-xs opacity-80">{countLeaves(props.vol)} mục</span>
@@ -62,7 +64,7 @@ function Cover(props: { vol: CatNode }) {
 function Continue(props: { place: Place }) {
   const extra = () => [placeLabel(props.place), props.place.snippet].filter(Boolean).join(" · ");
   return (
-    <section class="hero pb-4 pt-6">
+    <section class="hero pb-4">
       <AppLink
         class="continue card card-border w-full max-w-xl border-base-300 bg-base-200/70 shadow-sm transition hover:border-primary"
         href={pathOf(props.place.route)}
@@ -93,7 +95,9 @@ export function Shelf() {
   };
   const cols = app.catalog.collections.filter((col) => col.id === "new");
   return (
-    <main class="wrap mx-auto w-full max-w-5xl px-3 pb-16 md:px-6">
+    <>
+    <TopBar brand={app.catalog.title} sub={app.catalog.subtitle} />
+    <main class="wrap mx-auto flex min-h-[calc(100dvh-var(--top-h,4rem))] w-full max-w-3xl flex-col justify-center px-3 py-6 md:px-6">
       <h1 class="sr-only">{app.catalog.title}</h1>
       <Show when={recent()}>{(place) => <Continue place={place()} />}</Show>
       <Show when={marks().length > 0}>
@@ -116,7 +120,7 @@ export function Shelf() {
                   </AppLink>
                   <button
                     type="button"
-                    class="icon-btn btn btn-circle btn-ghost min-h-11 min-w-11"
+                    class="mark-remove btn btn-circle btn-ghost size-11"
                     title="Xóa dấu"
                     aria-label="Xóa dấu"
                     onClick={() => {
@@ -124,7 +128,7 @@ export function Shelf() {
                       app.bumpMarks();
                     }}
                   >
-                    ×
+                    <X class="size-4" aria-hidden="true" />
                   </button>
                 </li>
               )}
@@ -134,9 +138,9 @@ export function Shelf() {
       </Show>
       <For each={cols}>
         {(col) => (
-          <section class={`shelf col-${col.id} mb-12 [--cover:var(--color-cover-new)]`} id={`shelf-${col.id}`}>
+          <section class={`shelf col-${col.id} [--cover:var(--color-cover-new)]`} id={`shelf-${col.id}`}>
             <div class="shelf-bay relative rounded-2xl border border-base-300 bg-base-200/50 px-3 pb-7 pt-5 sm:px-5">
-              <div class="shelf-plank grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-6 lg:gap-x-5">
+              <div class="shelf-plank grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 sm:gap-x-6">
                 <For each={col.volumes}>{(vol) => <Cover vol={vol} />}</For>
               </div>
             </div>
@@ -144,5 +148,6 @@ export function Shelf() {
         )}
       </For>
     </main>
+    </>
   );
 }
