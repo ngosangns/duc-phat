@@ -2438,7 +2438,7 @@ Ví như người được một khúc chiên-đàn — chiên-đàn vàng hay c
 
 Ví như người đang bệnh, khổ, bệnh nặng. Một lương y giỏi liền trừ bệnh ngay cho người ấy. Cũng vậy, từ nơi nào nghe pháp của Tôn giả Gotama — dù là kinh, kệ, luận giải, hay pháp hy hữu — từ nơi ấy sầu, bi, khổ, ưu, não đều biến mất.
 
-Ví như một hồ sen nước trong, nước ngọt, nước mát, nước sạch, bến tốt, đáng ưa. Có người đến, bị nóng bức, bị nóng hành hạ, mệt, khát, khô cổ. Người ấy xuống hồ, tắm và uống, làm lắng dịu mọi mệt nhọc, nóng nảy. Cũng vậy, từ nơi nào nghe pháp của Tôn giả Gotama — dù là kinh, kệ, luận giải, hay pháp hy hữu — từ nơi ấy mọi mệt nhọc, nóng nảy đều lắng dịu."
+Ví như một hồ sen nước trong, nước ngọt, nước mát, nước sạch, bến tốt, đáng ưa. Có người đến, bị nóng bức, bị nóng hành hạ, mệt, khát, khô cổ. Người ấy xuống hồ, tắm và uống, làm lắng dịu mọi mệt nhọc, nóng bức. Cũng vậy, từ nơi nào nghe pháp của Tôn giả Gotama — dù là kinh, kệ, luận giải, hay pháp hy hữu — từ nơi ấy mọi mệt nhọc, nóng bức đều lắng dịu."
 
 Khi được nói vậy, Bà-la-môn Kāraṇapālī từ chỗ ngồi đứng dậy, đắp thượng y vào một bên vai, quỳ gối phải xuống đất, chắp tay hướng về Thế Tôn, ba lần thốt lên lời cảm hứng:
 

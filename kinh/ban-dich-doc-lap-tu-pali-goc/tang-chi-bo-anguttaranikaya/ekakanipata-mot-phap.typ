@@ -198,11 +198,11 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.43
 
-#super[1] "Ở đây, này các thầy, Ta biết rõ tâm của một người với tâm ô nhiễm, bằng tâm mình quán sát tâm người ấy: 'Nếu người này mệnh chung ngay lúc này, thì như bị đem quăng vào, người ấy sẽ sinh vào địa ngục.' Vì sao vậy? Này các thầy, vì tâm người ấy ô nhiễm. Chính do tâm ô nhiễm làm nhân, này các thầy, mà một số chúng sinh, sau khi thân hoại mạng chung, sinh vào cõi dữ, ác thú, đọa xứ, địa ngục."
+#super[1] "Ở đây, này các thầy, Ta biết rõ tâm của một người với tâm ô nhiễm, bằng tâm mình quán sát tâm người ấy: 'Nếu người này mệnh chung ngay lúc này, thì chẳng khác nào bị quăng thẳng vào địa ngục.' Vì sao vậy? Này các thầy, vì tâm người ấy ô nhiễm. Chính do tâm ô nhiễm làm nhân, này các thầy, mà một số chúng sinh, sau khi thân hoại mạng chung, sinh vào cõi dữ, ác thú, đọa xứ, địa ngục."
 
 === AN 1.44
 
-#super[1] "Ở đây, này các thầy, Ta biết rõ tâm của một người với tâm tịnh tín, bằng tâm mình quán sát tâm người ấy: 'Nếu người này mệnh chung ngay lúc này, thì như được đem đặt vào, người ấy sẽ sinh lên cõi trời.' Vì sao vậy? Này các thầy, vì tâm người ấy tịnh tín. Chính do tâm tịnh tín làm nhân, này các thầy, mà một số chúng sinh, sau khi thân hoại mạng chung, sinh vào cõi lành, cõi trời."
+#super[1] "Ở đây, này các thầy, Ta biết rõ tâm của một người với tâm tịnh tín, bằng tâm mình quán sát tâm người ấy: 'Nếu người này mệnh chung ngay lúc này, thì chẳng khác nào được đưa thẳng lên cõi trời.' Vì sao vậy? Này các thầy, vì tâm người ấy tịnh tín. Chính do tâm tịnh tín làm nhân, này các thầy, mà một số chúng sinh, sau khi thân hoại mạng chung, sinh vào cõi lành, cõi trời."
 
 === AN 1.45
 
@@ -1308,7 +1308,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.591–1.592 (nhóm kinh viết tắt trùng tụng)
 
-#super[1] "Này các thầy, có một pháp, khi được tu tập, làm cho sung mãn, đưa đến sự phân biệt trí tuệ, đưa đến Niết-bàn không còn chấp thủ. Pháp ấy là gì? Chính là niệm thân. Này các thầy, đó chính là một pháp khi được tu tập, làm cho sung mãn, đưa đến sự phân biệt trí tuệ, đưa đến Niết-bàn không còn chấp thủ."
+#super[1] "Này các thầy, có một pháp, khi được tu tập, làm cho sung mãn, đưa đến sự phân biệt trí tuệ, đưa đến Niết-bàn nhờ không chấp thủ. Pháp ấy là gì? Chính là niệm thân. Này các thầy, đó chính là một pháp khi được tu tập, làm cho sung mãn, đưa đến sự phân biệt trí tuệ, đưa đến Niết-bàn nhờ không chấp thủ."
 
 === AN 1.593–1.595 (nhóm kinh viết tắt trùng tụng)
 

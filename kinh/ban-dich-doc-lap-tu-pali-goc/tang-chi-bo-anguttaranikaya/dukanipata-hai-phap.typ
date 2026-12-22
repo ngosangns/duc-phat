@@ -814,11 +814,11 @@ _Trạng thái: đã dịch 195/195 kinh/nhóm; đã trọn tập._
 
 === AN 2.210–2.214
 
-#super[1] "Này các thầy, thành tựu hai pháp thì như bị mang đi đặt vào địa ngục. Hai pháp nào? Phẫn nộ và hận; che giấu và hiềm khích; ganh tỵ và xan tham; lừa dối và xảo trá; không tàm và không quý. Này các thầy, thành tựu hai pháp ấy thì như bị mang đi đặt vào địa ngục."
+#super[1] "Này các thầy, thành tựu hai pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Hai pháp nào? Phẫn nộ và hận; che giấu và hiềm khích; ganh tỵ và xan tham; lừa dối và xảo trá; không tàm và không quý. Này các thầy, thành tựu hai pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục."
 
 === AN 2.215–2.219
 
-#super[1] "Này các thầy, thành tựu hai pháp thì như bị mang đi đặt vào cõi trời. Hai pháp nào? Không phẫn nộ và không hận; không che giấu và không hiềm khích; không ganh tỵ và không xan tham; không lừa dối và không xảo trá; tàm và quý. Này các thầy, thành tựu hai pháp ấy thì như bị mang đi đặt vào cõi trời."
+#super[1] "Này các thầy, thành tựu hai pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Hai pháp nào? Không phẫn nộ và không hận; không che giấu và không hiềm khích; không ganh tỵ và không xan tham; không lừa dối và không xảo trá; tàm và quý. Này các thầy, thành tựu hai pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 2.220–2.224
 

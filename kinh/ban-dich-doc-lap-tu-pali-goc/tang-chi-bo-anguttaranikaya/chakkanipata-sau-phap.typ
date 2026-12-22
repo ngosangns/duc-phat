@@ -382,7 +382,7 @@ các dục ấy được gọi như vậy, \
 nơi phàm phu bị dính. \
 Thấy sợ hãi trong thủ, \
 là nguồn sanh tử; \
-không thủ thì được giải thoát, \
+nhờ không chấp thủ, được giải thoát, \
 trong sự diệt tận sanh tử. \
 Họ đạt an ổn, an lạc, \
 tịch diệt ngay trong đời này; \
@@ -676,9 +676,9 @@ Này Bà-la-môn, Ta chưa từng thấy, chưa từng nghe người chủ trư�
 
 === AN 6.39. Nhân Duyên (Nidānasuttaṃ)
 
-#super[1] "Này các thầy, có ba nhân duyên này cho sự tập khởi của các nghiệp. Ba nhân duyên nào? Tham là nhân duyên cho sự tập khởi của các nghiệp, sân là nhân duyên cho sự tập khởi của các nghiệp, si là nhân duyên cho sự tập khởi của các nghiệp. Này các thầy, từ tham, không tham không tập khởi; mà này các thầy, từ tham, chính tham tập khởi. Này các thầy, từ sân, không sân không tập khởi; mà này các thầy, từ sân, chính sân tập khởi. Này các thầy, từ si, không si không tập khởi; mà này các thầy, từ si, chính si tập khởi. Này các thầy, do nghiệp sinh từ tham, nghiệp sinh từ sân, nghiệp sinh từ si, chư thiên không được thấy rõ, loài người không được thấy rõ, hay bất cứ thiện thú nào khác. Mà này các thầy, do nghiệp sinh từ tham, nghiệp sinh từ sân, nghiệp sinh từ si, địa ngục được thấy rõ, súc sinh được thấy rõ, ngạ quỷ được thấy rõ, hay bất cứ đọa xứ nào khác. Này các thầy, đó là ba nhân duyên cho sự tập khởi của các nghiệp.
+#super[1] "Này các thầy, có ba nhân duyên này cho sự tập khởi của các nghiệp. Ba nhân duyên nào? Tham là nhân duyên cho sự tập khởi của các nghiệp, sân là nhân duyên cho sự tập khởi của các nghiệp, si là nhân duyên cho sự tập khởi của các nghiệp. Này các thầy, từ tham, không tham không tập khởi; mà này các thầy, từ tham, chính tham tập khởi. Này các thầy, từ sân, không sân không tập khởi; mà này các thầy, từ sân, chính sân tập khởi. Này các thầy, từ si, không si không tập khởi; mà này các thầy, từ si, chính si tập khởi. Này các thầy, do nghiệp sinh từ tham, nghiệp sinh từ sân, nghiệp sinh từ si, chư thiên không được thấy rõ, loài người không được thấy rõ, hay bất cứ thiện thú nào khác. Mà này các thầy, do nghiệp sinh từ tham, nghiệp sinh từ sân, nghiệp sinh từ si, địa ngục được thấy rõ, loài bàng sinh được thấy rõ, ngạ quỷ được thấy rõ, hay bất cứ đọa xứ nào khác. Này các thầy, đó là ba nhân duyên cho sự tập khởi của các nghiệp.
 
-Này các thầy, có ba nhân duyên này cho sự tập khởi của các nghiệp. Ba nhân duyên nào? Không tham là nhân duyên cho sự tập khởi của các nghiệp, không sân là nhân duyên cho sự tập khởi của các nghiệp, không si là nhân duyên cho sự tập khởi của các nghiệp. Này các thầy, từ không tham, tham không tập khởi; mà này các thầy, từ không tham, chính không tham tập khởi. Này các thầy, từ không sân, sân không tập khởi; mà này các thầy, từ không sân, chính không sân tập khởi. Này các thầy, từ không si, si không tập khởi; mà này các thầy, từ không si, chính không si tập khởi. Này các thầy, do nghiệp sinh từ không tham, nghiệp sinh từ không sân, nghiệp sinh từ không si, địa ngục không được thấy rõ, súc sinh không được thấy rõ, ngạ quỷ không được thấy rõ, hay bất cứ đọa xứ nào khác. Mà này các thầy, do nghiệp sinh từ không tham, nghiệp sinh từ không sân, nghiệp sinh từ không si, chư thiên được thấy rõ, loài người được thấy rõ, hay bất cứ thiện thú nào khác. Này các thầy, đó là ba nhân duyên cho sự tập khởi của các nghiệp."
+Này các thầy, có ba nhân duyên này cho sự tập khởi của các nghiệp. Ba nhân duyên nào? Không tham là nhân duyên cho sự tập khởi của các nghiệp, không sân là nhân duyên cho sự tập khởi của các nghiệp, không si là nhân duyên cho sự tập khởi của các nghiệp. Này các thầy, từ không tham, tham không tập khởi; mà này các thầy, từ không tham, chính không tham tập khởi. Này các thầy, từ không sân, sân không tập khởi; mà này các thầy, từ không sân, chính không sân tập khởi. Này các thầy, từ không si, si không tập khởi; mà này các thầy, từ không si, chính không si tập khởi. Này các thầy, do nghiệp sinh từ không tham, nghiệp sinh từ không sân, nghiệp sinh từ không si, địa ngục không được thấy rõ, loài bàng sinh không được thấy rõ, ngạ quỷ không được thấy rõ, hay bất cứ đọa xứ nào khác. Mà này các thầy, do nghiệp sinh từ không tham, nghiệp sinh từ không sân, nghiệp sinh từ không si, chư thiên được thấy rõ, loài người được thấy rõ, hay bất cứ thiện thú nào khác. Này các thầy, đó là ba nhân duyên cho sự tập khởi của các nghiệp."
 
 === AN 6.40. Ci-mi-la (Kimilasuttaṃ)
 
@@ -898,7 +898,7 @@ Các vị đồng Phạm hạnh hiền thiện nói về người ấy: 'Tôn gi
 
 Người ấy, đi đến rừng, hoặc gốc cây, hoặc nhà trống, các tầm ác bất thiện cùng với hối hận hiện hành. Ta nói đây là sự bị đuổi theo của người ấy.
 
-Này các thầy, người nghèo, không có, không giàu ấy, làm ác hạnh về thân, làm ác hạnh về lời, làm ác hạnh về ý, sau khi thân hoại mạng chung, bị trói trong sự trói của địa ngục, hoặc sự trói của súc sinh. Này các thầy, Ta không thấy một sự trói nào khác độc hại như vậy, cay đắng như vậy, gây chướng ngại như vậy cho sự chứng đắc an ổn ly hệ vô thượng, như sự trói của địa ngục hay sự trói của súc sinh."
+Này các thầy, người nghèo, không có, không giàu ấy, làm ác hạnh về thân, làm ác hạnh về lời, làm ác hạnh về ý, sau khi thân hoại mạng chung, bị trói trong sự trói của địa ngục, hoặc sự trói của loài bàng sinh. Này các thầy, Ta không thấy một sự trói nào khác độc hại như vậy, cay đắng như vậy, gây chướng ngại như vậy cho sự chứng đắc an ổn ly hệ vô thượng, như sự trói của địa ngục hay sự trói của loài bàng sinh."
 
 Nghèo khổ là khổ ở đời, \
 và vay nợ được nói đến; \

@@ -1308,7 +1308,7 @@ Này các thầy, đoạn trừ chín pháp thì có thể chứng ngộ quả A
 
 === AN 9.68. Thú (Gatisuttaṃ)
 
-#super[1] "Này các thầy, có năm thú này. Thế nào là năm? Địa ngục, súc sinh, ngạ quỷ, người, trời — này các thầy, đó là năm thú. Này các thầy, để đoạn trừ năm thú này, bốn niệm xứ cần được tu tập. Thế nào là bốn? Ở đây, này các thầy, vị Tỷ-kheo quán thân trên thân, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời; quán thọ trên các thọ, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời; quán tâm trên tâm, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời; quán pháp trên các pháp, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời. Này các thầy, để đoạn trừ năm thú này, bốn niệm xứ này cần được tu tập."
+#super[1] "Này các thầy, có năm thú này. Thế nào là năm? Địa ngục, loài bàng sinh, ngạ quỷ, người, trời — này các thầy, đó là năm thú. Này các thầy, để đoạn trừ năm thú này, bốn niệm xứ cần được tu tập. Thế nào là bốn? Ở đây, này các thầy, vị Tỷ-kheo quán thân trên thân, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời; quán thọ trên các thọ, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời; quán tâm trên tâm, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời; quán pháp trên các pháp, tinh cần, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời. Này các thầy, để đoạn trừ năm thú này, bốn niệm xứ này cần được tu tập."
 
 === AN 9.69. Xan Tham (Macchariyasuttaṃ)
 

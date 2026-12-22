@@ -98,9 +98,9 @@ Này các thầy, thành tựu ba pháp, bậc trí, người khéo léo, bậc 
 
 === AN 3.10. Cáu Bẩn (Malasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu ba pháp mà không từ bỏ ba cấu uế này, thì như bị quăng vào, phải sinh vào địa ngục. Những gì là ba? Là kẻ phá giới, cấu uế của sự phá giới chưa được từ bỏ; là kẻ ganh tị, cấu uế của sự ganh tị chưa được từ bỏ; là kẻ bỏn xẻn, cấu uế của sự bỏn xẻn chưa được từ bỏ. Này các thầy, thành tựu ba pháp này mà không từ bỏ ba cấu uế này, thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu ba pháp mà không từ bỏ ba cấu uế này, thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là ba? Là kẻ phá giới, cấu uế của sự phá giới chưa được từ bỏ; là kẻ ganh tị, cấu uế của sự ganh tị chưa được từ bỏ; là kẻ bỏn xẻn, cấu uế của sự bỏn xẻn chưa được từ bỏ. Này các thầy, thành tựu ba pháp này mà không từ bỏ ba cấu uế này, thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu ba pháp mà từ bỏ ba cấu uế này, thì như được đặt để, được sinh lên cõi trời. Những gì là ba? Là người giữ giới, cấu uế của sự phá giới đã được từ bỏ; là người không ganh tị, cấu uế của sự ganh tị đã được từ bỏ; là người không bỏn xẻn, cấu uế của sự bỏn xẻn đã được từ bỏ. Này các thầy, thành tựu ba pháp này mà từ bỏ ba cấu uế này, thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu ba pháp mà từ bỏ ba cấu uế này, thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là ba? Là người giữ giới, cấu uế của sự phá giới đã được từ bỏ; là người không ganh tị, cấu uế của sự ganh tị đã được từ bỏ; là người không bỏn xẻn, cấu uế của sự bỏn xẻn đã được từ bỏ. Này các thầy, thành tựu ba pháp này mà từ bỏ ba cấu uế này, thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 #strong[Tổng thuyết kệ:] Sợ hãi, tướng trạng, suy nghĩ, lỗi lầm và không khéo tác ý; bất thiện, có tội, gây hại, tự hủy hoại và cấu uế.
 
@@ -598,7 +598,7 @@ không có chỗ nương nào khác.
 Vì vậy bậc trí đoạn tham, đoạn sân, \
 và cả nghiệp sanh từ si; \
 Tỷ-kheo khởi lên minh, \
-bỏ hết mọi đường dữ."
+bỏ hết mọi đọa xứ."
 
 === AN 3.35. Hat-ha-ca (Hatthakasuttaṃ)
 
@@ -710,7 +710,7 @@ không bao giờ buông lung Thánh pháp.
 
 Thấy sợ hãi nơi thủ, \
 là nhân sanh tử; \
-không thủ nên được giải thoát, \
+nhờ không chấp thủ, được giải thoát, \
 nơi sự diệt sanh tử.
 
 Họ không phóng dật, an lạc, \
@@ -1724,7 +1724,7 @@ Này các thầy, nhờ sự kết hợp trong lời nói, cần biết người
 
 Này các thầy, nhờ sự kết hợp trong lời nói, cần biết người ấy là đáng nói chuyện hay không đáng nói chuyện. Này các thầy, nếu người ấy, khi được hỏi, đè ép, đè bẹp, cười nhạo, bắt lỗi — này các thầy, như vậy người ấy không đáng nói chuyện. Còn nếu người ấy, khi được hỏi, không đè ép, không đè bẹp, không cười nhạo, không bắt lỗi — này các thầy, như vậy người ấy đáng nói chuyện.
 
-Này các thầy, nhờ sự kết hợp trong lời nói, cần biết người ấy là có gần gũi hay không có gần gũi. Này các thầy, người không lắng tai nghe thì không có gần gũi; người lắng tai nghe thì có gần gũi. Người có gần gũi ấy thắng tri một pháp, liễu tri một pháp, đoạn trừ một pháp, chứng ngộ một pháp. Đang thắng tri một pháp, đang liễu tri một pháp, đang đoạn trừ một pháp, đang chứng ngộ một pháp, vị ấy chạm đến chánh giải thoát. Này các thầy, lời nói vì mục đích ấy; bàn bạc vì mục đích ấy; sự gần gũi vì mục đích ấy; lắng tai nghe vì mục đích ấy, tức là tâm giải thoát không còn chấp thủ.
+Này các thầy, nhờ sự kết hợp trong lời nói, cần biết người ấy là có gần gũi hay không có gần gũi. Này các thầy, người không lắng tai nghe thì không có gần gũi; người lắng tai nghe thì có gần gũi. Người có gần gũi ấy thắng tri một pháp, liễu tri một pháp, đoạn trừ một pháp, chứng ngộ một pháp. Đang thắng tri một pháp, đang liễu tri một pháp, đang đoạn trừ một pháp, đang chứng ngộ một pháp, vị ấy chạm đến chánh giải thoát. Này các thầy, lời nói vì mục đích ấy; bàn bạc vì mục đích ấy; sự gần gũi vì mục đích ấy; lắng tai nghe vì mục đích ấy, tức là tâm giải thoát nhờ không chấp thủ.
 
 Những ai nói chuyện đối nghịch, cố chấp, kiêu ngạo; \
 Bám lấy pháp không phải bậc Thánh, tìm lỗi của nhau.
@@ -1786,13 +1786,13 @@ Này các thầy, người như vậy được gọi là người nói phi thờ
 
 Này các thầy, vì sao người như vậy được gọi là người nói phi thời, người nói không thật, người nói không lợi ích, người nói phi pháp, người nói phi luật? Này các thầy, vì người ấy gây khổ cho người khác một cách không thật — bằng giết hại, bằng trói buộc, bằng tịch thu, bằng chê trách, bằng trục xuất, nghĩ rằng 'ta có sức mạnh, ta có quyền lực'. Khi được nói điều thật, người ấy phủ nhận, không thừa nhận; khi được nói điều không thật, người ấy không tinh cần để gỡ ra rằng 'đây không đúng, đây không thật'. Vì vậy người như vậy được gọi là người nói phi thời, người nói không thật, người nói không lợi ích, người nói phi pháp, người nói phi luật.
 
-Này các thầy, người như vậy, bị các pháp ác bất thiện do tham sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, cõi dữ là điều đáng mong đợi.
+Này các thầy, người như vậy, bị các pháp ác bất thiện do tham sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi.
 
-Bị các pháp ác bất thiện do sân sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, cõi dữ là điều đáng mong đợi.
+Bị các pháp ác bất thiện do sân sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi.
 
-Bị các pháp ác bất thiện do si sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, cõi dữ là điều đáng mong đợi.
+Bị các pháp ác bất thiện do si sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi.
 
-Này các thầy, cũng như cây sāla, cây dhava, hay cây phandana bị ba dây mây leo quấn chặt, bao phủ, đi đến tai nạn, đi đến hủy diệt, đi đến tai nạn hủy diệt; cũng vậy, này các thầy, người như vậy, bị các pháp ác bất thiện do tham sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, cõi dữ là điều đáng mong đợi. Bị các pháp ác bất thiện do sân sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, cõi dữ là điều đáng mong đợi. Bị các pháp ác bất thiện do si sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, cõi dữ là điều đáng mong đợi.
+Này các thầy, cũng như cây sāla, cây dhava, hay cây phandana bị ba dây mây leo quấn chặt, bao phủ, đi đến tai nạn, đi đến hủy diệt, đi đến tai nạn hủy diệt; cũng vậy, này các thầy, người như vậy, bị các pháp ác bất thiện do tham sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi. Bị các pháp ác bất thiện do sân sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi. Bị các pháp ác bất thiện do si sanh chi phối, tâm bị chiếm đoạt, ngay trong đời này sống khổ, có tổn hại, có ưu não, có nhiệt não. Sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi.
 
 Này các thầy, đó là ba căn bất thiện.
 
@@ -2339,7 +2339,7 @@ Hai kinh tam học, và Saṅkavā.
 
 #super[1] "Này các thầy, có ba việc khẩn người gia chủ làm ruộng phải làm. Ba việc nào? Ở đây, này các thầy, người gia chủ làm ruộng vội vàng cày ruộng cho kỹ, bừa cho nhuyễn. Sau khi vội vàng cày kỹ, bừa nhuyễn, vội vàng gieo hạt. Sau khi vội vàng gieo hạt, vội vàng dẫn nước vào, vội vàng tháo nước ra. Này các thầy, đó là ba việc khẩn người gia chủ làm ruộng phải làm. Này các thầy, người gia chủ làm ruộng ấy không có thần lực hay uy lực để nói: 'Hôm nay lúa của ta hãy mọc, ngày mai hãy trổ đòng, ngày kia hãy chín.' Nhưng này các thầy, có lúc lúa của người gia chủ làm ruộng ấy, nhờ thời tiết chuyển biến, mọc lên, trổ đòng và chín.
 
-Cũng vậy, này các thầy, có ba việc khẩn Tỷ-kheo phải làm. Ba việc nào? Thọ trì tăng thượng giới học, thọ trì tăng thượng tâm học, thọ trì tăng thượng tuệ học. Này các thầy, đó là ba việc khẩn Tỷ-kheo phải làm. Này các thầy, Tỷ-kheo ấy không có thần lực hay uy lực để nói: 'Hôm nay tâm ta hãy giải thoát khỏi các lậu hoặc không còn chấp thủ, hay ngày mai, hay ngày kia.' Nhưng này các thầy, có lúc, khi Tỷ-kheo ấy học tăng thượng giới, học tăng thượng tâm, học tăng thượng tuệ, tâm được giải thoát khỏi các lậu hoặc không còn chấp thủ.
+Cũng vậy, này các thầy, có ba việc khẩn Tỷ-kheo phải làm. Ba việc nào? Thọ trì tăng thượng giới học, thọ trì tăng thượng tâm học, thọ trì tăng thượng tuệ học. Này các thầy, đó là ba việc khẩn Tỷ-kheo phải làm. Này các thầy, Tỷ-kheo ấy không có thần lực hay uy lực để nói: 'Hôm nay tâm ta hãy giải thoát khỏi các lậu hoặc nhờ không chấp thủ, hay ngày mai, hay ngày kia.' Nhưng này các thầy, có lúc, khi Tỷ-kheo ấy học tăng thượng giới, học tăng thượng tâm, học tăng thượng tuệ, tâm được giải thoát khỏi các lậu hoặc nhờ không chấp thủ.
 
 Do vậy, này các thầy, các thầy cần học tập như vầy: 'Chúng ta sẽ có ước muốn mạnh mẽ đối với việc thọ trì tăng thượng giới học; chúng ta sẽ có ước muốn mạnh mẽ đối với việc thọ trì tăng thượng tâm học; chúng ta sẽ có ước muốn mạnh mẽ đối với việc thọ trì tăng thượng tuệ học.' Này các thầy, các thầy cần học tập như vậy."
 
@@ -3053,27 +3053,27 @@ Này các thầy, đó là ba loại người thuần chủng hiền thiện."
 
 === AN 3.146. Bất Thiện (Akusalasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, rơi vào địa ngục. Những gì là ba? Thân nghiệp bất thiện, khẩu nghiệp bất thiện, ý nghiệp bất thiện — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, rơi vào địa ngục.
+#super[1] "Này các thầy, thành tựu ba pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là ba? Thân nghiệp bất thiện, khẩu nghiệp bất thiện, ý nghiệp bất thiện — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, sinh lên cõi trời. Những gì là ba? Thân nghiệp thiện, khẩu nghiệp thiện, ý nghiệp thiện — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, sinh lên cõi trời."
+Này các thầy, thành tựu ba pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là ba? Thân nghiệp thiện, khẩu nghiệp thiện, ý nghiệp thiện — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 3.147. Có Tội (Sāvajjasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, rơi vào địa ngục. Những gì là ba? Thân nghiệp có tội, khẩu nghiệp có tội, ý nghiệp có tội — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, rơi vào địa ngục.
+#super[1] "Này các thầy, thành tựu ba pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là ba? Thân nghiệp có tội, khẩu nghiệp có tội, ý nghiệp có tội — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, sinh lên cõi trời. Những gì là ba? Thân nghiệp không tội, khẩu nghiệp không tội, ý nghiệp không tội — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, sinh lên cõi trời."
+Này các thầy, thành tựu ba pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là ba? Thân nghiệp không tội, khẩu nghiệp không tội, ý nghiệp không tội — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 3.148. Không Ngay Thẳng (Visamasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, rơi vào địa ngục. Những gì là ba? Thân nghiệp không ngay thẳng, khẩu nghiệp không ngay thẳng, ý nghiệp không ngay thẳng — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, rơi vào địa ngục.
+#super[1] "Này các thầy, thành tựu ba pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là ba? Thân nghiệp không ngay thẳng, khẩu nghiệp không ngay thẳng, ý nghiệp không ngay thẳng — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, sinh lên cõi trời. Những gì là ba? Thân nghiệp ngay thẳng, khẩu nghiệp ngay thẳng, ý nghiệp ngay thẳng — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, sinh lên cõi trời."
+Này các thầy, thành tựu ba pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là ba? Thân nghiệp ngay thẳng, khẩu nghiệp ngay thẳng, ý nghiệp ngay thẳng — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 3.149. Bất Tịnh (Asucisuttaṃ)
 
-#super[1] "Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, rơi vào địa ngục. Những gì là ba? Thân nghiệp bất tịnh, khẩu nghiệp bất tịnh, ý nghiệp bất tịnh — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, rơi vào địa ngục.
+#super[1] "Này các thầy, thành tựu ba pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là ba? Thân nghiệp bất tịnh, khẩu nghiệp bất tịnh, ý nghiệp bất tịnh — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, sinh lên cõi trời. Những gì là ba? Thân nghiệp thanh tịnh, khẩu nghiệp thanh tịnh, ý nghiệp thanh tịnh — này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, sinh lên cõi trời."
+Này các thầy, thành tựu ba pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là ba? Thân nghiệp thanh tịnh, khẩu nghiệp thanh tịnh, ý nghiệp thanh tịnh — này các thầy, thành tựu ba pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 3.150. Tổn Hại Thứ Nhất (Paṭhamakhatasuttaṃ)
 
@@ -3170,13 +3170,13 @@ Này các thầy, đó là ba con đường."
 
 === AN 3.163–3.182 (nhóm kinh viết tắt trùng tụng)
 
-"Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, rơi vào địa ngục. Những gì là ba? Tự mình sát sanh, xúi người khác sát sanh, và tán thành sát sanh. Này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, rơi vào địa ngục.
+"Này các thầy, thành tựu ba pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là ba? Tự mình sát sanh, xúi người khác sát sanh, và tán thành sát sanh. Này các thầy, thành tựu ba pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu ba pháp thì như bị mang đặt xuống, sinh lên cõi trời. Những gì là ba? Tự mình từ bỏ sát sanh, xúi người khác từ bỏ sát sanh, và tán thành sự từ bỏ sát sanh.
+Này các thầy, thành tựu ba pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là ba? Tự mình từ bỏ sát sanh, xúi người khác từ bỏ sát sanh, và tán thành sự từ bỏ sát sanh.
 
-Cũng vậy, với lấy của không cho, tà hạnh trong các dục, nói dối, nói hai lưỡi, nói lời độc ác, nói lời phù phiếm, tham, sân, tà kiến: tự mình làm, xúi người khác làm, và tán thành, thì như bị mang đặt xuống, rơi vào địa ngục; tự mình từ bỏ, xúi người khác từ bỏ, và tán thành sự từ bỏ — hoặc tự mình không tham, không sân, có chánh kiến, xúi người khác như vậy, và tán thành như vậy — thì như bị mang đặt xuống, sinh lên cõi trời.
+Cũng vậy, với lấy của không cho, tà hạnh trong các dục, nói dối, nói hai lưỡi, nói lời độc ác, nói lời phù phiếm, tham, sân, tà kiến: tự mình làm, xúi người khác làm, và tán thành, thì chẳng khác nào bị quăng thẳng vào địa ngục; tự mình từ bỏ, xúi người khác từ bỏ, và tán thành sự từ bỏ — hoặc tự mình không tham, không sân, có chánh kiến, xúi người khác như vậy, và tán thành như vậy — thì chẳng khác nào được đưa thẳng lên cõi trời.
 
-Này các thầy, thành tựu ba pháp ấy thì như bị mang đặt xuống, sinh lên cõi trời."
+Này các thầy, thành tựu ba pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 #strong[(Hết trùng tụng về nghiệp đạo.)]
 
