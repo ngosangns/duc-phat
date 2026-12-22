@@ -3,6 +3,7 @@ import { countLeaves, displayNum, displayTitle } from "../catalog";
 import { parallelEdition } from "../editions";
 import { bookmarksFor, placeFor, placeLabel } from "../store";
 import { arm } from "../nav";
+import { setPinned } from "../pin";
 import { pathOf } from "../paths";
 import { asEdition, type VolumeView } from "../resolve";
 import type { Catalog, CatNode } from "../types";
@@ -272,7 +273,10 @@ function ReaderLeaf(props: { node: CatNode; href: string | null; current: () => 
             href={pathOf(href())}
             aria-current={active() ? "page" : undefined}
             ref={(el) => el.setAttribute("noscroll", "")}
-            onClick={() => arm("fade")}
+            onClick={() => {
+              setPinned(props.node.route);
+              arm("fade");
+            }}
           >
             {inner()}
           </a>

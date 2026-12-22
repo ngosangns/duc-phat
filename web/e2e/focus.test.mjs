@@ -412,111 +412,164 @@ test("comments mount the native giscusflare module instead of an iframe", async 
   }
 });
 
-function visibleSidebarLinks(page) {
+function sidebarRows(page) {
   return page.evaluate(() =>
-    [...document.querySelectorAll("#reader-toc .rtoc a")]
+    [...document.querySelectorAll("#reader-toc .rtoc a, #reader-toc .rtoc .rtoc-link")]
       .filter((el) => {
         const rect = el.getBoundingClientRect();
         return rect.width > 0 && rect.height > 0;
       })
       .map((el) => ({
         href: el.getAttribute("href"),
-        text: el.textContent.replace(/\s+/g, " ").trim(),
+        text: el.querySelector(".rtoc-title")?.textContent.replace(/\s+/g, " ").trim(),
+        current: el.getAttribute("aria-current") === "page",
       })),
   );
 }
 
-async function pickSecondSidebarItem(page) {
+const AN_NEW = "/new/an/ekakanipata/1/an-1-5";
+
+async function switchTab(page, label) {
+  await page.locator('.edition-tabs [role="tab"]', { hasText: label }).click();
+}
+
+async function sidebarTitles(page) {
+  return (await sidebarRows(page)).map((row) => row.text);
+}
+
+test("sidebar keeps the AI outline in every edition and points rows at the edition's own pages", async () => {
+  const page = await open(AN_NEW);
+  try {
+    const ai = await sidebarRows(page);
+    assert.ok(ai.length >= 3, "AI sidebar has at least three visible rows");
+    const aiTitles = ai.map((row) => row.text);
+    for (const [label, prefix] of [
+      ["Tiếng Pali gốc", "/pali/"],
+      ["Bản dịch sưu tầm", "/vn/"],
+      ["Giải nghĩa", "/note/"],
+      ["Bản dịch AI", "/new/"],
+    ]) {
+      await switchTab(page, label);
+      await page.waitForFunction((want) => location.pathname.startsWith(want), prefix);
+      const rows = await sidebarRows(page);
+      assert.deepEqual(rows.map((row) => row.text), aiTitles, `${label}: same sidebar titles and order`);
+      for (const row of rows.filter((item) => item.href)) {
+        assert.ok(row.href.startsWith(prefix), `${label}: row ${row.href} targets this edition`);
+      }
+      const state = await tabState(page);
+      assert.equal(state.sideActive.length, 1, `${label}: one active row`);
+      assert.equal(state.sideCurrent.length, 1, `${label}: one aria-current row`);
+    }
+  } finally {
+    await page.close();
+  }
+});
+
+test("switching edition keeps the current outline item and the sidebar item stays put", async () => {
+  const page = await open(AN_NEW);
+  try {
+    const before = (await sidebarRows(page)).find((row) => row.current);
+    assert.ok(before, "AI page marks a current row");
+    for (const label of ["Tiếng Pali gốc", "Bản dịch sưu tầm", "Giải nghĩa", "Bản dịch AI"]) {
+      await switchTab(page, label);
+      await page.waitForFunction(
+        (want) => document.querySelector('#reader-toc .rtoc [aria-current="page"] .rtoc-title')?.textContent.trim() === want,
+        before.text,
+      );
+      const state = await tabState(page);
+      assert.deepEqual(state.selected, [label]);
+      assert.equal(state.focus?.text, label, "focus stays on the chosen tab");
+      assert.deepEqual(
+        state.tabs.filter((tab) => tab.tabindex === "0").map((tab) => tab.text),
+        [label],
+        "roving tabindex follows the chosen tab",
+      );
+      assert.equal(state.sideCurrent.length, 1);
+    }
+  } finally {
+    await page.close();
+  }
+});
+
+async function pickSidebarItem(page, index) {
   const path = await page.evaluate(() => location.pathname);
-  const links = await visibleSidebarLinks(page);
-  assert.ok(links.length >= 3, "sidebar has at least three visible items");
-  const target = links[1];
-  assert.ok(target.href, "second sidebar item links to a page");
-  assert.notEqual(target.href, path, "second sidebar item points at its own page, not the current page");
-  const before = await page.evaluate(() => ({
-    title: document.title,
-    heading: document.querySelector("#sutta h1")?.textContent.trim(),
-  }));
+  const rows = (await sidebarRows(page)).filter((row) => row.href);
+  assert.ok(rows.length > index, "sidebar has enough linked rows");
+  const target = rows[index];
+  assert.notEqual(target.href, path, "target row points at another page");
+  const before = await page.evaluate(() => document.querySelector("#sutta h1")?.textContent.trim());
   await page.locator(`#reader-toc .rtoc a[href="${target.href}"]`).first().click();
   await waitPath(page, target.href);
   await page.waitForFunction(
-    ([href, oldHeading]) => {
-      const active = [...document.querySelectorAll('#reader-toc .rtoc a[aria-current="page"]')];
+    ([title, oldHeading]) => {
+      const cur = [...document.querySelectorAll('#reader-toc .rtoc a[aria-current="page"] .rtoc-title')];
       const heading = document.querySelector("#sutta h1")?.textContent.trim();
-      return active.length === 1 && active[0]?.getAttribute("href") === href && !!heading && heading !== oldHeading;
+      // Commentary pages share one heading, so only the row and path identify the page.
+      const note = location.pathname.startsWith("/note/");
+      return cur.length === 1 && cur[0].textContent.trim() === title && !!heading && (note || heading !== oldHeading);
     },
-    [target.href, before.heading],
+    [target.text, before],
   );
   const state = await tabState(page);
-  const after = await page.evaluate(() => ({
-    title: document.title,
-    heading: document.querySelector("#sutta h1")?.textContent.trim(),
-  }));
-  assert.notEqual(after.title, before.title, "page title changes with the selected sidebar item");
-  assert.notEqual(after.heading, before.heading, "article heading changes with the selected sidebar item");
-  assert.deepEqual(state.sideActive.map((el) => el.href), [target.href]);
-  assert.deepEqual(state.sideCurrent.map((el) => el.href), [target.href]);
-  assert.equal(state.focus?.tag !== "BODY", true, "sidebar click does not drop focus to body");
+  assert.equal(state.sideActive.length, 1);
+  assert.equal(state.sideCurrent.length, 1);
+  assert.notEqual(state.focus?.tag, "BODY", "sidebar click does not drop focus to body");
+  return target;
 }
 
-test("grouped Pali edition page keeps an own-page sidebar and selects another item", async () => {
-  const page = await open("/new/an/ekakanipata/1/an-1-5");
-  try {
-    await page.locator('.edition-tabs [role="tab"]', { hasText: "Tiếng Pali gốc" }).click();
-    await waitPath(page, "/pali/an/ekakanipata/1");
-    let state = await tabState(page);
-    assert.deepEqual(state.selected, ["Tiếng Pali gốc"]);
-    assert.deepEqual(state.sideActive.map((el) => el.href), ["/pali/an/ekakanipata/1"]);
-    assert.deepEqual(state.sideCurrent.map((el) => el.href), ["/pali/an/ekakanipata/1"]);
-    await pickSecondSidebarItem(page);
-    state = await tabState(page);
-    assert.deepEqual(state.selected, ["Tiếng Pali gốc"]);
-  } finally {
-    await page.close();
-  }
-});
+for (const [label, prefix, edition] of [
+  ["Tiếng Pali gốc", "/pali/", "Tiếng Pali gốc"],
+  ["Bản dịch sưu tầm", "/vn/", "Bản dịch sưu tầm"],
+  ["Giải nghĩa", "/note/", "Giải nghĩa"],
+]) {
+  test(`${label}: sidebar rows open their own page, highlight that row and keep the tab`, async () => {
+    const page = await open("/new/dn/silakkhandhavagga/gioi-uan-silakkhandhavaggo/1");
+    try {
+      await switchTab(page, label);
+      await page.waitForFunction((want) => location.pathname.startsWith(want), prefix);
+      for (const index of [1, 2]) {
+        const target = await pickSidebarItem(page, index);
+        assert.ok(target.href.startsWith(prefix));
+        const state = await tabState(page);
+        assert.deepEqual(state.selected, [edition]);
+        assert.equal((await sidebarRows(page)).find((row) => row.current)?.text, target.text);
+      }
+      // Switching edition afterwards keeps this item.
+      const kept = (await sidebarRows(page)).find((row) => row.current).text;
+      await switchTab(page, "Bản dịch AI");
+      await page.waitForFunction(() => location.pathname.startsWith("/new/"));
+      assert.equal((await sidebarRows(page)).find((row) => row.current)?.text, kept);
+    } finally {
+      await page.close();
+    }
+  });
+}
 
-test("grouped collected edition page keeps an own-page sidebar and selects another item", async () => {
-  const page = await open("/new/an/ekakanipata/1/an-1-5");
+test("grouped pali page: picked sidebar row stays current across edition switches and the counter matches the outline", async () => {
+  const page = await open(AN_NEW);
   try {
-    await page.locator('.edition-tabs [role="tab"]', { hasText: "Bản dịch sưu tầm" }).click();
-    await waitPath(page, "/vn/an/chuong-i-chuong-mot-phap/i");
-    let state = await tabState(page);
-    assert.deepEqual(state.selected, ["Bản dịch sưu tầm"]);
-    assert.deepEqual(state.sideActive.map((el) => el.href), ["/vn/an/chuong-i-chuong-mot-phap/i"]);
-    assert.deepEqual(state.sideCurrent.map((el) => el.href), ["/vn/an/chuong-i-chuong-mot-phap/i"]);
-    await pickSecondSidebarItem(page);
-    state = await tabState(page);
-    assert.deepEqual(state.selected, ["Bản dịch sưu tầm"]);
-  } finally {
-    await page.close();
-  }
-});
-
-test("commentary tab keeps its sidebar items clickable and marks the chosen item", async () => {
-  const page = await open("/new/an/ekakanipata/1/an-1-5");
-  try {
-    await page.locator('.edition-tabs [role="tab"]', { hasText: "Giải nghĩa" }).click();
-    await waitPath(page, "/note/new/an/ekakanipata/1/an-1-5");
-    let state = await tabState(page);
-    assert.deepEqual(state.selected, ["Giải nghĩa"]);
-    assert.deepEqual(state.sideActive.map((el) => el.href), ["/note/new/an/ekakanipata/1/an-1-5"]);
-    assert.deepEqual(state.sideCurrent.map((el) => el.href), ["/note/new/an/ekakanipata/1/an-1-5"]);
-    const path = await page.evaluate(() => location.pathname);
-    const links = await visibleSidebarLinks(page);
-    assert.ok(links.length >= 3);
-    assert.notEqual(links[1].href, path);
-    const beforeTitle = await page.evaluate(() => document.title);
-    await page.locator(`#reader-toc .rtoc a[href="${links[1].href}"]`).first().click();
-    await waitPath(page, links[1].href);
-    await page.waitForFunction(
-      ([href, oldTitle]) => location.pathname === href && document.title !== oldTitle,
-      [links[1].href, beforeTitle],
+    const titles = await sidebarTitles(page);
+    await switchTab(page, "Tiếng Pali gốc");
+    await page.waitForFunction(() => location.pathname.startsWith("/pali/"));
+    const rows = (await sidebarRows(page)).filter((row) => row.href);
+    const grouped = rows.find((row, i) => i > 0 && rows.slice(0, i).some((prev) => prev.href === row.href));
+    if (grouped) {
+      await page.locator(`#reader-toc .rtoc a[href="${grouped.href}"]`, { hasText: grouped.text }).first().click();
+      await page.waitForFunction(
+        (want) => document.querySelector('#reader-toc .rtoc [aria-current="page"] .rtoc-title')?.textContent.trim() === want,
+        grouped.text,
+      );
+      await switchTab(page, "Bản dịch AI");
+      await page.waitForFunction(() => location.pathname.startsWith("/new/"));
+      assert.equal((await sidebarRows(page)).find((row) => row.current)?.text, grouped.text);
+    }
+    const pos = await page.evaluate(() => document.querySelector(".nav-sutta .pos")?.textContent ?? "");
+    const leafCount = await page.evaluate(
+      () => document.querySelectorAll("#reader-toc .rtoc li > a, #reader-toc .rtoc li > .rtoc-link").length,
     );
-    state = await tabState(page);
-    assert.deepEqual(state.selected, ["Giải nghĩa"]);
-    assert.deepEqual(state.sideActive.map((el) => el.href), [links[1].href]);
-    assert.deepEqual(state.sideCurrent.map((el) => el.href), [links[1].href]);
+    assert.match(pos, /^\d+(–\d+)? \/ \d+$/);
+    assert.equal(Number(pos.split("/")[1]), leafCount, "counter total equals the sidebar's leaf rows");
+    assert.ok(titles.length >= 3);
   } finally {
     await page.close();
   }

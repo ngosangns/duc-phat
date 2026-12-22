@@ -1,10 +1,12 @@
 import { createEffect, createMemo, createSignal, For, on, onCleanup, onMount, Show } from "solid-js";
 import { useNavigate } from "@solidjs/router";
 import { displayTitle } from "../catalog";
+import type { CatNode } from "../types";
 import { parallelEdition, type Edition } from "../editions";
 import { useApp } from "../app-state";
 import { arm, inFrames, motionOk, navDir, outFrames, type Dir } from "../nav";
 import { dataUrl, pathOf, SUTTA_CLOSE, SUTTA_OPEN } from "../paths";
+import { pinned, setPinned } from "../pin";
 import { readingFrame, type Hop } from "../reading";
 import { asEdition, type ReaderView } from "../resolve";
 import { flushSession, setSession, takePlace } from "../session";
@@ -96,7 +98,7 @@ export function Reader(props: { view: ReaderView }) {
   const app = useApp();
   const navigate = useNavigate();
   const frame = createMemo(() =>
-    readingFrame(app.catalog, props.view.col, props.view.vol, props.view.node, props.view.commentary),
+    readingFrame(app.catalog, props.view.col, props.view.vol, props.view.node, props.view.commentary, pinned()),
   );
   const key = () => `${props.view.commentary ? "note" : "read"}:${props.view.col.id}:${props.view.node.route}`;
   const [marked, setMarked] = createSignal(false);
@@ -130,6 +132,7 @@ export function Reader(props: { view: ReaderView }) {
   const go = (dir: "back" | "forward", hop: Hop | undefined) => {
     if (!hop) return;
     arm(dir);
+    setPinned(null);
     navigate(pathOf(hop.href), { scroll: false });
   };
 
@@ -321,7 +324,7 @@ export function Reader(props: { view: ReaderView }) {
         </aside>
         <div class="reader-main min-w-0">
           <div class="reading-row lg:mx-auto lg:mt-5 lg:grid lg:w-[min(52rem,calc(100%-1.5rem))] lg:grid-cols-[8.6rem_minmax(0,1fr)] lg:items-start lg:gap-4">
-            <EditionTabs view={props.view} />
+            <EditionTabs view={props.view} here={frame().currentLeaf} />
             <article
               class="paper sutta mb-20 mt-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
               classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
@@ -342,7 +345,10 @@ export function Reader(props: { view: ReaderView }) {
                   class="flex min-h-11 min-w-0 flex-1 items-center justify-start rounded-lg px-2 py-2 text-left text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
                   href={pathOf(hop().href)}
                   rel="prev"
-                  onClick={() => arm("back")}
+                  onClick={() => {
+                    setPinned(null);
+                    arm("back");
+                  }}
                 >
                   ← {hop().title}
                 </AppLink>
@@ -355,7 +361,10 @@ export function Reader(props: { view: ReaderView }) {
                   class="flex min-h-11 min-w-0 flex-1 items-center justify-end rounded-lg px-2 py-2 text-right text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
                   href={pathOf(hop().href)}
                   rel="next"
-                  onClick={() => arm("forward")}
+                  onClick={() => {
+                    setPinned(null);
+                    arm("forward");
+                  }}
                 >
                   {hop().title} →
                 </AppLink>
@@ -369,7 +378,7 @@ export function Reader(props: { view: ReaderView }) {
   );
 }
 
-function EditionTabs(props: { view: ReaderView }) {
+function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
   const app = useApp();
   const [focused, setFocused] = createSignal<TabId | null>(null);
   let nav!: HTMLElement;
@@ -379,7 +388,11 @@ function EditionTabs(props: { view: ReaderView }) {
     // The commentary is hosted on whichever edition was open. That edition's
     // own route is the text; looking up a parallel would discard it.
     if (id === view.col.id) return view.node.route;
-    return parallelEdition(app.catalog, view.node, view.vol.id, id);
+    // Follow the sidebar row being read, so switching edition keeps the place
+    // even when several rows share one page of this edition.
+    const row = props.here;
+    const byRow = row ? (id === "new" ? row.route : parallelEdition(app.catalog, row, view.vol.id, id)) : null;
+    return byRow ?? parallelEdition(app.catalog, view.node, view.vol.id, id);
   };
   const selected = (id: TabId) => selectedTab(props.view) === id;
   const tabbable = (id: TabId) => (focused() ?? selectedTab(props.view)) === id;
@@ -447,6 +460,7 @@ function EditionTabs(props: { view: ReaderView }) {
                   tabindex={tabbable(id) ? 0 : -1}
                   ref={(el) => el.setAttribute("noscroll", "")}
                   onClick={(event) => {
+                    setPinned(props.here?.route ?? null);
                     event.currentTarget.focus({ preventScroll: true });
                     arm("fade");
                   }}
