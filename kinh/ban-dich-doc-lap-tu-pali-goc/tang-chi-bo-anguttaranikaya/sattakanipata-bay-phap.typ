@@ -296,9 +296,9 @@ Lại nữa, này các thầy, có hạng người sống quán lạc trong Ni�
 
 Này các thầy, bảy hạng người ấy đáng được cúng dường, đáng được tiếp đãi, đáng được bố thí, đáng được chấp tay kính lễ, là ruộng phước vô thượng ở đời."
 
-=== AN 7.20. Chỗ Dựa Không Tỳ Vết (Niddasavatthusuttaṃ)
+=== AN 7.20. Sự Thù Diệu (Niddasavatthusuttaṃ)
 
-#super[1] "Này các thầy, có bảy pháp làm chỗ dựa của bậc không tỳ vết. Bảy pháp nào? Ở đây, này các thầy, Tỷ-kheo có ước muốn mãnh liệt đối với sự thọ trì học giới, và ái lạc đối với sự thọ trì học giới trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự quán xét pháp, và ái lạc đối với sự quán xét pháp trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự điều phục dục vọng, và ái lạc đối với sự điều phục dục vọng trong tương lai chưa rời; có ước muốn mãnh liệt đối với độc cư, và ái lạc đối với độc cư trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự phát khởi tinh tấn, và ái lạc đối với sự phát khởi tinh tấn trong tương lai chưa rời; có ước muốn mãnh liệt đối với niệm và tỉnh giác, và ái lạc đối với niệm và tỉnh giác trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự thể nhập kiến, và ái lạc đối với sự thể nhập kiến trong tương lai chưa rời. Này các thầy, đó là bảy pháp làm chỗ dựa của bậc không tỳ vết."
+#super[1] "Này các thầy, có bảy sự thù diệu. Bảy pháp nào? Ở đây, này các thầy, Tỷ-kheo có ước muốn mãnh liệt đối với sự thọ trì học giới, và ái lạc đối với sự thọ trì học giới trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự quán xét pháp, và ái lạc đối với sự quán xét pháp trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự điều phục dục vọng, và ái lạc đối với sự điều phục dục vọng trong tương lai chưa rời; có ước muốn mãnh liệt đối với độc cư, và ái lạc đối với độc cư trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự phát khởi tinh tấn, và ái lạc đối với sự phát khởi tinh tấn trong tương lai chưa rời; có ước muốn mãnh liệt đối với niệm và tỉnh giác, và ái lạc đối với niệm và tỉnh giác trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự thể nhập kiến, và ái lạc đối với sự thể nhập kiến trong tương lai chưa rời. Này các thầy, đó là bảy sự thù diệu."
 
 #strong[(Hết phẩm Tùy Miên.)]
 
@@ -307,7 +307,7 @@ Này các thầy, bảy hạng người ấy đáng được cúng dường, đ�
 Hai kinh Tùy Miên, gia đình, \
 hạng người, ví như nước; \
 vô thường, khổ, vô ngã, \
-Niết-bàn, chỗ dựa không tỳ vết.
+Niết-bàn, sự thù diệu.
 
 == 3. Bảy Pháp Của Bạt-kỳ (Vajjisattakavaggo)
 
@@ -709,27 +709,27 @@ cũng hãy thân cận người như vậy."
 
 #super[1] "Này các thầy, Xá-lợi-phất (Sāriputta) thành tựu bảy pháp thì chuyển tâm theo ý mình, chứ Sāriputta không bị chuyển theo ý của tâm. Bảy pháp nào? Ở đây, này các thầy, Sāriputta thiện xảo về định, thiện xảo về sự chứng đạt định, thiện xảo về sự an trú định, thiện xảo về sự xuất định, thiện xảo về sự tốt đẹp của định, thiện xảo về hành cảnh của định, thiện xảo về sự dẫn tâm vào định. Này các thầy, Sāriputta thành tựu bảy pháp ấy thì chuyển tâm theo ý mình, chứ Sāriputta không bị chuyển theo ý của tâm."
 
-=== AN 7.42. Không Tỳ Vết (1) (Paṭhamaniddasasuttaṃ)
+=== AN 7.42. Sự Thù Diệu (1) (Paṭhamaniddasasuttaṃ)
 
 #super[1] Rồi Tôn giả Xá-lợi-phất (Sāriputta) vào buổi sáng đắp y, cầm bát và y, vào Xá-vệ (Sāvatthī) khất thực. Tôn giả Sāriputta nghĩ: "Nay còn quá sớm để đi khất thực trong Sāvatthī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo." Tôn giả Sāriputta đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng các du sĩ ngoại đạo ấy hỏi thăm, nói những lời chào hỏi thân thiện rồi ngồi xuống một bên.
 
-Lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: "Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'."
+Lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: "Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'."
 
 Tôn giả Sāriputta không tùy hỷ cũng không phản đối lời nói của các du sĩ ngoại đạo ấy. Không tùy hỷ, không phản đối, từ chỗ ngồi đứng dậy ra đi, nghĩ: "Ta sẽ hiểu ý nghĩa lời nói ấy nơi Thế Tôn."
 
 Rồi Tôn giả Sāriputta khất thực trong Sāvatthī, sau bữa ăn, đi khất thực trở về, đi đến chỗ Thế Tôn; đến nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi một bên, Tôn giả Sāriputta bạch Thế Tôn:
 
-"Bạch Thế Tôn, sáng nay con đắp y, cầm bát và y, vào Sāvatthī khất thực. Con nghĩ: 'Nay còn quá sớm để đi khất thực trong Sāvatthī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo.' Bạch Thế Tôn, con đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng các du sĩ ngoại đạo ấy hỏi thăm, nói những lời chào hỏi thân thiện rồi ngồi xuống một bên. Bạch Thế Tôn, lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: 'Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là Tỷ-kheo không tỳ vết.' Bạch Thế Tôn, con không tùy hỷ cũng không phản đối lời nói của các du sĩ ngoại đạo ấy. Không tùy hỷ, không phản đối, từ chỗ ngồi đứng dậy ra đi, nghĩ: 'Ta sẽ hiểu ý nghĩa lời nói ấy nơi Thế Tôn.' Bạch Thế Tôn, trong pháp và luật này, có thể chỉ vì số năm mà tuyên bố Tỷ-kheo không tỳ vết được không?"
+"Bạch Thế Tôn, sáng nay con đắp y, cầm bát và y, vào Sāvatthī khất thực. Con nghĩ: 'Nay còn quá sớm để đi khất thực trong Sāvatthī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo.' Bạch Thế Tôn, con đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng các du sĩ ngoại đạo ấy hỏi thăm, nói những lời chào hỏi thân thiện rồi ngồi xuống một bên. Bạch Thế Tôn, lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: 'Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là Tỷ-kheo đáng được tán thán.' Bạch Thế Tôn, con không tùy hỷ cũng không phản đối lời nói của các du sĩ ngoại đạo ấy. Không tùy hỷ, không phản đối, từ chỗ ngồi đứng dậy ra đi, nghĩ: 'Ta sẽ hiểu ý nghĩa lời nói ấy nơi Thế Tôn.' Bạch Thế Tôn, trong pháp và luật này, có thể chỉ vì số năm mà tuyên bố Tỷ-kheo đáng được tán thán được không?"
 
-"Này Sāriputta, trong pháp và luật này, không thể chỉ vì số năm mà tuyên bố Tỷ-kheo không tỳ vết. Này Sāriputta, có bảy pháp làm chỗ dựa của bậc không tỳ vết, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết.
+"Này Sāriputta, trong pháp và luật này, không thể chỉ vì số năm mà tuyên bố Tỷ-kheo đáng được tán thán. Này Sāriputta, có bảy sự thù diệu, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết.
 
-Bảy pháp nào? Ở đây, này Sāriputta, Tỷ-kheo có ước muốn mãnh liệt đối với sự thọ trì học giới, và ái lạc đối với sự thọ trì học giới trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự quán xét pháp, và ái lạc đối với sự quán xét pháp trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự điều phục dục vọng, và ái lạc đối với sự điều phục dục vọng trong tương lai chưa rời; có ước muốn mãnh liệt đối với độc cư, và ái lạc đối với độc cư trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự phát khởi tinh tấn, và ái lạc đối với sự phát khởi tinh tấn trong tương lai chưa rời; có ước muốn mãnh liệt đối với niệm và tỉnh giác, và ái lạc đối với niệm và tỉnh giác trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự thể nhập kiến, và ái lạc đối với sự thể nhập kiến trong tương lai chưa rời. Này Sāriputta, đó là bảy pháp làm chỗ dựa của bậc không tỳ vết, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết. Này Sāriputta, Tỷ-kheo thành tựu bảy pháp làm chỗ dựa của bậc không tỳ vết ấy, dù sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'; dù sống Phạm hạnh viên mãn, thanh tịnh trong hai mươi bốn năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'; dù sống Phạm hạnh viên mãn, thanh tịnh trong ba mươi sáu năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'; dù sống Phạm hạnh viên mãn, thanh tịnh trong bốn mươi tám năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'."
+Bảy pháp nào? Ở đây, này Sāriputta, Tỷ-kheo có ước muốn mãnh liệt đối với sự thọ trì học giới, và ái lạc đối với sự thọ trì học giới trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự quán xét pháp, và ái lạc đối với sự quán xét pháp trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự điều phục dục vọng, và ái lạc đối với sự điều phục dục vọng trong tương lai chưa rời; có ước muốn mãnh liệt đối với độc cư, và ái lạc đối với độc cư trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự phát khởi tinh tấn, và ái lạc đối với sự phát khởi tinh tấn trong tương lai chưa rời; có ước muốn mãnh liệt đối với niệm và tỉnh giác, và ái lạc đối với niệm và tỉnh giác trong tương lai chưa rời; có ước muốn mãnh liệt đối với sự thể nhập kiến, và ái lạc đối với sự thể nhập kiến trong tương lai chưa rời. Này Sāriputta, đó là bảy sự thù diệu, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết. Này Sāriputta, Tỷ-kheo thành tựu bảy sự thù diệu ấy, dù sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'; dù sống Phạm hạnh viên mãn, thanh tịnh trong hai mươi bốn năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'; dù sống Phạm hạnh viên mãn, thanh tịnh trong ba mươi sáu năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'; dù sống Phạm hạnh viên mãn, thanh tịnh trong bốn mươi tám năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'."
 
-=== AN 7.43. Không Tỳ Vết (2) (Dutiyaniddasasuttaṃ)
+=== AN 7.43. Sự Thù Diệu (2) (Dutiyaniddasasuttaṃ)
 
 #super[1] Tôi nghe như vầy: một thời Thế Tôn trú ở Kiều-thưởng-di (Kosambī), tại Ghô-si-đa-la-ma (Ghositārāma). Rồi Tôn giả A-nan (Ānanda) vào buổi sáng đắp y, cầm bát và y, vào Kosambī khất thực. Tôn giả Ānanda nghĩ: "Nay còn quá sớm để đi khất thực trong Kosambī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo." Tôn giả Ānanda đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng các du sĩ ngoại đạo ấy hỏi thăm, nói những lời chào hỏi thân thiện rồi ngồi xuống một bên.
 
-Lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: "Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'."
+Lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: "Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'."
 
 Tôn giả Ānanda không tùy hỷ cũng không phản đối lời nói của các du sĩ ngoại đạo ấy. Không tùy hỷ, không phản đối, từ chỗ ngồi đứng dậy ra đi, nghĩ: "Ta sẽ hiểu ý nghĩa lời nói ấy nơi Thế Tôn."
 
@@ -737,11 +737,11 @@ Rồi Tôn giả Ānanda khất thực trong Kosambī, sau bữa ăn, đi khất
 
 "Bạch Thế Tôn, sáng nay con đắp y, cầm bát và y, vào Kosambī khất thực. Con nghĩ: 'Nay còn quá sớm để đi khất thực trong Kosambī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo.' Con đi đến đó, cùng họ hỏi thăm, nói những lời chào hỏi thân thiện rồi ngồi xuống một bên.
 
-Bạch Thế Tôn, lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: 'Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là Tỷ-kheo không tỳ vết.' Bạch Thế Tôn, con không tùy hỷ cũng không phản đối. Không tùy hỷ, không phản đối, từ chỗ ngồi đứng dậy ra đi, nghĩ: 'Ta sẽ hiểu ý nghĩa lời nói ấy nơi Thế Tôn.' Bạch Thế Tôn, trong pháp và luật này, có thể chỉ vì số năm mà tuyên bố Tỷ-kheo không tỳ vết được không?"
+Bạch Thế Tôn, lúc bấy giờ, giữa các du sĩ ngoại đạo đang ngồi tụ họp, câu chuyện này khởi lên: 'Này hiền giả, ai sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là Tỷ-kheo đáng được tán thán.' Bạch Thế Tôn, con không tùy hỷ cũng không phản đối. Không tùy hỷ, không phản đối, từ chỗ ngồi đứng dậy ra đi, nghĩ: 'Ta sẽ hiểu ý nghĩa lời nói ấy nơi Thế Tôn.' Bạch Thế Tôn, trong pháp và luật này, có thể chỉ vì số năm mà tuyên bố Tỷ-kheo đáng được tán thán được không?"
 
-"Này Ānanda, trong pháp và luật này, không thể chỉ vì số năm mà tuyên bố Tỷ-kheo không tỳ vết. Này Ānanda, có bảy pháp làm chỗ dựa của bậc không tỳ vết, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết.
+"Này Ānanda, trong pháp và luật này, không thể chỉ vì số năm mà tuyên bố Tỷ-kheo đáng được tán thán. Này Ānanda, có bảy sự thù diệu, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết.
 
-Bảy pháp nào? Ở đây, này Ānanda, Tỷ-kheo có lòng tin, có tàm, có quý, nghe nhiều, tinh tấn đã được phát khởi, có niệm, có tuệ. Này Ānanda, đó là bảy pháp làm chỗ dựa của bậc không tỳ vết, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết. Này Ānanda, Tỷ-kheo thành tựu bảy pháp làm chỗ dựa của bậc không tỳ vết ấy, dù sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'; dù sống Phạm hạnh viên mãn, thanh tịnh trong hai mươi bốn năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'; dù sống Phạm hạnh viên mãn, thanh tịnh trong ba mươi sáu năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'; dù sống Phạm hạnh viên mãn, thanh tịnh trong bốn mươi tám năm, cũng xứng đáng được gọi là 'Tỷ-kheo không tỳ vết'."
+Bảy pháp nào? Ở đây, này Ānanda, Tỷ-kheo có lòng tin, có tàm, có quý, nghe nhiều, tinh tấn đã được phát khởi, có niệm, có tuệ. Này Ānanda, đó là bảy sự thù diệu, Ta đã tự mình thắng tri, chứng ngộ rồi tuyên thuyết. Này Ānanda, Tỷ-kheo thành tựu bảy sự thù diệu ấy, dù sống Phạm hạnh viên mãn, thanh tịnh trong mười hai năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'; dù sống Phạm hạnh viên mãn, thanh tịnh trong hai mươi bốn năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'; dù sống Phạm hạnh viên mãn, thanh tịnh trong ba mươi sáu năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'; dù sống Phạm hạnh viên mãn, thanh tịnh trong bốn mươi tám năm, cũng xứng đáng được gọi là 'Tỷ-kheo đáng được tán thán'."
 
 #strong[(Hết phẩm Chư Thiên.)]
 
@@ -750,7 +750,7 @@ Bảy pháp nào? Ở đây, này Ānanda, Tỷ-kheo có lòng tin, có tàm, c�
 Không phóng dật, tàm, \
 hai kinh dễ dạy, hai kinh bạn; \
 hai vô ngại giải, hai tự tại, \
-hai chỗ dựa không tỳ vết.
+hai sự thù diệu.
 
 == 5. Đại Tế Đàn (Mahāyaññavaggo)
 
@@ -874,9 +874,9 @@ Này các thầy, bảy tưởng ấy, được tu tập, được làm cho sung
 
 "Tôn giả Gotama, thế nào là chỗ sứt mẻ, chỗ nứt, chỗ đốm, chỗ vết của Phạm hạnh?"
 
-"Này Bà-la-môn, ở đây có Sa-môn hay Bà-la-môn tự nhận chân chánh là người sống Phạm hạnh, tuy không thành tựu sự giao hợp đôi lứa với người nữ, nhưng vẫn thọ nhận sự xoa bóp, đấm bóp, tắm rửa, chải đầu từ người nữ. Người ấy nếm vị ấy, khao khát ấy, thỏa mãn vì ấy. Này Bà-la-môn, đây cũng là chỗ sứt mẻ, chỗ nứt, chỗ đốm, chỗ vết của Phạm hạnh. Này Bà-la-môn, đây gọi là sống Phạm hạnh không thanh tịnh, còn hệ lụy với sự hệ lụy dâm dục, không thoát khỏi sinh, già, chết, sầu, bi, khổ, ưu, não; Ta nói không thoát khỏi khổ đau.
+"Này Bà-la-môn, ở đây có Sa-môn hay Bà-la-môn tự nhận chân chánh là người sống Phạm hạnh, tuy không thành tựu sự giao hợp đôi lứa với người nữ, nhưng vẫn thọ nhận sự xoa bóp, đấm bóp, tắm rửa, xức dầu từ người nữ. Người ấy nếm vị ấy, khao khát ấy, thỏa mãn vì ấy. Này Bà-la-môn, đây cũng là chỗ sứt mẻ, chỗ nứt, chỗ đốm, chỗ vết của Phạm hạnh. Này Bà-la-môn, đây gọi là sống Phạm hạnh không thanh tịnh, còn hệ lụy với sự hệ lụy dâm dục, không thoát khỏi sinh, già, chết, sầu, bi, khổ, ưu, não; Ta nói không thoát khỏi khổ đau.
 
-Lại nữa, này Bà-la-môn, ở đây có Sa-môn hay Bà-la-môn tự nhận chân chánh là người sống Phạm hạnh, không thành tựu sự giao hợp đôi lứa với người nữ, cũng không thọ nhận sự xoa bóp, đấm bóp, tắm rửa, chải đầu từ người nữ, nhưng vẫn cùng người nữ cười đùa, vui chơi, trêu ghẹo. Người ấy nếm vị ấy, khao khát ấy, thỏa mãn vì ấy. Này Bà-la-môn, đây cũng là chỗ sứt mẻ, chỗ nứt, chỗ đốm, chỗ vết của Phạm hạnh. Này Bà-la-môn, đây gọi là sống Phạm hạnh không thanh tịnh, còn hệ lụy với sự hệ lụy dâm dục, không thoát khỏi sinh, già, chết, sầu, bi, khổ, ưu, não; Ta nói không thoát khỏi khổ đau.
+Lại nữa, này Bà-la-môn, ở đây có Sa-môn hay Bà-la-môn tự nhận chân chánh là người sống Phạm hạnh, không thành tựu sự giao hợp đôi lứa với người nữ, cũng không thọ nhận sự xoa bóp, đấm bóp, tắm rửa, xức dầu từ người nữ, nhưng vẫn cùng người nữ cười đùa, vui chơi, trêu ghẹo. Người ấy nếm vị ấy, khao khát ấy, thỏa mãn vì ấy. Này Bà-la-môn, đây cũng là chỗ sứt mẻ, chỗ nứt, chỗ đốm, chỗ vết của Phạm hạnh. Này Bà-la-môn, đây gọi là sống Phạm hạnh không thanh tịnh, còn hệ lụy với sự hệ lụy dâm dục, không thoát khỏi sinh, già, chết, sầu, bi, khổ, ưu, não; Ta nói không thoát khỏi khổ đau.
 
 Lại nữa, này Bà-la-môn, vị ấy không cùng người nữ cười đùa, vui chơi, trêu ghẹo, nhưng vẫn nhìn ngó, chăm chú mắt vào mắt người nữ. Người ấy nếm vị ấy, khao khát ấy, thỏa mãn vì ấy. Này Bà-la-môn, đây cũng là chỗ sứt mẻ, chỗ nứt, chỗ đốm, chỗ vết của Phạm hạnh. Này Bà-la-môn, đây gọi là sống Phạm hạnh không thanh tịnh, còn hệ lụy với sự hệ lụy dâm dục, không thoát khỏi sinh, già, chết, sầu, bi, khổ, ưu, não; Ta nói không thoát khỏi khổ đau.
 
@@ -980,7 +980,7 @@ Rồi cư sĩ Nandamātā, khi Tôn giả Sāriputta đã dùng xong, tay đã r
 
 "Thật kỳ diệu thay, này Nandamātā! Thật hy hữu thay, này Nandamātā! Bà đã làm cho ngay cả sự khởi tâm cũng được thanh tịnh."
 
-"Bạch Tôn giả, đó chưa phải là pháp kỳ diệu, hy hữu duy nhất của con. Con còn pháp kỳ diệu, hy hữu khác. Bạch Tôn giả, từ khi con còn trẻ được rước về cho chồng còn trẻ, con không biết đã ngoại tình với chồng dù chỉ trong ý, huống nữa là bằng thân!"
+"Bạch Tôn giả, đó chưa phải là pháp kỳ diệu, hy hữu duy nhất của con. Con còn pháp kỳ diệu, hy hữu khác. Bạch Tôn giả, từ khi con còn trẻ được rước về cho chồng còn trẻ, con không biết đã phản bội chồng dù chỉ trong ý, huống nữa là bằng thân!"
 
 "Thật kỳ diệu thay, này Nandamātā! Thật hy hữu thay, này Nandamātā! Bà đã làm cho ngay cả sự khởi tâm cũng được thanh tịnh."
 

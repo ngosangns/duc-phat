@@ -696,7 +696,7 @@ Này các thầy, có ba nhân duyên này cho sự tập khởi của các nghi
 
 "Thưa hiền giả, có thấy."
 
-"Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Vì sao? Này các hiền giả, trong khối gỗ ấy có địa giới, nương địa giới ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là nước; có thể quyết định là lửa; có thể quyết định là gió; có thể quyết định là tịnh; có thể quyết định là bất tịnh. Vì sao? Này các hiền giả, trong khối gỗ ấy có bất tịnh giới, nương bất tịnh giới ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là bất tịnh."
+"Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Vì sao? Này các hiền giả, trong khối gỗ ấy có địa giới, nương địa giới ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là đất. Này các hiền giả, nếu muốn, vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là nước; có thể quyết định là lửa; có thể quyết định là gió; có thể quyết định là đẹp; có thể quyết định là bất tịnh. Vì sao? Này các hiền giả, trong khối gỗ ấy có bất tịnh giới, nương bất tịnh giới ấy vị Tỷ-kheo có thần thông, đã đạt tự tại về tâm, có thể quyết định khối gỗ ấy là bất tịnh."
 
 === AN 6.42. Na-gi-đa (Nāgitasuttaṃ)
 
@@ -782,9 +782,9 @@ Khổ hạnh và Phạm hạnh — \
 lòng tin là vòi, đại long tượng, \
 xả là ngà. \
 Pháp là bụng, đã khéo tu tập, \
-niệm là cổ, viễn ly là đầu; \
-tuệ là xét nghiệm pháp, \
-là đuôi của long tượng ấy. \
+niệm là cổ, đầu là tuệ, \
+xét nghiệm và suy tư pháp; \
+viễn ly là đuôi của long tượng ấy. \
 Vị ấy thiền định, ưa sự an ổn, \
 nội tâm khéo định tĩnh; \
 đi thì long tượng định tĩnh, \
@@ -1168,14 +1168,14 @@ từng làm quốc sư; \
 Sáu đạo sư danh vọng, \
 thuở xưa không hại ai. \
 
-Không còn hơi hám sân, \
+Không còn hôi hám, \
 hướng tâm theo lòng bi; \
 Vượt kiết sử dục lạc, \
 ly tham dục, sinh Phạm thiên. \
 
 Đệ tử các vị ấy, \
 cũng nhiều đến trăm người; \
-Không còn hơi hám sân, \
+Không còn hôi hám, \
 hướng tâm theo lòng bi; \
 Vượt kiết sử dục lạc, \
 ly tham dục, sinh Phạm thiên. \
