@@ -8746,7 +8746,7 @@ nghe và khéo suy nghiệm, Ta sẽ giảng.
 #super[3] Thế Tôn nói như sau:
 
 -- Này các Tỷ-kheo, thế nào là lý Duyên khởi? Này các Tỷ-kheo, vô minh
-duyên hành; hành duyên thức; thức duyên sanh sắc; danh sắc duyên sáu xứ;
+duyên hành; hành duyên thức; thức duyên danh sắc; danh sắc duyên sáu xứ;
 sáu xứ duyên xúc; xúc duyên thọ; thọ duyên ái; ái duyên thủ; thủ duyên
 hữu; hữu duyên sanh; sanh
 
@@ -8756,7 +8756,7 @@ uẩn này tập khởi. Này các Tỷ-kheo, như vậy gọi là tập khởi.
 #super[4] Nhưng do ly tham, đoạn diệt vô minh một cách hoàn toàn nên hành diệt.
   Do hành diệt nên thức diệt. Do thức diệt nên danh sắc diệt. Do danh
   sắc diệt nên sáu xứ diệt. Do sáu xứ diệt nên xúc diệt. Do xúc diệt nên
-  thọ diệt. Dọ thọ diệt nên ái diệt. Do ái diệt nên thủ diệt. Do thủ
+  thọ diệt. Do thọ diệt nên ái diệt. Do ái diệt nên thủ diệt. Do thủ
   diệt nên hữu diệt. Do hữu diệt nên sanh diệt. Do sanh diệt nên già
   chết, sầu, bi, khổ, ưu, não diệt. Như vậy là toàn bộ khổ uẩn này đoạn
   diệt. Này các Tỷ-kheo, như vậy gọi là đoạn diệt.
@@ -8776,7 +8776,7 @@ uẩn này tập khởi. Này các Tỷ-kheo, như vậy gọi là tập khởi.
 -- Này các Tỷ-kheo, thế nào là lý Duyên khởi? Này các Tỷ-kheo, vô minh
 duyên hành; hành duyên thức;
 
-thức duyên sanh sắc; danh sắc duyên sáu xứ; sáu xứ duyên xúc; xúc duyên
+thức duyên danh sắc; danh sắc duyên sáu xứ; sáu xứ duyên xúc; xúc duyên
 thọ; thọ duyên ái; ái duyên thủ; thủ duyên hữu; hữu duyên sanh; sanh
 duyên già, chết, sầu, bi, khổ, ưu, não được khởi lên. Như vậy là toàn bộ
 khổ uẩn này tập khởi.
@@ -8798,12 +8798,12 @@ chết. Này các Tỷ-kheo, đây gọi là già chết.
   uẩn, sự thành tựu các xứ. Này các Tỷ-kheo, đây gọi là sanh.
 
 #super[6] Và này các Tỷ-kheo, thế nào là hữu? Này các Tỷ-kheo, có ba hữu này:
-  Dục hữu, Sắc hữu, Vô sắc hữu. Này các Tỷ- kheo, đây gọi là hữu.
+  Dục hữu, Sắc hữu, Vô sắc hữu. Này các Tỷ-kheo, đây gọi là hữu.
 
 #super[7] Và này các Tỷ-kheo, thế nào là thủ? Này các Tỷ-kheo, có bốn thủ này:
   dục
 
-thủ, kiến thủ, giới cấm thủ, ngã luận thủ. Này các Tỷ- kheo, đây gọi là
+thủ, kiến thủ, giới cấm thủ, ngã luận thủ. Này các Tỷ-kheo, đây gọi là
 thủ.
 
 #super[8] Và này các Tỷ-kheo, thế nào là ái? Này các Tỷ-kheo, có sáu ái thân
@@ -8895,29 +8895,29 @@ như sau:
 #super[5] Rồi này các Tỷ-kheo, Bồ-tát Vipassì lại suy nghĩ như sau: “Do cái gì
   có mặt,
 
-hữu có mặt? Do duyên gì, hữu (sanh khởi)?” Rồi này các Tỷ- kheo, sau khi
+hữu có mặt? Do duyên gì, hữu (sanh khởi)?” Rồi này các Tỷ-kheo, sau khi
 như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ, phát sinh minh kiến như sau:
 "Do thủ có mặt, nên hữu có mặt. Do duyên thủ, hữu sanh khởi".
 
 #super[6] Rồi này các Tỷ-kheo, Bồ-tát Vipassì lại suy nghĩ như sau: "Do cái gì
-  có mặt, thủ có mặt? Do duyên gì, thủ sanh khởi?" Rồi này các Tỷ- kheo,
+  có mặt, thủ có mặt? Do duyên gì, thủ sanh khởi?" Rồi này các Tỷ-kheo,
   sau khi như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ, phát sinh minh kiến
   như sau: "Do ái có mặt nên thủ có mặt. Do duyên ái, thủ sanh khởi".
 
 #super[7] Rồi này các Tỷ-kheo, Bồ-tát Vipassì lại suy nghĩ như sau: "Do cái gì
   có mặt, ái có mặt? Do duyên gì, ái sanh khởi?"
 
-Rồi này các Tỷ- kheo, sau khi như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ,
+Rồi này các Tỷ-kheo, sau khi như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ,
 phát sinh minh kiến như sau: "Do thọ có mặt nên ái có mặt. Do duyên thọ,
 nên ái sanh khởi".
 
 #super[8] Rồi này các Tỷ-kheo, Bồ-tát Vipassì lại suy nghĩ như sau: "Do cái gì
-  có mặt, thọ có mặt? Do duyên gì, thọ sanh khởi?" Rồi này các Tỷ- kheo,
+  có mặt, thọ có mặt? Do duyên gì, thọ sanh khởi?" Rồi này các Tỷ-kheo,
   sau khi như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ phát sinh minh kiến
   như sau: "Do xúc có mặt nên thọ có mặt. Do duyên xúc, thọ sanh khởi".
 
 #super[9] Rồi này các Tỷ-kheo, Bồ-tát Vipassì lại suy nghĩ như sau: "Do cái gì
-  có mặt, xúc có mặt? Do duyên gì, xúc sanh khởi?" Rồi này các Tỷ- kheo,
+  có mặt, xúc có mặt? Do duyên gì, xúc sanh khởi?" Rồi này các Tỷ-kheo,
   sau khi
 
 như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ, phát sinh minh kiến như sau:
@@ -8956,7 +8956,7 @@ sanh khởi".
   bi, khổ, ưu, não được sanh khởi. Như vậy là sự tập khởi của toàn bộ
   khổ uẩn này.
 
-#super[15] "Tập khởi, tập khởi", này các Tỷ- kheo, đối với các pháp từ trước chưa
+#super[15] "Tập khởi, tập khởi", này các Tỷ-kheo, đối với các pháp từ trước chưa
   từng được nghe, với Bồ-tát Vipassì,
 
 nhãn khởi lên, trí khởi lên, tuệ khởi lên, minh khởi lên, quang khởi
@@ -8991,7 +8991,7 @@ mặt nên thủ không có mặt. Do ái diệt nên thủ diệt".
 
 #super[20] Rồi này các Tỷ-kheo, Bồ-tát Vipassì lại suy nghĩ như sau: "Cái gì
   không có mặt nên ái không có mặt? Do cái gì diệt nên ái diệt?" Rồi này
-  các Tỷ- kheo, sau khi như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ, phát
+  các Tỷ-kheo, sau khi như lý tư duy, Bồ-tát Vipassì nhờ trí tuệ, phát
   sanh minh kiến như sau: "Do thọ không có mặt nên ái không có mặt. Do
   thọ diệt nên ái diệt".
 
@@ -9043,7 +9043,7 @@ hành diệt nên thức diệt".
   nên sanh diệt. Do sanh diệt nên già chết, sầu, bi, khổ, ưu, não, diệt.
   Như vậy là sự đoạn diệt của toàn bộ khổ uẩn này.
 
-#super[28] "Ðoạn diệt, đoạn diệt", này các Tỷ- kheo, trong các pháp từ trước chưa
+#super[28] "Ðoạn diệt, đoạn diệt", này các Tỷ-kheo, trong các pháp từ trước chưa
   từng được nghe, đối với Bồ-tát Vipassì, nhãn khởi nên, trí khởi lên,
   tuệ khởi lên, minh khởi lên, quang khởi lên.
 
@@ -9093,14 +9093,14 @@ duyên vô minh nên hành sanh khởi".
   sanh duyên già chết, sầu, bi, khổ, ưu, não sanh khởi. Như vậy là sự
   tập khởi của toàn bộ khổ uẩn này.
 
-#super[15] "Tập khởi, tập khởi", này các Tỷ- kheo, đối với các pháp từ trước chưa
+#super[15] "Tập khởi, tập khởi", này các Tỷ-kheo, đối với các pháp từ trước chưa
   từng được nghe, chính nơi Ta, nhãn khởi lên, trí khởi lên, tuệ khởi
   lên, minh khởi lên, quang khởi lên.
 
 #super[16] Rồi này các Tỷ-kheo, Ta lại suy nghĩ như sau: “Cái gì không có mặt,
 
 già chết không có mặt? Do cái gì diệt, nên già chết diệt?” Rồi này các
-Tỷ- kheo, sau khi như lý tư duy về vấn đề này, nhờ trí tuệ, Ta phát sanh
+Tỷ-kheo, sau khi như lý tư duy về vấn đề này, nhờ trí tuệ, Ta phát sanh
 minh kiến như sau: "Do sanh không có mặt nên già chết không có mặt. Do
 sanh diệt nên già chết diệt".
 
@@ -9114,7 +9114,7 @@ sanh diệt nên già chết diệt".
 #super[18] Như vậy, vô minh diệt hành diệt; hành diệt, thức diệt… Như vậy là sự
   đoạn diệt của toàn bộ khổ uẩn này.
 
-#super[19] "Ðoạn diệt, đoạn diệt", này các Tỷ- kheo, đối với các pháp từ trước
+#super[19] "Ðoạn diệt, đoạn diệt", này các Tỷ-kheo, đối với các pháp từ trước
   chưa từng được nghe, chính nơi Ta nhãn khởi lên, trí khởi lên, tuệ
   khởi lên, minh khởi lên, quang khởi lên.
 
@@ -9192,7 +9192,7 @@ tập khởi, do sáu xứ tác sanh, do sáu xứ làm cho hiện hữu.
 cho các loại chúng sanh được tồn tại hay khiến cho các loại sắp sanh
 thành được thọ sanh.
 
-#super[3] Khi được nói vậy, Tôn giả Moliya- Phagguna bạch Thế Tôn:
+#super[3] Khi được nói vậy, Tôn giả Moliya-Phagguna bạch Thế Tôn:
 
 -- Bạch Thế Tôn, ai ăn thức thực? Thế Tôn đáp:
 
@@ -9264,8 +9264,8 @@ hữu sanh khởi". Như vậy là toàn bộ khổ uẩn này tập khởi.
   rõ sanh… hữu… thủ… ái… thọ… xúc… sáu xứ… danh sắc… thức… không biết rõ
   các hành, không biết rõ các hành tập khởi, không biết rõ các hành đoạn
   diệt, không biết rõ con đường đưa đến các hành đoạn diệt; các vị
-  Sa-môn hay Bà- la-môn ấy không được chấp nhận là Sa-môn giữa các
-  Sa-môn, hay là Bà-la- môn giữa các Bà-la-môn. Và những bậc Tôn giả ấy,
+  Sa-môn hay Bà-la-môn ấy không được chấp nhận là Sa-môn giữa các
+  Sa-môn, hay là Bà-la-môn giữa các Bà-la-môn. Và những bậc Tôn giả ấy,
   ngay trong đời sống hiện tại cũng không có thể với thắng trí tự mình
   chứng ngộ, chứng đạt và an trú
 
@@ -9276,8 +9276,8 @@ mục đích Sa-môn hạnh và mục đích Bà-la-môn hạnh.
   con đường đưa đến già chết đoạn diệt… biết rõ sanh… hữu… thủ… ái… thọ…
   xúc… sáu xứ… danh sắc… thức… biết rõ các hành, biết rõ các hành tập
   khởi, biết rõ các hành đoạn diệt, biết rõ con đường đưa đến các hành
-  đoạn diệt; các Sa-môn hay Bà-la-môn ấy được chấp nhận là Sa- môn giữa
-  các Sa-môn, hay là Bà-la- môn giữa các Bà-la-môn. Và những bậc Tôn giả
+  đoạn diệt; các Sa-môn hay Bà-la-môn ấy được chấp nhận là Sa-môn giữa
+  các Sa-môn, hay là Bà-la-môn giữa các Bà-la-môn. Và những bậc Tôn giả
   ấy, ngay trong đời sống hiện tại có thể với thắng trí tự mình
 
 giác ngộ, chứng đạt và an trú mục đích Sa-môn và mục đích Bà-la-môn
@@ -9307,7 +9307,7 @@ hạnh.
 
 #super[5] Này các Tỷ-kheo, các Sa-môn hay Bà-la-môn ấy không được chấp nhận là
 
-Sa-môn giữa các hàng Sa-môn, hay Bà- la-môn giữa các hàng Bà-la-môn.
+Sa-môn giữa các hàng Sa-môn, hay Bà-la-môn giữa các hàng Bà-la-môn.
 Những bậc Tôn giả ấy, ngay trong đời sống hiện tại, cũng không có thể
 với thắng trí tự mình chứng ngộ, chứng đạt và an trú mục đích Sa-môn
 hạnh và mục đích Bà-la-môn hạnh.
@@ -9334,7 +9334,7 @@ hạnh và mục đích Bà-la-môn hạnh.
   Sa-môn giữa các hàng Sa-môn, hay là Bà-la-môn giữa các hàng Bà-la-môn.
   Và những bậc Tôn giả ấy, ngay trong đời sống hiện tại, với thắng trí,
   tự mình chứng ngộ, chứng đạt và an trú mục đích Sa-môn hạnh và mục
-  đích Bà-la- môn hạnh.
+  đích Bà-la-môn hạnh.
 
 === XV. Kaccàyanagotta: (Ca-chiên-diên Thị) (Tạp 12.19 Ðại 2,85c) (S.ii,16)
 #super[1] Trú ở Sàvatthi (Xá-vệ)…
@@ -9508,7 +9508,7 @@ những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, c
 cho kẻ lạc hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có
 thể thấy sắc. Cũng vậy, Chánh pháp đã được Thế Tôn dùng nhiều phương
 tiện trình bày, giải thích. Và nay con xin quy y Thế Tôn, quy y Pháp,
-quy y chúng Tỷ- kheo. Bạch Thế Tôn, con xin xuất gia với Thế Tôn, con
+quy y chúng Tỷ-kheo. Bạch Thế Tôn, con xin xuất gia với Thế Tôn, con
 xin thọ đại giới.
 
 #super[17] -- Này Kassapa, ai trước kia là ngoại đạo nay muốn xuất gia, muốn thọ
@@ -9695,7 +9695,7 @@ chứng đạt tánh ấy. Sau khi hoàn toàn chứng ngộ, hoàn toàn chứn
 Lai tuyên bố, tuyên thuyết, tường thuyết, khai hiển khai thị, phân biệt,
 minh hiển, minh thị.
 
-#super[5] Do duyên vô minh, này các Tỷ- kheo, có các hành. Như vậy, này các
+#super[5] Do duyên vô minh, này các Tỷ-kheo, có các hành. Như vậy, này các
   Tỷ-kheo, ở đây là như tánh, bất hư vọng tánh, bất dị như tánh, y duyên
   tánh ấy. Này các Tỷ-kheo, đây gọi là lý duyên khởi.
 
@@ -9716,7 +9716,7 @@ sanh, biến hoại tánh, biến diệt tánh, ly tham tánh, đoạn diệt t�
 
 #super[10] Vô minh, này các Tỷ-kheo, là vô thường hữu vi, duyên sanh, biến hoại
   tánh, biến diệt tánh, ly tham tánh, đoạn diệt tánh. Những pháp này,
-  này các Tỷ- kheo, được gọi là duyên sanh pháp.
+  này các Tỷ-kheo, được gọi là duyên sanh pháp.
 
 #super[11] Do vì, này các Tỷ-kheo, vị Thánh đệ tử khéo thấy như chơn với chánh
   trí tuệ lý duyên khởi này và các pháp duyên sanh này, nên chắc chắn vị
@@ -9762,7 +9762,7 @@ cái kia diệt.
 #super[4] Do ly tham, đoạn diệt hoàn toàn vô minh nên hành diệt. Do hành diệt
   nên thức diệt… (như trên)… Như vậy là toàn bộ khổ uẩn này đoạn diệt.
 
-=== II. Mừơi Lực (Tạp 14.6 Thập Lực, Ðại 2,98a) (S.ii,28)
+=== II. Mười Lực (Tạp 14.6 Thập Lực, Ðại 2,98a) (S.ii,28)
 #super[1] . \.. Trú Tại Sàvatthi.
 
 #super[2] -- Này các Tỷ-kheo, Như Lai đầy đủ mười lực, bốn vô sở úy… (như trên)…
@@ -9774,7 +9774,7 @@ cái kia diệt.
 #super[4] Như vậy, này các Tỷ-kheo, với Pháp được Ta khéo thuyết, hiển thị, khai
   thị, hiển lộ, các buộc ràng được cắt đoạn, thật là đủ cho Thiện nam tử
   do lòng tin xuất gia có thể bắt đầu tinh tấn (hành trì và nguyện). Như
-  vậy, này các Tỷ- kheo, với Pháp được Ta khéo thuyết, hiển thị, hiển lộ
+  vậy, này các Tỷ-kheo, với Pháp được Ta khéo thuyết, hiển thị, hiển lộ
   các buộc ràng được cắt đoạn. Chắc chắn dầu chỉ còn lại da, gân
 
 và xương trên thân, dầu thịt, máu trở thành khô cạn, mong rằng tinh tấn
@@ -9803,8 +9803,8 @@ chứng ngộ những gì chưa chứng ngộ.
 #super[10] Như vậy, này các Tỷ-kheo, các Ông cần phải học tập. Này các Tỷ-
 
 kheo, thấy được tự lợi là vừa đủ để tinh tấn không phóng dật. Hay này
-các Tỷ- kheo, khi thấy lợi tha là vừa đủ để tinh tấn, không phóng dật.
-Hay này các Tỷ- kheo, thấy lợi cả hai, là vừa đủ để tinh tấn, không
+các Tỷ-kheo, khi thấy lợi tha là vừa đủ để tinh tấn, không phóng dật.
+Hay này các Tỷ-kheo, thấy lợi cả hai, là vừa đủ để tinh tấn, không
 phóng dật.
 
 === III. Duyên(S.ii,29)
@@ -9851,7 +9851,7 @@ các Tỷ-kheo, Ta nói rằng ly tham có duyên, không phải không có duy�
 Tỷ-kheo, Ta nói rằng lạc có duyên, không phải không có duyên.
 
 #super[11] Này các Tỷ-kheo, duyên của lạc là gì? Khinh an là câu trả lời. Này các
-  Tỷ- kheo, Ta nói rằng khinh an có duyên, không phải không có duyên.
+  Tỷ-kheo, Ta nói rằng khinh an có duyên, không phải không có duyên.
 
 #super[12] Và này các Tỷ-kheo, duyên của khinh an là gì? Hỷ là câu trả lời. Này
   các Tỷ-kheo, Ta nói rằng hỷ có duyên, không phải không có duyên.
@@ -9878,7 +9878,7 @@ duyên.
 Tỷ-kheo, Ta nói rằng thủ có duyên, không phải không có duyên.
 
 #super[19] Và này các Tỷ-kheo, duyên của thủ là gì? Ái là câu trả lời. Này các
-  Tỷ- kheo, Ta nói rằng ái có duyên, không phải không có duyên. 20-25)
+  Tỷ-kheo, Ta nói rằng ái có duyên, không phải không có duyên. 20-25)
   Và này các Tỷ-kheo, duyên của ái là gì? Thọ là câu trả lời… (như
   trên)… Xúc là câu trả lời… Sáu xứ là câu trả lời… Danh sắc là câu trả
   lời… Thức là câu trả lời… Hành là câu trả lời. Này các Tỷ-kheo, Ta nói
@@ -9928,7 +9928,7 @@ trí về đoạn diệt.
 
 #super[5] -- Này Hiền giả Sàriputta, có một số Sa-môn, Bà-la-môn chủ trương về
   nghiệp, tuyên bố khổ do tự mình làm. Này Hiền giả Sàriputta, có một số
-  Sa- môn, Bà-la-môn chủ trương về nghiệp, tuyên bố khổ do người khác
+  Sa-môn, Bà-la-môn chủ trương về nghiệp, tuyên bố khổ do người khác
   làm. Này Hiền giả Sàriputta, có một số Sa-môn, Bà-la-môn chủ trương về
   nghiệp, tuyên
 
@@ -9936,7 +9936,7 @@ bố khổ do tự mình làm và do người khác làm. Này Hiền giả Sàr
 một số Sa-môn, Bà-la-môn chủ trương về nghiệp, tuyên bố khổ không do tự
 mình làm, không do người khác làm, khổ do tự nhiên sanh.
 
-#super[6] Ở đây, này Hiền giả Sàriputta, Sa- môn Gotama thuyết như thế nào,
+#super[6] Ở đây, này Hiền giả Sàriputta, Sa-môn Gotama thuyết như thế nào,
   tuyên bố như thế nào? Và chúng tôi trả lời như thế nào để đáp đúng lời
   Sa-môn Gotama tuyên bố; chúng tôi không xuyên tạc Sa-môn Gotama không
   đúng sự thực. Pháp chúng tôi trả lời là thuận pháp; và một vị đồng
@@ -9948,23 +9948,23 @@ mình làm, không do người khác làm, khổ do tự nhiên sanh.
   một vị đồng pháp nào có muốn cật vấn cũng không tìm được lý do để chỉ
   trích.
 
-#super[8] Ở đây, này chư Hiền, những Sa- môn, Bà-la-môn nào chủ trương về
+#super[8] Ở đây, này chư Hiền, những Sa-môn, Bà-la-môn nào chủ trương về
   nghiệp, tuyên bố khổ do tự mình làm; khổ ấy chính do duyên xúc. Những
-  Sa- môn, Bà-la-môn nào chủ trương về nghiệp, tuyên bố khổ do người
+  Sa-môn, Bà-la-môn nào chủ trương về nghiệp, tuyên bố khổ do người
   khác làm; khổ ấy chính do duyên xúc. Những Sa-môn, Bà-la-môn nào chủ
   trương về nghiệp, tuyên bố khổ do tự mình làm và do người khác làm;
   khổ
 
-ấy chính do duyên xúc… Những Sa- môn, Bà-la-môn nào chủ trương về
+ấy chính do duyên xúc… Những Sa-môn, Bà-la-môn nào chủ trương về
 nghiệp, tuyên bố khổ không do tự mình làm, không do người khác làm, khổ
 do tự nhiên sanh; khổ ấy chính do duyên xúc.
 
-#super[9] Ở đây, này chư Hiền, những Sa- môn, Bà-la-môn nào chủ trương về
+#super[9] Ở đây, này chư Hiền, những Sa-môn, Bà-la-môn nào chủ trương về
   nghiệp, tuyên bố khổ do tự mình làm. Họ chắc chắn có thể tự cảm thọ
   không cần đến xúc; sự kiện như vậy không xảy ra. Những Sa-môn,
   Bà-la-môn nào chủ trương về nghiệp, tuyên bố khổ do người khác làm. Họ
   chắc chắn có thể tự cảm thọ không cần đến xúc; sự kiện như vậy không
-  xảy ra. Và những Sa- môn, Bà-la-môn nào chủ trương về nghiệp, tuyên bố
+  xảy ra. Và những Sa-môn, Bà-la-môn nào chủ trương về nghiệp, tuyên bố
   khổ do tự mình làm
 
 và do người khác làm. Họ chắc chắn có thể tự cảm thọ không cần đến xúc;
@@ -9989,7 +9989,7 @@ và các du sĩ ngoại đạo trình bày lên Thế Tôn.
   không xuyên tạc Ta không đúng sự thật, và một vị đồng pháp nào có muốn
   cật vấn, cũng không tìm được lý do để chỉ trích.
 
-#super[13] Ở đây, này Ananda, những Sa- môn, Bà-la-môn nào chủ trương về nghiệp,
+#super[13] Ở đây, này Ananda, những Sa-môn, Bà-la-môn nào chủ trương về nghiệp,
   tuyên bố khổ do tự mình làm, khổ ấy chính do duyên xúc. Những Sa-
 
 môn, Bà-la-môn nào… (như trên)… Những Sa-môn, Bà-la-môn nào chủ trương
@@ -10025,7 +10025,7 @@ Các du sĩ ngoại đạo ấy nói với Ta đang ngồi một bên:
   số Sa-môn, Bà-la-môn chủ trương về nghiệp, tuyên bố khổ do người khác
   làm. Này Hiền giả Gotama, lại có một số Sa-môn, Bà-la-môn chủ trương
   về nghiệp, tuyên bố khổ do tự mình làm và do người khác làm. Nay Hiền
-  giả Gotama, lại có một số Sa-môn, Bà-la- môn chủ trương về nghiệp,
+  giả Gotama, lại có một số Sa-môn, Bà-la-môn chủ trương về nghiệp,
   tuyên bố khổ không do tự mình làm và không do người khác làm, khổ do
   tự nhiên sanh.
 
@@ -10042,17 +10042,17 @@ Các du sĩ ngoại đạo ấy nói với Ta đang ngồi một bên:
 
 có muốn cật vấn cũng không tìm được lý do để chỉ trích”.
 
-#super[22] Ở đây, chư Hiền giả, có những Sa- môn, Bà-la-môn nào chủ trương về
+#super[22] Ở đây, chư Hiền giả, có những Sa-môn, Bà-la-môn nào chủ trương về
   nghiệp, tuyên bố khổ do tự mình làm; khổ ấy chính do duyên xúc. Có
   những Sa-môn, Bà-la-môn nào… (như trên)… Có những Sa-môn, Bà-la-môn
   nào chủ trương về nghiệp, tuyên bố khổ không do tự mình làm và không
   do người khác làm, khổ do tự nhiên sanh; khổ ấy chính do duyên xúc.
 
-#super[23] Ở đây, chư Hiền giả, những Sa- môn, Bà-la-môn nào chủ trương về nghiệp
+#super[23] Ở đây, chư Hiền giả, những Sa-môn, Bà-la-môn nào chủ trương về nghiệp
   tuyên bố khổ do tự mình làm; họ chắc chắn có thể tự cảm thọ không cần
   đến xúc, sự kiện như vậy không
 
-xảy ra. Những Sa-môn, Bà-la-môn… (như trên)… Những Sa-môn, Bà-la- môn
+xảy ra. Những Sa-môn, Bà-la-môn… (như trên)… Những Sa-môn, Bà-la-môn
 nào chủ trương về nghiệp tuyên bố khổ không do tự mình làm, không do
 người khác làm ra, khổ do tự nhiên sanh. Họ chắc chắn có thể tự cảm thọ
 không cần đến xúc; sự kiện như vậy không xảy ra.
@@ -10107,10 +10107,10 @@ Bhùmija (Tạp 14.1 Phù di, Ðại
   đón hỏi thăm thân hữu, liền ngồi xuống một bên. Ngồi xuống một bên,
   Tôn giả Bhùmija thưa Tôn giả Sàriputta:
 
-#super[3] -- Hiền giả Sàruputta, có những Sa- môn, Bà-la-môn chủ trương về
-  nghiệp, tuyên bố khổ lạc do tự mình làm. Hiền giả Sàruputta, lại có
+#super[3] -- Hiền giả Sàriputta, có những Sa-môn, Bà-la-môn chủ trương về
+  nghiệp, tuyên bố khổ lạc do tự mình làm. Hiền giả Sàriputta, lại có
   những Sa-môn, Bà-la-môn chủ trương về nghiệp, tuyên bố khổ lạc do
-  người khác làm. Hiền giả Sariputta, lại có những Sa-môn, Bà-la-
+  người khác làm. Hiền giả Sàriputta, lại có những Sa-môn, Bà-la-
 
 môn chủ trương về nghiệp, tuyên bố khổ lạc do tự mình làm và do người
 khác làm. Hiền giả Sàriputta, lại có những Sa-môn, Bà-la-môn chủ trương
@@ -10131,7 +10131,7 @@ làm, khổ lạc do tự nhiên sanh.
 
 #super[6] Ở đây, này Hiền giả, các vị Sa-môn, Bà-la-môn nào chủ trương về
   nghiệp, tuyên bố lạc khổ do tự mình làm; lạc khổ ấy chính do duyên
-  xúc. Các vị Sa- môn, Bà-la-môn nào… (như trên)… Các Sa-môn, Bà-la-môn
+  xúc. Các vị Sa-môn, Bà-la-môn nào… (như trên)… Các Sa-môn, Bà-la-môn
   nào chủ trương về nghiệp, tuyên bố là lạc khổ không do tự mình làm,
   không do người khác làm,
 
@@ -10160,17 +10160,17 @@ lạc khổ do tự nhiên sanh; lạc khổ ấy chính do duyên xúc.
   pháp và một vị đồng pháp nào cật vấn Ta không có thể tìm được lý do để
   chỉ trích.
 
-#super[11] Ở đây, này Ananda, những Sa- môn, Bà-la-môn nào chủ trương về nghiệp,
+#super[11] Ở đây, này Ananda, những Sa-môn, Bà-la-môn nào chủ trương về nghiệp,
   tuyên bố lạc khổ do tự mình làm, lạc khổ ấy chính do duyên xúc. Những
   Sa-môn, Bà-la-môn nào… (như trên)… Những Sa-môn, Bà-la-môn nào chủ
   trương về nghiệp, tuyên bố lạc khổ không do tự mình làm, không do
   người khác làm, khổ lạc do tự nhiên sanh; khổ lạc ấy chính do duyên
   xúc.
 
-#super[12] Ở đây, này Ananda, những Sa- môn, Bà-la-môn nào chủ trương về nghiệp,
+#super[12] Ở đây, này Ananda, những Sa-môn, Bà-la-môn nào chủ trương về nghiệp,
   tuyên bố lạc khổ do tự mình làm, họ chắc chắn có thể tự cảm thọ không
   cần đến xúc; sự kiện ấy không xảy ra. Những Sa-môn, Bà-la-môn nào…
-  (như trên)… Những Sa-môn, Bà- la-môn nào chủ trương về nghiệp,
+  (như trên)… Những Sa-môn, Bà-la-môn nào chủ trương về nghiệp,
 
 tuyên bố lạc khổ không do tự mình làm, không do người khác làm, lạc khổ
 do tự nhiên sanh, họ chắc chắn có thể tự cảm thọ không cần đến xúc; sự
@@ -10222,18 +10222,18 @@ sự; do duyên ấy, nội thân khởi lên lạc khổ.
   ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Upavàna bạch Thế Tôn:
 
 #super[3] -- Bạch Thế Tôn, có những Sa-môn, Bà-la-môn tuyên bố khổ do tự mình
-  làm. Bạch Thế Tôn lại có những Sa- môn, Bà-la-môn tuyên bố khổ do
+  làm. Bạch Thế Tôn lại có những Sa-môn, Bà-la-môn tuyên bố khổ do
   người khác làm. Bạch Thế Tôn, lại có những
 
 Sa-môn, Bà-la-môn tuyên bố khổ do tự mình làm và do người khác làm. Bạch
-Thế Tôn, lại có những Sa-môn, Bà-la- môn tuyên bố khổ không do tự mình
+Thế Tôn, lại có những Sa-môn, Bà-la-môn tuyên bố khổ không do tự mình
 làm, không do người khác làm, khổ do tự nhiên sanh.
 
 #super[4] Ở đây, bạch Thế Tôn, Thế Tôn thuyết như thế nào, tuyên bố như thế nào?
   Và chúng con trả lời như thế nào để đáp đúng lời Thế Tôn tuyên bố;
   chúng con không xuyên tạc Thế Tôn không đúng sự thực; pháp chúng con
   trả lời là thuận pháp và một vị đồng pháp nào có muốn cật vấn cũng
-  không tìm được lý do để chỉ trích?.
+  không tìm được lý do để chỉ trích?
 
 #super[5] -- Này Upavàna, Ta đã nói khổ do duyên mà sanh. Do duyên gì? Do
 
@@ -10251,7 +10251,7 @@ nào có muốn cật vấn cũng không tìm được lý do để chỉ trích
   làm, họ chắc chắn có thể tự cảm thọ
 
 không cần đến xúc; sự kiện như vậy không xảy ra. Những Sa-môn, Bà-la-
-môn… (như trên)… Những Sa-môn, Bà- la-môn tuyên bố khổ không do tự mình
+môn… (như trên)… Những Sa-môn, Bà-la-môn tuyên bố khổ không do tự mình
 làm, không do người khác làm, khổ do tự nhiên sanh. Họ chắc chắn có thể
 tự cảm thọ không cần đến xúc; sự kiện như vậy không xảy ra.
 
@@ -10359,7 +10359,7 @@ Tỷ-kheo, thế nào là hữu… Này các Tỷ-kheo, thế nào là thủ… 
 Tỷ-kheo, thế nào là ái… là thọ… là xúc… là sáu xứ… là danh sắc… là
 thức?…
 
-#super[25] Và này các Tỷ-kheo, thế nào là hành? Có ba hành này, này các Tỷ- kheo:
+#super[25] Và này các Tỷ-kheo, thế nào là hành? Có ba hành này, này các Tỷ-kheo:
   thân hành, khẩu hành, ý hành. Ba hành này, này các Tỷ-kheo, được gọi
   là hành. Do vô minh khởi nên hành khởi. Do vô minh diệt nên hành diệt.
   Ðây chính là Thánh đạo tám ngành đưa đến hành
@@ -10394,7 +10394,7 @@ hành đoạn diệt, không hiểu rõ con đường đưa đến hành đoạn
   hàng Sa-môn, hay Bà-la-môn giữa các hàng Bà-la-môn. Và những Tôn giả
   ấy cũng không có thể ngay trong đời sống hiện tại, tự mình chứng ngộ
   với thắng trí, chứng đạt và an trú mục đích Sa-môn hạnh hay mục đích
-  Bà-la-môn hạnh. 14-24) Và này các Tỷ-kheo, những Sa- môn hay Bà-la-môn
+  Bà-la-môn hạnh. 14-24) Và này các Tỷ-kheo, những Sa-môn hay Bà-la-môn
   nào hiểu rõ già chết, hiểu rõ già chết tập khởi, hiểu rõ già chết đoạn
   diệt, hiểu rõ con đường đưa đến già chết đoạn diệt, hiểu rõ sanh… hữu…
   thủ… ái… thọ… xúc… sáu
@@ -10422,7 +10422,7 @@ xứ… danh sắc… thức… hiểu rõ hành, hiểu rõ hành tập khởi,
   không biết con đường đưa đến hành đoạn diệt, họ chắc chắn vượt qua các
   hành và an trú; sự kiện như vậy không xảy ra.
 
-#super[5] Và này các Tỷ-kheo, những Sa- môn hay Bà-la-môn nào biết già chết,
+#super[5] Và này các Tỷ-kheo, những Sa-môn hay Bà-la-môn nào biết già chết,
   biết già chết tập khởi, biết già chết đoạn diệt, biết con đường đưa
   đến già chết đoạn diệt; họ chắc chắn vượt qua già chết và an trú, sự
   kiện như vậy có xảy ra. 15-23) Biết sanh… hữu… thủ… ái… thọ… xúc… sáu
@@ -10714,7 +10714,7 @@ thế nào?
 
 === I ---o0o---
 #super[34] Rồi Tôn giả Sàriputta, sau khi Thế Tôn đi chẳng lao lâu, liền bảo các
-  Tỷ- kheo:
+  Tỷ-kheo:
 
 #super[35] -- Này chư Hiền giả, Thế Tôn hỏi ta câu hỏi thứ nhất mà ta chưa được
   biết trước, lúc ấy trí ta còn chậm chạp. Nhưng này chư Hiền giả, khi
@@ -10881,7 +10881,7 @@ chết diệt như vậy.
   tức là tùy trí (anvaye nànam) của vị ấy.
 
 #super[21] Này các Tỷ-kheo, vì rằng vị Thánh đệ tử được thanh tịnh và thuần tịnh
-  hai loại trí, pháp trí và tùy trí; này các Tỷ- kheo, vị ấy được gọi là
+  hai loại trí, pháp trí và tùy trí; này các Tỷ-kheo, vị ấy được gọi là
   Thánh đệ tử đạt tri kiến, (dithisampanno) đạt kiến, đã đi đến diệu
   pháp này, đã thấy diệu pháp này, đã đầy đủ hữu học trí, đã đầy đủ hữu
   học minh, đã nhập được pháp lưu,
@@ -10906,7 +10906,7 @@ là bậc Thánh minh đạt tuệ (nibbedhi kapanno), đã đứng gõ vào c�
 
 #super[30] Và này các Tỷ-kheo, thế nào là thức?…
 
-#super[31] Và này các Tỷ-kheo, thế nào là hành? Có ba hành này, này các Tỷ- kheo,
+#super[31] Và này các Tỷ-kheo, thế nào là hành? Có ba hành này, này các Tỷ-kheo,
   thân hành, khẩu hành, ý hành. Này các Tỷ-kheo, đây gọi là hành.
 
 #super[32] Do vô minh tập khởi, hành tập khởi. Do vô minh tập khởi diệt, hành
@@ -10930,7 +10930,7 @@ là bậc Thánh minh đạt tuệ (nibbedhi kapanno), đã đứng gõ vào c�
   hiện nay Ta vậy. Ðây tức là tùy trí của vị ấy.
 
 #super[36] Này các Tỷ-kheo, vì rằng vị Thánh đệ tử được thanh tịnh, thuần tịnh
-  hai loại trí, pháp trí và tùy trí; này các Tỷ- kheo, vị ấy được gọi là
+  hai loại trí, pháp trí và tùy trí; này các Tỷ-kheo, vị ấy được gọi là
   vị Thánh đệ tử đạt tri kiến, đạt kiến, đã đi đến diệu pháp này, thấy
   diệu pháp này, đầy đủ hữu học trí, đã đầy đủ hữu học minh, đã nhập
   được pháp lưu, là bậc Thánh minh đạt tuệ, đã đứng gõ vào cửa bất tử.
@@ -10987,20 +10987,20 @@ pháp, ly tham pháp, diệt pháp.
 #super[3] -- Bạch Thế Tôn, thế nào là già chết? Và già chết này là của ai? Thế
   Tôn đáp:
 
--- Câu hỏi không thích hợp. Này Tỷ- kheo, Ông có thể nói: "Thế nào là
+-- Câu hỏi không thích hợp. Này Tỷ-kheo, Ông có thể nói: "Thế nào là
 già chết, và già chết này là của ai?", hay này Tỷ-kheo, Ông có thể nói:
 "Già chết là khác và người già và chết là khác", hai câu hỏi này nghĩa
 là một, chỉ có văn sai khác. Này Tỷ-kheo, chỗ nào có (tà) kiến: "Sinh
 mạng và thân thể là một", chỗ ấy không có Phạm hạnh trú.
 
 Này Tỷ-kheo, chỗ nào có (tà) kiến: "Sinh mạng và thân thể là khác", chỗ
-ấy không có Phạm hạnh trú. Này Tỷ- kheo, từ bỏ hai cực đoan này, Như Lai
+ấy không có Phạm hạnh trú. Này Tỷ-kheo, từ bỏ hai cực đoan này, Như Lai
 thuyết pháp theo trung đạo (và nói): "Do duyên sanh nên có già chết".
 
 #super[4] -- Bạch Thế Tôn, thế nào là sanh và sanh này là của ai? Thế Tôn đáp:
 
--- Câu hỏi không thích hợp. Này Tỷ- kheo, Ông có thể nói: "Thế nào là
-sanh, và sanh này là của ai?", hay này Tỷ- kheo, Ông có thể nói: "Sanh
+-- Câu hỏi không thích hợp. Này Tỷ-kheo, Ông có thể nói: "Thế nào là
+sanh, và sanh này là của ai?", hay này Tỷ-kheo, Ông có thể nói: "Sanh
 là khác và người sanh là khác", hai câu hỏi này có nghĩa là một, chỉ có
 văn sai khác. Này Tỷ-kheo, chỗ nào có (tà) kiến: "Sinh mạng và thân thể
 là một", chỗ ấy
@@ -11012,7 +11012,7 @@ nên có sanh".
 
 #super[5] -- Bạch Thế Tôn, thế nào là hữu và hữu này của ai? Thế Tôn nói:
 
--- Câu hỏi không thích hợp. Này Tỷ- kheo, Ông có thể hỏi: "Thế nào là
+-- Câu hỏi không thích hợp. Này Tỷ-kheo, Ông có thể hỏi: "Thế nào là
 hữu và hữu này của ai?", hay Ông có thể nói: "Hữu khác và người có hữu
 này khác", hai câu hỏi này là một, chỉ có văn sai khác. Này Tỷ-kheo, chỗ
 nào có (tà) kiến: “Sinh mạng và thân thể là
@@ -11040,13 +11040,13 @@ nói): "Do duyên thủ nên có hữu".
 #super[13] -- Bạch Thế Tôn, thế nào là các hành, và các hành này là của ai? Thế
   Tôn đáp:
 
--- Câu hỏi không thích hợp. Này Tỷ- kheo, Ông có thể nói: "Thế nào là
+-- Câu hỏi không thích hợp. Này Tỷ-kheo, Ông có thể nói: "Thế nào là
 các hành và các hành này là của ai?", hay này Tỷ-kheo, Ông có thể nói:
 "Các hành là khác và người có các hành này là khác", hai câu hỏi này là
 một, chỉ có văn sai khác. Này Tỷ-kheo, chỗ nào có (tà) kiến: "Sinh mạng
 và thân thể là một", chỗ ấy không có Phạm hạnh trú. Này Tỷ-kheo, chỗ nào
 có (tà) kiến: "Sinh mạng và thân thể là khác", chỗ ấy không có Phạm hạnh
-trú. Này Tỷ- kheo, từ bỏ hai cực đoan này, Như Lai
+trú. Này Tỷ-kheo, từ bỏ hai cực đoan này, Như Lai
 
 thuyết pháp theo trung đạo và nói: "Do duyên vô minh nên có các hành".
 Này Tỷ-kheo, do sự ly tham, đoạn diệt vô minh một cách hoàn toàn, các
@@ -11085,7 +11085,7 @@ thuyết, xuyên tạc liên hệ ấy hay bất cứ loại nào (sẽ được
 
 #super[22] Thế nào là danh sắc…
 
-#super[23] Thế nào là thức… Này các Tỷ- kheo, do sự ly tham, đoạn diệt vô minh
+#super[23] Thế nào là thức… Này các Tỷ-kheo, do sự ly tham, đoạn diệt vô minh
   một cách hoàn toàn, các tạp luận, dị thuyết, xuyên tạc liên hệ ấy hay
   bất cứ loại nào (sẽ được đoạn tận…).
 
@@ -11109,9 +11109,9 @@ cho trong tương lai không thể sanh khởi.
   văn sai khác. Này các Tỷ-kheo, chỗ nào có (tà) kiến: "Sinh mạng và
   thân thể là một", chỗ ấy
 
-không có Phạm hạnh trú. Này các Tỷ- kheo, chỗ nào có (tà) kiến: "Sinh
+không có Phạm hạnh trú. Này các Tỷ-kheo, chỗ nào có (tà) kiến: "Sinh
 mạng là khác, thân thể là khác", chỗ ấy không có Phạm hạnh trú. Này các
-Tỷ- kheo, từ bỏ hai cực đoan ấy Như Lai thuyết pháp theo trung đạo, nói
+Tỷ-kheo, từ bỏ hai cực đoan ấy Như Lai thuyết pháp theo trung đạo, nói
 rằng: "Do duyên sanh có già chết.."\..
 
 #super[4] Thế nào là sanh?…
@@ -11583,7 +11583,7 @@ là sự đoạn diệt của toàn bộ khổ uẩn này.
 
 #super[18] -- Này Tỷ-kheo, Ông hãy học pháp môn này. Này Tỷ-kheo, Ông hãy học
 
-thuộc lòng pháp môn này. Này Tỷ- kheo, pháp môn (này) liên hệ đến mục
+thuộc lòng pháp môn này. Này Tỷ-kheo, pháp môn (này) liên hệ đến mục
 đích và căn bản Phạm hạnh.
 
 === VI. Một Vị (Bà-La-Môn) (Tạp 12.18 Tha, Ðại 2,85c) (S.ii,75)
@@ -11797,7 +11797,7 @@ Thế Tôn thuyết giảng, các Tỷ-kheo sẽ thọ trì.
 -- Thưa vâng, bạch Thế Tôn. Các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn nói
 như sau:
 
-#super[5] -- Ở đây, này các Tỷ-kheo, vị Tỷ- kheo đang tư lường, tư lường như
+#super[5] -- Ở đây, này các Tỷ-kheo, vị Tỷ-kheo đang tư lường, tư lường như
   sau: “Sự đau khổ nhiều loại và đa dạng này khởi lên trên đời như già
   và chết; sự đau khổ này lấy gì làm nhân, lấy gì tập khởi, lấy gì tác
   sanh, lấy gì làm hiện hữu? Do cái gì có mặt, già chết hiện
@@ -11840,7 +11840,7 @@ hữu? Do cái gì không có mặt, già chết không hiện hữu?”
   phước hành, thức (của người ấy) đi đến phi phước. Nếu người ấy dự tính
   làm bất động hành, thức (của người ấy) đi đến bất động.
 
-#super[13] Này các Tỷ-kheo, khi nào vị Tỷ- kheo đoạn tận vô minh, minh được sanh
+#super[13] Này các Tỷ-kheo, khi nào vị Tỷ-kheo đoạn tận vô minh, minh được sanh
   khởi. Vị ấy do vô minh đoạn tận, minh sanh khởi, không dự tính làm
   phước hành, không dự tính làm phi phước hành, không dự tính làm bất
   động hành.
@@ -12090,7 +12090,7 @@ trong tương lai không thể sống lại được.
 giỏ. Người ấy chặt đứt rễ của cây ấy. Sau khi chặt đứt rễ, người ấy đào
 một cái mương. Sau khi đào cái mương, người ấy nhổ các rễ lớn… (như
 trên)… hay đổ tro vào dòng nước mạnh cho nước cuốn đi. Cũng vậy, này các
-Tỷ- kheo, cây lớn ấy, rễ bị cắt đứt, làm thành như thân cây ta-la, làm
+Tỷ-kheo, cây lớn ấy, rễ bị cắt đứt, làm thành như thân cây ta-la, làm
 cho cây ấy không thể tái sanh, trong tương lai không thể sống lại được.
 
 #super[5] Cũng vậy, này các Tỷ-kheo, ai sống thấy sự nguy hiểm trong các pháp
@@ -12106,7 +12106,7 @@ cho cây ấy không thể tái sanh, trong tương lai không thể sống lạ
 
 #super[8] Này các Tỷ-kheo, ví như một cây non, có người thỉnh thoảng vun xới các
   rễ, thỉnh thoảng bỏ thêm phân, thỉnh thoảng tưới thêm nước. Này các
-  Tỷ- kheo, cây non ấy được nuôi dưỡng như vậy, được tiếp tế như vậy, có
+  Tỷ-kheo, cây non ấy được nuôi dưỡng như vậy, được tiếp tế như vậy, có
   thể lớn lên, tăng trưởng, lớn mạnh.
 
 #super[9] Cũng vậy, này các Tỷ-kheo, ai sống thấy vị ngọt trong các pháp kiết
@@ -12129,7 +12129,7 @@ chẻ thành từng miếng nhỏ, người ấy phơi giữa gió và nắng. S
 giữa nắng và gió, người ấy lấy lửa đốt. Sau khi lấy lửa đốt, người ấy
 vun thành đống tro. Sau khi vun thành đống tro, người ấy sàng tro ấy
 giữa gió lớn hay đổ tro ấy vào dòng nước mạnh cho nước cuốn đi. Như vậy,
-này các Tỷ- kheo, cây non ấy, rễ bị cắt đứt, làm thành như thân cây
+này các Tỷ-kheo, cây non ấy, rễ bị cắt đứt, làm thành như thân cây
 ta-la, làm cho không thể tái sanh, trong tương lai không thể sống lại
 được.
 
@@ -12146,7 +12146,7 @@ ta-la, làm cho không thể tái sanh, trong tương lai không thể sống l�
 
 #super[3] Này các Tỷ-kheo, ví như một cây lớn, các rễ của cây ấy đâm thẳng xuống
   dưới và đâm ngang ra, tất cả rễ ấy đem lên nhựa sống. Như vậy, này các
-  Tỷ- kheo, cây lớn ấy được nuôi dưỡng như vậy, được tiếp tế như vậy, có
+  Tỷ-kheo, cây lớn ấy được nuôi dưỡng như vậy, được tiếp tế như vậy, có
   thể được đứng vững trong một thời gian dài.
 
 #super[4] Cũng vậy, này các Tỷ-kheo, ai sống thấy vị ngọt trong các pháp kiết
@@ -12266,7 +12266,7 @@ nào tái sanh, không thể sanh khởi lại trong tương lai.
   phàm phu không đủ để có thể nhàm chán, không đủ để có thể viễn ly,
   không đủ để có thể giải thoát.
 
-#super[5] Vì sao? Ðã lâu ngày, này các Tỷ- kheo, kẻ vô văn phàm phu đắm trước,
+#super[5] Vì sao? Ðã lâu ngày, này các Tỷ-kheo, kẻ vô văn phàm phu đắm trước,
   xem là của tôi, chấp thủ: “Cái này là
 
 của tôi, cái này là tôi, cái này là tự ngã của tôi”. Do vậy, ở đây, kẻ
@@ -12283,7 +12283,7 @@ ly, không đủ để có thể giải thoát.
 
 bốn mươi năm, đứng vững năm mươi năm, đứng vững một trăm năm, đứng vững
 nhiều hơn nữa. Còn cái gọi là tâm này, là ý này, là thức này, này các
-Tỷ- kheo, cả đêm và ngày, khởi lên là khác, diệt đi là khác.
+Tỷ-kheo, cả đêm và ngày, khởi lên là khác, diệt đi là khác.
 
 #super[8] Này các Tỷ-kheo, ví như một con khỉ trong khi đi lại trong rừng núi,
   nắm lấy một nhành cây, bỏ nhành cây ấy xuống, nó nắm giữ một nhành
@@ -12325,9 +12325,9 @@ nữa".
   phàm phu không đủ để có thể nhàm chán, không đủ để có thể viễn ly,
   không đủ để có thể giải thoát.
 
-#super[5] Vì sao? Ðã lâu ngày, này các Tỷ- kheo, kẻ vô văn phàm phu đắm trước,
+#super[5] Vì sao? Ðã lâu ngày, này các Tỷ-kheo, kẻ vô văn phàm phu đắm trước,
   xem là của tôi, chấp thủ: "Cái này là của tôi, cái này là tôi, cái này
-  là tự ngã của tôi". Do vậy, ở đây, này các Tỷ- kheo, kẻ vô văn phàm
+  là tự ngã của tôi". Do vậy, ở đây, này các Tỷ-kheo, kẻ vô văn phàm
   phu không đủ để có thể nhàm chán, không đủ để có thể viễn ly, không đủ
   để có thể giải thoát.
 
@@ -12339,7 +12339,7 @@ nữa".
   đứng vững năm năm, đứng vững mười năm, đứng vững hai mươi năm, đứng
   vững ba mươi năm, đứng vững bốn mươi năm, đứng vững năm mươi năm, đứng
   vững một trăm năm, đứng vững nhiều hơn nữa. Còn cái gọi là tâm này, là
-  ý này, là thức này, này các Tỷ- kheo, cả đêm và ngày, khởi lên là
+  ý này, là thức này, này các Tỷ-kheo, cả đêm và ngày, khởi lên là
   khác, diệt đi là khác.
 
 #super[8] Ở đây, này các Tỷ-kheo, vị Ða văn Thánh đệ tử khéo chơn chánh tư duy
@@ -12672,7 +12672,7 @@ nên thức sanh khởi".
   Do duyên sáu xứ, xúc sanh khởi..". Như vậy là toàn bộ khổ uẩn này tập
   khởi.
 
-#super[10] "Tập khởi, tập khởi". Này các Tỷ- kheo, đối với các pháp từ trước chưa
+#super[10] "Tập khởi, tập khởi". Này các Tỷ-kheo, đối với các pháp từ trước chưa
   từng được nghe, nhãn khởi lên, trí khởi
 
 lên, tuệ khởi lên, minh khởi lên, quang khởi lên.
@@ -12750,7 +12750,7 @@ Ta thấy rõ xúc… Ta thấy rõ sáu xứ… Ta thấy rõ danh sắc… Ta 
   con đường đưa đến các hành đoạn diệt.
 
 #super[33] Cái được Ta biết rõ, Ta đã tuyên bố cho các Tỷ-kheo, Tỷ-kheo-ni, nam
-  cư sĩ, nữ cư sĩ được biết. Này các Tỷ- kheo, tức là Phạm hạnh này,
+  cư sĩ, nữ cư sĩ được biết. Này các Tỷ-kheo, tức là Phạm hạnh này,
   phồn vinh, thịnh vượng, quảng đại, chúng đa, người nhiều và được chư
   Thiên, loài Người khéo léo trình bày.
 
@@ -12778,7 +12778,7 @@ Tôn”. Các Tỷ-kheo ấy vâng đáp Thế Tôn.
 #super[7] Khi được nói vậy, Tôn giả Ananda bạch Thế Tôn:
 
 -- Bạch Thế Tôn, nay đã đến thời. Bạch Thiện Thệ, nay đã đến thời Thế
-Tôn nói về nội xúc. Sau khi nghe, các Tỷ- kheo sẽ thọ trì.
+Tôn nói về nội xúc. Sau khi nghe, các Tỷ-kheo sẽ thọ trì.
 
 #super[8] -- Vậy này Ananda, hãy nghe và khéo suy nghiệm, Ta sẽ nói.
 
@@ -12886,7 +12886,7 @@ tấp không suy nghĩ, không từ bỏ. Người kia do nhân duyên ấy, có
 đến chết hay đau khổ gần như chết.
 
 #super[24] Cũng vậy, này các Tỷ-kheo, những ai trong quá khứ, là Sa-môn hay
-  Bà-la- môn, phàm vật gì khả ái hấp dẫn ở đời…
+  Bà-la-môn, phàm vật gì khả ái hấp dẫn ở đời…
 
 #super[25] … Những ai trong tương lai…
 
@@ -12902,7 +12902,7 @@ trưởng, những người ấy làm đau khổ tăng trưởng. Những ai là
 tăng trưởng, những người ấy không thể giải thoát khỏi sanh, già chết,
 sầu, bi, khổ, ưu, não. Ta nói họ không thể giải thoát khỏi đau khổ.
 
-#super[28] Và này các Tỷ-kheo, những ai trong quá khứ là Sa-môn hay Bà-la- môn
+#super[28] Và này các Tỷ-kheo, những ai trong quá khứ là Sa-môn hay Bà-la-môn
   thấy những gì khả ái, hấp dẫn ở đời là vô thường, thấy là khổ, thấy là
   vô ngã, thấy là bệnh, thấy là đáng sợ hãi, những người ấy từ bỏ ái.
   Những ai từ bỏ ái, những người ấy từ bỏ sanh y. Những ai từ bỏ sanh y,
@@ -12911,7 +12911,7 @@ sầu, bi, khổ, ưu, não. Ta nói họ không thể giải thoát khỏi đau
 
 sầu, bi, khổ, ưu, não. Ta nói rằng họ đã giải thoát khỏi đau khổ.
 
-#super[29] Và này các Tỷ-kheo, những ai trong tương lai là Sa-môn hay Bà-la- môn,
+#super[29] Và này các Tỷ-kheo, những ai trong tương lai là Sa-môn hay Bà-la-môn,
   thấy những gì khả ái, hấp dẫn ở đời là vô thường, thấy là khổ, thấy là
   vô ngã, thấy là bệnh, thấy là đáng sợ hãi, những người ấy sẽ từ bỏ ái.
 
@@ -12956,7 +12956,7 @@ khổ, thấy là vô ngã, thấy là bệnh, thấy là đáng sợ hãi, họ
   khổ, ưu, não. Ta nói họ được giải thoát khỏi đau khổ. 37-38) Này các
   Tỷ-kheo, những ai trong tương lai…
 
-#super[37] Những ai trong thời hiện tại là Sa- môn hay Bà-la-môn, thấy những gì
+#super[37] Những ai trong thời hiện tại là Sa-môn hay Bà-la-môn, thấy những gì
   khả ái, hấp dẫn ở đời là vô thường, thấy là
 
 khổ, thấy là vô ngã, thấy là bệnh, thấy là đáng sợ hãi, họ từ bỏ ái.
@@ -12968,7 +12968,7 @@ khổ, thấy là vô ngã, thấy là bệnh, thấy là đáng sợ hãi, họ
 
 === VII.Bó Lau (Tạp 12.6 Lô, Ðại 2,81a) (S.ii,112)
 #super[1] Một thời, Tôn giả Sàriputta và Tôn giả Mahàkotthita trú ở Bàrànasi
-  (Ba-la- nại), tại Isipatana (chư Tiên đọa xứ) ở Migàdàya (rừng nai).
+  (Ba-la-nại), tại Isipatana (chư Tiên đọa xứ) ở Migàdàya (rừng nai).
 
 #super[2] Rồi Tôn giả Mahàkotthita, vào buổi chiều từ chỗ Thiền tịnh độc cư đứng
   dậy, đi đến Tôn giả Sàriputta; sau khi đến, nói lên với Tôn giả
@@ -13062,8 +13062,8 @@ mươi sáu sự này của Hiền giả Sàriputta, chúng tôi xin tùy hỷ.
   đoạn diệt già chết, thời đủ để được gọi là vị Tỷ-kheo thuyết pháp. Này
   Hiền giả, nếu một Tỷ-kheo thực hành để nhàm chán, ly tham, đoạn diệt,
   già chết, thời đủ để được gọi là pháp tùy pháp hành. Này Hiền giả, nếu
-  một Tỷ- kheo do nhàm chán, ly tham, đoạn diệt, vô minh được giải
-  thoát, không có chấp thủ, thời đủ để được gọi vị Tỷ- kheo đã đạt được
+  một Tỷ-kheo do nhàm chán, ly tham, đoạn diệt, vô minh được giải
+  thoát, không có chấp thủ, thời đủ để được gọi vị Tỷ-kheo đã đạt được
   hiện tại Niết-bàn.
 
 === VIII. Kosambi (Tạp 14.9, Miệt-sư-la. Ðại 2,98c) (S.ii,115)
@@ -13146,7 +13146,7 @@ diệt… Do hành diệt, nên thức diệt… Do vô minh diệt, nên hành 
   quan điểm, tôi biết như sau, tôi thấy như sau: "Do hữu diệt là
   Niết-bàn".
 
-#super[28] -- Như vậy, Tôn giả Musìla là bậc A-la-hán đã đoạn tận các lậu hoặc?.
+#super[28] -- Như vậy, Tôn giả Musìla là bậc A-la-hán đã đoạn tận các lậu hoặc?
 
 #super[29] Khi nghe nói vậy, Tôn giả Musìla giữ im lặng.
 
@@ -13160,7 +13160,7 @@ tôi câu hỏi này, và tôi sẽ trả lời cho Hiền giả câu hỏi này
 #super[31] -- Tôn giả Nàrada hãy lấy câu hỏi này. Tôi sẽ hỏi Tôn giả Nàrada câu
   hỏi này. Và Tôn giả Nàrada hãy trả lời cho tôi câu hỏi này. 32-57)… --
   Này Hiền giả Sàvittha, ngoài lòng tin… tôi biết như sau, tôi thấy như
-  sau: "Do hữu diệt là Niết- bàn".
+  sau: "Do hữu diệt là Niết-bàn".
 
 #super[32] -- Như vậy, Tôn giả Nàrada là bậc A-la-hán, đã đoạn tận các lậu hoặc?
 
@@ -13291,7 +13291,7 @@ muốn sống Phạm hạnh trong Pháp và Luật này".
   thành, những việc nên làm đã làm, không còn trở lui trạng thái này
   nữa.'"
 
-#super[15] Rồi Tôn giả Susìma đi đến các Tỷ- kheo; sau khi đến nói lên với những
+#super[15] Rồi Tôn giả Susìma đi đến các Tỷ-kheo; sau khi đến nói lên với những
   Tỷ-kheo ấy những lời chào đón hỏi thăm; sau khi nói lên những lời chào
   đón hỏi thăm thân hữu, liền ngồi xuống một bên.
 
@@ -13617,21 +13617,21 @@ I. Sa Môn, Bà La Môn (Tạp 14.12-3, Sa-môn, Bà-la-môn, Ðại 2,99b)
 #super[3] -- Này các Tỷ-kheo, những Sa-môn hay Bà-la-môn nào không biết già
   chết, không biết già chết tập khởi, không biết già chết đoạn diệt,
   không biết con đường đưa đến già chết đoạn diệt. Này các Tỷ-kheo,
-  những Sa-môn hay Bà-la- môn ấy, giữa các Sa-môn không được
+  những Sa-môn hay Bà-la-môn ấy, giữa các Sa-môn không được
 
-chấp nhận là Sa-môn, hay giữa các Bà- la-môn không được chấp nhận là
-Bà-la- môn; và những Tôn giả ấy không tự mình với thắng trí đạt được,
+chấp nhận là Sa-môn, hay giữa các Bà-la-môn không được chấp nhận là
+Bà-la-môn; và những Tôn giả ấy không tự mình với thắng trí đạt được,
 chứng được và an trú trong hiện tại mục đích Sa-môn hạnh và mục đích
 Bà-la-môn hạnh.
 
 #super[4] Và này các Tỷ-kheo, những Sa-môn hay Bà-la-môn nào biết già chết… (như
   trên)… biết con đường đưa đến già chết đoạn diệt. Này các Tỷ-kheo,
-  những Sa- môn hay Bà-la-môn ấy, giữa các Sa- môn được chấp nhận là
+  những Sa-môn hay Bà-la-môn ấy, giữa các Sa-môn được chấp nhận là
   Sa-môn, hay giữa các Bà-la-môn được chấp nhận là Bà-la-môn; và những
   Tôn giả ấy tự mình với thắng trí đạt được, chứng được và an trú ngay
   trong hiện tại mục
 
-đích Sa-môn hạnh và mục đích Bà-la- môn hạnh. 72-80. (II-X). … Trú ở
+đích Sa-môn hạnh và mục đích Bà-la-môn hạnh. 72-80. (II-X). … Trú ở
 Sàvatthi. Họ không biết sanh… Họ không biết hữu… Họ không biết thủ… Họ
 không biết ái… Họ không biết thọ… Họ không biết xúc… Họ không biết sáu
 xứ… Họ không biết danh sắc… Họ không biết thức…
@@ -13690,7 +13690,7 @@ không như thật biết và thấy con đường đưa đến già chết đo�
 … Này các Tỷ-kheo, đối với ai không như thật biết và thấy già chết,
 người ấy cần phải học tập để có như thật trí đối với già chết…(I.11)
 
-=== III. Tu Tập (Yoga) (Tạp 15.5, Tam- ma-đề, Ðại 2,101b) (S.ii,131)
+=== III. Tu Tập (Yoga) (Tạp 15.5, Tam-ma-đề, Ðại 2,101b) (S.ii,131)
 … Này các Tỷ-kheo, đối với ai không như thật biết và thấy già chết, người ấy
 cần phải tu tập để có như thật trí đối với già chết…(I.11)
 
@@ -13723,7 +13723,7 @@ cần phải tu tập để có như thật trí đối với già chết…(I.1
 
 #super[2] Rồi Thế Tôn lấy lên một ít bụi trên đầu móng tay rồi gọi các Tỷ-kheo:
 
--- Các Ông nghĩ thế nào, này các Tỷ- kheo, cái gì nhiều hơn, một ít bụi
+-- Các Ông nghĩ thế nào, này các Tỷ-kheo, cái gì nhiều hơn, một ít bụi
 này Ta lấy lên trên đầu ngón tay, hay là quả đất lớn này?
 
 #super[3] -- Chính cái này, bạch Thế Tôn, là nhiều hơn, tức là quả đất lớn này.
@@ -13973,7 +13973,7 @@ không bằng một ngàn lần, không bằng một trăm ngàn lần.
 #super[7] Và này các Tỷ-kheo, thế nào là giới sai biệt?
 
 #super[8] Nhãn giới, nhĩ giới, tỷ giới, thiệt giới, thân giới, ý giới; này các
-  Tỷ- kheo, đây gọi là giới sai biệt.
+  Tỷ-kheo, đây gọi là giới sai biệt.
 
 #super[9] Và này các Tỷ-kheo, thế nào là do duyên giới sai biệt, xúc sai biệt
   sanh khởi?
@@ -14016,7 +14016,7 @@ duyên xúc sai biệt, thọ sai biệt sanh khởi.
 
 #super[3] Và này các Tỷ-kheo, thế nào là giới sai biệt?
 
-#super[4] Nhãn giới… ý giới… này các Tỷ- kheo, đây gọi là giới sai biệt.
+#super[4] Nhãn giới… ý giới… này các Tỷ-kheo, đây gọi là giới sai biệt.
 
 #super[5] Và như thế nào, này các Tỷ-kheo, do duyên giới sai biệt, xúc sai biệt
   sanh khởi. Do duyên xúc sai biệt, thọ sai biệt sanh khởi?
@@ -14354,7 +14354,7 @@ phu thực hành tà hạnh theo ba xứ: thân, ngữ, ý.
   này các Tỷ-kheo, các sanh loại sống nương vào cỏ và củi sẽ gặp bất
   hạnh và tai họa.
 
-#super[8] Cũng vậy, này các Tỷ-kheo, vị Sa- môn hay Bà-la-môn nào, đối với tưởng
+#super[8] Cũng vậy, này các Tỷ-kheo, vị Sa-môn hay Bà-la-môn nào, đối với tưởng
   bất chánh khởi lên, không gấp từ bỏ, nhiếp phục, chấm dứt, tiêu diệt;
   vị ấy ngay trong hiện tại trú trong đau khổ, với phiền lao, với sầu
   não, với nhiệt não; và sau khi thân hoại mạng chung, phải sanh vào ác
@@ -14381,7 +14381,7 @@ hạnh theo ba xứ: thân, ngữ, ý.
 
 #super[12] Này các Tỷ-kheo, do duyên vô sân giới, vô sân tưởng sanh khởi. Do
   duyên vô sân tưởng, vô sân tư duy sanh khởi… vô sân dục… vô sân nhiệt
-  tình… vô sân tầm cầu sanh khởi. Này các Tỷ- kheo, do tầm cầu vô sân
+  tình… vô sân tầm cầu sanh khởi. Này các Tỷ-kheo, do tầm cầu vô sân
   tầm cầu, vị Ða văn Thánh đệ tử thực hành chánh hạnh theo ba xứ: thân,
   ngữ, ý.
 
@@ -14399,7 +14399,7 @@ hạnh theo ba xứ: thân, ngữ, ý.
   vậy, này các Tỷ-kheo, các sanh loại sống nương vào cỏ và củi sẽ không
   gặp bất hạnh và tai họa.
 
-#super[15] Cũng vậy, này các Tỷ-kheo, vị Sa- môn hay Bà-la-môn nào đối với tưởng
+#super[15] Cũng vậy, này các Tỷ-kheo, vị Sa-môn hay Bà-la-môn nào đối với tưởng
   bất chánh khởi lên, gấp từ bỏ, nhiếp phục, chấm dứt, tiêu diệt; vị ấy
   ngay trong hiện tại trú trong an lạc, không có
 
@@ -14512,7 +14512,7 @@ kheo đang đi kinh hành?
 
 -- Này các Tỷ-kheo, tất cả vị Tỷ-kheo ấy là bậc đại thần thông.
 
-#super[12] Này các Tỷ-kheo, các Ông có thấy Kassapa cùng với một số đông Tỷ- kheo
+#super[12] Này các Tỷ-kheo, các Ông có thấy Kassapa cùng với một số đông Tỷ-kheo
   đang đi kinh hành?
 
 -- Thưa có, bạch Thế Tôn.
@@ -15032,7 +15032,7 @@ Giác, khi Ta còn là Bồ-tát, Ta suy nghĩ như sau:
 nguy hiểm, như vậy xuất ly là xuất ly; thời cho đến khi ấy, này các
 Tỷ-kheo, Ta chưa được chứng ngộ, chưa chứng tri vô thượng Chánh Ðẳng
 Giác, đối với Thiên giới, Ma giới, Phạm thiên giới và đối với chúng
-Sa-môn và Bà-la- môn, với chư Thiên và loài Người.
+Sa-môn và Bà-la-môn, với chư Thiên và loài Người.
 
 #super[10] Này các Tỷ-kheo, cho đến khi nào đối với bốn giới này, Ta như thật
   thắng tri như vậy vị ngọt là vị ngọt, như vậy nguy hiểm là nguy hiểm,
@@ -15073,7 +15073,7 @@ Tỷ-kheo, Ta đã đi tìm vị ngọt của hỏa giới…
 
 #super[14] Này các Tỷ-kheo, cho đến khi nào đối với bốn giới này, Ta chưa như
   thật thắng tri, như vậy vị ngọt là vị ngọt, như vậy nguy hiểm là nguy
-  hiểm, như vậy xuất ly là xuất ly; thời này các Tỷ- kheo, Ta chưa được
+  hiểm, như vậy xuất ly là xuất ly; thời này các Tỷ-kheo, Ta chưa được
   chứng ngộ, chưa được chứng tri vô thượng Chánh Ðẳng Giác đối với Thiên
   giới, Ma giới, Phạm thiên giới, và đối với chúng Sa-môn, Bà-la-môn với
   chư Thiên và loài Người.
@@ -15083,7 +15083,7 @@ Tỷ-kheo, Ta đã đi tìm vị ngọt của hỏa giới…
 thật thắng tri như vậy vị ngọt là vị ngọt, như vậy nguy hiểm là nguy
 hiểm, như vậy xuất ly là xuất ly; thời này các Tỷ-kheo, Ta đã chứng ngộ,
 đã chứng tri vô thượng Chánh Ðẳng Giác đối với Thiên giới, Ma giới, Phạm
-thiên giới, và đối với chúng Sa-môn, Bà-la- môn với chư Thiên và loài
+thiên giới, và đối với chúng Sa-môn, Bà-la-môn với chư Thiên và loài
 Người.
 
 #super[16] Tri và kiến đã khởi lên nơi Ta: "Bất động là tâm giải thoát của Ta.
@@ -15171,9 +15171,9 @@ giới. Và vì rằng, này các Tỷ-kheo, địa giới là khổ, đầy nh�
 
 #super[8] Này các Tỷ-kheo, nếu hỏa giới…
 
-#super[9] Này các Tỷ- kheo, nếu phong giới thuần lạc, đầy những lạc, chìm đắm
+#super[9] Này các Tỷ-kheo, nếu phong giới thuần lạc, đầy những lạc, chìm đắm
   trong lạc, không chìm đắm trong khổ; thời các chúng sanh không nhàm
-  chán phong giới. Và vì rằng, này các Tỷ- kheo, phong giới là khổ, đầy
+  chán phong giới. Và vì rằng, này các Tỷ-kheo, phong giới là khổ, đầy
   những khổ, chìm đắm trong khổ, không chìm
 
 đắm trong lạc; do vậy các chúng sanh nhàm chán phong giới.
@@ -15272,7 +15272,7 @@ hay mục đích Bà-la-môn hạnh.
 === X. Sa Môn, Bà La Môn (S.ii,176)
 #super[1] … Trú ở Sàvatthi.
 
-#super[2] -- Này các Tỷ-kheo, những vị Sa- môn hay Bà-la-môn nào không quán tri
+#super[2] -- Này các Tỷ-kheo, những vị Sa-môn hay Bà-la-môn nào không quán tri
   địa giới tập khởi, không quán tri địa giới đoạn diệt, không quán tri
   con đường đưa đến địa giới đoạn diệt…
 
@@ -15284,10 +15284,10 @@ hay mục đích Bà-la-môn hạnh.
   phong giới, không quán tri phong giới tập khởi, không quán tri phong
   giới đoạn diệt, không quán tri con đường đưa đến phong giới đoạn diệt,
   này các Tỷ-kheo, đối với Ta, những vị Sa-môn hay Bà-la-môn ấy, giữa
-  những vị Sa- môn, không được chấp nhận là Sa- môn, giữa những vị
+  những vị Sa-môn, không được chấp nhận là Sa-môn, giữa những vị
   Bà-la-môn, không được chấp nhận là Bà-la-môn. Và những vị Tôn giả ấy
   ngay trong hiện tại không thể tự mình với thắng trí chứng ngộ, chứng
-  đạt và an trú mục đích Sa- môn hạnh hay mục đích Bà-la-môn hạnh.
+  đạt và an trú mục đích Sa-môn hạnh hay mục đích Bà-la-môn hạnh.
 
 #super[6] Này các Tỷ-kheo, những vị Sa-môn hay Bà-la-môn nào quán tri địa giới,
 
@@ -15306,7 +15306,7 @@ quán tri địa giới tập khởi, quán tri địa giới đoạn diệt, qu
   Bà-la-môn. Và những bậc Tôn giả ấy ngay trong hiện tại tự mình với
   thắng trí chứng ngộ, chứng đạt và an trú mục
 
-đích Sa-môn hạnh hay mục đích Bà-la- môn hạnh.
+đích Sa-môn hạnh hay mục đích Bà-la-môn hạnh.
 
 #divider()
 
@@ -15321,7 +15321,7 @@ bạch Thế Tôn”. Các Tỷ-kheo vâng đáp Thế Tôn.
 
 #super[3] Thế Tôn nói như sau:
 
--- Vô thỉ là luân hồi này, này các Tỷ- kheo, khởi điểm không thể nêu rõ
+-- Vô thỉ là luân hồi này, này các Tỷ-kheo, khởi điểm không thể nêu rõ
 đối với lưu chuyển luân hồi của các chúng sanh bị vô minh che đậy, bị
 tham ái trói buộc.
 
@@ -15329,7 +15329,7 @@ tham ái trói buộc.
   cây, nhành lá, trong cõi Diêm-phù-đề này, chất chúng thành một đống,
   làm chúng thành những que đặt theo hình các ô vuông, cầm từng que đặt
   xuống và nói: "Ðây là mẹ tôi, đây là mẹ của mẹ tôi". Và không thể cùng
-  tận, này các Tỷ- kheo, là các bà mẹ, mẹ của người ấy.
+  tận, này các Tỷ-kheo, là các bà mẹ, mẹ của người ấy.
 
 Nhưng nhành cỏ, khúc cây, nhành cây, nhành lá trong cõi Diêm-phù-đề này
 có thể đi đến đoạn tận, đoạn diệt.
@@ -15338,7 +15338,7 @@ có thể đi đến đoạn tận, đoạn diệt.
   rõ đối với lưu chuyển luân hồi của các chúng sanh bị vô minh che đậy,
   bị tham ái trói buộc.
 
-#super[6] Cũng vậy, đã lâu ngày, này các Tỷ- kheo, các Ông chịu đựng khổ, chịu
+#super[6] Cũng vậy, đã lâu ngày, này các Tỷ-kheo, các Ông chịu đựng khổ, chịu
   đựng thống khổ, chịu đựng tai họa, và các mộ phần ngày một lớn lên.
 
 #super[7] Cho đến như vậy, này các Tỷ-kheo, là vừa đủ để các Ông nhàm chán, là
@@ -15365,7 +15365,7 @@ quả đất lớn này đi đến đoạn tận, đoạn diệt.
   nêu rõ đối với sự lưu chuyển luân hồi của các chúng sanh bị vô minh
   che đậy, bị tham ái trói buộc.
 
-#super[5] Cũng vậy, đã lâu ngày, này các Tỷ- kheo, các Ông chịu đựng khổ, chịu
+#super[5] Cũng vậy, đã lâu ngày, này các Tỷ-kheo, các Ông chịu đựng khổ, chịu
   đựng thống khổ, chịu đựng tai họa, và các mộ phần ngày càng lớn lên.
 
 #super[6] Cho đến như vậy, này các Tỷ-kheo, là vừa đủ để các Ông nhàm chán, là
@@ -15383,7 +15383,7 @@ quả đất lớn này đi đến đoạn tận, đoạn diệt.
   đối với sự lưu chuyển luân hồi của các chúng sanh bị vô minh che đậy,
   bị tham ái trói buộc.
 
-#super[3] Các Ông nghĩ thế nào, này các Tỷ- kheo, cái gì là nhiều hơn? Dòng nước
+#super[3] Các Ông nghĩ thế nào, này các Tỷ-kheo, cái gì là nhiều hơn? Dòng nước
   mắt tuôn chảy do các Ông than van, khóc lóc, phải hội ngộ với những gì
   không ưa, phải biệt ly với những gì mình thích, khi các Ông phải lưu
   chuyển luân hồi trong thời gian dài này hay là nước trong bốn biển
@@ -15395,17 +15395,17 @@ quả đất lớn này đi đến đoạn tận, đoạn diệt.
   ưa, phải biệt ly với những gì mình thích, khi phải lưu chuyển luân hồi
   trong thời gian dài này chớ không phải nước trong bốn biển lớn.
 
-#super[5] -- Lành thay, lành thay, này các Tỷ- kheo! Lành thay, này các Tỷ-kheo,
+#super[5] -- Lành thay, lành thay, này các Tỷ-kheo! Lành thay, này các Tỷ-kheo,
   các Ông đã hiểu như vậy Pháp do Ta dạy!
 
-#super[6] Cái này là nhiều hơn, này các Tỷ- kheo, tức là dòng nước mắt tuôn chảy
+#super[6] Cái này là nhiều hơn, này các Tỷ-kheo, tức là dòng nước mắt tuôn chảy
   do các Ông than van, khóc lóc, phải hội ngộ với những gì không ưa,
   phải biệt ly
 
 với những gì mình thích, khi các Ông phải lưu chuyển luân hồi trong thời
 gian dài này chớ không phải nước trong bốn biển lớn.
 
-#super[7] Trong một thời gian dài, này các Tỷ- kheo, các Ông chịu đựng mẹ chết.
+#super[7] Trong một thời gian dài, này các Tỷ-kheo, các Ông chịu đựng mẹ chết.
 
 #super[8] … các Ông chịu đựng con chết. \..
 
@@ -15436,7 +15436,7 @@ tật chớ không phải nước trong bốn biển.
   đối với sự lưu chuyển luân hồi của các chúng sanh bị vô minh che đậy,
   bị tham ái trói buộc.
 
-#super[3] Các Ông nghĩ thế nào, này các Tỷ- kheo, cái gì là nhiều hơn, sữa mẹ mà
+#super[3] Các Ông nghĩ thế nào, này các Tỷ-kheo, cái gì là nhiều hơn, sữa mẹ mà
   các Ông đã uống trong khi các Ông lưu chuyển luân hồi trong một thời
   gian dài, hay là nước trong bốn biển?
 
@@ -15445,10 +15445,10 @@ tật chớ không phải nước trong bốn biển.
   chúng con lưu chuyển luân hồi trong một thời gian dài chớ không phải
   nước trong bốn biển!
 
-#super[5] -- Lành thay, lành thay, này các Tỷ- kheo! Lành thay, này các Tỷ-kheo,
+#super[5] -- Lành thay, lành thay, này các Tỷ-kheo! Lành thay, này các Tỷ-kheo,
   các Ông đã hiểu như vậy Pháp do Ta dạy!
 
-#super[6] Cái này là nhiều hơn, này các Tỷ- kheo, tức là sữa mẹ mà các Ông đã
+#super[6] Cái này là nhiều hơn, này các Tỷ-kheo, tức là sữa mẹ mà các Ông đã
   uống trong khi các Ông lưu chuyển luân hồi trong một thời gian dài chớ
   không phải nước trong bốn biển.
 
@@ -15512,7 +15512,7 @@ vải kàsi. Này Tỷ-kheo, hòn núi đá lớn ấy được làm như vậy 
   một kiếp đã qua, hơn một trăm kiếp đã qua, hơn một ngàn kiếp đã qua,
   hơn một trăm ngàn kiếp đã qua.
 
-#super[8] Vì sao? Vô thỉ là luân hồi, này Tỷ- kheo… vừa đủ để giải thoát.
+#super[8] Vì sao? Vô thỉ là luân hồi, này Tỷ-kheo… vừa đủ để giải thoát.
 
 === VII. Các Ðệ Tử (Tạp, Ðại 2, 242c) (Biệt Tạp 16.14, Ðại 2, 488a) (S.ii,182)
 #super[1] … Trú ở Sàvatthi.
@@ -15576,7 +15576,7 @@ số trăm hột cát, là số ngàn hột cát, là số trăm ngàn hột cá
   rõ đối với sự lưu chuyển luân hồi của các chúng sanh bị vô minh che
   đậy, bị tham ái trói buộc.
 
-#super[9] Cũng vậy, đã lâu ngày, này Bà-la- môn, các Ông chịu đựng khổ, chịu
+#super[9] Cũng vậy, đã lâu ngày, này Bà-la-môn, các Ông chịu đựng khổ, chịu
   đựng thống khổ, chịu đựng tai họa, và các mộ phần ngày một lớn lên.
   Cho
 
@@ -15680,12 +15680,12 @@ tham ái trói buộc.
 
 #super[5] Thế Tôn nói như sau:
 
--- Vô thỉ là luân hồi này, này các Tỷ- kheo. Khởi điểm không thể nêu rõ,
+-- Vô thỉ là luân hồi này, này các Tỷ-kheo. Khởi điểm không thể nêu rõ,
 đối với sự lưu chuyển luân hồi của các
 
 chúng sanh bị vô minh che đậy, bị tham ái trói buộc.
 
-#super[6] Các Ông nghĩ thế nào, này các Tỷ- kheo, cái nào là nhiều hơn, dòng máu
+#super[6] Các Ông nghĩ thế nào, này các Tỷ-kheo, cái nào là nhiều hơn, dòng máu
   tuôn chảy do đầu bị thương tích khi các Ông lưu chuyển luân hồi trong
   thời gian dài này, hay là nước trong bốn biển lớn?
 
@@ -15694,10 +15694,10 @@ chúng sanh bị vô minh che đậy, bị tham ái trói buộc.
   bị thương tích, khi chúng con lưu chuyển luân hồi trong thời gian dài
   này, không phải là nước trong bốn biển lớn.
 
-#super[8] Lành thay, lành thay, này các Tỷ- kheo! Lành thay, này các Tỷ-kheo,
+#super[8] Lành thay, lành thay, này các Tỷ-kheo! Lành thay, này các Tỷ-kheo,
   các Ông đã hiểu Pháp Ta dạy như vậy!
 
-#super[9] Cái này là nhiều hơn, này các Tỷ- kheo, tức là dòng máu tuôn chảy do
+#super[9] Cái này là nhiều hơn, này các Tỷ-kheo, tức là dòng máu tuôn chảy do
   đầu bị thương tích khi các Ông lưu chuyển luân hồi trong thời gian dài
   này, không phải là nước trong bốn biển lớn.
 
@@ -15734,7 +15734,7 @@ làm đạo tặc, làm kẻ trộm làng bị bắt trong thời gian dài…
 #super[20] Vì sao? Vô thỉ là luân hồi này, này các Tỷ-kheo… là vừa đủ để được
   giải thoát đối với tất cả các hành…
 
-#super[21] Thế Tôn nói như vậy, các vị Tỷ- kheo ấy hoan hỷ tín thọ lời Thế Tôn
+#super[21] Thế Tôn nói như vậy, các vị Tỷ-kheo ấy hoan hỷ tín thọ lời Thế Tôn
   dạy.
 
 #super[22] Và trong khi lời dạy này được tuyên bố, đối với ba mươi vị Tỷ-kheo xứ
@@ -15783,7 +15783,7 @@ gian dài này, lại không một lần đã làm anh…
 === IX. Con Gái (Tạp, Ðại 2,241c) (Biệt Tạp 16,9, Ðại 2,487a) (S.ii,190)
 #super[1] … Trú ở Sàvatthi.
 
-#super[2] -- Vô thỉ là luân hồi, này các Tỷ- kheo. Khởi điểm không thể nêu rõ,
+#super[2] -- Vô thỉ là luân hồi, này các Tỷ-kheo. Khởi điểm không thể nêu rõ,
   đối với sự lưu chuyển luân hồi của các chúng sanh bị vô minh che đậy,
   bị tham ái trói buộc.
 
@@ -15807,7 +15807,7 @@ gian dài này, lại không một lần đã làm anh…
 
 #super[3] Thế Tôn nói như sau:
 
--- Vô thỉ là luân hồi này, này các Tỷ- kheo. Khởi điểm không thể nêu rõ
+-- Vô thỉ là luân hồi này, này các Tỷ-kheo. Khởi điểm không thể nêu rõ
 đối với sự lưu chuyển luân hồi của các chúng sanh bị vô minh che đậy, bị
 tham ái trói buộc.
 
@@ -15826,13 +15826,13 @@ vị đệ tử, hai vị thượng thủ, hiền thiện tên là Vidhura và S
 #super[6] Hãy nhìn xem, này các Tỷ-kheo, tên của hòn núi ấy đã biến mất, dân
   chúng ấy đã mệnh chung, và bậc Thế Tôn ấy đã nhập diệt.
 
-#super[7] Vô thường như vậy, này các Tỷ- kheo, là các hành. Không kiên cố như
+#super[7] Vô thường như vậy, này các Tỷ-kheo, là các hành. Không kiên cố như
   vậy, này các Tỷ-kheo, là các hành. Bất an như vậy, này các Tỷ-kheo, là
-  các hành. Cho đến như vậy, này các Tỷ- kheo là vừa đủ để nhàm chán, là
+  các hành. Cho đến như vậy, này các Tỷ-kheo là vừa đủ để nhàm chán, là
   vừa đủ để từ bỏ, là vừa đủ để giải thoát đối với tất cả các hành.
 
 #super[8] Thuở xưa, này các Tỷ-kheo, núi Vepulla này được biết với tên là
-  Vànkaka. Lúc bấy giờ, này các Tỷ- kheo, dân chúng được biết với tên là
+  Vànkaka. Lúc bấy giờ, này các Tỷ-kheo, dân chúng được biết với tên là
   Rohita. Này các Tỷ-kheo, dân chúng Rohita có tuổi thọ đến 30.000 năm.
   Này các Tỷ-kheo, dân chúng Rohita phải ba ngày để leo lên núi Vànkaka,
   phải ba ngày để leo xuống.
@@ -15848,7 +15848,7 @@ vị đệ tử, hai vị thượng thủ, hiền thiện tên là Vidhura và S
   cả các hành.
 
 #super[11] Thuở xưa, này các Tỷ-kheo, núi Vepulla này được biết với tên là
-  Supassa. Lúc bấy giờ, này các Tỷ- kheo, dân chúng được biết với tên là
+  Supassa. Lúc bấy giờ, này các Tỷ-kheo, dân chúng được biết với tên là
   Suppiya. Này các Tỷ-kheo, dân chúng Suppiya có tuổi thọ đến 20.000
   năm. Này các Tỷ-kheo, dân chúng Suppiya phải hai ngày để leo núi
   Supassa, phải hai ngày để leo xuống.
@@ -15861,7 +15861,7 @@ vị đệ tử, hai vị thượng thủ, hiền thiện tên là Vidhura và S
 #super[13] Hãy nhìn xem, này các Tỷ-kheo, tên của hòn núi ấy đã biến mất, dân
   chúng ấy đã mệnh chung, và bậc Thế Tôn ấy đã nhập diệt.
 
-#super[14] Vô thường như vậy, này các Tỷ- kheo, là các hành. Không kiên cố như
+#super[14] Vô thường như vậy, này các Tỷ-kheo, là các hành. Không kiên cố như
   vậy, này các Tỷ-kheo, là các hành… là vừa đủ để được giải thoát đối
   với tất cả các hành.
 
@@ -15882,7 +15882,7 @@ gian ngắn, leo xuống trong một thời gian ngắn.
 
 chúng sẽ mệnh chung, và Ta sẽ nhập diệt.
 
-#super[18] Vô thường như vậy, này các Tỷ- kheo, là các hành. Không kiên cố, này
+#super[18] Vô thường như vậy, này các Tỷ-kheo, là các hành. Không kiên cố, này
   các Tỷ-kheo, là các hành. Bất an như vậy, này các Tỷ-kheo, là các
   hành. Cho đến như vậy, này các Tỷ-kheo, là vừa đủ để được nhàm chán,
   là vừa đủ để từ bỏ, là vừa đủ để giải thoát đối với tất cả các hành.
@@ -15952,7 +15952,7 @@ phải học tập”.
 
 === II. Không Biết Sợ (S.ii,195)
 #super[1] Như vầy tôi nghe. Một thời Tôn giả Mahà Kassapa (Ðại Ca-diếp), và Tôn
-  giả Sàriputta (Xá-lợi- phất) trú ở Barànasi (Ba-la-nại), chỗ Isipatana
+  giả Sàriputta (Xá-lợi-phất) trú ở Barànasi (Ba-la-nại), chỗ Isipatana
   (chư Tiên đọa xứ), tại Migadàya (Lộc Uyển).
 
 #super[2] Rồi Tôn giả Sàriputta vào buổi chiều, từ Thiền tịnh độc cư đứng dậy,
@@ -16040,7 +16040,7 @@ Tạp
 
 #super[3] Ví như, này các Tỷ-kheo, một người nhìn một cái giếng cũ, hay sườn núi
   dốc, hay thác nước, thân phải dè dặt, tâm phải dè dặt. Cũng vậy, này
-  các Tỷ- kheo, hãy giống như mặt trăng khi đi đến các gia đình, thân
+  các Tỷ-kheo, hãy giống như mặt trăng khi đi đến các gia đình, thân
   phải dè dặt, tâm phải dè dặt, luôn luôn là người mới
 
 giữa các gia đình, không có đường đột xông xáo. Kassapa, này các
@@ -16048,7 +16048,7 @@ Tỷ-kheo, giống như mặt trăng, khi đi đến các gia đình, thân dè 
 tâm dè dặt, luôn luôn là người mới giữa các gia đình, không có đường đột
 xông xáo.
 
-#super[4] Các Ông nghĩ thế nào, này các Tỷ- kheo? Như thế nào một Tỷ-kheo xứng
+#super[4] Các Ông nghĩ thế nào, này các Tỷ-kheo? Như thế nào một Tỷ-kheo xứng
   đáng đi đến các gia đình?
 
 #super[5] -- Bạch Thế Tôn, đối với chúng con, các pháp lấy Thế Tôn làm căn bản,
@@ -16060,12 +16060,12 @@ xông xáo.
 
 -- Ví như, này các Tỷ-kheo, bàn tay này giữa hư không, không bị dính
 vào, không bị nắm lấy, không bị trói buộc. Cũng vậy, này các Tỷ-kheo, là
-vị Tỷ- kheo đi đến các gia đình, tâm không bị dính vào, không bị nắm
+vị Tỷ-kheo đi đến các gia đình, tâm không bị dính vào, không bị nắm
 lấy, không bị trói buộc, nghĩ rằng: "Những ai muốn được lợi, hãy được
 lợi! Những ai muốn công đức, hãy làm các công đức!".
 
 #super[7] Như mình hoan hỷ, thỏa mãn khi mình được lợi; hãy hoan hỷ, thỏa mãn
-  khi người khác được lợi! Này các Tỷ- kheo, vị Tỷ-kheo như vậy xứng
+  khi người khác được lợi! Này các Tỷ-kheo, vị Tỷ-kheo như vậy xứng
   đáng đi đến các gia đình. Này các Tỷ-kheo, Kassapa khi đi đến các gia
   đình, đối
 
@@ -16106,7 +16106,7 @@ như sau:
   khi hiểu rõ pháp, mong họ như vậy thực hành; duyên pháp thiện pháp
   tánh (dhammasudhammata) thuyết pháp cho các người khác. Duyên lòng từ
   bi, duyên lòng từ mẫn, khởi lòng lân mẫn thuyết pháp cho các người
-  khác", này các Tỷ-kheo, Tỷ-kheo như vậy là Tỷ- kheo thanh tịnh thuyết
+  khác", này các Tỷ-kheo, Tỷ-kheo như vậy là Tỷ-kheo thanh tịnh thuyết
   pháp.
 
 #super[15] Này các Tỷ-kheo, Kassapa với tâm như thế này thuyết pháp cho các người
@@ -16125,7 +16125,7 @@ như sau:
 #super[1] … Trú tại Sàvatthi.
 
 #super[2] -- Các Ông nghĩ thế nào, này các Tỷ-kheo, Tỷ-kheo như thế nào xứng
-  đáng là người đi đến các gia đình? Tỷ- kheo như thế nào không xứng
+  đáng là người đi đến các gia đình? Tỷ-kheo như thế nào không xứng
   đáng là người đi đến các gia đình?
 
 #super[3] -- Bạch Thế Tôn, đối với chúng con, các pháp lấy Thế Tôn làm căn bản,
@@ -16141,9 +16141,9 @@ ta, chớ có không kính trọng”.
 #super[5] Này các Tỷ-kheo, Tỷ-kheo nào với tâm như vậy đi đến các gia đình, nếu
   không được cho, Tỷ-kheo ấy bực phiền. Do nhân duyên ấy, Tỷ-kheo ấy cảm
   thọ khổ ưu… cho ít, không cho nhiều… cho đồ xấu không cho đồ tốt… cho
-  chậm, không cho mau. Do vậy Tỷ- kheo ấy bực phiền. Do nhân duyên ấy,
+  chậm, không cho mau. Do vậy Tỷ-kheo ấy bực phiền. Do nhân duyên ấy,
   Tỷ-kheo ấy cảm thọ khổ ưu… cho bất kính, không có kính trọng. Do vậy,
-  Tỷ- kheo ấy bực phiền. Do nhân duyên ấy, Tỷ-kheo ấy cảm thọ khổ ưu.
+  Tỷ-kheo ấy bực phiền. Do nhân duyên ấy, Tỷ-kheo ấy cảm thọ khổ ưu.
   Này các
 
 Tỷ-kheo, vị Tỷ-kheo như vậy không xứng đáng là người đi đến các gia
@@ -16265,8 +16265,8 @@ Tỷ-kheo!
 
 #super[4] -- Bạch Thế Tôn, khó nói là chúng Tỷ-kheo hiện tại. Họ ở trong tình
   trạng khó nói với họ. Họ không kham nhẫn. Họ không kính trọng lời giáo
-  giới. Bạch Thế Tôn, ở đây, con thấy Tỷ- kheo Bhanda, đệ tử của Ananda,
-  và Tỷ- kheo Abhinjika, đệ tử của Anuruddha, hai vị ấy nói với nhau:
+  giới. Bạch Thế Tôn, ở đây, con thấy Tỷ-kheo Bhanda, đệ tử của Ananda,
+  và Tỷ-kheo Abhinjika, đệ tử của Anuruddha, hai vị ấy nói với nhau:
   "Hãy đến, này Tỷ-kheo, ai sẽ nói nhiều hơn? Ai sẽ nói tốt đẹp hơn? Ai
   sẽ nói dài hơn?".
 
@@ -16297,7 +16297,7 @@ hơn? Ai là người sẽ nói dài hơn?”
 
 #super[9] -- Này các Tỷ-kheo, các Ông có biết là Ta đã thuyết pháp như vầy: "Hãy
   đến, này các Tỷ-kheo, hãy cùng nhau nói như sau: 'Hãy đến, này
-  Tỷ-kheo, ai là người sẽ nói nhiều hơn?. Ai là người sẽ nói tốt đẹp
+  Tỷ-kheo, ai là người sẽ nói nhiều hơn? Ai là người sẽ nói tốt đẹp
   hơn? Ai là người sẽ nói dài hơn?' chăng?"
 
 -- Thưa không, bạch Thế Tôn.
@@ -16341,7 +16341,7 @@ như pháp sám hối để ngăn ngừa trong tương lai!
 
 #super[3] Thế Tôn nói với Tôn giả Mahà Kassapa đang ngồi một bên:
 
--- Này Kassapa hãy giáo giới các Tỷ- kheo! Hãy thuyết pháp thoại cho các
+-- Này Kassapa hãy giáo giới các Tỷ-kheo! Hãy thuyết pháp thoại cho các
 Tỷ-kheo! Ta hay Ông hãy giáo giới các Tỷ-kheo! Ông hay Ta hãy thuyết
 pháp thoại cho các Tỷ-kheo!
 
@@ -16478,14 +16478,14 @@ tinh cần; vị Tỷ-kheo ấy được các vị Trưởng lão Tỷ-kheo mờ
 Tỷ-kheo này! Thật là muốn học, vị Tỷ-kheo này! Hãy đến Tỷ-kheo, hãy ngồi
 chỗ ngồi này!"
 
-#super[7] Ở đây, này Kassapa, các tân Tỷ- kheo suy nghĩ như sau: "Tỷ-kheo nào
+#super[7] Ở đây, này Kassapa, các tân Tỷ-kheo suy nghĩ như sau: "Tỷ-kheo nào
   sống ở rừng và tán thán hạnh sống ở rừng, đi khất thực… mang y phấn
   tảo… mang ba y… thiểu dục… tri túc… sống viễn ly… sống không giao
   thiệp… tinh cần và tán thán hạnh tinh cần; Tỷ-kheo ấy được các Trưởng
   lão Tỷ-kheo mời ngồi và nói:"Hãy đến, này Tỷ-kheo,
 
 Tỷ-kheo này tên gì? Thật là hiền thiện, Tỷ-kheo này! Thật là muốn học,
-Tỷ- kheo này! Hãy đến Tỷ-kheo, hãy ngồi chỗ ngồi này”. Các vị ấy thực
+Tỷ-kheo này! Hãy đến Tỷ-kheo, hãy ngồi chỗ ngồi này”. Các vị ấy thực
 hành đúng như vậy và như vậy các vị ấy được hạnh phúc, được an lạc trong
 một thời gian dài.
 
@@ -16503,9 +16503,9 @@ không giao thiệp, không tinh cần và không tán thán hạnh tinh cần.
   loại y áo, ẩm thực, sàng tọa, dược phẩm trị bệnh, Tỷ-kheo ấy được các
   vị Trưởng lão Tỷ-kheo mời ngồi và nói: "Hãy đến Tỷ-kheo. Tỷ-kheo này
   tên gì? Thật là hiền thiện, Tỷ-kheo này! Thật là muốn sống Phạm hạnh,
-  Tỷ- kheo này! Hãy đến, này Tỷ-kheo, hãy ngồi chỗ ngồi này!"
+  Tỷ-kheo này! Hãy đến, này Tỷ-kheo, hãy ngồi chỗ ngồi này!"
 
-#super[10] Ở đây, này Kassapa, các tân Tỷ- kheo suy nghĩ như sau: “Tỷ-kheo nào
+#super[10] Ở đây, này Kassapa, các tân Tỷ-kheo suy nghĩ như sau: “Tỷ-kheo nào
   được nhiều người biết, có danh tiếng,
 
 nhận được các loại y áo, ẩm thực, sàng tọa, dược phẩm trị bệnh; Tỷ-kheo
@@ -16524,61 +16524,61 @@ sống Phạm hạnh phải bị bức não bởi những áp bức của Phạm
 === IX. Thiền Và Thắng Trí (Tạp 41.21, Lực Lão, Ðại 2, 302a) (Biệt Tạp 6.11, Ðại 2, 416c) (S.ii,210)
 #super[1] … Trú ở Sàvatthi.
 
-#super[2] -- Tùy theo mong muốn, này các Tỷ- kheo, Ta ly dục, ly bất thiện pháp,
+#super[2] -- Tùy theo mong muốn, này các Tỷ-kheo, Ta ly dục, ly bất thiện pháp,
   chứng đạt và an trú Thiền thứ nhất, một trạng thái hỷ lạc do ly dục
-  sanh, có tầm, có tứ… Tùy theo mong muốn, này các Tỷ- kheo, Kassapa
+  sanh, có tầm, có tứ… Tùy theo mong muốn, này các Tỷ-kheo, Kassapa
   cũng ly dục, ly bất thiện pháp, chứng đạt và an trú Thiền thứ
 
 nhất, một trạng thái hỷ lạc do ly dục sanh, có tầm, có tứ.
 
-#super[3] Tùy theo mong muốn, này các Tỷ- kheo, Ta diệt tầm và tứ, chứng đạt và
+#super[3] Tùy theo mong muốn, này các Tỷ-kheo, Ta diệt tầm và tứ, chứng đạt và
   an trú Thiền thứ hai, một trạng thái hỷ lạc do định sanh, không tầm,
-  không tứ, nội tĩnh nhất tâm. Tùy theo mong muốn, này các Tỷ- kheo,
+  không tứ, nội tĩnh nhất tâm. Tùy theo mong muốn, này các Tỷ-kheo,
   Kassapa cũng diệt tầm và tứ, chứng đạt và an trú Thiền thứ hai, một
   trạng thái hỷ lạc do định sanh, không tầm, không tứ, nội tĩnh nhất
   tâm.
 
-#super[4] Tùy theo mong muốn, này các Tỷ- kheo, Ta ly hỷ, trú xả, chánh niệm
+#super[4] Tùy theo mong muốn, này các Tỷ-kheo, Ta ly hỷ, trú xả, chánh niệm
   tỉnh giác, thân cảm sự lạc thọ mà các bậc Thánh gọi là xả niệm lạc
   trú, chứng đạt và an trú Thiền thứ ba.
 
-Tùy theo mong muốn, này các Tỷ- kheo, Kassapa cũng ly hỷ, trú xả, chánh
+Tùy theo mong muốn, này các Tỷ-kheo, Kassapa cũng ly hỷ, trú xả, chánh
 niệm tỉnh giác, thân cảm sự lạc thọ mà các bậc Thánh gọi là xả niệm lạc
 trú, chứng đạt và an trú Thiền thứ ba.
 
-#super[5] Tùy theo mong muốn, này các Tỷ- kheo, Ta xả lạc, xả khổ, diệt hỷ ưu đã
+#super[5] Tùy theo mong muốn, này các Tỷ-kheo, Ta xả lạc, xả khổ, diệt hỷ ưu đã
   cảm thọ trước, chứng đạt và an trú Thiền thứ tư, không khổ, không lạc,
-  xả niệm thanh tịnh. Tùy theo mong muốn, này các Tỷ- kheo, Kassapa cũng
+  xả niệm thanh tịnh. Tùy theo mong muốn, này các Tỷ-kheo, Kassapa cũng
   xả lạc, xả khổ, diệt hỷ ưu đã cảm thọ trước, chứng đạt và an trú Thiền
   thứ tư, không khổ, không lạc, xả niệm thanh tịnh.
 
-#super[6] Tùy theo mong muốn, này các Tỷ- kheo, Ta vượt lên mọi sắc tưởng, diệt
+#super[6] Tùy theo mong muốn, này các Tỷ-kheo, Ta vượt lên mọi sắc tưởng, diệt
   trừ mọi chướng ngại tưởng, không tác ý đối với dị tưởng. Ta nghĩ rằng:
   "Hư không là vô biên", chứng đạt và an trú Không vô biên xứ. Tùy theo
-  mong muốn, này các Tỷ- kheo, Kassapa cũng vượt lên mọi sắc tưởng, diệt
+  mong muốn, này các Tỷ-kheo, Kassapa cũng vượt lên mọi sắc tưởng, diệt
   trừ mọi chướng ngại tưởng… chứng đạt và an trú Không vô biên xứ.
 
-#super[7] Tùy theo mong muốn, này các Tỷ- kheo, Ta vượt lên mọi Không vô biên
+#super[7] Tùy theo mong muốn, này các Tỷ-kheo, Ta vượt lên mọi Không vô biên
   xứ, nghĩ rằng: "Thức là vô biên", chứng đạt và an trú Thức vô biên xứ.
-  Tùy theo mong muốn, này các Tỷ- kheo, Kassapa cũng vượt lên mọi
+  Tùy theo mong muốn, này các Tỷ-kheo, Kassapa cũng vượt lên mọi
 
 Không vô biên xứ… chứng đạt và an trú Thức vô biên xứ.
 
-#super[8] Tùy theo mong muốn, này các Tỷ- kheo, Ta vượt lên mọi Thức vô biên xứ,
+#super[8] Tùy theo mong muốn, này các Tỷ-kheo, Ta vượt lên mọi Thức vô biên xứ,
   nghĩ rằng: "Không có vật gì", chứng đạt và an trú Vô sở hữu xứ. Tùy
-  theo mong muốn, này các Tỷ- kheo, Kassapa cũng vượt lên mọi Thức vô
+  theo mong muốn, này các Tỷ-kheo, Kassapa cũng vượt lên mọi Thức vô
   biên xứ… chứng đạt và an trú Vô sở hữu xứ.
 
-#super[9] Tùy theo mong muốn, này các Tỷ- kheo, Ta vượt lên mọi Vô sở hữu xứ,
+#super[9] Tùy theo mong muốn, này các Tỷ-kheo, Ta vượt lên mọi Vô sở hữu xứ,
   chứng đạt và an trú Phi tưởng phi phi tưởng xứ. Tùy theo mong muốn,
-  này các Tỷ- kheo, Kassapa cũng… chứng đạt và an trú Phi tưởng phi phi
+  này các Tỷ-kheo, Kassapa cũng… chứng đạt và an trú Phi tưởng phi phi
   tưởng xứ.
 
-#super[10] Tùy theo mong muốn, này các Tỷ- kheo, Ta vượt lên mọi Phi tưởng phi
+#super[10] Tùy theo mong muốn, này các Tỷ-kheo, Ta vượt lên mọi Phi tưởng phi
   phi tưởng xứ, chứng đạt và an trú Diệt thọ tưởng định. Tùy theo mong
   muốn… Kassapa cũng… chứng đạt và an trú Diệt thọ tưởng định.
 
-#super[11] Tùy theo mong muốn, này các Tỷ- kheo, Ta chứng đạt các loại thần
+#super[11] Tùy theo mong muốn, này các Tỷ-kheo, Ta chứng đạt các loại thần
   thông. Một thân hiện ra nhiều thân, nhiều thân hiện ra một thân; hiện
   hình, biến hình, đi ngang qua vách, qua tường, qua núi như đi ngang hư
   không; độn thổ, trồi lên, đi ngang qua đất liền như ở trong nước, đi
@@ -16587,15 +16587,15 @@ Không vô biên xứ… chứng đạt và an trú Thức vô biên xứ.
 
 chạm và rờ mặt trăng và mặt trời, những vật có đại oai lực, oai thần như
 vậy; có thể tự thân bay đến cõi Phạm thiên. Tùy theo mong muốn, này các
-Tỷ- kheo, Kassapa cũng chứng đạt được các loại thần thông… bay đến cõi
+Tỷ-kheo, Kassapa cũng chứng đạt được các loại thần thông… bay đến cõi
 Phạm thiên.
 
-#super[12] Tùy theo mong muốn, này các Tỷ- kheo, Ta với thiên nhĩ thanh tịnh siêu
+#super[12] Tùy theo mong muốn, này các Tỷ-kheo, Ta với thiên nhĩ thanh tịnh siêu
   nhân, có thể nghe hai loại tiếng: chư Thiên và loài Ngươụi, xa và gần.
-  Tùy theo mong muốn, này các Tỷ- kheo, Kassapa cũng với thiên nhĩ thanh
+  Tùy theo mong muốn, này các Tỷ-kheo, Kassapa cũng với thiên nhĩ thanh
   tịnh… xa và gần.
 
-#super[13] Tùy theo mong muốn, này các Tỷ- kheo, sau khi đi sâu vào tâm của chúng
+#super[13] Tùy theo mong muốn, này các Tỷ-kheo, sau khi đi sâu vào tâm của chúng
 
 sanh, của loài Người với tâm của mình, Ta có thể biết như sau: “Tâm có
 tham biết là tâm có tham, tâm không tham biết là tâm không tham, tâm có
@@ -16608,12 +16608,12 @@ tâm vô thượng biết là tâm vô thượng, tâm Thiền định biết l�
 định, tâm không Thiền định biết là tâm không Thiền định, tâm giải thoát
 
 biết là tâm giải thoát, tâm không giải thoát biết là tâm không giải
-thoát”. Tùy theo mong muốn, này các Tỷ- kheo, sau khi đi sâu vào tâm của
+thoát”. Tùy theo mong muốn, này các Tỷ-kheo, sau khi đi sâu vào tâm của
 chúng sanh, của loài Người; với tâm của mình, Kassapa cũng được biết như
 sau: "Tâm có tham biết là tâm có tham… tâm không giải thoát biết là tâm
 không giải thoát".
 
-#super[14] Tùy theo mong muốn, này các Tỷ- kheo, Ta nhớ đến các đời sống quá khứ,
+#super[14] Tùy theo mong muốn, này các Tỷ-kheo, Ta nhớ đến các đời sống quá khứ,
   như một đời, hai đời, ba đời, bốn đời, năm đời, mười đời, hai mươi
   đời, ba mươi đời, bốn mươi đời, năm mươi đời, một trăm đời, hai trăm
   đời, một ngàn đời, một trăm ngàn đời; nhiều hoại kiếp, nhiều thành
@@ -16625,10 +16625,10 @@ mức như thế này. Sau khi chết tại chỗ kia, Ta được sanh ra tại
 Tại chỗ ấy, Ta có tên như thế này, dòng họ như thế này, tuổi thọ đến mức
 như thế này. Sau khi chết tại chỗ nọ, Ta được sanh ra ở đây". Như vậy,
 Ta nhớ đến nhiều đời sống quá khứ cùng với các nét đại cương và các chi
-tiết. Tùy theo mong muốn, này các Tỷ- kheo, Kassapa cũng nhớ đến nhiều
+tiết. Tùy theo mong muốn, này các Tỷ-kheo, Kassapa cũng nhớ đến nhiều
 đời sống quá khứ, như một đời, hai đời… và các chi tiết.
 
-#super[15] Tùy theo mong muốn, này các Tỷ- kheo, Ta với thiên nhãn thanh tịnh
+#super[15] Tùy theo mong muốn, này các Tỷ-kheo, Ta với thiên nhãn thanh tịnh
   siêu nhân, thấy các chúng sanh. Ta biết rõ rằng chúng sanh, người hạ
   liệt, kẻ cao sang, người đẹp đẽ, kẻ thô xấu, người may mắn, kẻ bất
   hạnh, đều do hạnh nghiệp của họ. Những chúng sanh ấy làm những ác hạnh
@@ -16691,7 +16691,7 @@ Tôn giả Mahà Kassapa, rồi ngồi xuống một bên.
   ngồi một bên ấy, khích lệ, làm cho phấn khởi, làm cho hoan hỷ.
 
 #super[9] Rồi Tôn giả Mahà Kassapa, sau khi với pháp thoại giảng cho các
-  Tỷ-kheo- ni ấy, khích lệ, làm cho phấn khởi, làm cho hoan hỷ, từ chỗ
+  Tỷ-kheo-ni ấy, khích lệ, làm cho phấn khởi, làm cho hoan hỷ, từ chỗ
   ngồi đứng dậy rồi ra đi.
 
 #super[10] Rồi Tỷ-kheo-ni Thullatissà không hoan hỷ, nói lên những lời không hoan
@@ -16746,7 +16746,7 @@ giải thoát, tuệ giải thoát”?
 -- Thưa Tôn giả, không phải vậy.
 
 #super[31] -- Chính ta, này Hiền giả, trước mặt Thế Tôn và giữa chúng Tỷ-kheo,
-  được Thế Tôn đề cập như sau: “Này các Tỷ- kheo, với sự đoạn tận các
+  được Thế Tôn đề cập như sau: “Này các Tỷ-kheo, với sự đoạn tận các
   lậu hoặc, ngay trong hiện tại tự mình với thắng trí, Ta chứng ngộ,
   chứng đạt và an trú vô lậu tâm giải thoát, tuệ giải thoát.
 
@@ -16770,7 +16770,7 @@ lậu tâm giải thoát, tuệ giải thoát”.
 #super[2] Lúc bấy giờ, Tôn giả Ananda đang đi du hành ở Dakhinàgiri (Nam Sơn),
   cùng với đại chúng Tỷ-kheo.
 
-#super[3] Lúc bấy giờ có khoảng ba mươi Tỷ- kheo đệ tử của Tôn giả Ananda, phần
+#super[3] Lúc bấy giờ có khoảng ba mươi Tỷ-kheo đệ tử của Tôn giả Ananda, phần
   lớn còn trẻ tuổi, từ bỏ sự tu học và hoàn tục.
 
 #super[4] Rồi Tôn giả Ananda, sau khi du hành ở Nam Sơn, tùy theo ý muốn, rồi đi
@@ -16994,7 +16994,7 @@ tại và không không tồn tại sau khi chết".
 nhưng các Tỷ-kheo chứng đắc chánh trí nhiều hơn? Bạch Thế Tôn, do nhân
 gì, do duyên gì, ngày nay học giới có nhiều
 
-hơn, nhưng các Tỷ-kheo chứng đắc chánh trí ít hơn?.
+hơn, nhưng các Tỷ-kheo chứng đắc chánh trí ít hơn?
 
 #super[4] -- Sự việc xảy ra như vậy, này Kassapa, trong thời các chúng sanh suy
   giảm, trong thời diệu pháp biến mất, thời nhiều hơn là các học giới,
@@ -17141,7 +17141,7 @@ Nay Bạn không còn thuộc chúng ta nữa!”
   lao đâm phải, đã rơi vào bất hạnh, đã rơi vào tai họa, bị ác ma muốn
   làm gì thì làm.
 
-#super[12] Như vậy, khổ lụy, này các Tỷ- kheo, là lợi đắc, cung kính, danh vọng…
+#super[12] Như vậy, khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
 #super[13] Như vậy, này các Tỷ-kheo, các Ông cần phải tu học.
 
@@ -17187,7 +17187,7 @@ ngày mai, và bình bát của vị ấy được tràn đầy.
 #super[6] Vị ấy đi đến ngôi vườn (tịnh xá) và giữa chúng Tỷ-kheo khoe khoang như
   sau: "Ta ăn uống no đủ, lại được mời vào ngày mai, và bình bát này của
   ta tràn đầy. Ta nhận được các vật dụng như y áo, đồ ăn khất thực, sàng
-  tọa, dược phẩm trị bịnh. Nhưng các Tỷ- kheo khác công đức ít, ảnh
+  tọa, dược phẩm trị bịnh. Nhưng các Tỷ-kheo khác công đức ít, ảnh
   hưởng ít, không nhận được các vật dụng như y áo, đồ ăn khất thực, sàng
   tọa, dược phẩm trị bệnh".
 
@@ -17236,12 +17236,12 @@ ngày mai, và bình bát của vị ấy được tràn đầy.
 
 #super[2] -- Khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
-#super[3] Các Ông có nghe chăng, này các Tỷ- kheo, trong ban đêm, khi trời gần
+#super[3] Các Ông có nghe chăng, này các Tỷ-kheo, trong ban đêm, khi trời gần
   sáng, có con giả can đang tru lớn tiếng?
 
 -- Thưa có, bạch Thế Tôn.
 
-#super[4] -- Ðó là con giả can già, này các Tỷ- kheo, bị mắc bệnh ghẻ lở, không
+#super[4] -- Ðó là con giả can già, này các Tỷ-kheo, bị mắc bệnh ghẻ lở, không
   thoải mái trong những chỗ hoang vắng, không thoải mái dưới những gốc
   cây, không thoải mái tại những chỗ lộ thiên; chỗ nào nó đi, chỗ nào nó
   đứng, chỗ nào nó ngồi, chỗ nào nó nằm, tại các chỗ ấy, nó cảm thấy bất
@@ -17401,7 +17401,7 @@ không cố ý nói láo.”
 
 #super[7] "Này Con thân yêu, chớ để cho lợi đắc, cung kính, danh vọng chạm đến
   người, kẻ hữu học với tâm đầy nhiệt tình". Này các Tỷ-kheo, nếu một
-  Tỷ- kheo hữu học với tâm đầy nhiệt tình, bị lợi đắc, cung kính, danh
+  Tỷ-kheo hữu học với tâm đầy nhiệt tình, bị lợi đắc, cung kính, danh
   vọng chạm đến, như vậy là chướng ngại cho vị ấy.
 
 #super[8] Như vậy khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
@@ -17415,7 +17415,7 @@ không cố ý nói láo.”
 
 #super[3] Một tín nữ, này các Tỷ-kheo, chơn chánh khuyên dạy đứa con gái độc
   nhất, đáng yêu, đáng mến, sẽ khuyên dạy như sau: "Này Con thân yêu,
-  hãy giống như nữ cư sĩ Khujjutarà và Velu- kandakiyà, mẹ của Nanda!"
+  hãy giống như nữ cư sĩ Khujjutarà và Velu-kandakiyà, mẹ của Nanda!"
 
 #super[4] Các vị ấy, này các Tỷ-kheo, là cân lường, là mẫu mực cho các đệ tử nữ
   cư
@@ -17432,7 +17432,7 @@ sĩ của Ta, tức là nữ cư sĩ Khujjutarà và Velukandakiyà.
 #super[7] "Này Con thân yêu, chớ để cho lợi đắc, cung kính, danh vọng chạm đến
   người, kẻ hữu học với tâm đầy nhiệt tình!"
 
-#super[8] Này các Tỷ-kheo, nếu một Tỷ-kheo- ni hữu học, với tâm đầy nhiệt tình,
+#super[8] Này các Tỷ-kheo, nếu một Tỷ-kheo-ni hữu học, với tâm đầy nhiệt tình,
   bị
 
 lợi đắc, cung kính, danh vọng chạm đến, như vậy là chướng ngại cho vị
@@ -17457,8 +17457,8 @@ hạnh.
 
 #super[3] Và này các Tỷ-kheo, những Sa-môn hay Bà-la-môn nào như thật biết vị
   ngọt, sự nguy hiểm, sự xuất ly của lợi đắc, cung kính, danh vọng; các
-  vị Sa- môn hay Bà-la-môn ấy đối với Ta, đuợc chấp nhận là vị Sa-môn
-  giữa các Sa-môn, hay là Bà-la-môn giữa các Bà- la-môn. Và những bậc
+  vị Sa-môn hay Bà-la-môn ấy đối với Ta, đuợc chấp nhận là vị Sa-môn
+  giữa các Sa-môn, hay là Bà-la-môn giữa các Bà-la-môn. Và những bậc
   Tôn giả ấy, ngay trong đời sống hiện tại, có thể tự mình chứng ngộ với
   thượng trí, chứng đạt và an trú mục đích Sa-môn hạnh và mục đích
   Bà-la-môn hạnh.
@@ -17468,7 +17468,7 @@ hạnh.
 
 #super[2] Những Sa-môn hay Bà-la-môn nào, này các Tỷ-kheo, không như thật biết
   sự tập khởi, đoạn diệt, vị ngọt, nguy hiểm và xuất ly của lợi đắc,
-  cung kính, danh vọng; các vị Sa-môn hay Bà-la- môn ấy đối với với Ta,
+  cung kính, danh vọng; các vị Sa-môn hay Bà-la-môn ấy đối với với Ta,
   không được chấp nhận là Sa-môn giữa các Sa-môn, không được chấp nhận
   là Bà-la-môn giữa các Bà-la-môn. Và những bậc Tôn giả ấy, ngay trong
   đời sống hiện tại cũng không tự mình với thắng trì chứng ngộ, chứng
@@ -17477,7 +17477,7 @@ hạnh.
 #super[3] Và những Sa-môn hay Bà-la-môn nào, này các Tỷ-kheo, như thật biết sự
 
 tập khởi, đoạn diệt, vị ngọt… của lợi đắc, cung kính, danh vọng; các vị
-Sa- môn hay Bà-la-môn ấy đối với ta được chấp nhận là Sa-môn giữa các
+Sa-môn hay Bà-la-môn ấy đối với ta được chấp nhận là Sa-môn giữa các
 Sa-môn, hay Bà-la-môn giữa các Bà-la-môn. Và những bậc Tôn giả ấy ngay
 trong đời sống hiện tại, có thể tự mình giác ngộ với thượng trí, chứng
 đạt và an trú mục đích Sa-môn và mục đích Bà-la-môn hạnh.
@@ -17490,7 +17490,7 @@ trong đời sống hiện tại, có thể tự mình giác ngộ với thượ
   lợi đắc, cung kính, danh vọng, không biết
 
 con đường đưa đến sự đoạn diệt của lợi đắc, cung kính, danh vọng; các vị
-Sa- môn hay Bà-la-môn ấy đối với Ta không được chấp nhận… và mục đích
+Sa-môn hay Bà-la-môn ấy đối với Ta không được chấp nhận… và mục đích
 của Bà-la-môn hạnh.
 
 #super[3] Và những Sa-môn hay Bà-la-môn nào biết được sự tập khởi của lợi đắc,
@@ -17593,7 +17593,7 @@ nói rằng, lợi đắc, cung kính, danh vọng là chướng ngại pháp.
 #super[2] -- Khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
 #super[3] Bị lợi đắc, cung kính, danh vọng chi phối, tâm bị xâm chiếm, này các
-  Tỷ- kheo, thiện căn của Devadatta bị cắt đứt.
+  Tỷ-kheo, thiện căn của Devadatta bị cắt đứt.
 
 #super[4] Như vậy khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
@@ -17604,7 +17604,7 @@ nói rằng, lợi đắc, cung kính, danh vọng là chướng ngại pháp.
 #super[7] -- Khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
 #super[8] Bị lợi đắc, cung kính, danh vọng chi phối, tâm bị xâm chiếm, này các
-  Tỷ- kheo, thiện pháp của Devadatta bị cắt đứt.
+  Tỷ-kheo, thiện pháp của Devadatta bị cắt đứt.
 
 #super[9] Như vậy khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
@@ -17616,7 +17616,7 @@ nói rằng, lợi đắc, cung kính, danh vọng là chướng ngại pháp.
 #super[2] -- Khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
 #super[3] Bị lợi đắc, cung kính, danh vọng chi phối và tâm bị xâm chiếm, này các
-  Tỷ- kheo, bạch pháp của Devadatta bị cắt đứt.
+  Tỷ-kheo, bạch pháp của Devadatta bị cắt đứt.
 
 #super[4] Như vậy khổ lụy, này các Tỷ-kheo, là lợi đắc, cung kính, danh vọng…
 
@@ -17670,7 +17670,7 @@ Lợi đắc, cung kính, danh vọng khởi lên, đưa đến diệt vong cho 
 #super[1] Một thời Thế Tôn ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm), tại chỗ
   nuôi dưỡng sóc.
 
-#super[2] Lúc bấy giờ, hoàng tử Ajàtasattu (A- xà-thế) sáng chiều đi đến hầu
+#super[2] Lúc bấy giờ, hoàng tử Ajàtasattu (A-xà-thế) sáng chiều đi đến hầu
   Devadatta với năm trăm cỗ xe và đem đến cúng dường các món ăn trong
   năm trăm mâm bàn.
 
@@ -17683,7 +17683,7 @@ Lợi đắc, cung kính, danh vọng khởi lên, đưa đến diệt vong cho 
 năm trăm cỗ xe và đem đến cúng dường các món ăn trong năm trăm mâm bàn.
 
 #super[5] -- Này các Tỷ-kheo, chớ có thèm lợi đắc, cung kính, danh vọng của
-  Devadatta. Chừng nào, này các Tỷ- kheo, hoàng tử Ajàtasattu sáng chiều
+  Devadatta. Chừng nào, này các Tỷ-kheo, hoàng tử Ajàtasattu sáng chiều
   còn đi đến hầu Devadatta với năm trăm cỗ xe và đem đến cúng dường các
   món ăn trong năm trăm mâm bàn; thời này các Tỷ-kheo, đối với
   Devadatta, chỉ có chờ đợi sự tổn giảm trong thiện pháp, không có sự
@@ -17757,7 +17757,7 @@ xâm chiếm đã cố ý nói láo.
 
 == \[18\] Chương VII - Tương Ưng Ràhula
 === I. Mắt (S.ii,244)
-#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá- vệ), tại
+#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá-vệ), tại
   Jetavana (Thắng Lâm), vườn ông Anàthapindika (Cấp Cô Ðộc).
 
 #super[2] Rồi Tôn giả Ràhula đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi
@@ -17973,7 +17973,7 @@ làm; không còn trở lui trạng thái này nữa”.
 #divider()
 
 === I. Mắt (S.ii,249)
-#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá- vệ), tại
+#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá-vệ), tại
   Jetavana (Kỳ-đà Lâm), vườn ông Anàthapindika (Cấp Cô Ðộc).
 
 #super[2] Rồi Tôn giả Ràhula, đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn, rồi
@@ -18158,7 +18158,7 @@ do duyên gì, Hiền giả lại mỉm cười?
 
 #super[10] -- Này Hiền giả, tôi suy nghĩ như sau: "Thật vi diệu thay! Thật vi
   diệu thay! Một kẻ có tên như vậy lại trở thành một chúng sanh như vậy.
-  Một kẻ có tên như vậy lại trở thành một Dạ- xoa như vậy! Một kẻ có tên
+  Một kẻ có tên như vậy lại trở thành một Dạ-xoa như vậy! Một kẻ có tên
   như vậy lại trở thành được một tự ngã như vậy!"
 
 #super[11] Rồi Thế Tôn gọi các Tỷ-kheo:
@@ -18372,7 +18372,7 @@ Một kẻ có tên như vậy lại trở thành được một tự ngã như 
 
 #super[4] Rồi Thế Tôn gọi các Tỷ-kheo:
 
--- Sống với như thực nhãn, này các Tỷ- kheo, là các đệ tử. Sống với như
+-- Sống với như thực nhãn, này các Tỷ-kheo, là các đệ tử. Sống với như
 thực trí, này các Tỷ-kheo, là các đệ tử. Vì rằng, một đệ tử sẽ biết, hay
 sẽ thấy, hay sẽ chứng thực như vậy.
 
@@ -18439,13 +18439,13 @@ thuần thục còn lại, người đó cảm thọ một tự ngã như vậy.
 
 ông, thời những gia đình ấy rất dễ bị các đạo tặc, trộm ghè não hại.
 
-#super[3] -- Cũng vậy, này các Tỷ-kheo, Tỷ- kheo nào không tu tập từ tâm giải
+#super[3] -- Cũng vậy, này các Tỷ-kheo, Tỷ-kheo nào không tu tập từ tâm giải
   thoát, không làm cho sung mãn, thời vị ấy dễ bị phi nhân não hại.
 
 #super[4] -- Ví như, này các Tỷ-kheo, những gia đình nào có ít phụ nữ và nhiều
   đàn ông, thời gia đình ấy khó bị các đạo tặc, trộm ghè não hại.
 
-#super[5] Cũng vậy, này các Tỷ-kheo, Tỷ- kheo nào tu tập từ tâm giải thoát, làm
+#super[5] Cũng vậy, này các Tỷ-kheo, Tỷ-kheo nào tu tập từ tâm giải thoát, làm
   cho sung mãn, thời vị ấy rất khó bị phi nhân não hại.
 
 #super[6] Do vậy, này các Tỷ-kheo, các Ông cần phải học tập như sau: “Chúng tôi
@@ -18590,8 +18590,8 @@ xuất thế gian, liên hệ đến không sẽ đi đến tiêu diệt.
   nước Magadha, sẽ nắm được cơ hội, sẽ nắm được đối tượng (để xâm,
   lăng).
 
-#super[5] Sống trên các gối rơm, này các Tỷ- kheo, là nếp sống hiện nay của các
-  Tỷ- kheo, không phóng dật, nhiệt tâm trong các nỗ lực. Ác ma không có
+#super[5] Sống trên các gối rơm, này các Tỷ-kheo, là nếp sống hiện nay của các
+  Tỷ-kheo, không phóng dật, nhiệt tâm trong các nỗ lực. Ác ma không có
   cơ hội, không có đối tượng (để xâm lăng).
 
 #super[6] Trong tương lai, này các Tỷ-kheo, các Tỷ-kheo sẽ trở thành nhu nhược,
@@ -18615,7 +18615,7 @@ xuất thế gian, liên hệ đến không sẽ đi đến tiêu diệt.
 #super[3] Ðược nói vậy, vị Tỷ-kheo ấy nói:
 
 -- Những Tỷ-kheo Trưởng lão này nghĩ rằng, họ có thể đi đến các gia
-đình. Sao không phải ta?.
+đình. Sao không phải ta?
 
 #super[4] Rồi nhiều Tỷ-kheo đi đến Thế Tôn… rồi ngồi xuống một bên.
 
@@ -18646,9 +18646,9 @@ không được dung sắc và sức mạnh, và vì nhân duyên ấy những c
 #super[8] Cũng vậy, này các Tỷ-kheo, ở đây các Trưởng lão Tỷ-kheo vào buổi sáng
   đắp y, cầm y bát, đi vào làng hay thị trấn để khất thực. Tại đấy họ
   thuyết pháp. Các gia chủ hoan hỷ làm bổn phận của mình với các vị ấy.
-  Các Tỷ- kheo ấy thọ dụng các lợi đắc, không tham trước, không say đắm,
+  Các Tỷ-kheo ấy thọ dụng các lợi đắc, không tham trước, không say đắm,
   không phạm tội, thấy những nguy hiểm, hiểu sự xuất ly với trí tuệ. Nhờ
-  vậy, các Tỷ- kheo ấy được dung sắc và sức mạnh, và không vì nhân duyên
+  vậy, các Tỷ-kheo ấy được dung sắc và sức mạnh, và không vì nhân duyên
   ấy họ đi đến chết hay đi đến đau khổ gần như chết.
 
 #super[9] Nhưng này các Tỷ-kheo, được huấn luyện theo các Trưởng lão Tỷ-kheo,
@@ -18725,7 +18725,7 @@ Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 
 -- Thưa có, bạch Thế Tôn.
 
-#super[3] -- Ðó là con-giả can, này các Tỷ- kheo, bị mắc bệnh ghẻ lở. Chỗ nào nó
+#super[3] -- Ðó là con giả-can, này các Tỷ-kheo, bị mắc bệnh ghẻ lở. Chỗ nào nó
   muốn đi, chỗ nào nó muốn đứng, chỗ nào nó muốn ngồi, chỗ nào nó muốn
   nằm, gió lạnh buốt thổi lên trên nó.
 
@@ -18741,9 +18741,9 @@ Như vậy, này các Tỷ-kheo, các Ông cần phải học tập.
 #super[1] … Trú ở Sàvatthi.
 
 #super[2] -- Các Ông có nghe chăng, này các Tỷ-kheo, trong ban đêm lúc gần sáng,
-  có con giả-can tru lớn tiếng?.
+  có con giả-can tru lớn tiếng?
 
--- Thưa không, bạch Thế Tôn.
+-- Thưa có, bạch Thế Tôn.
 
 #super[3] -- Rất có thể, này các Tỷ-kheo, trong con giả-can già ấy, có nhiều
   biết ơn, có nhiều cảm tạ, hơn là ở đây trong một người tự xưng là
@@ -18839,7 +18839,7 @@ an lạc cho chư Thiên và loài Người”.
 Một thời Thế Tôn ở Sàvatthi (Xá-vệ), Jetavana (Kỳ-đà Lâm), tại vườn ông
 Anàthapindika (Cấp Cô Ðộc).
 
-#super[2] Lúc bấy giờ, Tôn giả Sariputta và Tôn giả Mahà Moggallàna cùng ở
+#super[2] Lúc bấy giờ, Tôn giả Sàriputta và Tôn giả Mahà Moggallàna cùng ở
   Ràjagaha (Vương Xá), Veluvana (Trúc Lâm) tại chỗ nuôi dưỡng các con
   sóc, chung một tịnh xá.
 
@@ -18890,7 +18890,7 @@ vậy, này Moggallàna, là sự tinh cần, tinh tấn”.
 
 #super[11] Như vậy, này Hiền giả, là cuộc pháp thoại giữa Thế Tôn và tôi.
 
-#super[12] Ví như, này Hiền giả, một đống hòn sạn nhỏ đem đặt dài theo Hy-mã- lạp
+#super[12] Ví như, này Hiền giả, một đống hòn sạn nhỏ đem đặt dài theo Hy-mã-lạp
   sơn, vua các loài núi. Cũng vậy, là chúng tôi được đem đặt dài theo
   Tôn giả Mahà Moggallàna. Mong rằng Tôn giả Mahà Moggallàna, bậc đại
   thần thông, đại uy lực, nếu muốn hãy sống cho đến một kiếp.
@@ -18922,7 +18922,7 @@ vậy, này Moggallàna, là sự tinh cần, tinh tấn”.
 
 #super[4] Ngồi xuống một bên, các Tỷ-kheo ấy bạch Thế Tôn:
 
--- Ở đây, bạch Thế Tôn, có một tân Tỷ- kheo sau buổi ăn, trên con đường
+-- Ở đây, bạch Thế Tôn, có một tân Tỷ-kheo sau buổi ăn, trên con đường
 khất thực trở về, đi vào tịnh xá, rảnh rỗi, im
 
 lặng, phân vân (không biết làm gì) không phụ việc với các Tỷ-kheo trong
@@ -18934,7 +18934,7 @@ thời gian may y.
 Hiền giả, bậc Ðạo Sư cho gọi Hiền giả".
 
 #super[6] -- Thưa vâng, bạch Thế Tôn. Tỷ-kheo ấy vâng đáp Thế Tôn, đi đến
-  Tỷ-kheo kia; sau khi đến nói với Tỷ- kheo ấy:
+  Tỷ-kheo kia; sau khi đến nói với Tỷ-kheo ấy:
 
 -- Thưa Hiền giả, bậc Ðạo Sư cho gọi Hiền giả.
 
@@ -18976,9 +18976,9 @@ Thọ trì thân tối hậu.
 #super[2] Rồi Tôn giả Sujàta đi đến Thế Tôn.
 
 #super[3] Thế Tôn thấy Tôn giả Sujàta từ đằng xa đi đến; thấy vậy, liền gọi các
-  Tỷ- kheo:
+  Tỷ-kheo:
 
-#super[4] -- Cả hai phương diện, này các Tỷ- kheo, thiện nam tử này thật sự chói
+#super[4] -- Cả hai phương diện, này các Tỷ-kheo, thiện nam tử này thật sự chói
   sáng. Vị ấy đẹp trai, ưa nhìn, khả ái, đầy đủ với nhan sắc tối thượng.
   Vị ấy còn ngay trong hiện tại tự mình chứng
 
@@ -19022,14 +19022,14 @@ gia đình, sống không gia đình.
   (Ðại Lâm) chỗ Trùng Các giảng đường.
 
 #super[2] Lúc bấy giờ Tôn giả Visàkha, thuộc dòng họ Pancàla, trong giảng đường
-  đang thuyết pháp thoại cho các Tỷ- kheo, khích lệ làm cho phấn khởi,
+  đang thuyết pháp thoại cho các Tỷ-kheo, khích lệ làm cho phấn khởi,
   làm cho hoan hỷ, với những lời lễ độ, thân hữu, không phun nước miếng,
   giải thích nghĩa lý, thích hợp, không chấp trước.
 
 #super[3] Rồi Thế Tôn vào buổi chiều, từ chỗ tịnh cư đứng dậy, đi đến giảng
   đường; sau khi đến, ngồi trên chỗ đã soạn sẵn.
 
-#super[4] Sau khi ngồi, Thế Tôn bảo các Tỷ- kheo:
+#super[4] Sau khi ngồi, Thế Tôn bảo các Tỷ-kheo:
 
 -- Này các Tỷ-kheo, trong hội trường, ai đã thuyết giảng pháp thoại cho
 các Tỷ-kheo, khích lệ, làm cho phấn khởi, làm cho hoan hỷ, với những lời
@@ -19097,7 +19097,7 @@ sống mặc áo phấn tảo, và sống không mong đợi các dục vọng.
 
 -- Này Tissa, vì sao Ông ngồi khổ đau, sầu muộn, nước mắt tuôn chảy?
 
-#super[4] -- Vì rằng, bạch Thế Tôn, các vị Tỷ- kheo nhất loạt mắng nhiếc và nhạo
+#super[4] -- Vì rằng, bạch Thế Tôn, các vị Tỷ-kheo nhất loạt mắng nhiếc và nhạo
   báng con.
 
 #super[5] -- Vì rằng, này Tissa, Ông nói tất cả và không kham nhẫn người khác
@@ -19139,7 +19139,7 @@ giả Thera, bậc Ðạo Sư gọi Hiền giả".
 -- Thưa vâng, bạch Thế Tôn. Tỷ-kheo ấy vâng đáp Thế Tôn rồi đi đến
 Tỷ-kheo Thera.
 
-#super[6] Sau khi đến, Tỷ-kheo ấy nói với Tỷ- kheo Thera:
+#super[6] Sau khi đến, Tỷ-kheo ấy nói với Tỷ-kheo Thera:
 
 -- Này Hiền giả Thera, bậc Ðạo Sư gọi Hiền giả.
 
@@ -19188,7 +19188,7 @@ làm viên mãn với các chi tiết.
 
 #super[4] Sau khi thấy, Thế Tôn liền gọi các Tỷ-kheo:
 
--- Các Ông có thấy không, này các Tỷ- kheo, vị Tỷ-kheo kia đi đến, da
+-- Các Ông có thấy không, này các Tỷ-kheo, vị Tỷ-kheo kia đi đến, da
 bạc trắng, ốm yếu, với cái mũi cao?
 
 -- Thưa có, bạch Thế Tôn.
@@ -19218,9 +19218,9 @@ ngày, Phật chói sáng hào quang.
 
 #super[3] Thế Tôn thấy hai Tỷ-kheo ấy từ đàng xa đi đến.
 
-#super[4] Thấy vậy, Thế Tôn liền gọi các Tỷ- kheo:
+#super[4] Thấy vậy, Thế Tôn liền gọi các Tỷ-kheo:
 
--- Các Ông có thấy không, này các Tỷ- kheo, hai Tỷ-kheo thân hữu ấy đang
+-- Các Ông có thấy không, này các Tỷ-kheo, hai Tỷ-kheo thân hữu ấy đang
 đi tới, cả hai là đệ tử của Tôn giả Mahà Kappina?
 
 -- Thưa có, bạch Thế Tôn.

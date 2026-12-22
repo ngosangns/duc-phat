@@ -186,6 +186,63 @@ test('SN 6-11 content corrections stay in the built pages', async () => {
   assert.match(await text('Kinh 11.23.'), /Như Sambara suốt trăm năm/);
 });
 
+test('SN 12-21 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const vnVol = catalog.collections.find((c) => c.id === 'vn').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 12.45.'), /Nha-đi-ca/);
+  assert.match(await text('Kinh 12.45.'), /nhà gạch/);
+  assert.match(await text('Kinh 12.65.'), /có qua đời/);
+  assert.match(await text('Kinh 12.66.'), /sanh y \(upadhi\)/);
+  assert.doesNotMatch(await text('Kinh 12.66.'), /chấp thủ/);
+  assert.doesNotMatch(await text('Kinh 12.66.'), /sắc đáng yêu/);
+  assert.match(await text('Kinh 14.15.'), /các Tỷ-kheo ấy đều có ác dục\./);
+  assert.match(await text('Kinh 14.16.'), /mật mía với mật mía/);
+  assert.match(await text('Kinh 15.12.'), /từng trải qua điều như vậy/);
+  assert.match(await text('Kinh 15.13.'), /khi làm cừu/);
+  assert.match(await text('Kinh 16.8.'), /bị đàn áp bởi sự đàn áp của đồng tu/);
+  assert.match(await text('Kinh 16.10.'), /bảy hay bảy rưỡi khuỷu tay/);
+  assert.match(await text('Kinh 16.11.'), /thọ thực theo nhóm ba người/);
+  assert.match(await text('Kinh 16.13.'), /chìm ngay lập tức/);
+  assert.match(await text('Kinh 17.6.'), /tia sét rẽ nhánh/);
+  assert.match(await text('Kinh 17.11.'), /Bát Vàng/);
+  assert.match(await text('Kinh 17.11.'), /bát bằng vàng/);
+  assert.match(await text('Kinh 17.12.'), /Bát Bạc/);
+  assert.match(await text('Kinh 17.36.'), /phần cơm/);
+  assert.match(await text('Kinh 17.36.'), /nhọt nơi mũi/);
+  assert.match(await text('Kinh 18.9.'), /hư không giới/);
+  assert.match(await text('Kinh 19.15.'), /Người Nữ Khô Héo/);
+  assert.match(await text('Kinh 19.15.'), /than mồ hóng/);
+  assert.match(await text('Kinh 20.1.'), /khi đòn nóc bị phá/);
+  assert.match(await text('Kinh 20.6.'), /mặt trăng và mặt trời còn nhanh hơn người ấy/);
+  assert.match(await text('Kinh 20.9.'), /họ có thể lui tới các gia đình/);
+  assert.match(await text('Kinh 20.11.'), /sẽ là điều tốt/);
+  assert.match(await text('Kinh 20.12.'), /chó rừng già ấy có thể có chút lòng biết ơn/);
+  assert.match(await text('Kinh 21.2.'), /Đó là vì các tùy miên tao ngã/);
+  assert.match(await text('Kinh 21.6.'), /không dễ gì tìm được một tầng thiền định nào/);
+  assert.match(await text('Kinh 21.8.'), /con của người dì/);
+  assert.match(await text('Kinh 21.9.'), /người khuyên dạy người khác/);
+  assert.match(await text('Kinh 21.10.'), /nơi vắng vẻ/);
+  assert.match(await text('Kinh 21.12.'), /Đức Phật đã tuyên thuyết/);
+  const vn = await readFile(new URL(`../public/data/${walk(vnVol).find((n) => n.title.startsWith('I. Thuyết Pháp')).path}`, import.meta.url), 'utf8');
+  assert.match(vn, /thức duyên danh sắc/);
+  assert.doesNotMatch(vn, /thức duyên sanh sắc/);
+  const redirects = await readFile(new URL('../public/_redirects', import.meta.url), 'utf8');
+  assert.match(redirects, /\/kinh-12-45-than-toc-natikasuttam \/new\/sn\/.*\/kinh-12-45-nha-di-ca-natikasuttam 301/);
+  assert.match(redirects, /\/kinh-17-11-mam-vang-suvannapatisuttam \/new\/sn\/.*\/kinh-17-11-bat-vang-suvannapatisuttam 301/);
+  assert.match(redirects, /\/kinh-17-12-mam-bac-rupiyapatisuttam \/new\/sn\/.*\/kinh-17-12-bat-bac-rupiyapatisuttam 301/);
+  assert.match(redirects, /\/kinh-19-15-bi-do-than-hong-okilinisuttam \/new\/sn\/.*\/kinh-19-15-nguoi-nu-kho-heo-okilinisuttam 301/);
+});
+
 test('partial overlap is not reported as a fully labelled canonical range', () => {
   const catalog = { collections: [{ id: 'new', volumes: [{ id: 'sn', children: [
     { title: 'Kinh 1.2. Hai', route: 'new/sn/a', path: 'a' },
