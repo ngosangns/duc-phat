@@ -240,7 +240,7 @@ Này các thầy, nếu Nanda không hộ trì các căn, không biết lượng
 
 #super[1] Một thời Thế Tôn trú ở Chiêm-bà (Campā), trên bờ hồ sen Già-già liên-trì (Gaggarā). Lúc bấy giờ các Tỷ-kheo cử tội một Tỷ-kheo về một tội. Tỷ-kheo ấy, khi bị các Tỷ-kheo cử tội, trả lời chuyện này bằng chuyện khác, kéo câu chuyện ra ngoài, lộ sự giận dữ, sân hận, bất mãn. Rồi Thế Tôn gọi các Tỷ-kheo:
 
-"Này các thầy, hãy trục xuất người ấy. Này các thầy, hãy trục xuất người ấy. Người ấy cần phải được loại ra. Các thầy được gì từ kẻ con nhà người, chỉ có vẻ thanh tịnh?
+"Này các thầy, hãy trục xuất người ấy. Này các thầy, hãy trục xuất người ấy. Người ấy cần phải được loại ra. Các thầy được gì từ kẻ ngoài cuộc, chỉ có vẻ thanh tịnh?
 
 Ở đây, này các thầy, có người đi tới, đi lui, nhìn trước, nhìn quanh, co tay, duỗi tay, mang y tăng-già-lê, bát, y, cũng giống hệt các Tỷ-kheo hiền thiện khác — cho đến khi các Tỷ-kheo chưa thấy tội của người ấy. Khi các Tỷ-kheo thấy tội của người ấy, họ biết: 'Đây là kẻ làm hỏng Sa-môn, là vỏ lép Sa-môn, là vỏ trấu Sa-môn.' Biết vậy, họ trục xuất người ấy ra ngoài. Vì sao? Đừng để người ấy làm hỏng các Tỷ-kheo hiền thiện khác.
 
@@ -479,7 +479,7 @@ Lại nữa, này các thầy, các Tỷ-kheo cử tội một Tỷ-kheo về m�
 
 Lại nữa, này các thầy, các Tỷ-kheo cử tội một Tỷ-kheo về một tội. Tỷ-kheo ấy, khi bị các Tỷ-kheo cử tội, không kể Tăng chúng, không kể người cử tội, vẫn còn tội, đi theo ý muốn. Này các thầy, ví như con ngựa bất khả kia, khi được bảo 'đi', bị đâm, bị người đánh xe thúc, thì không kể người đánh xe, không kể roi gậy, dùng răng phá hàm thiếc, đi theo ý muốn; này các thầy, Ta nói người này cũng giống như vậy. Này các thầy, có người bất khả thuộc loại như vậy. Này các thầy, đây là lỗi thứ sáu của người.
 
-Lại nữa, này các thầy, các Tỷ-kheo cử tội một Tỷ-kheo về một tội. Tỷ-kheo ấy, khi bị các Tỷ-kheo cử tội, nói: 'Tôi không phạm, tôi không phạm', lấy sự im lặng làm khổ Tăng chúng. Này các thầy, ví như con ngựa bất khả kia, khi được bảo 'đi', bị đâm, bị người đánh xe thúc, thì không tiến không lùi, đứng yên như cọc; này các thầy, Ta nói người này cũng giống như vậy. Này các thầy, có người bất khả thuộc loại như vậy. Này các thầy, đây là lỗi thứ bảy của người.
+Lại nữa, này các thầy, các Tỷ-kheo cử tội một Tỷ-kheo về một tội. Tỷ-kheo ấy, khi bị các Tỷ-kheo cử tội, nói: 'Tôi không phạm, nhưng cũng không phải không phạm', lấy sự im lặng làm khổ Tăng chúng. Này các thầy, ví như con ngựa bất khả kia, khi được bảo 'đi', bị đâm, bị người đánh xe thúc, thì không tiến không lùi, đứng yên như cọc; này các thầy, Ta nói người này cũng giống như vậy. Này các thầy, có người bất khả thuộc loại như vậy. Này các thầy, đây là lỗi thứ bảy của người.
 
 Lại nữa, này các thầy, các Tỷ-kheo cử tội một Tỷ-kheo về một tội. Tỷ-kheo ấy, khi bị các Tỷ-kheo cử tội, nói như vầy: 'Sao các Tôn giả quá bận bịu với tôi đến thế? Nay tôi sẽ xả học giới, trở về đời thấp kém.' Vị ấy xả học giới, trở về đời thấp kém, rồi nói: 'Nay các Tôn giả hãy vui lòng đi!' Này các thầy, ví như con ngựa bất khả kia, khi được bảo 'đi', bị đâm, bị người đánh xe thúc, thì co hai chân trước, co hai chân sau, ngồi xuống cả bốn chân ngay tại chỗ; này các thầy, Ta nói người này cũng giống như vậy. Này các thầy, có người bất khả thuộc loại như vậy. Này các thầy, đây là lỗi thứ tám của người. Này các thầy, đó là tám loại người bất khả và tám lỗi của người."
 
@@ -2044,9 +2044,9 @@ Rồi Tỷ-kheo ấy, được Thế Tôn giáo giới bằng lời giáo giới
 
 "Này các thầy, trước khi giác ngộ, khi chưa chứng Chánh Đẳng Giác, khi còn là Bồ-tát, Ta chỉ nhận biết hào quang, chứ không thấy các sắc. Này các thầy, Ta nghĩ: 'Nếu Ta vừa nhận biết hào quang, vừa thấy các sắc, thì tri kiến này của Ta sẽ thanh tịnh hơn.'
 
-Này các thầy, về sau, Ta sống không phóng dật, nhiệt tâm, quyết tâm, liền nhận biết hào quang và thấy các sắc; nhưng Ta không đứng lại, không nói chuyện, không thảo luận với các vị thiên ấy. Này các thầy, Ta nghĩ: 'Nếu Ta vừa nhận biết hào quang, vừa thấy các sắc, vừa đứng lại, nói chuyện, thảo luận với các vị thiên ấy, thì tri kiến này của Ta sẽ thanh tịnh hơn.'
+Này các thầy, về sau, Ta sống không phóng dật, nhiệt tâm, quyết tâm, liền nhận biết hào quang và thấy các sắc; nhưng Ta không đứng cùng, không nói chuyện, không thảo luận với các vị thiên ấy. Này các thầy, Ta nghĩ: 'Nếu Ta vừa nhận biết hào quang, vừa thấy các sắc, vừa đứng cùng, nói chuyện, thảo luận với các vị thiên ấy, thì tri kiến này của Ta sẽ thanh tịnh hơn.'
 
-Này các thầy, về sau, Ta sống không phóng dật, nhiệt tâm, quyết tâm, liền nhận biết hào quang, thấy các sắc, đứng lại, nói chuyện, thảo luận với các vị thiên ấy; nhưng Ta không biết: 'Những vị thiên này thuộc thiên chúng này hay thiên chúng kia.' Này các thầy, Ta nghĩ: 'Nếu Ta còn biết những vị thiên ấy thuộc thiên chúng này hay thiên chúng kia, thì tri kiến này của Ta sẽ thanh tịnh hơn.'
+Này các thầy, về sau, Ta sống không phóng dật, nhiệt tâm, quyết tâm, liền nhận biết hào quang, thấy các sắc, đứng cùng, nói chuyện, thảo luận với các vị thiên ấy; nhưng Ta không biết: 'Những vị thiên này thuộc thiên chúng này hay thiên chúng kia.' Này các thầy, Ta nghĩ: 'Nếu Ta còn biết những vị thiên ấy thuộc thiên chúng này hay thiên chúng kia, thì tri kiến này của Ta sẽ thanh tịnh hơn.'
 
 Này các thầy, về sau, Ta sống không phóng dật, nhiệt tâm, quyết tâm, liền biết những vị thiên ấy thuộc thiên chúng này hay thiên chúng kia; nhưng Ta không biết: 'Những vị thiên này, do quả của nghiệp ấy, chết từ đây rồi sinh đến chỗ kia.' Này các thầy, Ta nghĩ: nếu biết thêm điều ấy, tri kiến sẽ thanh tịnh hơn.
 
@@ -2054,7 +2054,7 @@ Này các thầy, về sau, Ta liền biết: 'Những vị thiên này, do qu�
 
 Này các thầy, về sau, Ta liền biết thức ăn và cảm thọ lạc khổ của họ; nhưng Ta không biết: 'Những vị thiên này có thọ mạng dài như vậy, tồn tại lâu như vậy.' Này các thầy, Ta nghĩ: nếu biết thêm điều ấy, tri kiến sẽ thanh tịnh hơn.
 
-Này các thầy, về sau, Ta liền biết thọ mạng và sự tồn tại lâu của họ; nhưng Ta không biết trước đây Ta đã từng sống chung với những vị thiên ấy hay chưa. Này các thầy, Ta nghĩ: 'Nếu Ta vừa nhận biết hào quang, vừa thấy các sắc, vừa đứng lại, nói chuyện, thảo luận với các vị thiên ấy, vừa biết họ thuộc thiên chúng nào, vừa biết do quả nghiệp họ chết đây sinh kia, vừa biết thức ăn và cảm thọ lạc khổ của họ, vừa biết thọ mạng và sự tồn tại lâu của họ, vừa biết trước đây Ta đã từng sống chung với họ hay chưa — thì tri kiến này của Ta sẽ thanh tịnh hơn.'
+Này các thầy, về sau, Ta liền biết thọ mạng và sự tồn tại lâu của họ; nhưng Ta không biết trước đây Ta đã từng sống chung với những vị thiên ấy hay chưa. Này các thầy, Ta nghĩ: 'Nếu Ta vừa nhận biết hào quang, vừa thấy các sắc, vừa đứng cùng, nói chuyện, thảo luận với các vị thiên ấy, vừa biết họ thuộc thiên chúng nào, vừa biết do quả nghiệp họ chết đây sinh kia, vừa biết thức ăn và cảm thọ lạc khổ của họ, vừa biết thọ mạng và sự tồn tại lâu của họ, vừa biết trước đây Ta đã từng sống chung với họ hay chưa — thì tri kiến này của Ta sẽ thanh tịnh hơn.'
 
 Này các thầy, về sau, Ta sống không phóng dật, nhiệt tâm, quyết tâm, liền thành tựu đủ cả tám điều ấy.
 

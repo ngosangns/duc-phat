@@ -71,3 +71,15 @@ test('AN 10.77 và 10.79 sửa necayiko và āghātaṃ bandhati', () => {
   assert.match(aghata, /khởi lên hiềm hận/);
   assert.doesNotMatch(aghata, /cột hiềm hận/);
 });
+
+test('AN 8.10, 8.14 và 8.64 sửa paraputta, lời lấp lửng và santiṭṭhāmi', () => {
+  const an810 = an8.split('=== AN 8.10.')[1].split('\n=== AN ')[0];
+  assert.match(an810, /kẻ ngoài cuộc/);
+  assert.doesNotMatch(an810, /kẻ con nhà người/);
+  const an814 = an8.split('=== AN 8.14.')[1].split('\n=== AN ')[0];
+  assert.match(an814, /Tôi không phạm, nhưng cũng không phải không phạm/);
+  assert.doesNotMatch(an814, /Tôi không phạm, tôi không phạm/);
+  const an864 = an8.split('=== AN 8.64.')[1].split('\n=== AN ')[0];
+  assert.match(an864, /đứng cùng, nói chuyện, thảo luận/);
+  assert.doesNotMatch(an864, /đứng lại, nói chuyện, thảo luận/);
+});

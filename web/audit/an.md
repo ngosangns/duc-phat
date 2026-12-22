@@ -498,3 +498,15 @@ Chuẩn hóa văn bản Pali trong `kinh/tam-tang-pali-goc/tang-chi-bo-anguttara
 | 4.256 | Thiếu số kết thúc `Tatiyaṃ.` sau đoạn kinh | Mahāsaṅgīti `an4.256:1.5`; các bài liền trước có số kết thúc | Thêm `Tatiyaṃ.` |
 
 Ghi chú Pali chưa sửa vì là dị bản hoặc do Mahāsaṅgīti bất nhất: `an4.23:12.4` bản Mahāsaṅgīti ghi `natthi me paṭipuggalo`, bản VRI ghi `natthi te paṭipuggalo` (Sujato “no one like you” ủng hộ `te`); `an4.199:6.1` Mahāsaṅgīti ghi `guṇāguṇṭhikajāto` trong khi `an4.199:1.2`, `2.1` của chính bản này và bản VRI ghi `gulāguṇṭhikajāto`; các khác biệt `saṃ`/`saṅ`, `yaṃnūna`/`yannūna`, `taṃ`/`ta`, mức rút gọn `pe` và tên phẩm giữ theo bản nguồn. Chưa đọc thủ công toàn bộ Pali chương 5–11 và chưa xử lý các chênh lệch còn lại của các chương này.
+
+## Rà soát thủ công các bài dài còn lại chương 8–11 (lượt 2026-12-22, tiếp 16)
+
+Đọc thủ công từng câu và đối chiếu Pali gốc, Sujato và bản Việt sưu tầm cho 67 đơn vị dài còn lại: chương 8 gồm 8.2, 8.6–8.10, 8.13–8.14, 8.19–8.23, 8.25–8.26, 8.28–8.30, 8.42, 8.51, 8.54–8.56, 8.61, 8.63–8.64, 8.70, 8.73–8.74, 8.80–8.81, 8.86; chương 9 gồm 9.11–9.14, 9.18–9.19, 9.22, 9.26–9.28, 9.33–9.34, 9.38, 9.40; chương 10 gồm 10.50, 10.53–10.55, 10.60, 10.75–10.76, 10.91, 10.93, 10.99, 10.115, 10.176; chương 11 gồm 11.11–11.12, 11.14, 11.16–11.21.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 8.10 | `paraputtena` dịch “kẻ con nhà người”, sai nghĩa; `paraputta` là người ngoài, kẻ ngoài cuộc | Pāli `an8.10:1.3` `kiṃ vo tena paraputtena visodhitena`; Sujato “Why should you be vexed by an outsider?” | Sửa thành “kẻ ngoài cuộc” (1 chỗ) |
+| 8.14 | `nevāhaṃ āpannomhi, na panāhaṃ āpannomhi` dịch “Tôi không phạm, tôi không phạm”, lặp lại lời phủ nhận thay vì lối nói lấp lửng “không phạm, cũng không phải không phạm” | Pāli `an8.14:10.3`; Sujato “neither confesses to the offense nor denies it” | Sửa thành “Tôi không phạm, nhưng cũng không phải không phạm” (1 chỗ) |
+| 8.64 | `santiṭṭhāmi` dịch “đứng lại” (4 chỗ), hiểu thành ngừng lại thay vì đứng cùng, kết giao với các vị thiên | Pāli `an8.64:1.2–1.8` `santiṭṭhāmi sallapāmi sākacchaṃ samāpajjāmi`; Sujato “associate with those deities, converse, and engage in discussion” | Sửa thành “đứng cùng” (4 chỗ) |
+
+Nghi vấn chưa sửa: 9.38 Pali Mahāsaṅgīti ghi `anantaṃ lokaṃ` cho cả Pūraṇa Kassapa lẫn Nigaṇṭha Nātaputta, trong khi Sujato dịch bên sau là “finite” và bản Việt sưu tầm ghi “hữu biên”; giữ theo Pali gốc. 10.75 Pali `pitāmaho` là ông nội, bản dịch “Ông nội con” đúng Pali dù Sujato và bản Việt sưu tầm dùng “cậu”. 8.42 Pali `pahūtarattaratanānaṃ` dịch “nhiều châu báu” khác Sujato “seven treasures”. Còn lại cần đọc thủ công các bài dài chương 9–11 chưa đưa vào lượt này và rà Pali gốc toàn văn.
