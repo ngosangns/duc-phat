@@ -171,12 +171,15 @@ function readerBody(cat: Catalog, view: ReaderView, fragment: string): string {
   const hop = (rel: string, h: { href: string; title: string } | undefined, arrow: string) =>
     h ? `<a rel="${rel}" href="/${esc(h.href)}">${rel === "prev" ? `${arrow} ${esc(h.title)}` : `${esc(h.title)} ${arrow}`}</a>` : "";
   const lang = view.col.id === "pali" ? ' lang="pi"' : "";
+  const heading = /<h1[\s>]/i.test(fragment)
+    ? ""
+    : `<h1 class="sr-only">${esc(displayTitle(view.node) || view.node.title)}</h1>`;
   return [
     chrome(),
     crumbs(cat, route),
     `<nav class="edition-tabs" aria-label="Bản đọc">${tabs.join(" ")}</nav>`,
     `<p class="edition-note"><strong>${esc(EDITION_SHORT[view.col.id] ?? "")}.</strong> ${esc(EDITION_NOTE[view.col.id] ?? "")}</p>`,
-    `<article class="paper sutta" id="sutta"${lang}><div class="sutta-body">${SUTTA_OPEN}${fragment}${SUTTA_CLOSE}</div></article>`,
+    `<article class="paper sutta" id="sutta"${lang}><div class="sutta-body">${heading}${SUTTA_OPEN}${fragment}${SUTTA_CLOSE}</div></article>`,
     `<nav class="nav-sutta">${hop("prev", frame.prev, "←")} <span class="pos">${esc(frame.pos)}</span> ${hop("next", frame.next, "→")}</nav>`,
   ].join("\n");
 }

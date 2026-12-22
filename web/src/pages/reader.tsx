@@ -42,6 +42,12 @@ function escapeHtml(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
+/** Reader fragments usually carry their own h1; the few front-matter pages do not. */
+function withHeading(html: string, title: string): string {
+  if (/<h1[\s>]/i.test(html)) return html;
+  return `<h1 class="sr-only">${escapeHtml(title)}</h1>${html}`;
+}
+
 function paintMarks(route: string, root: HTMLElement): void {
   const paras = new Set(bookmarksFor(route).map((mark) => mark.para));
   root.querySelectorAll<HTMLElement>("[data-i]").forEach((el) => {
@@ -230,12 +236,13 @@ export function Reader(props: { view: ReaderView }) {
       html = await htmlPromise;
     } catch (err) {
       if (job !== token) return;
-      el.innerHTML = `<p class="err">${escapeHtml((err as Error).message)}</p>`;
+      const title = displayTitle(view.node) || view.node.title;
+      el.innerHTML = `<h1 class="sr-only">${escapeHtml(title)}</h1><p class="err">${escapeHtml((err as Error).message)}</p>`;
       setSession(null);
       return;
     }
     if (job !== token) return;
-    el.innerHTML = html;
+    el.innerHTML = withHeading(html, displayTitle(view.node) || view.node.title);
     el.dataset.live = "1";
     indexNodes(root);
     const saved = takePlace(view.node.route) ?? placeFor(view.node.route);

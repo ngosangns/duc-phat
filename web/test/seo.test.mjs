@@ -54,6 +54,25 @@ test("volume pages and the home page are prerendered with a canonical", () => {
   assert.match(home, /<h1>Thư viện Kinh điển Nam Tông<\/h1>/);
 });
 
+test("every prerendered HTML page has exactly one h1", () => {
+  let checked = 0;
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const p = join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (!["assets", "data"].includes(entry.name)) walk(p);
+      } else if (p.endsWith(".html")) {
+        const html = readFileSync(p, "utf8");
+        const count = (html.match(/<h1[\s>]/gi) ?? []).length;
+        assert.equal(count, 1, `${p}: ${count} h1 elements`);
+        checked++;
+      }
+    }
+  };
+  walk(dist);
+  assert.ok(checked > 10000, `${checked} pages`);
+});
+
 test("robots.txt is plain text and names the sitemap", () => {
   const robots = readFileSync(join(dist, "robots.txt"), "utf8");
   assert.match(robots, /^User-agent: \*$/m);

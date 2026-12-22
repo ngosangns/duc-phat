@@ -7,9 +7,12 @@ export function Missing() {
   return (
     <>
       <TopBar brand={app.catalog.title} sub="" />
-      <p class="err">
-        Không tìm thấy mục này. <AppLink href="/">Về kệ sách</AppLink>.
-      </p>
+      <main class="wrap">
+        <h1 class="sr-only">Không tìm thấy mục này</h1>
+        <p class="err">
+          Không tìm thấy mục này. <AppLink href="/">Về kệ sách</AppLink>.
+        </p>
+      </main>
     </>
   );
 }

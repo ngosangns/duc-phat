@@ -1,9 +1,45 @@
-import { createEffect, onCleanup } from "solid-js";
+import { createEffect, createSignal, onCleanup, onMount } from "solid-js";
 import { useLocation } from "@solidjs/router";
 import { useApp } from "../app-state";
 
 const COMMENTS_ORIGIN = "https://comments.sang.id.vn";
 const SLOT_ID = "phat-comments";
+const REPO = "ngosangns/phat.gnas.dev-comments";
+const REPO_ID = "R_kgDOU5D_UA";
+const CATEGORY = "Announcements";
+const CATEGORY_ID = "DIC_kwDOU5D_UM4DG5Et";
+
+type CommentPage = {
+  repo: string;
+  repoId: string;
+  category: string;
+  categoryId: string;
+  origin: string;
+  backLink: string;
+  term: string;
+  strict: boolean;
+  description: string;
+};
+
+type CommentAppearance = {
+  theme: string;
+  lang: string;
+  reactionsEnabled: boolean;
+  inputPosition: "top" | "bottom";
+};
+
+type MountedComments = {
+  updateAppearance(appearance: Partial<CommentAppearance>): void;
+  replacePage(page: CommentPage): void;
+  dispose(): void;
+};
+
+type CommentsModule = {
+  mountComments(
+    target: HTMLElement,
+    options: { service: string; page: CommentPage; appearance: CommentAppearance },
+  ): MountedComments;
+};
 
 function giscusTheme(theme: string): string {
   if (theme === "night") return "dark";
@@ -11,120 +47,116 @@ function giscusTheme(theme: string): string {
   return "light";
 }
 
+/** Same pathname mapping the iframe used, so existing discussion threads stay attached. */
+function termOf(pathname: string): string {
+  return pathname.length < 2 ? "index" : pathname.slice(1).replace(/\.\w+$/, "");
+}
+
+function pageUrl(): string {
+  const url = new URL(window.location.href);
+  url.searchParams.delete("giscus");
+  url.hash = "";
+  return url.toString();
+}
+
+function pageDescription(): string {
+  return (document.querySelector<HTMLMetaElement>('meta[name="description"]')?.content ?? "")
+    .replace(/\s+/g, " ")
+    .slice(0, 2000);
+}
+
+function pageFor(pathname: string): CommentPage {
+  const url = pageUrl();
+  return {
+    repo: REPO,
+    repoId: REPO_ID,
+    category: CATEGORY,
+    categoryId: CATEGORY_ID,
+    origin: url,
+    backLink: url,
+    term: termOf(pathname),
+    strict: true,
+    description: pageDescription(),
+  };
+}
+
+let modulePromise: Promise<CommentsModule> | undefined;
+
+function loadComments(): Promise<CommentsModule> {
+  if (!modulePromise) {
+    modulePromise = import(/* @vite-ignore */ `${COMMENTS_ORIGIN}/native.js`) as Promise<CommentsModule>;
+    modulePromise.catch(() => {
+      modulePromise = undefined;
+    });
+  }
+  return modulePromise;
+}
+
+function ensureStyles(): void {
+  if (document.querySelector(`link[data-comments-style="${COMMENTS_ORIGIN}"]`)) return;
+  const link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = `${COMMENTS_ORIGIN}/native.css`;
+  link.dataset.commentsStyle = COMMENTS_ORIGIN;
+  document.head.append(link);
+}
+
 /**
- * Same stack as sang.id.vn (giscusflare @ comments.sang.id.vn), but discussions live in
- * ngosangns/phat.gnas.dev-comments. Pathname mapping → one thread per sutta/page.
+ * Native giscusflare rendering (comments.sang.id.vn), not the iframe embed.
+ * Cloudflare injects its RUM beacon into HTML widget responses served from
+ * sang.id.vn, and the widget's own CSP blocks that script. Rendering natively
+ * removes the iframe document and its CSP from the page.
  */
 export function Comments() {
   const location = useLocation();
   const app = useApp();
-  let release: (() => void) | undefined;
-  let returnToComments = window.location.hash.startsWith("#gw-auth=");
+  const [comments, setComments] = createSignal<CommentsModule | null>(null);
+  let slot!: HTMLDivElement;
+  let mounted: MountedComments | undefined;
+  let mountedPath = "";
+
+  onMount(() => {
+    let alive = true;
+    void loadComments()
+      .then((mod) => {
+        if (alive) setComments(() => mod);
+      })
+      .catch(() => {
+        if (alive) slot.textContent = "Không tải được bình luận.";
+      });
+    onCleanup(() => {
+      alive = false;
+      mounted?.dispose();
+      mounted = undefined;
+    });
+  });
 
   createEffect(() => {
-    const pageKey = location.pathname;
+    const mod = comments();
+    const pathname = location.pathname;
     const theme = giscusTheme(app.settings().theme);
-    const slot = document.getElementById(SLOT_ID) as
-      | (HTMLElement & { __gwCleanup?: () => void })
-      | null;
-    if (!slot) return;
-
-    if (
-      slot.dataset.gwPage === pageKey &&
-      slot.dataset.gwTheme === theme &&
-      slot.querySelector("iframe.giscus-frame, script[data-repo]")
-    ) {
+    if (!mod || !slot) return;
+    if (!mounted) {
+      ensureStyles();
+      mounted = mod.mountComments(slot, {
+        service: COMMENTS_ORIGIN,
+        page: pageFor(pathname),
+        appearance: { theme, lang: "vi", reactionsEnabled: true, inputPosition: "bottom" },
+      });
+      mountedPath = pathname;
       return;
     }
-
-    release?.();
-    release = undefined;
-    slot.dataset.gwPage = pageKey;
-    slot.dataset.gwTheme = theme;
-    slot.replaceChildren();
-
-    const script = document.createElement("script");
-    script.src = `${COMMENTS_ORIGIN}/client.js`;
-    script.async = true;
-    script.crossOrigin = "anonymous";
-    script.dataset.repo = "ngosangns/phat.gnas.dev-comments";
-    script.dataset.repoId = "R_kgDOU5D_UA";
-    script.dataset.category = "Announcements";
-    script.dataset.categoryId = "DIC_kwDOU5D_UM4DG5Et";
-    script.dataset.mapping = "pathname";
-    script.dataset.strict = "1";
-    script.dataset.reactionsEnabled = "1";
-    script.dataset.inputPosition = "bottom";
-    script.dataset.theme = theme;
-    script.dataset.lang = "vi";
-    script.dataset.loading = "lazy";
-    script.dataset.container = SLOT_ID;
-
-    script.addEventListener("load", () => {
-      const cleanup = slot.__gwCleanup;
-      release = () => {
-        cleanup?.();
-        if (slot.__gwCleanup === cleanup) slot.__gwCleanup = undefined;
-      };
-      if (!returnToComments) return;
-      returnToComments = false;
-      const pinComments = () => {
-        const section = document.getElementById("comments");
-        if (!section) return;
-        if (!window.location.hash || window.location.hash.startsWith("#gw-auth=")) {
-          history.replaceState(null, "", `${pageKey}${window.location.search}#comments`);
-        }
-        const root = document.documentElement;
-        const top = Math.max(
-          0,
-          Math.min(
-            root.scrollHeight - window.innerHeight,
-            window.scrollY + section.getBoundingClientRect().top - 16,
-          ),
-        );
-        window.scrollTo({ top, behavior: "instant" as ScrollBehavior });
-      };
-      pinComments();
-      if (document.readyState !== "complete") {
-        window.addEventListener("load", pinComments, { once: true });
-      }
-      const timers = [1200, 4000].map((delay) => window.setTimeout(pinComments, delay));
-      const layout = new ResizeObserver(() => {
-        const section = document.getElementById("comments");
-        if (!section || section.getBoundingClientRect().top <= 48) return;
-        pinComments();
-      });
-      layout.observe(document.body);
-      const stopLayout = () => {
-        layout.disconnect();
-        for (const timer of timers) window.clearTimeout(timer);
-      };
-      window.addEventListener("pointerdown", stopLayout, { once: true, capture: true });
-      window.addEventListener("wheel", stopLayout, { once: true, passive: true });
-      window.addEventListener("keydown", stopLayout, { once: true });
-      window.setTimeout(stopLayout, 8000);
-      const onRendered = (event: MessageEvent) => {
-        if (event.origin !== COMMENTS_ORIGIN) return;
-        const data = event.data?.giscus;
-        if (!data || typeof data !== "object" || !("rendered" in data)) return;
-        window.removeEventListener("message", onRendered);
-        pinComments();
-      };
-      window.addEventListener("message", onRendered);
-    });
-
-    slot.appendChild(script);
-
-    onCleanup(() => {
-      release?.();
-      release = undefined;
-    });
+    if (mountedPath !== pathname) {
+      mounted.replacePage(pageFor(pathname));
+      mountedPath = pathname;
+    }
+    mounted.updateAppearance({ theme });
   });
 
   return (
     <section id="comments" class="comments" aria-labelledby="comments-heading">
       <h2 id="comments-heading">Bình luận</h2>
-      <div id={SLOT_ID} />
+      <div id={SLOT_ID} ref={slot} />
     </section>
   );
 }

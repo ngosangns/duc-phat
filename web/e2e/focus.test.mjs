@@ -332,3 +332,82 @@ test("mobile drawer moves focus to the drawer button after keyboard navigation c
     await page.close();
   }
 });
+
+test("home keeps one h1 after hydration and cover links name their visible text", async () => {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  try {
+    await page.goto(base + "/", { waitUntil: "domcontentloaded" });
+    await page.waitForSelector("a.cover");
+    const state = await page.evaluate(() => ({
+      h1: [...document.querySelectorAll("h1")].map((el) => el.textContent.trim()),
+      covers: [...document.querySelectorAll("a.cover")].map((el) => ({
+        label: el.getAttribute("aria-label"),
+        visible: [...el.querySelectorAll(".cover-pali, .cover-title, .cover-meta")]
+          .map((part) => part.textContent.replace(/\s+/g, " ").trim())
+          .filter(Boolean),
+      })),
+    }));
+    assert.equal(state.h1.length, 1);
+    assert.equal(state.h1[0], "Thư viện Kinh điển Nam Tông");
+    assert.equal(state.covers.length, 6);
+    for (const cover of state.covers) {
+      assert.equal(cover.label, null, "cover links must take their name from visible text");
+      assert.ok(cover.visible.length >= 2, "cover shows the volume title and count");
+    }
+  } finally {
+    await page.close();
+  }
+});
+
+test("reader pages without a fragment h1 keep exactly one h1 after hydration", async () => {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  try {
+    await page.goto(base + "/new/dn/mahavagga/mo-dau", { waitUntil: "domcontentloaded" });
+    await page.waitForSelector('#sutta[role="tabpanel"]');
+    await page.waitForFunction(() => document.querySelector(".sutta-body")?.dataset.live === "1");
+    const h1 = await page.evaluate(() =>
+      [...document.querySelectorAll("h1")].map((el) => el.textContent.trim()),
+    );
+    assert.deepEqual(h1, ["Mở đầu"]);
+  } finally {
+    await page.close();
+  }
+});
+
+test("comments mount the native giscusflare module instead of an iframe", async () => {
+  const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  try {
+    await page.route("https://comments.sang.id.vn/native.css", (route) =>
+      route.fulfill({ status: 200, contentType: "text/css", body: "" }),
+    );
+    await page.route("https://comments.sang.id.vn/native.js", (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: "text/javascript",
+        body: `export function mountComments(target, options) {
+          window.__comments = { service: options.service, page: options.page, appearance: options.appearance };
+          target.textContent = "native comments";
+          return { updateAppearance(next) { window.__comments.appearance = { ...window.__comments.appearance, ...next }; }, replacePage(next) { window.__comments.page = next; }, dispose() {} };
+        }`,
+      }),
+    );
+    await page.goto(base + DN1_NOTE_PALI, { waitUntil: "domcontentloaded" });
+    await page.waitForFunction(() => window.__comments && window.__comments.page);
+    const state = await page.evaluate(() => ({
+      comments: window.__comments,
+      slot: document.getElementById("phat-comments")?.textContent,
+      iframe: Boolean(document.querySelector("iframe.giscus-frame")),
+      loader: Boolean(document.querySelector('script[data-repo]')),
+    }));
+    assert.equal(state.comments.service, "https://comments.sang.id.vn");
+    assert.equal(state.comments.page.repo, "ngosangns/phat.gnas.dev-comments");
+    assert.equal(state.comments.page.term, "note/pali/dn/silakkhandhavagga/1");
+    assert.equal(state.comments.page.strict, true);
+    assert.equal(state.comments.page.origin, `${base}${DN1_NOTE_PALI}`);
+    assert.equal(state.slot, "native comments");
+    assert.equal(state.iframe, false);
+    assert.equal(state.loader, false);
+  } finally {
+    await page.close();
+  }
+});

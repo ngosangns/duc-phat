@@ -4,7 +4,7 @@ import { useApp } from "../app-state";
 import { pathOf } from "../paths";
 import { armPlace } from "../session";
 import { loadBookmarks, mostRecent, placeLabel, removeBookmark, type Place } from "../store";
-import type { CatNode, Collection } from "../types";
+import type { CatNode } from "../types";
 import { AppLink } from "../components/link";
 
 function finePointer(): boolean {
@@ -30,18 +30,19 @@ function untilt(event: PointerEvent): void {
   el.style.removeProperty("--tilt-y");
 }
 
-function Cover(props: { col: Collection; vol: CatNode }) {
+function Cover(props: { vol: CatNode }) {
   return (
     <AppLink
       class="cover"
       href={pathOf(props.vol.route)}
-      aria-label={props.vol.title}
       onPointerMove={tilt}
       onPointerLeave={untilt}
     >
       <span class="cover-spine" />
       <span class="cover-body">
-        <span class="cover-pali">{props.vol.pali ?? props.col.title}</span>
+        <Show when={props.vol.pali}>
+          <span class="cover-pali">{props.vol.pali}</span>
+        </Show>
         <span class="cover-title">{props.vol.title}</span>
         <span class="cover-meta">{countLeaves(props.vol)} mục</span>
       </span>
@@ -80,6 +81,7 @@ export function Shelf() {
   const cols = app.catalog.collections.filter((col) => col.id === "new");
   return (
     <main class="wrap">
+      <h1 class="sr-only">{app.catalog.title}</h1>
       <Show when={recent()}>{(place) => <Continue place={place()} />}</Show>
       <Show when={marks().length > 0}>
         <section class="marks-shelf">
@@ -117,7 +119,7 @@ export function Shelf() {
           <section class={`shelf col-${col.id}`} id={`shelf-${col.id}`}>
             <div class="shelf-bay">
               <div class="shelf-plank">
-                <For each={col.volumes}>{(vol) => <Cover col={col} vol={vol} />}</For>
+                <For each={col.volumes}>{(vol) => <Cover vol={vol} />}</For>
               </div>
             </div>
           </section>
