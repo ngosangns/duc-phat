@@ -41888,7 +41888,7 @@ không vừa đủ cho các người khác.
   lệ, làm cho phấn khởi, làm cho hoan hỷ các đồng Phạm hạnh.
 
 Thành tựu hai pháp này, này các Tỷ-kheo, Tỷ-kheo lả vừa đủ cho các người
-khác, không vừa đủ cho tự mình,.
+khác, không vừa đủ cho tự mình.
 
 \(63) Pháp Lược Thuyết
 
