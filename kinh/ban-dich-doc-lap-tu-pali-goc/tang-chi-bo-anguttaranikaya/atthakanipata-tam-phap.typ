@@ -240,7 +240,7 @@ Này các thầy, nếu Nanda không hộ trì các căn, không biết lượng
 
 #super[1] Một thời Thế Tôn trú ở Chiêm-bà (Campā), trên bờ hồ sen Già-già liên-trì (Gaggarā). Lúc bấy giờ các Tỷ-kheo cử tội một Tỷ-kheo về một tội. Tỷ-kheo ấy, khi bị các Tỷ-kheo cử tội, trả lời chuyện này bằng chuyện khác, kéo câu chuyện ra ngoài, lộ sự giận dữ, sân hận, bất mãn. Rồi Thế Tôn gọi các Tỷ-kheo:
 
-"Này các thầy, hãy đãi bỏ người ấy. Này các thầy, hãy đãi bỏ người ấy. Người ấy cần phải được loại ra. Các thầy được gì từ kẻ con nhà người, chỉ có vẻ thanh tịnh?
+"Này các thầy, hãy trục xuất người ấy. Này các thầy, hãy trục xuất người ấy. Người ấy cần phải được loại ra. Các thầy được gì từ kẻ con nhà người, chỉ có vẻ thanh tịnh?
 
 Ở đây, này các thầy, có người đi tới, đi lui, nhìn trước, nhìn quanh, co tay, duỗi tay, mang y tăng-già-lê, bát, y, cũng giống hệt các Tỷ-kheo hiền thiện khác — cho đến khi các Tỷ-kheo chưa thấy tội của người ấy. Khi các Tỷ-kheo thấy tội của người ấy, họ biết: 'Đây là kẻ làm hỏng Sa-môn, là vỏ lép Sa-môn, là vỏ trấu Sa-môn.' Biết vậy, họ trục xuất người ấy ra ngoài. Vì sao? Đừng để người ấy làm hỏng các Tỷ-kheo hiền thiện khác.
 
@@ -267,12 +267,12 @@ biết đúng như thật về người ấy, \
 hết thảy hãy đồng tâm, \
 hãy loại trừ người ấy.
 
-Hãy đãi bỏ vỏ trấu, \
+Hãy trục xuất vỏ trấu, \
 hãy gạt đi rác rưởi; \
 rồi hãy thổi đi những vỏ lúa lép, \
 những kẻ không phải Sa-môn mà tự cho là Sa-môn.
 
-Đãi bỏ những kẻ ác dục, \
+Trục xuất những kẻ ác dục, \
 ác hạnh, ác hành xứ; \
 hãy sống chung kẻ trong sạch với kẻ trong sạch, \
 có chánh niệm; \
@@ -517,11 +517,11 @@ Tỷ-kheo như vậy \
 
 === AN 8.17. Trói Buộc (1) (Paṭhamabandhanasuttaṃ)
 
-#super[1] "Này các thầy, người nữ trói buộc người nam bằng tám cách. Tám cách nào? Này các thầy, người nữ trói buộc người nam bằng khóc; người nữ trói buộc người nam bằng cười; người nữ trói buộc người nam bằng lời nói; người nữ trói buộc người nam bằng dáng vẻ; người nữ trói buộc người nam bằng lễ vật; người nữ trói buộc người nam bằng hương; người nữ trói buộc người nam bằng vị; người nữ trói buộc người nam bằng xúc. Này các thầy, người nữ trói buộc người nam bằng tám cách ấy. Này các thầy, những chúng sanh bị trói chặt chính là những chúng sanh bị trói bằng xúc."
+#super[1] "Này các thầy, người nữ trói buộc người nam bằng tám cách. Tám cách nào? Này các thầy, người nữ trói buộc người nam bằng khóc; người nữ trói buộc người nam bằng cười; người nữ trói buộc người nam bằng lời nói; người nữ trói buộc người nam bằng dáng vẻ; người nữ trói buộc người nam bằng hoa rừng; người nữ trói buộc người nam bằng hương; người nữ trói buộc người nam bằng vị; người nữ trói buộc người nam bằng xúc. Này các thầy, người nữ trói buộc người nam bằng tám cách ấy. Này các thầy, những chúng sanh bị trói chặt chính là những chúng sanh bị trói bằng xúc."
 
 === AN 8.18. Trói Buộc (2) (Dutiyabandhanasuttaṃ)
 
-#super[1] "Này các thầy, người nam trói buộc người nữ bằng tám cách. Tám cách nào? Này các thầy, người nam trói buộc người nữ bằng khóc; người nam trói buộc người nữ bằng cười; người nam trói buộc người nữ bằng lời nói; người nam trói buộc người nữ bằng dáng vẻ; người nam trói buộc người nữ bằng lễ vật; người nam trói buộc người nữ bằng hương; người nam trói buộc người nữ bằng vị; người nam trói buộc người nữ bằng xúc. Này các thầy, người nam trói buộc người nữ bằng tám cách ấy. Này các thầy, những chúng sanh bị trói chặt chính là những chúng sanh bị trói bằng xúc."
+#super[1] "Này các thầy, người nam trói buộc người nữ bằng tám cách. Tám cách nào? Này các thầy, người nam trói buộc người nữ bằng khóc; người nam trói buộc người nữ bằng cười; người nam trói buộc người nữ bằng lời nói; người nam trói buộc người nữ bằng dáng vẻ; người nam trói buộc người nữ bằng hoa rừng; người nam trói buộc người nữ bằng hương; người nam trói buộc người nữ bằng vị; người nam trói buộc người nữ bằng xúc. Này các thầy, người nam trói buộc người nữ bằng tám cách ấy. Này các thầy, những chúng sanh bị trói chặt chính là những chúng sanh bị trói bằng xúc."
 
 === AN 8.19. Ba-ha-la-đa (Pahārādasuttaṃ)
 
@@ -737,11 +737,11 @@ Rồi Tỷ-kheo ấy nhận đồ ăn khất thực tại nhà Hatthaka người
 
 #super[1] Một thời Thế Tôn trú ở A-la-bi (Āḷavī), tại đền A-ca-la-viên (Aggāḷava). Rồi Hatthaka người Āḷavī, với khoảng năm trăm cận sự nam vây quanh, đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Thế Tôn nói với Hatthaka người Āḷavī đang ngồi một bên:
 
-"Này Hatthaka, hội chúng của ông thật lớn. Này Hatthaka, ông nhiếp phục hội chúng lớn này bằng cách nào?"
+"Này Hatthaka, hội chúng của ông thật lớn. Này Hatthaka, ông thu nhiếp hội chúng lớn này bằng cách nào?"
 
-"Bạch Thế Tôn, bốn nhiếp sự đã được Thế Tôn thuyết, con nhiếp phục hội chúng lớn này bằng bốn nhiếp sự ấy. Bạch Thế Tôn, ai con biết 'người này cần nhiếp bằng bố thí', con nhiếp người ấy bằng bố thí; ai con biết 'người này cần nhiếp bằng ái ngữ', con nhiếp người ấy bằng ái ngữ; ai con biết 'người này cần nhiếp bằng lợi hành', con nhiếp người ấy bằng lợi hành; ai con biết 'người này cần nhiếp bằng đồng sự', con nhiếp người ấy bằng đồng sự. Bạch Thế Tôn, trong nhà con có của cải. Người nghèo thì người ta không nghĩ cần nghe như vậy."
+"Bạch Thế Tôn, bốn nhiếp sự đã được Thế Tôn thuyết, con thu nhiếp hội chúng lớn này bằng bốn nhiếp sự ấy. Bạch Thế Tôn, ai con biết 'người này cần thu nhiếp bằng bố thí', con thu nhiếp người ấy bằng bố thí; ai con biết 'người này cần thu nhiếp bằng ái ngữ', con thu nhiếp người ấy bằng ái ngữ; ai con biết 'người này cần thu nhiếp bằng lợi hành', con thu nhiếp người ấy bằng lợi hành; ai con biết 'người này cần thu nhiếp bằng đồng sự', con thu nhiếp người ấy bằng đồng sự. Bạch Thế Tôn, trong nhà con có của cải. Người nghèo thì người ta không nghĩ cần nghe như vậy."
 
-"Lành thay, lành thay, này Hatthaka! Này Hatthaka, đó là cách đúng đắn để nhiếp phục hội chúng lớn. Này Hatthaka, phàm ai trong quá khứ đã nhiếp phục hội chúng lớn, tất cả đều nhiếp phục hội chúng lớn bằng chính bốn nhiếp sự ấy. Phàm ai trong tương lai sẽ nhiếp phục hội chúng lớn, tất cả sẽ nhiếp phục hội chúng lớn bằng chính bốn nhiếp sự ấy. Phàm ai hiện tại đang nhiếp phục hội chúng lớn, tất cả đang nhiếp phục hội chúng lớn bằng chính bốn nhiếp sự ấy."
+"Lành thay, lành thay, này Hatthaka! Này Hatthaka, đó là cách đúng đắn để thu nhiếp hội chúng lớn. Này Hatthaka, phàm ai trong quá khứ đã thu nhiếp hội chúng lớn, tất cả đều thu nhiếp hội chúng lớn bằng chính bốn nhiếp sự ấy. Phàm ai trong tương lai sẽ thu nhiếp hội chúng lớn, tất cả sẽ thu nhiếp hội chúng lớn bằng chính bốn nhiếp sự ấy. Phàm ai hiện tại đang thu nhiếp hội chúng lớn, tất cả đang thu nhiếp hội chúng lớn bằng chính bốn nhiếp sự ấy."
 
 Rồi Hatthaka người Āḷavī, được Thế Tôn thuyết pháp thoại chỉ bày, khuyến khích, làm cho phấn chấn, làm cho hoan hỷ, từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân phía phải hướng về Ngài, rồi ra đi.
 
@@ -1419,7 +1419,7 @@ bậc trí cúng dường \
 tất cả những vị đáng kính của chồng. \
 
 Dậy sớm, không biếng nhác, \
-nhiếp phục người nhà; \
+thu nhiếp người nhà; \
 làm điều chồng ưa thích, \
 gìn giữ của đã tích. \
 
@@ -1463,7 +1463,7 @@ bậc trí cúng dường \
 tất cả những vị đáng kính của chồng. \
 
 Dậy sớm, không biếng nhác, \
-nhiếp phục người nhà; \
+thu nhiếp người nhà; \
 làm điều chồng ưa thích, \
 gìn giữ của đã tích. \
 
@@ -1507,7 +1507,7 @@ bậc trí cúng dường \
 tất cả những vị đáng kính của chồng. \
 
 Dậy sớm, không biếng nhác, \
-nhiếp phục người nhà; \
+thu nhiếp người nhà; \
 làm điều chồng ưa thích, \
 gìn giữ của đã tích. \
 
@@ -1520,11 +1520,11 @@ sẽ sinh đến chư thiên \
 
 #super[1] Một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Đông Viên (Pubbārāma), lầu của mẹ Di-già-la (Migāra). Rồi Tỳ-xá-khư (Visākhā), mẹ của Migāra, đi đến Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên. Thế Tôn nói với Visākhā, mẹ của Migāra, đang ngồi một bên:
 
-"Này Visākhā, người nữ thành tựu bốn pháp thì đang thực hành sự chiến thắng đời này, đời này của nàng được nắm chắc. Bốn pháp nào? Ở đây, này Visākhā, người nữ khéo sắp đặt công việc, nhiếp phục người nhà, làm điều chồng ưa thích, gìn giữ của đã tích.
+"Này Visākhā, người nữ thành tựu bốn pháp thì đang thực hành sự chiến thắng đời này, đời này của nàng được nắm chắc. Bốn pháp nào? Ở đây, này Visākhā, người nữ khéo sắp đặt công việc, thu nhiếp người nhà, làm điều chồng ưa thích, gìn giữ của đã tích.
 
 Này Visākhā, thế nào là người nữ khéo sắp đặt công việc? Ở đây, này Visākhā, những công việc trong nhà của chồng — len hay bông — ở đó nàng khéo léo, không biếng nhác, thành tựu sự suy xét phương tiện, đủ sức làm, đủ sức sắp đặt. Này Visākhā, như vậy là người nữ khéo sắp đặt công việc.
 
-Này Visākhā, thế nào là người nữ nhiếp phục người nhà? Ở đây, này Visākhā, những người trong nhà của chồng — tôi tớ, sứ giả, người làm — nàng biết việc đã làm là đã làm, việc chưa làm là chưa làm, biết sức khỏe kẻ bệnh, chia phần đồ ăn cứng đồ ăn mềm cho họ. Này Visākhā, như vậy là người nữ nhiếp phục người nhà.
+Này Visākhā, thế nào là người nữ thu nhiếp người nhà? Ở đây, này Visākhā, những người trong nhà của chồng — tôi tớ, sứ giả, người làm — nàng biết việc đã làm là đã làm, việc chưa làm là chưa làm, biết sức khỏe kẻ bệnh, chia phần đồ ăn cứng đồ ăn mềm cho họ. Này Visākhā, như vậy là người nữ thu nhiếp người nhà.
 
 Này Visākhā, thế nào là người nữ làm điều chồng ưa thích? Ở đây, này Visākhā, người nữ không làm điều được kể là không ưa thích đối với chồng, dù vì lý do mạng sống. Này Visākhā, như vậy là người nữ làm điều chồng ưa thích.
 
@@ -1545,7 +1545,7 @@ Này Visākhā, thế nào là người nữ đầy đủ tuệ? Ở đây, này
 Này Visākhā, người nữ thành tựu bốn pháp này thì đang thực hành sự chiến thắng đời sau, đời sau được nắm chắc."
 
 Khéo sắp đặt công việc, \
-nhiếp phục người nhà; \
+thu nhiếp người nhà; \
 làm điều chồng ưa thích, \
 gìn giữ của đã tích. \
 
@@ -1565,11 +1565,11 @@ sinh vào thiên giới khả ái. \
 
 === AN 8.50. Đời Này (2) (Dutiyaidhalokikasuttaṃ)
 
-#super[1] "Này các thầy, người nữ thành tựu bốn pháp thì đang thực hành sự chiến thắng đời này, đời này của nàng được nắm chắc. Bốn pháp nào? Ở đây, này các thầy, người nữ khéo sắp đặt công việc, nhiếp phục người nhà, làm điều chồng ưa thích, gìn giữ của đã tích.
+#super[1] "Này các thầy, người nữ thành tựu bốn pháp thì đang thực hành sự chiến thắng đời này, đời này của nàng được nắm chắc. Bốn pháp nào? Ở đây, này các thầy, người nữ khéo sắp đặt công việc, thu nhiếp người nhà, làm điều chồng ưa thích, gìn giữ của đã tích.
 
 Này các thầy, thế nào là người nữ khéo sắp đặt công việc? Ở đây, này các thầy, những công việc trong nhà của chồng — len hay bông — ở đó nàng khéo léo, không biếng nhác, thành tựu sự suy xét phương tiện, đủ sức làm, đủ sức sắp đặt. Này các thầy, như vậy là người nữ khéo sắp đặt công việc.
 
-Này các thầy, thế nào là người nữ nhiếp phục người nhà? Ở đây, này các thầy, những người trong nhà của chồng — tôi tớ, sứ giả, người làm — nàng biết việc đã làm là đã làm, việc chưa làm là chưa làm, biết sức khỏe kẻ bệnh, chia phần đồ ăn cứng đồ ăn mềm cho họ. Này các thầy, như vậy là người nữ nhiếp phục người nhà.
+Này các thầy, thế nào là người nữ thu nhiếp người nhà? Ở đây, này các thầy, những người trong nhà của chồng — tôi tớ, sứ giả, người làm — nàng biết việc đã làm là đã làm, việc chưa làm là chưa làm, biết sức khỏe kẻ bệnh, chia phần đồ ăn cứng đồ ăn mềm cho họ. Này các thầy, như vậy là người nữ thu nhiếp người nhà.
 
 Này các thầy, thế nào là người nữ làm điều chồng ưa thích? Ở đây, này các thầy, người nữ không làm điều được kể là không ưa thích đối với chồng, dù vì lý do mạng sống. Này các thầy, như vậy là người nữ làm điều chồng ưa thích.
 
@@ -1590,7 +1590,7 @@ Này các thầy, thế nào là người nữ đầy đủ tuệ? Ở đây, n�
 Này các thầy, người nữ thành tựu bốn pháp này thì đang thực hành sự chiến thắng đời sau, đời sau được nắm chắc."
 
 Khéo sắp đặt công việc, \
-nhiếp phục người nhà; \
+thu nhiếp người nhà; \
 làm điều chồng ưa thích, \
 gìn giữ của đã tích. \
 

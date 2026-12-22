@@ -146,7 +146,7 @@ Này các hiền giả, đó là năm lợi ích của việc nghe pháp đúng 
 
 === AN 9.5. Sức Mạnh (Balasuttaṃ)
 
-#super[1] "Này các thầy, có bốn sức mạnh này. Bốn sức mạnh nào? Sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh nhiếp phục.
+#super[1] "Này các thầy, có bốn sức mạnh này. Bốn sức mạnh nào? Sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh thu nhiếp.
 
 Này các thầy, thế nào là sức mạnh tuệ? Những pháp thiện được gọi là thiện, những pháp bất thiện được gọi là bất thiện, những pháp có tội được gọi là có tội, những pháp không tội được gọi là không tội, những pháp đen được gọi là đen, những pháp trắng được gọi là trắng, những pháp nên thân cận được gọi là nên thân cận, những pháp không nên thân cận được gọi là không nên thân cận, những pháp không xứng bậc Thánh được gọi là không xứng bậc Thánh, những pháp xứng bậc Thánh được gọi là xứng bậc Thánh — những pháp ấy được vị ấy thấy rõ bằng tuệ, được quán sát bằng tuệ. Này các thầy, đây gọi là sức mạnh tuệ.
 
@@ -154,21 +154,21 @@ Này các thầy, thế nào là sức mạnh tinh tấn? Những pháp bất th
 
 Này các thầy, thế nào là sức mạnh không lỗi? Ở đây, này các thầy, Thánh đệ tử thành tựu thân nghiệp không lỗi, thành tựu khẩu nghiệp không lỗi, thành tựu ý nghiệp không lỗi. Này các thầy, đây gọi là sức mạnh không lỗi.
 
-Này các thầy, thế nào là sức mạnh nhiếp phục? Này các thầy, có bốn nhiếp sự này: bố thí, ái ngữ, lợi hành, đồng sự. Này các thầy, tối thượng trong các bố thí là pháp thí. Này các thầy, tối thượng trong các ái ngữ là thuyết pháp lại nữa lại nữa cho người có nhu cầu, lắng tai nghe. Này các thầy, tối thượng trong các lợi hành là khuyến khích, an trú, đặt để người không có tín vào sự thành tựu tín; người phá giới vào sự thành tựu giới; người xan tham vào sự thành tựu bố thí; người ác tuệ vào sự thành tựu tuệ. Này các thầy, tối thượng trong các đồng sự là vị Dự lưu đồng sự với vị Dự lưu, vị Nhất lai đồng sự với vị Nhất lai, vị Bất lai đồng sự với vị Bất lai, vị A-la-hán đồng sự với vị A-la-hán. Này các thầy, đây gọi là sức mạnh nhiếp phục.
+Này các thầy, thế nào là sức mạnh thu nhiếp? Này các thầy, có bốn nhiếp sự này: bố thí, ái ngữ, lợi hành, đồng sự. Này các thầy, tối thượng trong các bố thí là pháp thí. Này các thầy, tối thượng trong các ái ngữ là thuyết pháp lại nữa lại nữa cho người có nhu cầu, lắng tai nghe. Này các thầy, tối thượng trong các lợi hành là khuyến khích, an trú, đặt để người không có tín vào sự thành tựu tín; người phá giới vào sự thành tựu giới; người xan tham vào sự thành tựu bố thí; người ác tuệ vào sự thành tựu tuệ. Này các thầy, tối thượng trong các đồng sự là vị Dự lưu đồng sự với vị Dự lưu, vị Nhất lai đồng sự với vị Nhất lai, vị Bất lai đồng sự với vị Bất lai, vị A-la-hán đồng sự với vị A-la-hán. Này các thầy, đây gọi là sức mạnh thu nhiếp.
 
 Này các thầy, đó là bốn sức mạnh.
 
 Này các thầy, Thánh đệ tử thành tựu bốn sức mạnh này thì vượt qua năm sự sợ hãi. Năm sự sợ hãi nào? Sợ mất sinh kế, sợ tiếng xấu, sợ rụt rè giữa hội chúng, sợ chết, sợ đọa xứ.
 
-Này các thầy, Thánh đệ tử ấy suy xét như vầy: 'Ta không sợ mất sinh kế. Vì sao ta phải sợ mất sinh kế? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh nhiếp phục. Kẻ ác tuệ mới sợ mất sinh kế. Kẻ biếng nhác mới sợ mất sinh kế. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ mất sinh kế. Kẻ không nhiếp phục mới sợ mất sinh kế.
+Này các thầy, Thánh đệ tử ấy suy xét như vầy: 'Ta không sợ mất sinh kế. Vì sao ta phải sợ mất sinh kế? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh thu nhiếp. Kẻ ác tuệ mới sợ mất sinh kế. Kẻ biếng nhác mới sợ mất sinh kế. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ mất sinh kế. Kẻ không thu nhiếp người khác mới sợ mất sinh kế.
 
-Ta không sợ tiếng xấu. Vì sao ta phải sợ tiếng xấu? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh nhiếp phục. Kẻ ác tuệ mới sợ tiếng xấu. Kẻ biếng nhác mới sợ tiếng xấu. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ tiếng xấu. Kẻ không nhiếp phục mới sợ tiếng xấu.
+Ta không sợ tiếng xấu. Vì sao ta phải sợ tiếng xấu? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh thu nhiếp. Kẻ ác tuệ mới sợ tiếng xấu. Kẻ biếng nhác mới sợ tiếng xấu. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ tiếng xấu. Kẻ không thu nhiếp người khác mới sợ tiếng xấu.
 
-Ta không sợ rụt rè giữa hội chúng. Vì sao ta phải sợ rụt rè giữa hội chúng? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh nhiếp phục. Kẻ ác tuệ mới sợ rụt rè giữa hội chúng. Kẻ biếng nhác mới sợ rụt rè giữa hội chúng. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ rụt rè giữa hội chúng. Kẻ không nhiếp phục mới sợ rụt rè giữa hội chúng.
+Ta không sợ rụt rè giữa hội chúng. Vì sao ta phải sợ rụt rè giữa hội chúng? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh thu nhiếp. Kẻ ác tuệ mới sợ rụt rè giữa hội chúng. Kẻ biếng nhác mới sợ rụt rè giữa hội chúng. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ rụt rè giữa hội chúng. Kẻ không thu nhiếp người khác mới sợ rụt rè giữa hội chúng.
 
-Ta không sợ chết. Vì sao ta phải sợ chết? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh nhiếp phục. Kẻ ác tuệ mới sợ chết. Kẻ biếng nhác mới sợ chết. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ chết. Kẻ không nhiếp phục mới sợ chết.
+Ta không sợ chết. Vì sao ta phải sợ chết? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh thu nhiếp. Kẻ ác tuệ mới sợ chết. Kẻ biếng nhác mới sợ chết. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ chết. Kẻ không thu nhiếp người khác mới sợ chết.
 
-Ta không sợ đọa xứ. Vì sao ta phải sợ đọa xứ? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh nhiếp phục. Kẻ ác tuệ mới sợ đọa xứ. Kẻ biếng nhác mới sợ đọa xứ. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ đọa xứ. Kẻ không nhiếp phục mới sợ đọa xứ.'
+Ta không sợ đọa xứ. Vì sao ta phải sợ đọa xứ? Ta có bốn sức mạnh: sức mạnh tuệ, sức mạnh tinh tấn, sức mạnh không lỗi, sức mạnh thu nhiếp. Kẻ ác tuệ mới sợ đọa xứ. Kẻ biếng nhác mới sợ đọa xứ. Kẻ thân nghiệp, khẩu nghiệp, ý nghiệp có tội mới sợ đọa xứ. Kẻ không thu nhiếp người khác mới sợ đọa xứ.'
 
 Này các thầy, Thánh đệ tử thành tựu bốn sức mạnh này thì vượt qua năm sự sợ hãi ấy."
 

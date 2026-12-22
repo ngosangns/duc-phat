@@ -834,7 +834,7 @@ _Trạng thái: đã dịch 323/323 kinh/nhóm; đã trọn tập._
 
 === AN 1.251
 
-#super[1] "Này các thầy, vị hạng nhất về nhiếp phục hội chúng bằng bốn nhiếp pháp chính là Hatthaka ở A-la-bi (Āḷavī)."
+#super[1] "Này các thầy, vị hạng nhất về thu nhiếp hội chúng bằng bốn nhiếp pháp chính là Hatthaka ở A-la-bi (Āḷavī)."
 
 === AN 1.252
 

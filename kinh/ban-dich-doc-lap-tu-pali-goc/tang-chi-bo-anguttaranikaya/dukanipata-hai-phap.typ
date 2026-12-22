@@ -648,7 +648,7 @@ _Trạng thái: đã dịch 195/195 kinh/nhóm; đã trọn tập._
 
 === AN 2.148
 
-#super[1] "Này các thầy, có hai loại nhiếp phục này. Hai loại nào? Nhiếp phục bằng tài vật, và nhiếp phục bằng Pháp. Này các thầy, đó là hai loại nhiếp phục. Này các thầy, trong hai loại nhiếp phục ấy, nhiếp phục bằng Pháp là hạng nhất."
+#super[1] "Này các thầy, có hai loại thu nhiếp này. Hai loại nào? Thu nhiếp bằng tài vật, và thu nhiếp bằng Pháp. Này các thầy, đó là hai loại thu nhiếp. Này các thầy, trong hai loại thu nhiếp ấy, thu nhiếp bằng Pháp là hạng nhất."
 
 === AN 2.149
 
