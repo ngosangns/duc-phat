@@ -160,6 +160,32 @@ test('SN 2-5 content corrections stay in the built pages', async () => {
   assert.match(await text('Kinh 5.3.'), /dứt hẳn chuyện đàn ông/);
 });
 
+test('SN 6-11 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 6.4.'), /kẻ hầu cận của ngươi/);
+  assert.match(await text('Kinh 6.15.'), /không co rúm/);
+  assert.match(await text('Kinh 7.13.'), /mật mía/);
+  assert.match(await text('Kinh 7.10.'), /Đã sáu ngày nay không thấy chúng/);
+  assert.match(await text('Kinh 8.8.'), /một ngàn hai trăm năm mươi vị/);
+  assert.match(await text('Kinh 8.8.'), /bậc thứ bảy trong các ẩn sĩ/);
+  assert.match(await text('Kinh 9.9.'), /người dòng Vajjī đang tổ chức lễ hội suốt đêm/);
+  assert.match(await text('Kinh 10.8.'), /trăm cỗ xe ngựa la/);
+  assert.match(await text('Kinh 10.12.'), /sự bố thí/);
+  assert.match(await text('Kinh 11.16.'), /Đầy đủ tuệ, giới và định/);
+  assert.match(await text('Kinh 11.20.'), /Chính họ mới nên đảnh lễ Ngài/);
+  assert.match(await text('Kinh 11.23.'), /Như Sambara suốt trăm năm/);
+});
+
 test('partial overlap is not reported as a fully labelled canonical range', () => {
   const catalog = { collections: [{ id: 'new', volumes: [{ id: 'sn', children: [
     { title: 'Kinh 1.2. Hai', route: 'new/sn/a', path: 'a' },

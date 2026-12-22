@@ -4797,7 +4797,7 @@ Cung Kính.
   đang duỗi ra; cũng vậy, vị ấy biến mất ở Phạm thiên giới và hiện ra
   trước mặt Thế Tôn.
 
-#super[10] Rồi Phạm thiên Sahamapati đắp thượng y vào một bên vai, chấp tay hướng
+#super[10] Rồi Phạm thiên Sahampati đắp thượng y vào một bên vai, chấp tay hướng
   đến Thế Tôn và bạch Thế Tôn:
 
 #super[11] -- Như vậy là phải, bạch Thế Tôn! Như vậy là phải, bạch Thiện Thệ!
@@ -4979,7 +4979,7 @@ Hào quang Ngài sáng chói, An trú Phạm thiên giới.
 #super[7] Rồi Tôn giả Mahà Moggallàna ngồi kiết-già giữa hư không về phía đông,
   trên đầu vị Phạm thiên ấy, phía dưới Thế Tôn, toàn thân phun lửa.
 
-#super[8] Rồi Tôn giả Mahà Kasspa (Ðại Ca- diếp) khởi lên ý nghĩ: "Nay Thế Tôn
+#super[8] Rồi Tôn giả Mahà Kassapa (Ðại Ca-diếp) khởi lên ý nghĩ: "Nay Thế Tôn
   đang trú ở đâu?". Với thiên nhãn thanh tịnh siêu nhân, Mahà Kassapa
   thấy Thế Tôn đang ngồi kiết-già giữa hư không…,… thấy vậy như nhà lực
   sĩ…,… cũng vậy, biến mất ở Jetavana, hiện ra ở Phạm thiên giới ấy. Rồi
@@ -5217,7 +5217,7 @@ và Moggallàna thật là hòa ái.
 
 #super[8] Lần thứ ba, Thế Tôn bảo Tỷ-kheo Kokàlika:
 
--- … Sariputta và Moggallàna thật là hòa ái.
+-- … Sàriputta và Moggallàna thật là hòa ái.
 
 #super[9] Rồi Tỷ-kheo Kokàlika từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân bên
   phải hướng về Ngài, rồi ra đi.
@@ -5256,12 +5256,12 @@ Moggallàna.
 
 -- Này các Tỷ-kheo, hồi hôm, Phạm thiên Sahampati, khi đêm đã gần mãn,
 với dung sắc thù thắng, chói sáng toàn vùng Jetavana đi đến Ta; sau khi
-đến, đảnh lễ Ta rồi đứng một bên. Ðứng một bên, này các Tỷ kheo, Phạm
+đến, đảnh lễ Ta rồi đứng một bên. Ðứng một bên, này các Tỷ-kheo, Phạm
 thiên Sahampati bạch với Ta: ” Bạch Thế Tôn, Tỳ-kheo Kokàlika đã mệnh
 
 chung. Và bạch Thế Tôn, Tỷ-kheo Kokàlika sau khi mệnh chung đã sanh vào
 địa ngục Sen hồng với tâm thù hận đối với Tôn giả Sàriputta và
-Moggattàna”. Này các Tỷ-kheo, Phạm thiên Sahampati nói như vậy. Sau khi
+Moggallàna”. Này các Tỷ-kheo, Phạm thiên Sahampati nói như vậy. Sau khi
 nói xong, đảnh lễ Ta, thân phía hữu hướng về Ta, rồi biến mất tại chỗ.
 
 #super[16] Ðược nghe nói vậy, một Tỷ-kheo bạch Thế Tôn:
@@ -5285,7 +5285,7 @@ bao hột mè, nặng hai mươi khàrika ấy, theo đo lường của nước 
 một tuổi thọ ở địa ngục Nirabbuda. Này Tỷ- kheo, hai mươi tuổi thọ ở địa
 ngục
 
-Nirabbuda bằng một tuổi thọ ở địa ngục Ababa. Này-Tỷ kheo, hai mươi tuổi
+Nirabbuda bằng một tuổi thọ ở địa ngục Ababa. Này Tỷ-kheo, hai mươi tuổi
 thọ ở địa ngục Ababa bằng một tuổi thọ ở địa ngục Atata. Này Tỷ- kheo,
 hai mươi tuổi thọ ở địa ngục Atata bằng một tuổi thọ ở địa ngục Ahaha.
 Này Tỷ-kheo, hai mươi tuổi thọ ở địa ngục Ahaha bằng một tuổi thọ ở địa
@@ -5462,7 +5462,7 @@ hiện nửa thân giữa thuyết pháp.
   ấy và hiện ra ở Arunavati.
 
 #super[20] Rồi này các Tỷ-kheo, Thế Tôn Sikhì, bậc A-la-hán, Chánh Ðẳng Giác gọi
-  các vị Tỷ-kheo: "-- Này các Tỷ kheo, các Ông có nghe bài kệ do Tỷ-kheo
+  các vị Tỷ-kheo: "-- Này các Tỷ-kheo, các Ông có nghe bài kệ do Tỷ-kheo
   Abhibhu đứng tại Phạm thiên giới, nói lên không?".
 
 #super[21] "-- Bạch Thế Tôn, chúng con có nghe bài kệ do Tỷ-kheo Abhibhu đứng tại
@@ -5918,7 +5918,7 @@ Ngài thật là Bà-la-môn, Là bậc đáng tôn trọng.
 
 Thật chính là phước điền, Cho những ai cầu phước.
 
-#super[12] -- Vậy thưa Tôn giaủ Gotama, con phải cho ai vật cúng còn lại này?
+#super[12] -- Vậy thưa Tôn giả Gotama, con phải cho ai vật cúng còn lại này?
 
 #super[13] -- Này Bà-la-môn, trong toàn thế giới chư Thiên, Ma giới, Phạm thiên
   giới, trong chúng Sa-môn và Bà-la- môn, trong thế giới chư Thiên và
@@ -6273,7 +6273,7 @@ chấp nhận sở phí cho bậc Ðạo Sư của con.
   biết. Ông đến, mục đích gì, Hãy nói lên cho biết?
 
 #super[9] Bà-la-môn Mànatthada suy nghĩ: "Sa-môn Gotama biết tâm tư của ta", cúi
-  đầu đảnh lễ chaân Thế Tôn, lấy
+  đầu đảnh lễ chân Thế Tôn, lấy
 
 miệng hôn chân Thế Tôn, lấy tay thoa vuốt và nói lên tên của mình:
 
@@ -6878,7 +6878,7 @@ với con.
   thích ứng: Hơn một ngàn Tỷ-kheo, Hầu hạ bậc Thiện Thệ,
 
 Ngài thuyết pháp vô cấu, Niết-bàn, không sợ hãi. Họ nghe pháp vô cấu,
-Bậc Chánh Giác thuyết giảng. Thượng thủ chúng Tỷ-kheo, Bậch Chánh Giác
+Bậc Chánh Giác thuyết giảng. Thượng thủ chúng Tỷ-kheo, Bạch Chánh Giác
 chói sáng. Bạch Thế Tôn, Thiện Thệ, Ngài thật bậc Long Tượng, Bậc Ẩn Sĩ
 thứ bảy , Trong các vị Ẩn Sĩ. Ngài trở thành mây lớn, Mưa móc ban đệ tử.
 Con từ nghỉ trưa đến, Muốn yết kiến Ðạo Sư. Ôi bậc Ðại Anh hùng! Con là
@@ -7454,7 +7454,7 @@ Vậy sao mẹ khóc con, Này người mẹ (thân yêu)?
   đỏ rực, Con còn muốn rơi vào, Ðống than hồng ấy chăng?
 
 Nay con được thoát ra, Khỏi địa ngục (đau khổ), Con còn muốn rơi vào,
-Cõi địa ngục ấy chăng? Hãy dong ruỗi đời con, Ta chúc con hạnh phúc, Hãy
+Cõi địa ngục ấy chăng? Hãy dong ruổi đời con, Ta chúc con hạnh phúc, Hãy
 sống như thế nào, Không làm ai bực phiền. Ðồ vật thoát lửa cháy, Con
 muốn đốt lại chăng?
 
@@ -7605,7 +7605,7 @@ Sukkà, Một vị đã giải thoát, Tất cả mọi triền phược.
   đã giải thoát, Tất cả mọi khổ ách.
 
 === XII. Alava (S.i,218)
-#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở lavi, tại trú xứ của Dạ-xoa
+#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở Āḷavī, tại trú xứ của Dạ-xoa
   Alavakka.
 
 #super[2] Rồi Dạ-xoa Alavaka nói với Thế Tôn:
@@ -7628,7 +7628,7 @@ Sukkà, Một vị đã giải thoát, Tất cả mọi triền phược.
 
 -- Lành thay, Hiền giả. Thế Tôn nói và đi vào.
 
-#super[4] Lần thứ ba, Dạ-xoa Alavika nói với Thế Tôn:
+#super[4] Lần thứ ba, Dạ-xoa Āḷavaka nói với Thế Tôn:
 
 -- Này Sa-môn, hãy đi ra.
 
@@ -7638,7 +7638,7 @@ Sukkà, Một vị đã giải thoát, Tất cả mọi triền phược.
 
 -- Lành thay, Hiền giả. Thế Tôn nói và đi vào.
 
-#super[5] Lần thứ tư, Dạ-xoa Alavika nói với Thế Tôn:
+#super[5] Lần thứ tư, Dạ-xoa Āḷavaka nói với Thế Tôn:
 
 -- Này Sa-môn, hãy đi ra.
 
@@ -8357,7 +8357,7 @@ bậc Chơn nhơn.
 #super[1] Một thời Thế Tôn ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm), tại chỗ
   nuôi dưỡng các con sóc.
 
-#super[2] Rồi Thế Tôn gọi các Tỷ kheo: "-- Này các Tỷ-kheo."
+#super[2] Rồi Thế Tôn gọi các Tỷ-kheo: "-- Này các Tỷ-kheo."
 
 #super[3] "-- Thưa vâng, bạch Thế Tôn." Các Tỷ-kheo ấy vâng đáp Thế Tôn.
 

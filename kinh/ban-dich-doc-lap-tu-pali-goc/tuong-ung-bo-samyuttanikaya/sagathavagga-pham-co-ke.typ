@@ -5137,8 +5137,8 @@ bắt giữ, \
 Ngươi đã dùng sức mạnh chế ngự và giải thoát nó; \
 Đó là hạnh nguyện và giới hạnh xưa của ngươi, \
 Ta nhớ lại như người vừa thức giấc. \
-Ta từng là Kappa, người bạn đồng tu với ngươi; \
-Ta đã biết người có trí tuệ viên mãn và hạnh nguyện trọn vẹn; \
+Ta từng là Kappa, kẻ hầu cận của ngươi; \
+Ta đã biết ngươi là người sáng suốt và trung kiên; \
 Đó là hạnh nguyện và giới hạnh xưa của ngươi, \
 Ta nhớ lại như người vừa thức giấc." \
 "Thật vậy, Ngài biết tuổi thọ này của con; \
@@ -5568,8 +5568,8 @@ bài kệ này: \
 hơi thở ra vào không còn nữa; \
 không dao động, hướng đến tịch tĩnh, \
 bậc có mắt đã nhập Niết-bàn. \
-Với tâm không dính mắc, \
-Ngài đã chứng nghiệm các thọ; \
+Với tâm không co rúm, \
+Ngài đã chịu đựng các thọ; \
 như ngọn đèn tắt lịm, \
 tâm ấy đã được giải thoát." \
 Phẩm thứ hai đã hết.
@@ -5790,9 +5790,9 @@ Với ba minh ấy, vị ấy là Bà-la-môn ba minh; \
 Đầy đủ minh và hạnh, người ấy xứng dùng cháo sữa." \
 "Kính mong Ngài Cù-đàm (Gotama) thọ dùng. Kính mong Ngài thành bậc Bà-la-môn." \
 "Thứ đã được tụng bằng kệ thì ta không nên dùng; \
-Đó không phải là pháp của những bậc đang quán sát, hỡi Bà-la-môn. \
+Đó không phải là pháp của những bậc thấy rõ, hỡi Bà-la-môn. \
 Chư Phật loại bỏ thứ được tụng bằng kệ; \
-Khi Pháp còn, hỡi Bà-la-môn, đó là lối sống của các Ngài. \
+Khi Pháp đã có, hỡi Bà-la-môn, đó là lối sống của các Ngài. \
 Hãy cúng dường vị toàn tri, đại ẩn sĩ đã đoạn tận lậu hoặc, hết nghi ngờ, \
 Bằng cơm và nước — vì đó là phước điền cho người cầu phước." \
 Nghe vậy, Bà-la-môn Aggika Bhāradvāja bạch Thế Tôn: "Thật vi diệu thay,
@@ -5827,9 +5827,9 @@ Vì không gặp được những vị như Ngài, \
 Người khác phải dùng phần cúng còn lại." \
 "Kính mong Ngài Cù-đàm (Gotama) thọ dùng. Kính mong Ngài thành bậc Bà-la-môn." \
 "Thứ đã được tụng bằng kệ thì ta không nên dùng; \
-Đó không phải là pháp của những bậc đang quán sát, hỡi Bà-la-môn. \
+Đó không phải là pháp của những bậc thấy rõ, hỡi Bà-la-môn. \
 Chư Phật loại bỏ thứ được tụng bằng kệ; \
-Khi Pháp còn, hỡi Bà-la-môn, đó là lối sống của các Ngài. \
+Khi Pháp đã có, hỡi Bà-la-môn, đó là lối sống của các Ngài. \
 Hãy cúng dường vị toàn tri, đại ẩn sĩ đã đoạn tận lậu hoặc, hết nghi ngờ, \
 Bằng cơm và nước — vì đó là phước điền cho người cầu phước." \
 "Vậy con nên dâng phần cúng còn lại này cho ai, bạch Gotama?" \
@@ -5879,7 +5879,7 @@ nọ; đến rồi, thấy Thế Tôn đang ngồi trong khu rừng ấy, ngồi
 thẳng, đặt niệm trước mặt. Thấy vậy, ông đi đến Thế Tôn; đến rồi, nói với
 Thế Tôn những bài kệ này: \
 "Hẳn Sa-môn này không có mười bốn con bò đực, \
-Nên hôm nay không thấy chúng đâu — vì vậy Sa-môn này an vui. \
+Đã sáu ngày nay không thấy chúng — vì vậy Sa-môn này an vui. \
 Hẳn Sa-môn này không có ruộng mè với cỏ dại, \
 Cỏ một lá, cỏ hai lá — vì vậy Sa-môn này an vui. \
 Hẳn Sa-môn này không có chuột nhảy múa trong kho trống — \
@@ -5893,7 +5893,7 @@ Dùng chân đá đánh thức — vì vậy Sa-môn này an vui. \
 Hẳn Sa-môn này không có chủ nợ đến đòi lúc tảng sáng, \
 Hối thúc 'Đưa đây, đưa đây!' — vì vậy Sa-môn này an vui." \
 "Này Bà-la-môn, ta không có mười bốn con bò đực, \
-Nên hôm nay không thấy chúng đâu — vì vậy, hỡi Bà-la-môn, ta an vui. \
+Đã sáu ngày nay không thấy chúng — vì vậy, hỡi Bà-la-môn, ta an vui. \
 Này Bà-la-môn, ta không có ruộng mè với cỏ dại, \
 Cỏ một lá, cỏ hai lá — vì vậy, hỡi Bà-la-môn, ta an vui. \
 Này Bà-la-môn, ta không có chuột nhảy múa trong kho trống — \
@@ -6034,8 +6034,8 @@ này Bà-la-môn, xin hãy dâng cho bậc Mâu-ni. \
 được tôn kính trong những bậc đáng tôn kính — \
 tôi muốn dâng cúng vị ấy." \
 Rồi Bà-la-môn Devahita cho người mang một bình nước nóng và một túi
-đường phèn đến trao cho Tôn giả Upavāṇa. Tôn giả Upavāṇa đi đến chỗ Thế
-Tôn, tắm Thế Tôn bằng nước nóng, hòa đường phèn vào nước nóng rồi dâng
+mật mía đến trao cho Tôn giả Upavāṇa. Tôn giả Upavāṇa đi đến chỗ Thế
+Tôn, tắm Thế Tôn bằng nước nóng, hòa mật mía vào nước nóng rồi dâng
 lên Thế Tôn. Bệnh của Thế Tôn liền lắng dịu. Rồi Bà-la-môn Devahita đi
 đến chỗ Thế Tôn, đến rồi thăm hỏi, chào đón nhau, nói những lời thân ái,
 dễ nghe, rồi ngồi xuống một bên. Ngồi một bên, Bà-la-môn Devahita nói
@@ -6113,8 +6113,8 @@ Rồi các con của Bà-la-môn đại phú ấy đưa ông về nhà, tắm r�
 và mỗi người dâng cho ông một bộ áo. Bà-la-môn đại phú ấy lấy một bộ áo
 đi đến chỗ Thế Tôn, đến rồi thăm hỏi, chào đón, nói những lời thân ái rồi
 ngồi xuống một bên. Ngồi một bên, ông bạch Thế Tôn: "Bạch Tôn giả
-Gotama, chúng con là Bà-la-môn, thường dâng tài vật cho bậc thầy. Xin
-Tôn giả Gotama nhận tài vật của bậc thầy cho con." Thế Tôn nhận vì lòng
+Gotama, chúng tôi là Bà-la-môn, thường sưu tầm tài vật để dâng thầy. Xin
+Tôn giả Gotama nhận món tài vật để dâng thầy của con." Thế Tôn nhận vì lòng
 thương xót. Rồi Bà-la-môn đại phú ấy bạch Thế Tôn: "Bạch Tôn giả
 Gotama, thật vi diệu thay… Từ nay cho đến trọn đời, con xin quy y, xin
 Tôn giả Gotama nhận con làm cư sĩ."
@@ -6358,8 +6358,8 @@ Sang-ga-la-ba (Saṅgārava) cùng Khomadussa — như vậy là mười hai.
 
 #super[1] Tôi nghe như vầy. Một thời, Tôn giả Bằng-kỳ-sa (Vaṅgīsa) trú ở A-la-bi (Āḷavī), tại đền
 thờ A-ca-la-viên (Aggāḷava), cùng với thầy tế độ là Tôn giả Nigrodhakappa. Khi ấy, Tôn giả
-Vaṅgīsa còn là Tỷ-kheo mới, xuất gia chưa bao lâu, vừa mới nhập chúng, và
-đang giữ việc coi sóc tinh xá. Rồi nhiều người nữ trang điểm lộng lẫy đi
+Vaṅgīsa còn là Tỷ-kheo mới, xuất gia chưa bao lâu, được để lại giữ việc
+coi sóc tinh xá. Rồi nhiều người nữ trang điểm lộng lẫy đi
 đến khu vườn Aggāḷava để ngắm tinh xá. Thấy những người nữ ấy, Tôn giả
 Vaṅgīsa khởi lên sự bất mãn, tham ái xâm chiếm tâm. Rồi Tôn giả Vaṅgīsa
 suy nghĩ như vầy: "Thật là mất mát cho ta, thật không phải là điều lợi cho
@@ -6559,7 +6559,7 @@ Con xin đảnh lễ bậc tiêu diệt mũi tên ái, bậc thân tộc của m
 ==== Kinh 8.8. Ba-lô-sa-ha-sa (Parosahassasuttaṃ)
 
 #super[1] Một thời, Thế Tôn trú ở Xá-vệ (Sāvatthi), tại rừng Kỳ-đà (Jeta), khu vườn của
-Cấp Cô Độc (Anāthapiṇḍika), cùng với đại chúng Tỷ-kheo gồm một ngàn năm trăm vị. Khi ấy,
+Cấp Cô Độc (Anāthapiṇḍika), cùng với đại chúng Tỷ-kheo gồm một ngàn hai trăm năm mươi vị. Khi ấy,
 Thế Tôn dùng pháp thoại liên hệ đến Niết-bàn để khai thị, khuyến khích,
 sách tấn và làm hoan hỷ các Tỷ-kheo. Các Tỷ-kheo ấy chú tâm, để ý, dốc cả
 tâm ý và lắng tai nghe Pháp. Rồi Tôn giả Bằng-kỳ-sa (Vaṅgīsa) suy nghĩ như vầy: "Thế
@@ -6575,7 +6575,7 @@ thán bằng những bài kệ thích hợp: \
 Đang thuyết Pháp không bụi bặm, Niết-bàn, nơi không còn sợ hãi từ bất cứ đâu. \
 Họ nghe Pháp không tỳ vết do bậc Chánh Đẳng Giác thuyết; \
 Bậc Chánh Đẳng Giác thật là sáng chói khi được chúng Tỷ-kheo đi trước. \
-Thế Tôn được gọi là Na-già (Nāga), là bậc tối thắng trong các ẩn sĩ; \
+Thế Tôn được gọi là Na-già (Nāga), là bậc thứ bảy trong các ẩn sĩ; \
 Như đám mây lớn, Ngài mưa xuống trên các đệ tử. \
 Sau khi rời chỗ trú ban ngày, vì muốn được thấy bậc Đạo Sư, \
 Đệ tử Vaṅgīsa của Ngài, hỡi bậc đại anh hùng, xin đảnh lễ chân Ngài." \
@@ -6597,8 +6597,8 @@ Bậc làm ngọn đèn, sau khi thấu suốt, đã thấy sự vượt qua m�
 Sau khi biết và tự chứng, Ngài thuyết điều tối thượng cho những người có
 lòng tin. \
 Khi Pháp đã được khéo thuyết như vậy, sao những người hiểu biết Pháp lại
-có thể dể duôi? \
-Vậy nên, trong giáo pháp của Thế Tôn ấy, hãy luôn không dể duôi, đảnh lễ
+có thể dễ duôi? \
+Vậy nên, trong giáo pháp của Thế Tôn ấy, hãy luôn không dễ duôi, đảnh lễ
 và học tập."
 
 ==== Kinh 8.9. Kiều-trần-như (Koṇḍaññasuttaṃ)
@@ -6607,7 +6607,7 @@ và học tập."
 sóc. Rồi Tôn giả Aññāsikoṇḍañña sau một thời gian dài đi đến chỗ Thế Tôn;
 đến nơi, cúi đầu đảnh lễ dưới chân Thế Tôn, dùng miệng hôn chân Thế Tôn,
 dùng tay xoa bóp chân Thế Tôn, và nói lên tên mình: "Bạch Thế Tôn, con là
-Câu- ly-nhã (Koṇḍañña), bạch Thiện Thệ, con là Koṇḍañña." Rồi Tôn giả Bằng-kỳ-sa (Vaṅgīsa) suy nghĩ
+Kiều-trần-như (Koṇḍañña), bạch Thiện Thệ, con là Koṇḍañña." Rồi Tôn giả Bằng-kỳ-sa (Vaṅgīsa) suy nghĩ
 như vầy: "Tôn giả Aññāsikoṇḍañña này sau một thời gian dài đã đi đến chỗ
 Thế Tôn; đến nơi, cúi đầu đảnh lễ dưới chân Thế Tôn, dùng miệng hôn chân
 Thế Tôn, dùng tay xoa bóp chân Thế Tôn, và nói lên tên mình: 'Bạch Thế
@@ -6693,7 +6693,7 @@ Con đạt Tam minh và thần thông, thiện xảo về biết tâm của ngư
 
 Nikkhanta và Arati, Bê-sa-la (Pesalā) cùng Atimaññanā; \
 A-nan (Ānanda) và Subhāsita, Xá-lợi-phất (Sāriputta) cùng Pavāraṇā; \
-Parosahassa, Câu- ly-nhã (Koṇḍañña), Mục-kiền-liên (Moggallāna) cùng Già-già liên-trì (Gaggarā); \
+Parosahassa, Kiều-trần-như (Koṇḍañña), Mục-kiền-liên (Moggallāna) cùng Già-già liên-trì (Gaggarā); \
 Và Vaṅgīsa — như vậy là mười hai.
 
 == Tương ưng 9. Rừng núi (Vanasaṃyuttaṃ)
@@ -6759,7 +6759,7 @@ giả, nói lên những bài kệ: \
 "Này Tỷ-kheo, ngươi khuyên bảo một thợ săn — \
 kẻ lang thang nơi núi hiểm, ít trí tuệ, không có tâm trí — \
 vào lúc không phải lúc; \
-đối với ta, ngươi hiện ra như kẻ ngu si vậy. \
+người ấy hiện ra với ta như kẻ ngu vậy. \
 Hắn nghe mà không hiểu, hắn nhìn mà không thấy; \
 khi Pháp đang được giảng, kẻ ngu si ấy không nhận ra ý nghĩa. \
 Dầu ngươi có cầm mười ngọn đèn, này Ca-diếp (Kassapa), \
@@ -6863,7 +6863,7 @@ và phạm hạnh của người ấy không thành tựu."
 ==== Kinh 9.9. Ba-xi-bu-đa Tại Tỳ-xá-ly (Vajjiputtasuttaṃ)
 
 #super[1] Một thời, một Tỷ-kheo dòng Bạt-kỳ (Vajjī) trú tại Tỳ-xá-ly (Vesālī), trong một
-khu rừng nọ. Lúc bấy giờ, vị Tỷ-kheo dòng Vajjī ấy ở Vesālī đi lại suốt
+khu rừng nọ. Lúc bấy giờ, ở Vesālī, người dòng Vajjī đang tổ chức lễ hội suốt
 đêm. Rồi vị Tỷ-kheo ấy, sau khi nghe tiếng nhạc cụ, tiếng trống, tiếng
 đàn vang dội từ Vesālī, bèn than khóc và nói lên bài kệ này: \
 "Chúng ta sống một mình trong rừng, \
@@ -7023,14 +7023,14 @@ nhờ đó người nằm trong thai mẹ sống cầm cự."
 ==== Kinh 10.2. Đế Thích (Sakkanāmasuttaṃ)
 
 #super[1] Một thời Thế Tôn trú ở Vương Xá (Rājagaha), trên núi Linh Thứu (Gijjhakūṭa). Bấy giờ
-Dạ-xoa tên Thích-ca (Sakka) đi đến chỗ Thế Tôn; sau khi đến, nói với Thế Tôn bằng kệ: \
+Dạ-xoa chỉ có tên là Thích-ca (Sakka) đi đến chỗ Thế Tôn; sau khi đến, nói với Thế Tôn bằng kệ: \
 "Bậc Sa-môn đã đoạn tận mọi kiết sử, \
 đã giải thoát và đang chánh niệm như vậy, \
 mà còn dạy bảo kẻ khác — thật chẳng tốt lành." \
 Thế Tôn đáp: \
 "Phàm sự giao tiếp khởi lên, này Sakka, \
 dù qua bất cứ hình tướng nào, \
-người trí cũng không nên vì thế mà khởi lòng thương mến. \
+người trí cũng không nên vì thế mà khởi lòng thương xót. \
 Nhưng nếu với tâm trong sáng mà dạy bảo kẻ khác, \
 thì vị ấy không bị trói buộc bởi điều đó — \
 đó chính là lòng thương xót và sự từ mẫn."
@@ -7216,7 +7216,7 @@ Anāthapiṇḍika ra khỏi thành, ánh sáng biến mất, bóng tối hiện
 hoảng hốt, dựng lông tóc khởi lên, ông toan quay trở lại. Rồi Dạ-xoa Si-ba-ca (Sīvaka)
 biến mất và cất tiếng nói: \
 "Trăm voi, trăm ngựa, \
-trăm cỗ xe ngựa cái, \
+trăm cỗ xe ngựa la, \
 trăm ngàn thiếu nữ \
 đeo hoa tai bằng ngọc maṇi — \
 tất cả không đáng một phần mười sáu \
@@ -7345,11 +7345,11 @@ từ đời này sang đời sau, \
 chết rồi không sầu như vậy. \
 Ai có bốn pháp này — \
 sự thật (sacca), sự tự chế (damma), \
-sự kiên định (dhiti), sự xả ly (cāga) — \
+sự kiên định (dhiti), sự bố thí (cāga) — \
 của người gia chủ có lòng tin nơi đây, \
 thì chết rồi không sầu. \
 Này, hãy hỏi thêm các Sa-môn, Bà-la-môn khác, \
-nhiều vị, xem ngoài sự thật, sự tự chế, sự xả ly \
+nhiều vị, xem ngoài sự thật, sự tự chế, sự bố thí \
 và sự kham nhẫn, ở đời có gì hơn nữa chăng?" \
 Dạ-xoa Āḷavaka nói: \
 "Nay ta còn hỏi nhiều Sa-môn, Bà-la-môn khác làm gì, \
@@ -7682,7 +7682,7 @@ các A-tu-la thắng, chư thiên bại. Chư thiên bại trận rút lui về 
 bắc, và các A-tu-la đuổi theo họ. Rồi Đế Thích, Thiên chủ, nói với
 Ma-đá-lợi (Mātali), người đánh xe, bằng kệ: \
 "Mātali, trong cây bông gòn có những tổ chim non; \
-hãy đánh xe vòng qua phía Y-sa-na (Īsāna). \
+hãy đánh xe vòng qua bằng đầu càng xe. \
 Thà rằng chúng ta bỏ mạng trước quân A-tu-la, \
 còn hơn để những con chim này mất tổ." \
 Này các Tỷ-kheo, Mātali, người đánh xe, vâng lời Đế Thích, Thiên chủ:
@@ -7992,7 +7992,7 @@ Thế Tôn đáp: \
 "Bốn vị đang tu tập, \
 Bốn vị đứng ở quả — \
 Tăng chúng ấy chân trực, \
-Đầy đủ tuệ và giới. \
+Đầy đủ tuệ, giới và định. \
 Loài người tế tự, \
 Chúng sanh mong cầu phước, \
 Đang làm phước hữu y — \
@@ -8031,7 +8031,7 @@ hãy tùy thời." Bấy giờ, này các thầy, Đế Thích — chúa của c
 từ lâu đài Tối Thắng Điện (Vejayanta) bước xuống, chắp tay đảnh lễ khắp các phương. Rồi
 Mātali người đánh xe nói với Đế Thích — chúa của chư thiên — bằng kệ: \
 
-"Các bậc tam minh, \
+"Các bậc thông ba Veda, \
 Tất cả Sát-đế-lợi ở cõi đất, \
 Bốn Đại vương và chư thiên \
 Tam thập tam danh tiếng \
@@ -8040,7 +8040,7 @@ Vậy Dạ-xoa nào mà Ngài đảnh lễ, này Thích-ca (Sakka)?" \
 
 Đế Thích đáp: \
 
-"Các bậc tam minh, \
+"Các bậc thông ba Veda, \
 Tất cả Sát-đế-lợi ở cõi đất, \
 Bốn Đại vương và chư thiên \
 Tam thập tam danh tiếng \
@@ -8051,7 +8051,7 @@ Xuất gia đúng pháp, \
 Hướng đến Phạm hạnh. \
 Và những người tại gia làm phước, \
 Các Cư sĩ giữ giới, \
-Nuôi dưỡng vợ con đúng pháp — \
+Nuôi dưỡng vợ đúng pháp — \
 Ta đảnh lễ những người ấy, này Mātali." \
 
 Mātali nói: \
@@ -8119,10 +8119,10 @@ Thích — chúa của chư thiên — từ lâu đài Tối Thắng Điện (Ve
 đảnh lễ chúng Tỷ-kheo. Rồi Mātali người đánh xe nói với Đế Thích — chúa
 của chư thiên — bằng kệ: \
 
-"Những con người mang thân ô uế ấy \
-Hẳn đảnh lễ vị đó — \
+"Những con người mang thân ô uế ấy — \
 Họ chìm đắm trong đống tử thi, \
-Bị đói khát hành hạ. \
+Bị đói khát hành hạ — \
+Chính họ mới nên đảnh lễ Ngài. \
 Sao Ngài lại ước muốn điều gì \
 Nơi những vị không nhà, này Bà-sa-bà (Vāsava)? \
 Hãy nói cho tôi biết hạnh của các bậc hiền thánh; \
@@ -8216,7 +8216,7 @@ Không dễ bị dẫn dắt; \
 Ta không giận lâu, \
 Sân hận không an trú nơi ta. \
 Khi giận, ta không nói lời thô ác, \
-Cũng không khoe khoang pháp; \
+Cũng không tự khoe đức hạnh; \
 Ta tự chế ngự chính mình, \
 Quán sát lợi ích của tự thân."
 
@@ -8237,7 +8237,7 @@ Vepacitti vua A-tu-la nói với Đế Thích — chúa của chư thiên — b�
 "Kẻ ảo thuật là Ma-kha-phu (Maghavā) Thích-ca (Sakka), \
 Vua chư thiên, chồng của Sujā — \
 Kẻ ấy sẽ đi đến địa ngục khủng khiếp, \
-Như Sambara cùng với trăm ảo thuật."
+Như Sambara suốt trăm năm."
 
 ==== Kinh 11.24. Sám Hối (Accayasuttaṃ)
 
@@ -8256,7 +8256,7 @@ xin lỗi của người đang xin lỗi. Đó là hai bậc trí. Này các th�
 xưa, Đế Thích — chúa của chư thiên — trong hội trường Thiện Pháp (Sudhammā), khuyên
 bảo chư thiên Tam thập tam, ngay lúc ấy nói lên kệ này: \
 
-"Hãy để sân hận vào quyền các ngươi, \
+"Hãy để sân hận nằm dưới quyền các ngươi, \
 Chớ để tình bạn nơi các ngươi phai già; \
 Chớ chê điều không đáng chê, \
 Chớ nói lời hai lưỡi — \
@@ -8274,7 +8274,7 @@ ngay lúc ấy nói lên kệ này: \
 "Chớ để sân hận thắng phục các ngươi, \
 Chớ giận những kẻ đang giận; \
 Không sân và không hại, \
-Cùng hạnh đối với bậc thánh — \
+Đó là hạnh của bậc thánh — \
 Sân hận nghiền nát kẻ ác \
 Như hòn núi lớn."
 
