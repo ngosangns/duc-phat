@@ -460,3 +460,33 @@ test('SN 55-56 content corrections stay in the built pages', async () => {
   assert.match(redirects, /\/kinh-55-48-de-thich-ba-di-da-bhaddiyasut \/new\/sn\/.*\/kinh-55-48-thich-ca-ba-di-da-bhaddiyasut 301/);
   assert.match(redirects, /\/kinh-55-49-de-thich-ma-ha-nam-mahanamasu \/new\/sn\/.*\/kinh-55-49-thich-ca-ma-ha-nam-mahanamasu 301/);
 });
+
+test('SN 46.42, 56.32 and open-note decisions stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 46.42.'), /bánh xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, gia chủ báu, quan chủ binh báu/);
+  assert.doesNotMatch(await text('Kinh 46.42.'), /báu vật xe báu/);
+  assert.match(await text('Kinh 56.32.'), /lá cây xuyên lục \(āmalaka\)/);
+  assert.match(await text('Kinh 56.32.'), /cái giỏ/);
+  assert.doesNotMatch(await text('Kinh 56.32.'), /lá cây me rừng|cái đấu/);
+  const vn = await readFile(new URL('../public/data/texts/vn/sn/48/vii.html', import.meta.url), 'utf8');
+  assert.match(vn, /Pàricchattaka/);
+  assert.doesNotMatch(vn, /Pàaricchattaka/);
+  for (const [prefix, pattern] of [
+    ['Kinh 56.61.', /tái sanh làm người/],
+    ['Kinh 56.71.', /từ bỏ sự sát sanh/],
+    ['Kinh 56.81.', /từ bỏ việc xem múa hát/],
+    ['Kinh 56.95.', /hối lộ, lừa dối, gian trá, xảo trá/],
+    ['Kinh 56.102.', /bị tái sanh vào địa ngục/],
+    ['Kinh 56.131.', /tái sanh trở lại cõi ngạ quỷ/],
+  ]) assert.match(await text(prefix), pattern);
+});

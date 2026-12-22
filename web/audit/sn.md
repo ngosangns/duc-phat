@@ -562,3 +562,24 @@ Ghi chú SN 55–56: các phẩm 55.62–74 và 56.61–131 là peyyāla; đối
 Nghi vấn chưa sửa: SN 56.32 `āmalakapattānaṃ` giữ "lá cây me rừng" theo bản hiện có (có thể là "lá cây xuyên lục"); SN 55.30 `Nandaka` giữ "đại thần"; SN 56.61–131 giữ lối dịch gọn peyyāla.
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 55.6, 55.10, 55.23/40/47–49, 55.24, 56.95 và các redirect.
+
+### Rà lại các ghi chú mở (sau 2641e11)
+
+Mục này xử lý từng ghi chú còn mở ở các lô trên và rà thủ công SN 56.61–131. Đối chiếu Pāli, bản Anh Sujato và bản Minh Châu.
+
+| Mục | Quyết định |
+|---|---|
+| SN 45.4 | Giữ "xe Phạm thiên" cho `brahmayāna`. Pāli dùng `brahmayāna`/`dhammayāna`; Sujato "divine vehicle/vehicle of truth"; bản Minh Châu cũng dùng "xe Phạm thiên". Không phải lỗi chắc chắn; giữ nhất quán với cả bài. |
+| SN 46.42 | Sửa lỗi lặp "báu vật xe báu, báu vật voi báu..." thành "bánh xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, gia chủ báu, quan chủ binh báu" theo các hợp từ `cakkaratana`... và bản Minh Châu. |
+| SN 47.19 | Giữ tên `Medakathālikā` (Pāli `medakathālikā`; vocative `medakathālika`). Bản Minh Châu ghi `Medakathàlikà`; không có căn cứ đổi tên. |
+| SN 48.57 | Giữ "Tỷ-kheo Sahaka" cho `sahako bhikkhu`; Sujato "the mendicant Sahaka"; bản Minh Châu cũng ghi "Tỷ-kheo Sahaka". |
+| SN 48.68 | Giữ "cây san hô" cho `pāricchattaka` (coral/orchid tree); đây là lựa chọn dịch thuật có căn cứ. Sửa lỗi số hóa `vn` `Pàaricchattaka` → `Pàricchattaka`. |
+| SN 51.10 | Giữ kệ `tulamatulaṃ` theo nghĩa đen "cái có thể cân được và cái không thể cân được". Pāli tối nghĩa; Sujato "comparing the incomparable"; Minh Châu "mạng sống có hạn hay vô hạn". Không có căn cứ để chọn một cách hiểu khác. |
+| SN 54.9 | Giữ "món ăn không pha trộn" cho `asecanaka`; bản Minh Châu dịch "thuần nhất". Đây là lựa chọn dịch thuật; không sửa. |
+| SN 54.14–16 | Giữ bản tóm tắt. Pāli 54.14–16 lặp lại nội dung 54.13 với thay đổi người hỏi/người trả lời; bản tóm tắt không bỏ sót giáo lý. |
+| SN 55.30 | Giữ "đại thần" cho `mahāmatta`; Sujato "chief minister"; bản Minh Châu cũng dùng "đại thần". |
+| SN 56.32 | Sửa `āmalakapattānaṃ` "lá cây me rừng" → "lá cây xuyên lục (āmalaka)" theo Pāli/Sujato "myrobalan" và bản Minh Châu "kha-lê-lặc"; sửa `puṭa` "cái đấu" → "cái giỏ" (2 chỗ) theo Sujato "basket" và bản Minh Châu "giỏ". |
+| SN 56.61–131 | Đã rà thủ công 71 số kinh/nhóm (56.61–95 từng kinh, 56.96–101 nhóm, 56.102–131 nhóm). Đối chiếu số kinh, thứ tự phẩm, công thức "ít có... nhiều hơn hẳn..." và các danh mục giới; khớp Pāli/Sujato/Minh Châu. Không phát hiện lỗi chắc chắn mới; kệ tóm tắt 56.95 đã sửa ở lô trước. |
+| SN 52.16 (ngoài danh sách yêu cầu) | Giữ "theo sở nhân, theo sở duyên" cho `ṭhānaso hetuso`; có thể dịch "theo trường hợp, theo nhân" nhưng không có lỗi chắc chắn. |
+
+Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 46.42, SN 56.32, lỗi `vn` SN 48.68 và các trang đại diện SN 56.61–131.

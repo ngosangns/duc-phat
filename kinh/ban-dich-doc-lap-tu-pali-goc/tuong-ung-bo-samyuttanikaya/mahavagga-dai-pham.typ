@@ -2884,8 +2884,8 @@ sung mãn chính bảy giác chi này."
 
 #super[1] "Này các thầy, do sự xuất hiện của vua Chuyển luân, có sự
 xuất hiện của bảy loại báu vật. Bảy loại báu vật nào? Có sự xuất hiện
-của báu vật xe báu, báu vật voi báu, báu vật ngựa báu, báu vật ngọc
-báu, báu vật nữ báu, báu vật gia chủ báu, báu vật quan chủ binh báu.
+của bánh xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, gia chủ báu,
+quan chủ binh báu.
 Này các thầy, do sự xuất hiện của vua Chuyển luân, có sự xuất hiện của
 bảy loại báu vật này.
 
@@ -11071,8 +11071,8 @@ cách chân chánh mà không cần giác ngộ như thật khổ Thánh đế, 
 cần giác ngộ như thật khổ tập Thánh đế, không cần giác ngộ như thật
 khổ diệt Thánh đế, không cần giác ngộ như thật khổ diệt đạo Thánh
 đế' — điều ấy không thể có được. Ví như, này các thầy, ai nói rằng:
-'Tôi sẽ lấy lá cây keo, hay lá cây thông, hay lá cây me rừng làm
-thành cái đấu để đem nước hay lá cây thốt nốt' — điều ấy không thể có
+'Tôi sẽ lấy lá cây keo, hay lá cây thông, hay lá cây xuyên lục (āmalaka) làm
+thành cái giỏ để đem nước hay lá cây thốt nốt' — điều ấy không thể có
 được; cũng vậy, này các thầy, ai nói rằng: 'Tôi sẽ chấm dứt khổ đau
 một cách chân chánh mà không cần giác ngộ như thật khổ Thánh đế…
 không cần giác ngộ như thật khổ diệt đạo Thánh đế' — điều ấy không
@@ -11083,7 +11083,7 @@ chân chánh, sau khi đã giác ngộ như thật khổ Thánh đế, đã giá
 như thật khổ tập Thánh đế, đã giác ngộ như thật khổ diệt Thánh đế, đã
 giác ngộ như thật khổ diệt đạo Thánh đế' — điều ấy có thể có được. Ví
 như, này các thầy, ai nói rằng: 'Tôi sẽ lấy lá sen, hay lá cây palāsa,
-hay lá cây māluvā làm thành cái đấu để đem nước hay lá cây thốt nốt'
+hay lá cây māluvā làm thành cái giỏ để đem nước hay lá cây thốt nốt'
 — điều ấy có thể có được; cũng vậy, này các thầy, ai nói rằng: 'Tôi
 sẽ chấm dứt khổ đau một cách chân chánh, sau khi đã giác ngộ như thật
 khổ Thánh đế… đã giác ngộ như thật khổ diệt đạo Thánh đế' — điều ấy

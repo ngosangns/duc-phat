@@ -49482,7 +49482,7 @@ VIII. Cây (2) (S.v,238)
   căn, này các Tỷ-kheo, là pháp thuộc phần giác ngộ… Tuệ căn là pháp
   thuộc phần giác ngộ, vì pháp ấy đưa đến giác ngộ. Ví như, này các
   Tỷ-kheo, phàm có những cây gì của chư Thiên cõi Ba mươi ba, cây
-  Pàaricchattaka được xem
+  Pàricchattaka được xem
 
 là tối thượng. Cũng vậy, này các Tỷ-kheo, phàm có những pháp thuộc phần
 giác ngộ, tuệ căn được xem là tối thượng, tức là về giác ngộ.
