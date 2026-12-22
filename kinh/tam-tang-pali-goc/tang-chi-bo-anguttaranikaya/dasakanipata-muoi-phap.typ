@@ -209,7 +209,7 @@ assā''ti.
 yathā neva pathaviyaṃ pathavisaññī assa, na āpasmiṃ āposaññī assa na
 tejasmiṃ tejosaññī assa, na vāyasmiṃ vāyosaññī assa, na ākāsānañcāyatane
 ākāsānañcāyatanasaññī assa, na viññāṇañcāyatane viññāṇañcāyatanasaññī
-assa, na ākiñcaññāyattane ākiñcaññāyatanasaññī assa, na
+assa, na ākiñcaññāyatane ākiñcaññāyatanasaññī assa, na
 nevasaññānāsaññāyatane nevasaññānāsaññāyatanasaññī assa, na idhaloke
 idhalokasaññī assa, na paraloke paralokasaññī assa; saññī ca pana
 assā''ti?
@@ -1250,7 +1250,7 @@ doso… moho… kodho… upanāho… makkho… paḷāso… macchariyaṃ… pā
 pāpikā icchā nābhibhuyya tiṭṭhati, so evamassa veditabbo -- ‘tathā
 ayamāyasmā pajānāti yathā pajānato lobho na hoti, tathāhimaṃ āyasmantaṃ
 lobho nābhibhuyya tiṭṭhati; tathā ayamāyasmā pajānāti yathā pajānato
-doso hoti… moho… kodho… upanāho… makkho… paḷāso…
+doso na hoti… moho… kodho… upanāho… makkho… paḷāso…
 
 macchariyaṃ… pāpikā issā… pāpikā icchā na hoti, tathāhimaṃ āyasmantaṃ
 pāpikā icchā nābhibhuyya tiṭṭhatī'ti.
@@ -2511,7 +2511,7 @@ kiṃkaraṇīyāni -- tattha dakkho hoti analaso, tatrūpāyāya vīmaṃsāya
 samannāgato alaṃ kātuṃ alaṃ saṃvidhātuṃ. Yampi, bhikkhave, bhikkhu yāni
 tāni sabrahmacārīnaṃ uccāvacāni kiṃkaraṇīyāni -- tattha dakkho hoti
 analaso tatrūpāyāya vīmaṃsāya samannāgato alaṃ kātuṃ alaṃ saṃvidhātuṃ,
-ayampi dhammo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā
+ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā
 ekībhāvāya saṃvattati.
 
 ‘‘Puna caparaṃ, bhikkhave, bhikkhu dhammakāmo hoti piyasamudāhāro,
@@ -3280,7 +3280,7 @@ hoti, evañca pāripūrī''ti. Paṭhamaṃ.
   vuccati, atha ca pana paññāyati -- ‘idappaccayā bhavataṇhā'ti.
 ]
 
-‘‘Bhavataṇhāmpāhaṃ, bhikkhave, sāhāraṃ vadāmi, no anāhāraṃ. Ko cāhāro
+‘‘Bhavataṇhampāhaṃ, bhikkhave, sāhāraṃ vadāmi, no anāhāraṃ. Ko cāhāro
 bhavataṇhāya? ‘Avijjā'tissa vacanīyaṃ. Avijjampāhaṃ, bhikkhave, sāhāraṃ
 vadāmi, no anāhāraṃ. Ko cāhāro avijjāya? ‘Pañca nīvaraṇā'tissa
 vacanīyaṃ. Pañca nīvaraṇepāhaṃ, bhikkhave, sāhāre vadāmi, no anāhāre. Ko
@@ -4106,17 +4106,17 @@ sakkāyadiṭṭhiṃ pahātuṃ vicikicchaṃ pahātuṃ sīlabbataparāmāsa�
 
 ‘‘Tayome, bhikkhave, dhamme appahāya abhabbo ayoniso manasikāraṃ pahātuṃ
 kummaggasevanaṃ pahātuṃ cetaso līnattaṃ pahātuṃ. Katame tayo?
-Muṭṭhasaccaṃ appahāya,
+Muṭṭhassaccaṃ appahāya,
 
 asampajaññaṃ appahāya, cetaso vikkhepaṃ appahāya -- ime kho, bhikkhave,
 tayo dhamme appahāya abhabbo ayonisomanasikāraṃ pahātuṃ kummaggasevanaṃ
 pahātuṃ cetaso līnattaṃ pahātuṃ.
 
-‘‘Tayome, bhikkhave, dhamme appahāya abhabbo muṭṭhasaccaṃ pahātuṃ
+‘‘Tayome, bhikkhave, dhamme appahāya abhabbo muṭṭhassaccaṃ pahātuṃ
 asampajaññaṃ pahātuṃ cetaso vikkhepaṃ pahātuṃ. Katame tayo? Ariyānaṃ
 adassanakamyataṃ appahāya, ariyadhammassa \[ariyadhammaṃ (syā.)\]
 asotukamyataṃ appahāya, upārambhacittataṃ appahāya -- ime kho,
-bhikkhave, tayo dhamme appahāya abhabbo muṭṭhasaccaṃ pahātuṃ
+bhikkhave, tayo dhamme appahāya abhabbo muṭṭhassaccaṃ pahātuṃ
 asampajaññaṃ pahātuṃ cetaso vikkhepaṃ pahātuṃ.
 
 ‘‘Tayome, bhikkhave, dhamme appahāya abhabbo ariyānaṃ adassanakamyataṃ
@@ -4150,7 +4150,7 @@ pāpamitto samāno abhabbo assaddhiyaṃ pahātuṃ avadaññutaṃ pahātuṃ
 kosajjaṃ pahātuṃ. So kusīto samāno abhabbo uddhaccaṃ pahātuṃ asaṃvaraṃ
 pahātuṃ dussīlyaṃ pahātuṃ. So dussīlo samāno abhabbo ariyānaṃ
 adassanakamyataṃ pahātuṃ ariyadhammassa asotukamyataṃ pahātuṃ
-upārambhacittataṃ pahātuṃ. So upārambhacitto samāno abhabbo muṭṭhasaccaṃ
+upārambhacittataṃ pahātuṃ. So upārambhacitto samāno abhabbo muṭṭhassaccaṃ
 pahātuṃ asampajaññaṃ pahātuṃ cetaso vikkhepaṃ pahātuṃ. So vikkhittacitto
 samāno abhabbo ayonisomanasikāraṃ pahātuṃ kummaggasevanaṃ pahātuṃ cetaso
 līnattaṃ pahātuṃ. So līnacitto samāno abhabbo sakkāyadiṭṭhiṃ pahātuṃ
@@ -4178,11 +4178,11 @@ sakkāyadiṭṭhiṃ pahātuṃ vicikicchaṃ pahātuṃ sīlabbataparāmāsa�
 
 ‘‘Tayome, bhikkhave, dhamme pahāya bhabbo ayonisomanasikāraṃ pahātuṃ
 kummaggasevanaṃ pahātuṃ cetaso līnattaṃ pahātuṃ. Katame tayo?
-Muṭṭhasaccaṃ pahāya, asampajaññaṃ pahāya, cetaso vikkhepaṃ pahāya -- ime
+Muṭṭhassaccaṃ pahāya, asampajaññaṃ pahāya, cetaso vikkhepaṃ pahāya -- ime
 kho, bhikkhave, tayo dhamme pahāya bhabbo ayonisomanasikāraṃ pahātuṃ
 kummaggasevanaṃ pahātuṃ cetaso līnattaṃ pahātuṃ.
 
-‘‘Tayome, bhikkhave, dhamme pahāya bhabbo muṭṭhasaccaṃ pahātuṃ
+‘‘Tayome, bhikkhave, dhamme pahāya bhabbo muṭṭhassaccaṃ pahātuṃ
 asampajaññaṃ pahātuṃ cetaso vikkhepaṃ pahātuṃ. Katame tayo? Ariyānaṃ
 adassanakamyataṃ pahāya, ariyadhammassa asotukamyataṃ pahāya,
 upārambhacittataṃ pahāya -- ime kho, bhikkhave, tayo dhamme pahāya
@@ -5993,7 +5993,7 @@ sampajānakārī hoti, uccārapassāvakamme sampajānakārī hoti, gate ṭhite
 nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti.
 
 ‘‘So iminā ca ariyena sīlakkhandhena samannāgato, iminā ca ariyena
-indriyasaṃvarena samannāgato, iminā ca ariyena satisampajaññe
+indriyasaṃvarena samannāgato, iminā ca ariyena satisampajaññena
 samannāgato vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ
 kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ. So
 araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati pallaṅkaṃ
@@ -6705,7 +6705,7 @@ bhikkhū bhagavantaṃ etadavocuṃ --
 
 ‘‘Yaṃ kho no bhagavā saṃkhittena uddesaṃ uddisitvā vitthārena atthaṃ
 avibhajitvā uṭṭhāyāsanā vihāraṃ paviṭṭho -- ‘adhammo ca, bhikkhave,
-veditabbo…pe… tathā paṭijjitabba'nti.
+veditabbo…pe… tathā paṭipajjitabba'nti.
 
 ‘‘Tesaṃ no, bhante, amhākaṃ acirapakkantassa bhagavato etadahosi --
 ‘idaṃ kho no, āvuso, bhagavā saṃkhittena uddesaṃ uddisitvā vitthārena
@@ -6974,7 +6974,7 @@ pāṇupetaṃ saraṇaṃ gata''nti. Sattamaṃ.
   yadidaṃ -- aruṇuggaṃ. Evamevaṃ kho, bhikkhave, kusalānaṃ dhammānaṃ
   etaṃ pubbaṅgamaṃ etaṃ pubbanimittaṃ, yadidaṃ -- sammādiṭṭhi.
   Sammādiṭṭhikassa, bhikkhave, sammāsaṅkappo pahoti, sammāsaṅkappassa
-  sammāvācā pahoti, sammākammanto pahoti, sammākammantassa sammāājīvo
+  sammāvācā pahoti, sammāvācassa sammākammanto pahoti, sammākammantassa sammāājīvo
   pahoti, sammāājīvassa sammāvāyāmo pahoti, sammāvāyāmassa sammāsati
   pahoti, sammāsatissa sammāsamādhi pahoti, sammāsamādhissa sammāñāṇaṃ
   pahoti, sammāñāṇissa sammāvimutti pahotī''ti. Navamaṃ.
@@ -7514,8 +7514,7 @@ paccorohati.
 
 … ‘Byāpādassa kho pāpako vipāko…pe… byāpādā paccorohati.
 
-‘‘Katamā ca, bhikkhave, ariyā paccorohaṇī? Idha, bhikkhave, ariyasāvako
-iti paṭisañcikkhati -- ‘micchādiṭṭhiyā kho pāpako vipāko diṭṭhe ceva
+… ‘Micchādiṭṭhiyā kho pāpako vipāko diṭṭhe ceva
 dhamme abhisamparāyañcā'ti. So iti paṭisaṅkhāya micchādiṭṭhiṃ pajahati;
 micchādiṭṭhiyā paccorohati. Ayaṃ vuccati, bhikkhave, ariyā
 paccorohaṇī''ti. Dutiyaṃ.
@@ -8701,7 +8700,7 @@ nikkhittā evaṃ sagge''. Catutthaṃ.
 #set enum(numbering: "1.", start: 215)
 + ‘‘Dasahi, bhikkhave, dhammehi samannāgatā upāsikā avisāradā agāraṃ
   ajjhāvasati. Katamehi dasahi? Pāṇātipātinī hoti… adinnādāyinī hoti…
-  kāmesumicchācārinī hoti… musāvādinī hoti… pisuṇāvācā hoti… pharusavācā
+  kāmesumicchācārinī hoti… musāvādinī hoti… pisuṇavācā hoti… pharusavācā
   hoti… samphappalāpinī hoti… abhijjhālunī hoti… byāpannacittā hoti…
   micchādiṭṭhikā hoti…. Imehi kho, bhikkhave, dasahi dhammehi
   samannāgatā upāsikā avisāradā agāraṃ ajjhāvasati.

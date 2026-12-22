@@ -83,3 +83,51 @@ test('AN 8.10, 8.14 và 8.64 sửa paraputta, lời lấp lửng và santiṭṭ
   assert.match(an864, /đứng cùng, nói chuyện, thảo luận/);
   assert.doesNotMatch(an864, /đứng lại, nói chuyện, thảo luận/);
 });
+
+const pali9 = readFileSync(new URL('../../kinh/tam-tang-pali-goc/tang-chi-bo-anguttaranikaya/navakanipata-chin-phap.typ', import.meta.url), 'utf8');
+const pali10 = readFileSync(new URL('../../kinh/tam-tang-pali-goc/tang-chi-bo-anguttaranikaya/dasakanipata-muoi-phap.typ', import.meta.url), 'utf8');
+
+test('Pali AN 9.13 giữ đúng thứ tự câu hỏi đời sau và hiện tại', () => {
+  const passage = pali9.split('=== 3. Koṭṭhikasuttaṃ')[1].split('\n=== ')[0];
+  assert.match(passage, /Kiṃ panāvuso, sāriputta, ‘yaṃ kammaṃ samparāyavedanīyaṃ, taṃ me\s+kammaṃ diṭṭhadhammavedanīyaṃ/);
+  assert.equal((passage.match(/Kiṃ nu kho, āvuso sāriputta, ‘yaṃ kammaṃ sukhavedanīyaṃ/g) || []).length, 1);
+});
+
+test('Pali AN 10 sửa các lỗi chép công thức và số từ', () => {
+  assert.match(pali10, /ākiñcaññāyatane/);
+  assert.doesNotMatch(pali10, /ākiñcaññāyattane/);
+  assert.doesNotMatch(pali10, /yathā pajānato doso hoti/);
+  assert.match(pali10, /ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo/);
+  assert.match(pali10, /Bhavataṇhampāhaṃ, bhikkhave, sāhāraṃ vadāmi/);
+  assert.doesNotMatch(pali10, /Bhavataṇhāmpāhaṃ/);
+  assert.doesNotMatch(pali10, /[Mm]uṭṭhasaccaṃ/);
+  assert.match(pali10, /Muṭṭhassaccaṃ/);
+  assert.match(pali10, /satisampajaññena/);
+  assert.match(pali10, /tathā paṭipajjitabba'nti/);
+  assert.doesNotMatch(pali10, /tathā paṭijjitabba'nti/);
+  assert.doesNotMatch(pali10, /sammāvācā pahoti, sammākammanto pahoti/);
+  assert.match(pali10, /sammāvācā pahoti, sammāvācassa sammākammanto pahoti/);
+  assert.match(pali10, /pisuṇavācā hoti/);
+  assert.doesNotMatch(pali10, /pisuṇāvācā hoti/);
+});
+
+test('Pali AN 10.168 không chèn câu hỏi lặp giữa danh sách', () => {
+  const passage = pali10.split('=== 2. Ariyapaccorohaṇīsuttaṃ')[1].split('\n=== ')[0];
+  assert.equal((passage.match(/Katamā ca, bhikkhave, ariyā paccorohaṇī/g) || []).length, 1);
+  assert.match(passage, /Byāpādassa kho pāpako vipāko…pe… byāpādā paccorohati\.\n\n… ‘Micchādiṭṭhiyā kho pāpako vipāko/);
+});
+
+test('AN 9.35, 10.24, 10.116 và 10.217 sửa lỗi nghĩa và lặp từ', () => {
+  const an935 = an9.split('=== AN 9.35.')[1].split('\n=== AN ')[0];
+  assert.match(an935, /sinh vào thiện thú, thiên giới/);
+  assert.doesNotMatch(an935, /cõi đời này/);
+  const an1024 = an10.split('=== AN 10.24.')[1].split('\n=== AN ')[0];
+  assert.match(an1024, /tiền bạc, lúa gạo, bạc hay vàng/);
+  assert.doesNotMatch(an1024, /vàng bạc, lúa gạo/);
+  const an10116 = an10.split('=== AN 10.116.')[1].split('\n=== AN ')[0];
+  assert.match(an10116, /khi bị đánh bại biết rằng mình đã bị đánh bại/);
+  assert.doesNotMatch(an10116, /bởi chúng tôi/);
+  const an10217 = an10.split('=== AN 10.217.')[1].split('\n=== AN ')[0];
+  assert.match(an10217, /viên ngọc không sai lệch/);
+  assert.doesNotMatch(an10217, /viên ngọc tròn/);
+});

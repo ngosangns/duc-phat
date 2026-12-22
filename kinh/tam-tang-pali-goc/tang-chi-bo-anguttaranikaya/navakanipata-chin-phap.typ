@@ -856,10 +856,9 @@ dhammapariyāyo pañhādhippāyena bhāsito''ti. Dutiyaṃ.
   āvuso''.
 ]
 
-‘‘Kiṃ nu kho, āvuso sāriputta, ‘yaṃ kammaṃ sukhavedanīyaṃ
-\[sukhavedaniyaṃ (ka.) ma. ni. 3.8 passitabbaṃ\], taṃ me kammaṃ
-dukkhavedanīyaṃ \[dukkhavedaniyaṃ (ka.)\] hotū'ti, etassa atthāya
-bhagavati brahmacariyaṃ vussatī''ti? ‘‘No hidaṃ, āvuso''.
+‘‘Kiṃ panāvuso, sāriputta, ‘yaṃ kammaṃ samparāyavedanīyaṃ, taṃ me
+kammaṃ diṭṭhadhammavedanīyaṃ hotū'ti, etassa atthāya bhagavati
+brahmacariyaṃ vussatī''ti? ‘‘No hidaṃ, āvuso''.
 
 ‘‘Kiṃ nu kho, āvuso sāriputta, ‘yaṃ kammaṃ sukhavedanīyaṃ
 \[sukhavedaniyaṃ (ka.) ma. ni. 3.8 passitabbaṃ\], taṃ me kammaṃ

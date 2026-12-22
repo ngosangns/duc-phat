@@ -510,3 +510,27 @@ Ghi chú Pali chưa sửa vì là dị bản hoặc do Mahāsaṅgīti bất nh�
 | 8.64 | `santiṭṭhāmi` dịch “đứng lại” (4 chỗ), hiểu thành ngừng lại thay vì đứng cùng, kết giao với các vị thiên | Pāli `an8.64:1.2–1.8` `santiṭṭhāmi sallapāmi sākacchaṃ samāpajjāmi`; Sujato “associate with those deities, converse, and engage in discussion” | Sửa thành “đứng cùng” (4 chỗ) |
 
 Nghi vấn chưa sửa: 9.38 Pali Mahāsaṅgīti ghi `anantaṃ lokaṃ` cho cả Pūraṇa Kassapa lẫn Nigaṇṭha Nātaputta, trong khi Sujato dịch bên sau là “finite” và bản Việt sưu tầm ghi “hữu biên”; giữ theo Pali gốc. 10.75 Pali `pitāmaho` là ông nội, bản dịch “Ông nội con” đúng Pali dù Sujato và bản Việt sưu tầm dùng “cậu”. 8.42 Pali `pahūtarattaratanānaṃ` dịch “nhiều châu báu” khác Sujato “seven treasures”. Còn lại cần đọc thủ công các bài dài chương 9–11 chưa đưa vào lượt này và rà Pali gốc toàn văn.
+
+## Rà soát thủ công chương 9–11 và Pali gốc toàn văn (lượt 2026-12-22, tiếp 17)
+
+Đọc thủ công bổ sung 50 đơn vị chương 9–11: chương 9 gồm 9.1, 9.3–9.5, 9.13, 9.35, 9.37, 9.39, 9.42–9.51; chương 10 gồm 10.1–10.2, 10.5–10.6, 10.10, 10.14–10.15, 10.21–10.22, 10.24, 10.27, 10.51, 10.61–10.62, 10.82, 10.84, 10.90, 10.107, 10.116, 10.119, 10.168, 10.172–10.173, 10.177, 10.217; chương 11 gồm 11.7–11.10, 11.13, 11.15, 11.21. Đối chiếu Pali Mahāsaṅgīti (`root/pli/ms/sutta/an`), Sujato (`translation/en/sujato/sutta/an`) và bản Việt sưu tầm. Đồng thời chuẩn hóa và so toàn văn Pali ba tập chương 9–11 trong `kinh/tam-tang-pali-goc/` với Mahāsaṅgīti; loại khác biệt chính tả, sandhi và tiêu đề, còn 10 khối chênh lệch chương 9, 76 khối chương 10 và 3 khối chương 11. Đã sửa các lỗi chắc chắn dưới đây.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| Pali 9.13 | Hai câu hỏi `sukhavedanīyaṃ` bị chép lặp, thiếu câu hỏi `samparāyavedanīyaṃ → diṭṭhadhammavedanīyaṃ`; thứ tự câu hỏi lệch Mahāsaṅgīti | Mahāsaṅgīti `an9.13:2.1`, `3.1`; Sujato hai câu hỏi liên tiếp | Thay câu lặp bằng câu hỏi đời sau → hiện tại, đặt trước câu hỏi lạc → khổ (1 khối) |
+| Pali 10.6 | `ākiñcaññāyattane` thừa `t` | Mahāsaṅgīti `an10.6` cùng đoạn trước dùng `ākiñcaññāyatane` | Sửa thành `ākiñcaññāyatane` (1 chỗ) |
+| Pali 10.24 | `yathā pajānato doso hoti` thiếu `na`, đảo nghĩa | Mahāsaṅgīti `an10.24` `doso na hoti`; Sujato “that would eliminate hate” | Thêm `na` (1 chỗ) |
+| Pali 10.50 | Bỏ `sāraṇīyo` trong công thức `ayampi dhammo sāraṇīyo piyakaraṇo` | Mahāsaṅgīti `an10.50`; các hạng mục cùng danh sách đều có `sāraṇīyo` | Thêm `sāraṇīyo` (1 chỗ) |
+| Pali 10.62 | `Bhavataṇhāmpāhaṃ` sai dạng đối cách, thiếu ngắn `a` | Mahāsaṅgīti `an10.62:2.1` `Bhavataṇhampāhaṃ`; cùng công thức với `avijjaṃ` | Sửa thành `Bhavataṇhampāhaṃ` (1 chỗ) |
+| Pali 10.76 | `Muṭṭhasaccaṃ`/`muṭṭhasaccaṃ` viết thiếu `s` | Mahāsaṅgīti `an10.76` dùng `muṭṭhassaccaṃ`; cùng tập có `muṭṭhassaccaṃ` | Sửa thành `muṭṭhassaccaṃ`/`Muṭṭhassaccaṃ` (6 chỗ) |
+| Pali 10.99 | `satisampajaññe` thiếu đuôi công cụ `na` | Mahāsaṅgīti `an10.99:22.1` `satisampajaññena` | Sửa thành `satisampajaññena` (1 chỗ) |
+| Pali 10.115 | `paṭijjitabba'nti` thiếu `pa` | Mahāsaṅgīti cùng công thức dùng `paṭipajjitabba'nti` | Sửa thành `paṭipajjitabba'nti` (1 chỗ) |
+| Pali 10.121 | Công thức bát chánh đạo bỏ `sammāvācassa` trước `sammākammanto pahoti` | Mahāsaṅgīti `an10.121`; đoạn 1 của cùng bài có đủ `sammāvācassa` | Thêm `sammāvācassa` (1 chỗ) |
+| Pali 10.168 | Chèn lặp câu hỏi `Katamā ca … ariyā paccorohaṇī? Idha …` giữa danh sách, trước `micchādiṭṭhiyā` | Mahāsaṅgīti `an10.168:11.1` đi thẳng từ `byāpādā` sang `micchādiṭṭhiyā` | Bỏ câu hỏi lặp, nối tiếp danh sách (1 khối) |
+| Pali 10.215 | `pisuṇāvācā` dài `ā` ở `ṇā`; công thức là `pisuṇavācā` | Mahāsaṅgīti `an10.215:1.7`; các chỗ khác trong tập | Sửa thành `pisuṇavācā` (1 chỗ) |
+| 9.35 | Bản dịch thêm “cõi đời này” sau `sugatiṃ saggaṃ lokaṃ`, làm “thiên giới” thành “cõi đời này” | Pāli công thức `sugatiṃ saggaṃ lokaṃ` (xem `an10.217:33.1`); Sujato “a good place, a heavenly world” | Bỏ “cõi đời này” (1 chỗ) |
+| 10.24 | “vàng bạc, lúa gạo, bạc hay vàng” lặp ý cho `dhanaṃ vā dhaññaṃ vā rajataṃ vā jātarūpaṃ vā` | Pāli `an10.24:5.2`, `10.2`; Sujato “money, grain, silver, or gold” | Sửa “vàng bạc” thành “tiền bạc” (4 chỗ) |
+| 10.116 | “biết mình bị đánh bại, bị đánh bại bởi chúng tôi” thêm “bởi chúng tôi” không có trong Pāli | Pāli `an10.116:2.2` `upāraddhāva jānanti upāraddhasmā`; bản Việt sưu tầm “khi bị cật nạn, biết rằng: ‘Chúng tôi đang bị cật nạn’” | Sửa thành “khi bị đánh bại biết rằng mình đã bị đánh bại” (1 chỗ) |
+| 10.217 | `apaṇṇako maṇi` dịch “viên ngọc tròn”; `apaṇṇaka` là không sai lệch/chắc chắn, không phải tròn | Pāli `an10.217:17.1`, `34.1`; Sujato “sure-bet dice”; bản Việt sưu tầm “hòn ngọc ma-ni viên mãn” | Sửa thành “viên ngọc không sai lệch” (2 chỗ) |
+
+Ghi chú chưa sửa: Pali 11.12 `attano sīlāni` khác Mahāsaṅgīti `attano sīlaṃ`; Pali 11.17 `bhikkhuṃ` ở đoạn tích cực khác Mahāsaṅgīti `bhikkhu`; đây là dị bản/khác biệt ngữ pháp, chưa đủ căn cứ đổi. Các khác biệt `pe`, mức rút gọn, tên phẩm và sandhi (`yaṃnūna`/`yannūna`, `tyāssa`/`tyassa`, `dussīlya`/`dussilya`) giữ theo bản nguồn. Còn mở: các bài dài chương 9–11 chưa đọc thủ công (gồm 9.6–9.8, 9.20, 9.36, 9.41, các nhóm 11.22–11.29 và các nhóm peyyāla), và các nghi vấn 9.38, 10.75, 8.42 đã ghi ở lượt trước.
