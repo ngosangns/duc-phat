@@ -309,6 +309,14 @@ Các cờ còn lại sau sửa đã đọc thủ công và phân loại là bi�
 
 Nghi vấn chưa sửa: 4.31 `catucakkaṃ vattati` dịch “bánh xe bốn phía” khó đọc nhưng có thể hiểu là “bốn bánh”; 4.43–4.44, 4.48, 4.50, 4.52, 4.55–4.56, 4.58–4.59, 4.65–4.66, 4.69–4.70, 4.75, 4.79, 4.87–4.88, 4.91–4.100 đã xem qua và không thấy lỗi nghĩa đủ chắc để sửa. Còn lại chương 5–11 ngoài phạm vi lượt này; chương 4 chưa có bản dịch thủ công từng câu cho mọi tiểu kinh ngắn.
 
+## Rà soát chương 11: các bài đầu và công thức tuần tự (2026-12-22)
+
+Đọc thủ công 10 đơn vị AN 11.1–11.9 và 11.15, đối chiếu Pāli `root/pli/ms/sutta/an/an11`, Sujato `translation/en/sujato/sutta/an/an11` và bản Việt sưu tầm trong `kinh/kinh-tang-chi-bo-tron-bo-11-chuong.typ`. Các bài khác trong chương 8–11 vẫn cần tiếp tục rà thủ công; lượt này không xác nhận toàn văn các chương đã được kiểm tra.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 11.9 | Câu hỏi thứ hai của Saddha hỏi bậc thuần chủng thiền như thế nào để được chư thiên đảnh lễ, nhưng bản dịch lại hỏi chư thiên đảnh lễ như thế nào. | Pāli `an11.9:5.4` `kathaṁ jhāyiñca pana ... ārakāva namassanti`, Sujato `an11.9:5.2` và `7.1–8.4`; bản Việt sưu tầm mục Sandha | Sửa câu hỏi về cách thiền (1 chỗ). |
+
 ## Rà soát thủ công chương 8, đơn vị ngắn và nhóm công thức lặp (lượt 2026-12-22)
 
 Đối chiếu thủ công các đơn vị ngắn và nhóm công thức lặp của Tám Pháp (8.1, 8.3–8.5, 8.15–8.18, 8.27, 8.31–8.38, 8.40, 8.47–8.53, 8.55, 8.58–8.60, 8.62, 8.64–8.69, 8.75, 8.79, 8.82–8.85, 8.87–8.90, 8.91–8.117, 8.118–8.120, 8.121–8.147, 8.148–8.627) với `root/pli/ms/sutta/an/an8`, `translation/en/sujato/sutta/an/an8` và bản Việt sưu tầm. Nguồn: https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms/sutta/an và https://suttacentral.net/an.

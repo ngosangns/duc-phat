@@ -1,3 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const source = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/ekadasakanipata-muoi-mot-phap.typ', import.meta.url), 'utf8');
+
+test('AN 11.9 hỏi cách thiền khiến chư thiên đảnh lễ', () => {
+  const passage = source.split('=== AN 11.9.')[1].split('=== AN 11.10.')[0];
+  assert.match(passage, /bậc thuần chủng hiền thiện thiền như thế nào mà chư thiên cùng với Indra, cùng với Phạm thiên, cùng với Pajāpati, từ xa đảnh lễ như vậy\?/);
+  assert.doesNotMatch(passage, /chư thiên cùng với Indra, cùng với Phạm thiên, cùng với Pajāpati, từ xa đảnh lễ như thế nào\?/);
+});
+
 const an8 = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/atthakanipata-tam-phap.typ', import.meta.url), 'utf8');
 const vn = readFileSync(new URL('../../kinh/kinh-tieng-viet-suu-tam/kinh-tang-chi-bo-tron-bo-11-chuong.typ', import.meta.url), 'utf8');
 
