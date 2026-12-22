@@ -8204,12 +8204,12 @@ mãn bốn niệm xứ này, tôi nhớ lại một ngàn kiếp."
 
 #super[1] "Và này các hiền giả, nhờ tu tập, làm cho sung mãn bốn niệm
 xứ này, tôi thọ hưởng nhiều loại thần thông: một thân hiện ra nhiều
-thân… cho đến có thể lấy thân này bay đến cõi Phạm thiên."
+thân… cho đến thân được tự tại đến cõi Phạm thiên."
 
 ==== Kinh 52.13. Thiên Nhĩ (Dibbasotasuttaṃ)
 
 #super[1] "Và này các hiền giả, nhờ tu tập, làm cho sung mãn bốn niệm
-xứ này, với thiên nhãn thanh tịnh vượt hẳn nhĩ căn loài người, tôi
+xứ này, với thiên nhĩ thanh tịnh vượt hẳn nhĩ căn loài người, tôi
 nghe được cả hai loại âm thanh, chư thiên và loài người, xa cũng như
 gần."
 

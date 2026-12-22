@@ -471,3 +471,18 @@ Ghi chú SN 49–50 và 53: các phẩm là peyyāla; đối chiếu thứ tự 
 Nghi vấn chưa sửa: SN 48.57 `sahako bhikkhu` giữ "Tỷ-kheo Sahaka" theo Pāli; SN 48.68 tên cây `Pāricchattaka` giữ "cây san hô" theo cách dịch hiện có; SN 51.10 kệ `tulamatulaṃ` có nhiều cách hiểu giữa các bản dịch, giữ nguyên; SN 54.14–16 bản `new` tóm tắt các kinh lặp của Pāli.
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 48–51, SN 54.5 và các trang `vn` liên quan.
+
+### Lô rà nội dung SN 52–54 (A-na-luật-đà, Thiền, Hơi thở vào ra)
+
+Phạm vi: đối chiếu SN 52 (24 đơn vị), SN 53 (5 nhóm peyyāla) và SN 54 (20 đơn vị) với Pāli, bản Anh Sujato và bản Minh Châu.
+
+| Vị trí | Nhánh | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|---|
+| SN 52.12 | new | `yāva brahmalokāpi kāyena vasaṃ vatteti` dịch "lấy thân này bay đến cõi Phạm thiên", thêm nghĩa "bay" và bỏ ý "tự tại nơi thân" | [Pāli 52.12](https://suttacentral.net/sn52.12/pli/ms), [Sujato 52.12](https://suttacentral.net/sn52.12/en/sujato) | Sửa thành "thân được tự tại đến cõi Phạm thiên", thống nhất với SN 51.11. |
+| SN 52.13 | new | `dibbāya sotadhātuyā` là thiên nhĩ, nhưng thân bài ghi "thiên nhãn thanh tịnh vượt hẳn nhĩ căn" | [Pāli 52.13](https://suttacentral.net/sn52.13/pli/ms), [Sujato 52.13](https://suttacentral.net/sn52.13/en/sujato) | Sửa thành "thiên nhĩ thanh tịnh vượt hẳn nhĩ căn loài người". |
+
+Ghi chú SN 53: các phẩm 53.1–54 là peyyāla; công thức bốn thiền, mười đề mục và thứ tự phẩm khớp Pāli. SN 54.14–16 bản `new` tóm tắt các kinh lặp; nội dung không sai nhưng không đầy đủ như Pāli. SN 54.5 đã được sửa cùng lô SN 48–51 (`upahaccaparinibbāyī`).
+
+Nghi vấn chưa sửa: SN 54.9 `asecanaka` giữ "món ăn không pha trộn" theo cách dịch hiện có; SN 54.14–16 giữ bản tóm tắt; SN 52.16 `ṭhānaso hetuso` giữ "theo sở nhân, theo sở duyên".
+
+Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 52.12–52.13.

@@ -396,3 +396,21 @@ test('SN 48-51 content corrections stay in the built pages', async () => {
   const vn48b = await readFile(new URL('../public/data/texts/vn/sn/48/iii.html', import.meta.url), 'utf8');
   assert.doesNotMatch(vn48b, /Tổn hại/);
 });
+
+test('SN 52-54 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 52.12.'), /thân được tự tại đến cõi Phạm thiên/);
+  assert.doesNotMatch(await text('Kinh 52.12.'), /lấy thân này bay/);
+  assert.match(await text('Kinh 52.13.'), /thiên nhĩ thanh tịnh vượt hẳn nhĩ căn/);
+  assert.doesNotMatch(await text('Kinh 52.13.'), /thiên nhãn thanh tịnh vượt hẳn nhĩ căn/);
+});
