@@ -4770,18 +4770,18 @@ tận ái. Hãy phá tan, đập vỡ, hủy hoại thức, làm cho không còn
 chơi được nữa, hãy thực hành để đoạn tận ái. Vì rằng, này Rādha, đoạn
 tận ái chính là Niết-bàn."
 
-==== Kinh 23.3. Cỗ Xe Đưa Đến Hữu (Bhavanettisuttaṃ)
+==== Kinh 23.3. Sợi Dây Đưa Đến Hữu (Bhavanettisuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). Ngồi một bên, Tôn giả La-đà (Rādha) bạch Thế
-Tôn: "Bạch Thế Tôn, người ta nói 'sự đoạn diệt của cỗ xe đưa đến hữu, sự
-đoạn diệt của cỗ xe đưa đến hữu.' Bạch Thế Tôn, thế nào là cỗ xe đưa đến
-hữu, thế nào là sự đoạn diệt của cỗ xe đưa đến hữu?" "Này Rādha, đối với
+Tôn: "Bạch Thế Tôn, người ta nói 'sự đoạn diệt của sợi dây đưa đến hữu, sự
+đoạn diệt của sợi dây đưa đến hữu.' Bạch Thế Tôn, thế nào là sợi dây đưa đến
+hữu, thế nào là sự đoạn diệt của sợi dây đưa đến hữu?" "Này Rādha, đối với
 sắc, dục nào, tham nào, ưa thích nào, ái nào, những chấp thủ và bám
-chấp, những thiên chấp và tùy miên của tâm nào có mặt — đó gọi là cỗ xe
-đưa đến hữu. Sự đoạn diệt của những điều ấy là sự đoạn diệt của cỗ xe
+chấp, những thiên chấp và tùy miên của tâm nào có mặt — đó gọi là sợi dây
+đưa đến hữu. Sự đoạn diệt của những điều ấy là sự đoạn diệt của sợi dây
 đưa đến hữu. Đối với thọ… đối với tưởng… đối với các hành… đối với
-thức, dục nào… những tùy miên của tâm nào có mặt — đó gọi là cỗ xe đưa
-đến hữu. Sự đoạn diệt của những điều ấy là sự đoạn diệt của cỗ xe đưa
+thức, dục nào… những tùy miên của tâm nào có mặt — đó gọi là sợi dây đưa
+đến hữu. Sự đoạn diệt của những điều ấy là sự đoạn diệt của sợi dây đưa
 đến hữu."
 
 ==== Kinh 23.4. Cần Được Biến Tri (Pariññeyyasuttaṃ)
@@ -4887,7 +4887,7 @@ tại, không còn khả năng sanh khởi lại trong tương lai."
 
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
-Ma vương, chúng sanh, cỗ xe đưa đến hữu, \
+Ma vương, chúng sanh, sợi dây đưa đến hữu, \
 Hai kinh về sự biến tri toàn diện, hai kinh Sa-môn; \
 Dự lưu và A-la-hán, \
 Hai kinh sau về sự đoạn tận dục tham.
@@ -5357,8 +5357,7 @@ tạo ra… đứng thẳng như cột trụ; chúng không chuyển động, kh
 hay khổ-lạc cho nhau. Dù có ai dùng gươm sắc bén chặt đầu, cũng không
 phải là đoạn mạng sống của ai; gươm chỉ đi vào khoảng hở giữa bảy thân
 ấy mà thôi. Có mười bốn trăm ngàn loại thai sanh chính, sáu mươi trăm
-loại, sáu trăm loại khác, năm trăm loại nghiệp, năm loại nghiệp, ba
-loại nghiệp, một loại nghiệp, nửa loại nghiệp; sáu mươi hai đạo lộ,
+loại, sáu trăm loại khác, năm trăm loại nghiệp, năm loại nghiệp, ba loại nghiệp, nghiệp và nửa nghiệp; sáu mươi hai đạo lộ,
 sáu mươi hai kiếp trung gian, sáu loại sanh chủng, tám địa vị của con
 người, bốn mươi chín trăm loại tà mạng, bốn mươi chín trăm loại du sĩ,
 bốn mươi chín trăm loại chỗ ở của rồng, hai mươi trăm loại căn, ba

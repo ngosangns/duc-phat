@@ -439,3 +439,16 @@ Sửa chính tả số hóa `vn` trong SN 22–34: bỏ khoảng trắng sau g�
 Nghi vấn chưa sửa: SN 22.3–4 và một số kinh khác trong `new` dùng "giới sắc" thay vì "sắc giới" (giữ nhất quán với bản mới hiện có; cần quyết định thuật ngữ toàn cục); các công thức `peyyāla` dài vẫn dịch gọn theo quy ước mục 4 của hướng dẫn.
 
 Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL sitemap, 10001 note routes); `cd web && npm test` đạt 75/75, gồm test mới cho nội dung SN 22 và số hóa `vn`. Chưa chạy lô SN 23–34.
+
+### Lô rà nội dung SN 23–34 (Rādha, Tà kiến, Nhập vào, Sanh khởi, Cấu uế, Sāriputta, Rồng, Kim-xí-điểu, Càn-thát-bà, Thần Mây, Vaccha, Thiền giả)
+
+Đã đối chiếu toàn bộ 557 bài kinh (gồm các nhóm trùng tụng và `peyyāla`) trong `new` với Pāli, Sujato và bản Minh Châu; kiểm tra lại số hóa `vn` sau lượt chuẩn hóa SN 22–34.
+
+| Kinh | Bản | Lỗi | Nguồn đối chiếu | Sửa |
+|---|---|---|---|---|
+| SN 23.3 | new | `bhavanetti` là sợi dây/leash dẫn đến hữu, không phải "cỗ xe"; tiêu đề, thân bài và kệ tóm tắt đều dịch "cỗ xe/bánh xe" | [Pāli 23.3](https://suttacentral.net/sn23.3/pli/ms), [Sujato 23.3](https://suttacentral.net/sn23.3/en/sujato) | Đổi thành "Sợi Dây Đưa Đến Hữu"; sửa toàn bộ tiêu đề, thân bài và kệ tóm tắt; thêm redirect 301 cho route cũ và `/note/...`. |
+| SN 24.8 | new | Pāli `kamme ca aḍḍhakamme ca` là "nghiệp và nửa nghiệp", bản cũ thêm "một loại nghiệp" | [Pāli 24.8](https://suttacentral.net/sn24.8/pli/ms), [Sujato 24.8](https://suttacentral.net/sn24.8/en/sujato) | Sửa thành "nghiệp và nửa nghiệp". |
+
+Nghi vấn chưa sửa: SN 24.8 dùng lối nói số lượng theo kiểu Pāli ("mười bốn trăm ngàn", "sáu mươi trăm", "bốn mươi chín trăm"...) thay vì đọc gọn; SN 31.23–112, 32.13–52 và các nhóm `peyyāla` dùng tên loại cuối làm ví dụ đại diện (giữ theo quy ước rút gọn mục 4 của hướng dẫn); SN 24.5 bản `vn` ghi "bốn người gánh quan tài với người nằm trong là năm" còn bản `new` theo Sujato "bốn người khiêng cái giường mang xác đi".
+
+Kiểm thử sau lô: `task web` hoàn tất (prerender 10994 trang, 10986 URL sitemap, 10008 note routes); `cd web && npm test` đạt 92/92, gồm test mới cho nội dung SN 23–34 và redirect tiêu đề SN 23.3.

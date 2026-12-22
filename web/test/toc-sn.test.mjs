@@ -276,6 +276,29 @@ test('SN 22 content corrections stay in the built pages', async () => {
   assert.match(vn96, /84\.000 ức áo mặc/);
 });
 
+test('SN 23-34 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const text = async (prefix) => {
+    const node = walk(vol).find((n) => n.title.startsWith(prefix));
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  const sn233 = await text('Kinh 23.3.');
+  assert.match(sn233, /Sợi Dây Đưa Đến Hữu/);
+  assert.match(sn233, /sợi dây đưa đến hữu/);
+  assert.doesNotMatch(sn233, /cỗ xe đưa đến hữu/);
+  const sn248 = await text('Kinh 24.8.');
+  assert.match(sn248, /nghiệp và nửa nghiệp/);
+  assert.doesNotMatch(sn248, /một loại nghiệp/);
+  const redirects = await readFile(new URL('../public/_redirects', import.meta.url), 'utf8');
+  assert.match(redirects, /\/kinh-23-3-co-xe-dua-den-huu-bhavanettisu \/new\/sn\/.*\/kinh-23-3-soi-day-dua-den-huu-bhavanetti 301/);
+  assert.match(redirects, /\/note\/new\/sn\/.*\/kinh-23-3-co-xe-dua-den-huu-bhavanettisu \/note\/new\/sn\/.*\/kinh-23-3-soi-day-dua-den-huu-bhavanetti 301/);
+});
+
 test('partial overlap is not reported as a fully labelled canonical range', () => {
   const catalog = { collections: [{ id: 'new', volumes: [{ id: 'sn', children: [
     { title: 'Kinh 1.2. Hai', route: 'new/sn/a', path: 'a' },
