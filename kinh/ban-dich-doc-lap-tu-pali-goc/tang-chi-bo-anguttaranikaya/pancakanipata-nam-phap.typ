@@ -1742,7 +1742,7 @@ Cũng vậy, này các thầy, Tỷ-kheo thành tựu năm pháp thì ăn nhiề
 
 Thế nào là không kham nhẫn được sắc? Khi ra trận, con voi ấy thấy đoàn tượng binh, đoàn kỵ binh, đoàn xa binh hay đoàn bộ binh thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được sắc.
 
-Thế nào là không kham nhẫn được tiếng? Khi ra trận, nghe tiếng voi, tiếng ngựa, tiếng xe, tiếng bộ binh, hay tiếng trống, chập chõa, tù và, tiếng reo hò vang dội thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được tiếng.
+Thế nào là không kham nhẫn được tiếng? Khi ra trận, nghe tiếng voi, tiếng ngựa, tiếng xe, tiếng bộ binh, hay tiếng trống, chập chõa, tù và, trống nhỏ vang dội thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được tiếng.
 
 Thế nào là không kham nhẫn được mùi? Khi ra trận, ngửi mùi phân, nước tiểu của những con voi trận thiện chủng khác thì hoảng sợ, chùn bước, không đứng vững, không thể xông vào trận — như vậy gọi là không kham nhẫn được mùi.
 
@@ -1772,7 +1772,7 @@ Thế nào là biết đánh? Khi ra trận, nó đánh cả voi, cả người 
 
 Thế nào là biết tự vệ? Khi ra trận, nó tự bảo vệ thân trước, thân sau, chân trước, chân sau, đầu, tai, ngà, vòi, đuôi, và người cưỡi — như vậy gọi là biết tự vệ.
 
-Thế nào là biết kham nhẫn? Khi ra trận, nó kham nhẫn được các đòn giáo, đòn gươm, đòn tên, đòn búa, và tiếng trống, chập chõa, tù và, tiếng reo hò vang dội — như vậy gọi là biết kham nhẫn.
+Thế nào là biết kham nhẫn? Khi ra trận, nó kham nhẫn được các đòn giáo, đòn gươm, đòn tên, đòn búa, và tiếng trống, chập chõa, tù và, trống nhỏ vang dội — như vậy gọi là biết kham nhẫn.
 
 Thế nào là biết đi? Khi người luyện voi sai nó đi về một phương nào đó — dù đã từng đi hay chưa từng đi — nó đi đến đó thật nhanh chóng — như vậy gọi là biết đi.
 

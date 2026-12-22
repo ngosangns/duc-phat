@@ -181,3 +181,13 @@ Nghi vấn chưa sửa: 10.217–10.218, 10.223–10.224 có bản dịch rút g
 | 3.57, 5.179, 6.45 | `anupādāya nibbuto` / `sabbaso anupādāya` dịch thành “không chấp thủ, đã tịch diệt” / “hoàn toàn không chấp thủ”, làm “không chấp thủ” thành kết quả thay vì phương cách | Pāli `an3.57:11.2`, `an5.179:19.2`, `an6.45:26.3`, Sujato “quenched by not grasping” / “by not grasping in any way” | Sửa thành “nhờ không chấp thủ” (3 chỗ) |
 
 Nghi vấn chưa sửa: 10.117–10.118, 10.169–10.170 đã dùng “ưa thích từ bỏ chấp thủ, không chấp thủ” theo công thức thi kệ, chưa đủ căn cứ sửa; còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 8)
+
+Đối chiếu thêm các đơn vị: 4.114, 5.139–5.140, 6.60; 10.117–10.118, 10.169–10.170. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an`; đối chiếu chéo MN 125 `bheripaṇavavaṃsasaṅkhaḍiṇḍimaninnāda`.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.114, 5.139–5.140 | `bheripaṇavasaṅkhatiṇavaninnāda` dịch thành “tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ, tiếng reo hò” / “tiếng trống, chập chõa, tù và, tiếng reo hò vang dội”, thêm “tiếng reo hò” không có trong Pāli; 4 chỗ | Pāli `an4.114:4.2`, `an5.139:3.2`, `17.2`, `an5.140:5.2`, Sujato “the thunder of the drums, kettledrums, horns, and cymbals”; MN 125 `bheripaṇavavaṃsasaṅkhaḍiṇḍimaninnāda` | Sửa theo bốn loại nhạc cụ và thống nhất với AN 6.60: “tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ vang dội” / “tiếng trống, chập chõa, tù và, trống nhỏ vang dội” (4 chỗ) |
+
+Nghi vấn chưa sửa: 6.60 đã dùng bốn loại nhạc cụ, giữ nguyên; 10.117–10.118, 10.169–10.170 đã dùng “ưa thích từ bỏ chấp thủ, không chấp thủ” theo công thức thi kệ, chưa đủ căn cứ sửa. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.

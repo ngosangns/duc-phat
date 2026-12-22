@@ -1906,7 +1906,7 @@ Này các thầy, thế nào là voi của vua là bậc nghe? Ở đây, này c
 
 Này các thầy, thế nào là voi của vua là bậc đánh? Ở đây, này các thầy, voi của vua khi ra trận đánh cả voi, đánh cả người cưỡi voi, đánh cả ngựa, đánh cả người cưỡi ngựa, đánh cả xe, đánh cả người trên xe, đánh cả bộ binh. Như vậy, này các thầy, voi của vua là bậc đánh.
 
-Này các thầy, thế nào là voi của vua là bậc nhẫn? Ở đây, này các thầy, voi của vua khi ra trận kham nhẫn những cú đâm giáo, những cú chém kiếm, những mũi tên, những cú rìu, tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ, tiếng reo hò. Như vậy, này các thầy, voi của vua là bậc nhẫn.
+Này các thầy, thế nào là voi của vua là bậc nhẫn? Ở đây, này các thầy, voi của vua khi ra trận kham nhẫn những cú đâm giáo, những cú chém kiếm, những mũi tên, những cú rìu, tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ vang dội. Như vậy, này các thầy, voi của vua là bậc nhẫn.
 
 Này các thầy, thế nào là voi của vua là bậc đi? Ở đây, này các thầy, voi của vua, phương nào người điều khiển voi sai nó đi — dù đã từng đi hay chưa từng đi — nó đi đến đó rất nhanh. Như vậy, này các thầy, voi của vua là bậc đi. Thành tựu bốn chi phần này, voi của vua xứng đáng cho vua, dùng được cho vua, được kể là một phần của vua.
 

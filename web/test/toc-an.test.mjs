@@ -287,3 +287,14 @@ test("AN anupadaya verses use instrumental phrasing", async () => {
   assert.ok(six.includes("hoàn toàn nhờ không chấp thủ"));
   assert.ok(!three.includes("pháp, không chấp thủ, đã tịch diệt"));
 });
+
+test("AN 4 and 5 musical instrument list matches Pali", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const four = read("catukkanipata-bon-phap.typ");
+  const five = read("pancakanipata-nam-phap.typ");
+  assert.ok(four.includes("tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ vang dội"));
+  assert.ok(five.includes("tiếng trống, chập chõa, tù và, trống nhỏ vang dội"));
+  assert.ok(!four.includes("tiếng reo hò"));
+  assert.ok(!five.includes("tiếng reo hò"));
+});
