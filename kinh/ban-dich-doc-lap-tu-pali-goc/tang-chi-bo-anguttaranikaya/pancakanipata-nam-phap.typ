@@ -346,7 +346,7 @@ Bậc trí lễ kính hết thảy \
 các bậc tôn trưởng của chồng.
 
 Siêng năng, không biếng nhác, \
-nhiếp hộ người trong nhà; \
+thu nhiếp người nhà; \
 Làm điều chồng ưa thích, \
 gìn giữ của đã tích.
 
@@ -1000,7 +1000,7 @@ lấy Phạm hạnh làm cứu cánh."
 
 === AN 5.58. Các Vương Tử Ly-trà-tỳ (Licchavikumārakasuttaṃ)
 
-#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các. Rồi Thế Tôn, buổi sáng đắp y, cầm y bát, vào Vesālī khất thực. Khất thực ở Vesālī xong, sau bữa ăn, trên đường khất thực trở về, Ngài đi vào Mahāvana, ngồi nghỉ ban ngày dưới một gốc cây. Lúc bấy giờ, nhiều vương tử Ly- xa tử (Licchavi) cầm cung đã lên dây, được đàn chó vây quanh, đang kinh hành, đang đi dạo trong Mahāvana, thấy Thế Tôn ngồi dưới một gốc cây; thấy vậy, họ đặt cung đã lên dây xuống, đuổi đàn chó sang một bên, đi đến Thế Tôn; đến rồi đảnh lễ Thế Tôn, im lặng, im lặng, chắp tay hầu Thế Tôn.
+#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các. Rồi Thế Tôn, buổi sáng đắp y, cầm y bát, vào Vesālī khất thực. Khất thực ở Vesālī xong, sau bữa ăn, trên đường khất thực trở về, Ngài đi vào Mahāvana, ngồi nghỉ ban ngày dưới một gốc cây. Lúc bấy giờ, nhiều vương tử Ly-xa tử (Licchavi) cầm cung đã lên dây, được đàn chó vây quanh, đang kinh hành, đang đi dạo trong Mahāvana, thấy Thế Tôn ngồi dưới một gốc cây; thấy vậy, họ đặt cung đã lên dây xuống, đuổi đàn chó sang một bên, đi đến Thế Tôn; đến rồi đảnh lễ Thế Tôn, im lặng, im lặng, chắp tay hầu Thế Tôn.
 
 Lúc bấy giờ Licchavi Ma-ha-nam (Mahānāma) đang kinh hành dưỡng chân trong Mahāvana, thấy các vương tử Licchavi ấy im lặng, im lặng, chắp tay hầu Thế Tôn; thấy vậy, đi đến Thế Tôn; đến rồi đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi một bên, Licchavi Mahānāma thốt lời cảm hứng: "Bạt-kỳ (Vajjī) sẽ hưng thịnh, Vajjī sẽ hưng thịnh!"
 
@@ -1056,7 +1056,7 @@ chết đi vui ở thiên giới."
 
 Che chướng, đống, các chi, \
 Thời, mẹ và con; \
-Hòa thượng, các việc, Ly- xa tử (Licchavi), \
+Hòa thượng, các việc, Ly-xa tử (Licchavi), \
 Các vương tử, thêm hai kinh.
 
 == 7. Tưởng (Saññāvaggo)
@@ -1841,7 +1841,7 @@ Này các thầy, bốn hạng người này, khi được người thứ năm k
 
 === AN 5.143. Sa-lan-đa-đa (Sārandadasuttaṃ)
 
-#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các (Kūṭāgāra). Rồi Thế Tôn, vào buổi sáng, đắp y, cầm bát, vào Vesālī để khất thực. Lúc bấy giờ, khoảng năm trăm Ly- xa tử (Licchavī) đang ngồi họp tại đền Sa-lan-đa-đa (Sārandada), câu chuyện khởi lên như vầy: "Sự xuất hiện của năm thứ báu là khó được ở đời. Những gì là năm? Sự xuất hiện của voi báu là khó được ở đời; sự xuất hiện của ngựa báu là khó được ở đời; sự xuất hiện của châu báu là khó được ở đời; sự xuất hiện của nữ báu là khó được ở đời; sự xuất hiện của gia chủ báu là khó được ở đời. Sự xuất hiện của năm thứ báu này là khó được ở đời." Rồi các Licchavī ấy đặt một người trên đường: "Này bạn, khi nào ông thấy Thế Tôn, hãy báo cho chúng tôi." Người ấy từ xa đã thấy Thế Tôn đang đi đến; thấy vậy, liền đến chỗ các Licchavī, nói với họ: "Thưa quý vị, đây là Thế Tôn đang đi, bậc A-la-hán, Chánh Đẳng Giác; nay quý vị hãy biết thời." Rồi các Licchavī ấy đi đến chỗ Thế Tôn, đảnh lễ Thế Tôn, rồi đứng một bên. Đứng một bên, các Licchavī bạch Thế Tôn: "Lành thay, bạch Thế Tôn, xin Thế Tôn hãy vì lòng từ mẫn mà đi đến đền Sārandada." Thế Tôn im lặng nhận lời. Rồi Thế Tôn đi đến đền Sārandada, ngồi trên chỗ ngồi đã soạn sẵn. Ngồi xuống, Thế Tôn nói với các Licchavī: "Này các Licchavī, nay các ông đang ngồi bàn chuyện gì? Câu chuyện nào của các ông còn đang dở?" "Bạch Thế Tôn, ở đây, khi chúng con ngồi họp, câu chuyện khởi lên như vầy: 'Sự xuất hiện của năm thứ báu là khó được ở đời. Những gì là năm? Sự xuất hiện của voi báu, ngựa báu, châu báu, nữ báu, gia chủ báu là khó được ở đời. Sự xuất hiện của năm thứ báu này là khó được ở đời.'" "Quả thật, này các Licchavī, đối với những người thiên về dục, câu chuyện mới khởi lên chính về dục. Này các Licchavī, sự xuất hiện của năm thứ báu là khó được ở đời. Những gì là năm? Sự xuất hiện của Như Lai, bậc A-la-hán, Chánh Đẳng Giác là khó được ở đời; người thuyết Pháp và Luật do Như Lai tuyên thuyết là khó được ở đời; người hiểu Pháp và Luật do Như Lai tuyên thuyết, khi đã được thuyết, là khó được ở đời; người thực hành pháp tùy pháp, sau khi hiểu Pháp và Luật do Như Lai tuyên thuyết, là khó được ở đời; người biết ơn, nhớ ơn là khó được ở đời. Này các Licchavī, sự xuất hiện của năm thứ báu này là khó được ở đời."
+#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các (Kūṭāgāra). Rồi Thế Tôn, vào buổi sáng, đắp y, cầm bát, vào Vesālī để khất thực. Lúc bấy giờ, khoảng năm trăm Ly-xa tử (Licchavī) đang ngồi họp tại đền Sa-lan-đa-đa (Sārandada), câu chuyện khởi lên như vầy: "Sự xuất hiện của năm thứ báu là khó được ở đời. Những gì là năm? Sự xuất hiện của voi báu là khó được ở đời; sự xuất hiện của ngựa báu là khó được ở đời; sự xuất hiện của châu báu là khó được ở đời; sự xuất hiện của nữ báu là khó được ở đời; sự xuất hiện của gia chủ báu là khó được ở đời. Sự xuất hiện của năm thứ báu này là khó được ở đời." Rồi các Licchavī ấy đặt một người trên đường: "Này bạn, khi nào ông thấy Thế Tôn, hãy báo cho chúng tôi." Người ấy từ xa đã thấy Thế Tôn đang đi đến; thấy vậy, liền đến chỗ các Licchavī, nói với họ: "Thưa quý vị, đây là Thế Tôn đang đi, bậc A-la-hán, Chánh Đẳng Giác; nay quý vị hãy biết thời." Rồi các Licchavī ấy đi đến chỗ Thế Tôn, đảnh lễ Thế Tôn, rồi đứng một bên. Đứng một bên, các Licchavī bạch Thế Tôn: "Lành thay, bạch Thế Tôn, xin Thế Tôn hãy vì lòng từ mẫn mà đi đến đền Sārandada." Thế Tôn im lặng nhận lời. Rồi Thế Tôn đi đến đền Sārandada, ngồi trên chỗ ngồi đã soạn sẵn. Ngồi xuống, Thế Tôn nói với các Licchavī: "Này các Licchavī, nay các ông đang ngồi bàn chuyện gì? Câu chuyện nào của các ông còn đang dở?" "Bạch Thế Tôn, ở đây, khi chúng con ngồi họp, câu chuyện khởi lên như vầy: 'Sự xuất hiện của năm thứ báu là khó được ở đời. Những gì là năm? Sự xuất hiện của voi báu, ngựa báu, châu báu, nữ báu, gia chủ báu là khó được ở đời. Sự xuất hiện của năm thứ báu này là khó được ở đời.'" "Quả thật, này các Licchavī, đối với những người thiên về dục, câu chuyện mới khởi lên chính về dục. Này các Licchavī, sự xuất hiện của năm thứ báu là khó được ở đời. Những gì là năm? Sự xuất hiện của Như Lai, bậc A-la-hán, Chánh Đẳng Giác là khó được ở đời; người thuyết Pháp và Luật do Như Lai tuyên thuyết là khó được ở đời; người hiểu Pháp và Luật do Như Lai tuyên thuyết, khi đã được thuyết, là khó được ở đời; người thực hành pháp tùy pháp, sau khi hiểu Pháp và Luật do Như Lai tuyên thuyết, là khó được ở đời; người biết ơn, nhớ ơn là khó được ở đời. Này các Licchavī, sự xuất hiện của năm thứ báu này là khó được ở đời."
 
 === AN 5.144. Ti-can-đa-ki (Tikaṇḍakīsuttaṃ)
 
@@ -2352,7 +2352,7 @@ Thuở xưa, này các thầy, các Bà-la-môn chiều tìm đồ ăn cho bữa
 
 "Thưa Tôn giả Gotama, nếu ai nói đúng sự thật thì phải nói: 'Vị Bà-la-môn thuần chủng cả hai bên — phía mẹ và phía cha — thai tạng thanh tịnh, cho đến bảy đời tổ phụ không bị chê bai về dòng dõi; là người tụng đọc, trì chú, thông suốt ba Vệ-đà cùng từ điển, nghi lễ, ngữ pháp phân tích, lấy sử truyền làm thứ năm; thông hiểu âm vận, ngữ pháp, không thiếu sót về thế gian luận và tướng đại nhân.' Thưa Tôn giả Gotama, nếu nói đúng sự thật thì phải nói như vậy về tôi. Vì tôi là Bà-la-môn thuần chủng cả hai bên — phía mẹ và phía cha — thai tạng thanh tịnh, cho đến bảy đời tổ phụ không bị chê bai về dòng dõi; là người tụng đọc, trì chú, thông suốt ba Vệ-đà cùng từ điển, nghi lễ, ngữ pháp phân tích, lấy sử truyền làm thứ năm; thông hiểu âm vận, ngữ pháp, không thiếu sót về thế gian luận và tướng đại nhân."
 
-"Này Doṇa, những vị ẩn sĩ thời xưa của các Bà-la-môn, những vị sáng tác chú thuật, truyền bá chú thuật — chính những bài chú cổ mà các Bà-la-môn ngày nay vẫn còn ca tụng, tuyên thuyết, lặp lại điều đã được nói, học lại điều đã được học, đọc lại điều đã được đọc — đó là Át-tha-ca (Aṭṭhaka), Bà-ma (Vāmaka), Bà-ma -đề-bà (Vāmadeva), Tì-bà-thẩm-sá (Vessāmitta), Yamadaggi, Ương-kỳ-la (Aṅgīrasa), Bạt-la-đà-phạn-xà (Bhāradvāja), Bà-tất-sá (Vāseṭṭha), Ca-diếp (Kassapa), Bà-cữu (Bhagu). Các vị ấy nêu ra năm hạng Bà-la-môn: hạng ngang hàng Phạm thiên, hạng ngang hàng chư thiên, hạng giữ ranh giới, hạng phá ranh giới, và hạng Chiên-đà-la Bà-la-môn là thứ năm. Này Doṇa, ông thuộc hạng nào trong năm hạng ấy?"
+"Này Doṇa, những vị ẩn sĩ thời xưa của các Bà-la-môn, những vị sáng tác chú thuật, truyền bá chú thuật — chính những bài chú cổ mà các Bà-la-môn ngày nay vẫn còn ca tụng, tuyên thuyết, lặp lại điều đã được nói, học lại điều đã được học, đọc lại điều đã được đọc — đó là Át-tha-ca (Aṭṭhaka), Bà-ma (Vāmaka), Bà-ma-đề-bà (Vāmadeva), Tì-bà-thẩm-sá (Vessāmitta), Yamadaggi, Ương-kỳ-la (Aṅgīrasa), Bạt-la-đà-phạn-xà (Bhāradvāja), Bà-tất-sá (Vāseṭṭha), Ca-diếp (Kassapa), Bà-cữu (Bhagu). Các vị ấy nêu ra năm hạng Bà-la-môn: hạng ngang hàng Phạm thiên, hạng ngang hàng chư thiên, hạng giữ ranh giới, hạng phá ranh giới, và hạng Chiên-đà-la Bà-la-môn là thứ năm. Này Doṇa, ông thuộc hạng nào trong năm hạng ấy?"
 
 "Thưa Tôn giả Gotama, chúng tôi không biết năm hạng Bà-la-môn ấy, chúng tôi chỉ biết mình là Bà-la-môn. Lành thay, mong Tôn giả Gotama thuyết Pháp cho tôi theo cách khiến tôi hiểu được năm hạng Bà-la-môn này."
 
@@ -2370,9 +2370,9 @@ Này Doṇa, ở đây thế nào là chánh pháp? Không bằng mua, không b�
 
 Này Doṇa, vì sao Bà-la-môn không đến với người đang mang thai? Nếu đến với người đang mang thai, đứa bé trai hay bé gái ấy được gọi là sinh từ sự ô uế quá mức. Vì vậy Bà-la-môn không đến với người đang mang thai. Vì sao không đến với người đang cho bú? Nếu đến với người đang cho bú, đứa bé trai hay bé gái ấy được gọi là bị bất tịnh bức bách. Vì vậy Bà-la-môn không đến với người đang cho bú.
 
-Người nữ Bà-la-môn ấy đối với vị ấy không vì dục, không vì đùa vui, không vì khoái lạc, mà chỉ vì có con. Sau khi sinh con, vị ấy cạo bỏ râu tóc, đắp áo cà-sa, xuất gia từ bỏ gia đình, sống không gia đình. Xuất gia như vậy, vị ấy ly dục, ly pháp bất thiện, chứng đạt và an trú sơ thiền, có tầm có tứ, có hỷ lạc do viễn ly sinh. Do sự lắng dịu của tầm và tứ, chứng đạt và an trú nhị thiền, có nội tĩnh, nhất tâm, không tầm không tứ, có hỷ lạc do định sinh. Do ly hỷ mà trú xả, chánh niệm tỉnh giác, thân cảm nhận lạc thọ, điều mà các bậc Thánh gọi là "người có xả, có niệm, an trú lạc", chứng đạt và an trú tam thiền. Do đoạn lạc, đoạn khổ, do sự diệt trừ hỷ ưu đã có từ trước, chứng đạt và an trú tứ thiền, không khổ không lạc, xả niệm thanh tịnh. Sau khi tu tập bốn thiền này, khi thân hoại mạng chung, vị ấy sinh vào cõi lành, thiên giới. Này Doṇa, như vậy là Bà-la-môn ngang hàng chư thiên.
+Người nữ Bà-la-môn ấy đối với vị ấy không vì dục, không vì đùa vui, không vì khoái lạc, mà chỉ vì có con. Sau khi có con, vị ấy cạo bỏ râu tóc, đắp áo cà-sa, xuất gia từ bỏ gia đình, sống không gia đình. Xuất gia như vậy, vị ấy ly dục, ly pháp bất thiện, chứng đạt và an trú sơ thiền, có tầm có tứ, có hỷ lạc do viễn ly sinh. Do sự lắng dịu của tầm và tứ, chứng đạt và an trú nhị thiền, có nội tĩnh, nhất tâm, không tầm không tứ, có hỷ lạc do định sinh. Do ly hỷ mà trú xả, chánh niệm tỉnh giác, thân cảm nhận lạc thọ, điều mà các bậc Thánh gọi là "người có xả, có niệm, an trú lạc", chứng đạt và an trú tam thiền. Do đoạn lạc, đoạn khổ, do sự diệt trừ hỷ ưu đã có từ trước, chứng đạt và an trú tứ thiền, không khổ không lạc, xả niệm thanh tịnh. Sau khi tu tập bốn thiền này, khi thân hoại mạng chung, vị ấy sinh vào cõi lành, thiên giới. Này Doṇa, như vậy là Bà-la-môn ngang hàng chư thiên.
 
-Này Doṇa, thế nào là Bà-la-môn giữ ranh giới? Ở đây cũng vậy: thuần chủng cả hai bên, sống Phạm hạnh của tuổi thanh niên suốt bốn mươi tám năm, học thuộc chú thuật, tìm tài vật cúng dường thầy chỉ bằng chánh pháp — không bằng nghề nông, buôn bán, chăn bò, binh khí, việc làm cho vua, hay nghề thủ công, mà chỉ bằng hạnh khất thực, không khinh thường bình bát. Sau khi dâng tài vật cúng dường thầy, vị ấy tìm vợ chỉ bằng chánh pháp, không bằng phi pháp: không mua, không bán, chỉ lấy người nữ Bà-la-môn đã được làm lễ tưới nước; chỉ đến với người nữ Bà-la-môn, không đến với các giai cấp khác, không đến với người đang mang thai, đang cho bú, hay không đúng kỳ — vì những lý do đã nói. Người nữ Bà-la-môn ấy không vì dục, không vì đùa vui, không vì khoái lạc, mà chỉ vì có con. Sau khi sinh con, vị ấy vẫn sống đời gia đình vì thương yêu con, không xuất gia từ bỏ gia đình. Vị ấy đứng vững trong ranh giới của các Bà-la-môn thời xưa, không vượt qua. Chính vì 'đứng vững trong ranh giới của các Bà-la-môn thời xưa, không vượt qua', này Doṇa, nên được gọi là Bà-la-môn giữ ranh giới. Này Doṇa, như vậy là Bà-la-môn giữ ranh giới.
+Này Doṇa, thế nào là Bà-la-môn giữ ranh giới? Ở đây cũng vậy: thuần chủng cả hai bên, sống Phạm hạnh của tuổi thanh niên suốt bốn mươi tám năm, học thuộc chú thuật, tìm tài vật cúng dường thầy chỉ bằng chánh pháp — không bằng nghề nông, buôn bán, chăn bò, binh khí, việc làm cho vua, hay nghề thủ công, mà chỉ bằng hạnh khất thực, không khinh thường bình bát. Sau khi dâng tài vật cúng dường thầy, vị ấy tìm vợ chỉ bằng chánh pháp, không bằng phi pháp: không mua, không bán, chỉ lấy người nữ Bà-la-môn đã được làm lễ tưới nước; chỉ đến với người nữ Bà-la-môn, không đến với các giai cấp khác, không đến với người đang mang thai, đang cho bú, hay không đúng kỳ — vì những lý do đã nói. Người nữ Bà-la-môn ấy không vì dục, không vì đùa vui, không vì khoái lạc, mà chỉ vì có con. Sau khi có con, vị ấy vẫn sống đời gia đình vì thương yêu con, không xuất gia từ bỏ gia đình. Vị ấy đứng vững trong ranh giới của các Bà-la-môn thời xưa, không vượt qua. Chính vì 'đứng vững trong ranh giới của các Bà-la-môn thời xưa, không vượt qua', này Doṇa, nên được gọi là Bà-la-môn giữ ranh giới. Này Doṇa, như vậy là Bà-la-môn giữ ranh giới.
 
 Này Doṇa, thế nào là Bà-la-môn phá ranh giới? Ở đây cũng vậy: thuần chủng cả hai bên, sống Phạm hạnh của tuổi thanh niên suốt bốn mươi tám năm, học thuộc chú thuật. Vị ấy tìm tài vật cúng dường thầy bằng chánh pháp cũng được, bằng phi pháp cũng được — không bằng nghề nông, buôn bán, chăn bò, binh khí, việc làm cho vua, hay nghề thủ công, mà chỉ bằng hạnh khất thực, không khinh thường bình bát. Sau khi dâng tài vật cúng dường thầy, vị ấy tìm vợ bằng chánh pháp cũng được, bằng phi pháp cũng được, bằng mua cũng được, bằng bán cũng được, cả người nữ Bà-la-môn đã được làm lễ tưới nước. Vị ấy đến với người nữ Bà-la-môn, Sát-đế-lỵ, Vessa, Thủ-đà, Chiên-đà-la, thợ săn, thợ đan, thợ xe, người hạ tiện; đến với người đang mang thai, đang cho bú, đúng kỳ cũng đến, không đúng kỳ cũng đến. Người nữ Bà-la-môn ấy đối với vị ấy vì dục, vì đùa vui, vì khoái lạc, cũng vì có con. Vị ấy không đứng vững trong ranh giới của các Bà-la-môn thời xưa, mà vượt qua. Chính vì 'không đứng vững trong ranh giới của các Bà-la-môn thời xưa, vượt qua', này Doṇa, nên được gọi là Bà-la-môn phá ranh giới. Này Doṇa, như vậy là Bà-la-môn phá ranh giới.
 
@@ -2414,7 +2414,7 @@ Này Bà-la-môn, đó là nhân, đó là duyên khiến có khi những chú t
 
 === AN 5.194. Ca-la-na-ba-li (Kāraṇapālīsuttaṃ)
 
-#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các. Lúc bấy giờ Bà-la-môn Ca-la-na-ba-li (Kāraṇapālī) đang lo việc cho các Ly- xa tử (Licchavī). Bà-la-môn Kāraṇapālī thấy Bà-la-môn Bing-gi-da-ni (Piṅgiyānī) từ xa đi đến; thấy vậy, liền nói với Bà-la-môn Piṅgiyānī:
+#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các. Lúc bấy giờ Bà-la-môn Ca-la-na-ba-li (Kāraṇapālī) đang lo việc cho các Ly-xa tử (Licchavī). Bà-la-môn Kāraṇapālī thấy Bà-la-môn Bing-gi-da-ni (Piṅgiyānī) từ xa đi đến; thấy vậy, liền nói với Bà-la-môn Piṅgiyānī:
 
 "Này, Tôn giả Piṅgiyānī từ đâu đến giữa ban ngày như thế này?"
 
@@ -2450,7 +2450,7 @@ Khi được nói vậy, Bà-la-môn Kāraṇapālī từ chỗ ngồi đứng d
 
 === AN 5.195. Bing-gi-da-ni (Piṅgiyānīsuttaṃ)
 
-#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các. Lúc bấy giờ khoảng năm trăm Ly- xa tử (Licchavī) đang hầu hạ Thế Tôn. Một số Licchavī xanh, màu xanh, y xanh, đồ trang sức xanh; một số vàng, màu vàng, y vàng, đồ trang sức vàng; một số đỏ, màu đỏ, y đỏ, đồ trang sức đỏ; một số trắng, màu trắng, y trắng, đồ trang sức trắng. Thế Tôn vẫn còn rực rỡ hơn họ về dung sắc lẫn danh vọng.
+#super[1] Một thời Thế Tôn trú ở Tỳ-xá-ly (Vesālī), tại Đại Lâm (Mahāvana), giảng đường Trùng Các. Lúc bấy giờ khoảng năm trăm Ly-xa tử (Licchavī) đang hầu hạ Thế Tôn. Một số Licchavī xanh, màu xanh, y xanh, đồ trang sức xanh; một số vàng, màu vàng, y vàng, đồ trang sức vàng; một số đỏ, màu đỏ, y đỏ, đồ trang sức đỏ; một số trắng, màu trắng, y trắng, đồ trang sức trắng. Thế Tôn vẫn còn rực rỡ hơn họ về dung sắc lẫn danh vọng.
 
 Rồi Bà-la-môn Bing-gi-da-ni (Piṅgiyānī) từ chỗ ngồi đứng dậy, đắp thượng y vào một bên vai, chắp tay hướng về Thế Tôn, bạch Thế Tôn: "Bạch Thế Tôn, lời này hiện ra với con; bạch Thiện Thệ, lời này hiện ra với con."
 
@@ -2562,21 +2562,21 @@ gia đình, cùng với xuất ly.
 
 #super[1] Một thời Thế Tôn trú ở Ci-mi-la (Kimilā), tại Trúc Lâm (Veḷuvana). Rồi Tôn giả Kimila đi đến chỗ Thế Tôn; sau khi đến, đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Kimila bạch Thế Tôn: "Bạch Thế Tôn, do nhân gì, do duyên gì mà khi Như Lai đã nhập Niết-bàn, Chánh pháp không được tồn tại lâu dài?"
 
-"Này Kimila, ở đây, khi Như Lai đã nhập Niết-bàn, các Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ cư sĩ sống không cung kính, không tùy thuận đối với bậc Đạo Sư; sống không cung kính, không tùy thuận đối với Pháp; sống không cung kính, không tùy thuận đối với Tăng; sống không cung kính, không tùy thuận đối với học giới; sống không cung kính, không tùy thuận đối với nhau. Này Kimila, đó là nhân, đó là duyên khiến khi Như Lai đã nhập Niết-bàn, Chánh pháp không được tồn tại lâu dài."
+"Này Kimila, ở đây, khi Như Lai đã nhập Niết-bàn, các Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ cư sĩ sống không cung kính, không vâng lời đối với bậc Đạo Sư; sống không cung kính, không vâng lời đối với Pháp; sống không cung kính, không vâng lời đối với Tăng; sống không cung kính, không vâng lời đối với học giới; sống không cung kính, không vâng lời đối với nhau. Này Kimila, đó là nhân, đó là duyên khiến khi Như Lai đã nhập Niết-bàn, Chánh pháp không được tồn tại lâu dài."
 
 "Bạch Thế Tôn, do nhân gì, do duyên gì mà khi Như Lai đã nhập Niết-bàn, Chánh pháp được tồn tại lâu dài?"
 
-"Này Kimila, ở đây, khi Như Lai đã nhập Niết-bàn, các Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ cư sĩ sống cung kính, tùy thuận đối với bậc Đạo Sư; sống cung kính, tùy thuận đối với Pháp; sống cung kính, tùy thuận đối với Tăng; sống cung kính, tùy thuận đối với học giới; sống cung kính, tùy thuận đối với nhau. Này Kimila, đó là nhân, đó là duyên khiến khi Như Lai đã nhập Niết-bàn, Chánh pháp được tồn tại lâu dài."
+"Này Kimila, ở đây, khi Như Lai đã nhập Niết-bàn, các Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ cư sĩ sống cung kính, vâng lời đối với bậc Đạo Sư; sống cung kính, vâng lời đối với Pháp; sống cung kính, vâng lời đối với Tăng; sống cung kính, vâng lời đối với học giới; sống cung kính, vâng lời đối với nhau. Này Kimila, đó là nhân, đó là duyên khiến khi Như Lai đã nhập Niết-bàn, Chánh pháp được tồn tại lâu dài."
 
 === AN 5.202. Nghe Pháp (Dhammassavanasuttaṃ)
 
-#super[1] "Này các thầy, có năm lợi ích này của sự nghe pháp. Những gì là năm? Được nghe điều chưa nghe; làm thanh tịnh điều đã nghe; vượt qua nghi hoặc; làm ngay thẳng tà kiến; tâm được tịnh tín. Này các thầy, đó là năm lợi ích của sự nghe pháp."
+#super[1] "Này các thầy, có năm lợi ích này của sự nghe pháp. Những gì là năm? Được nghe điều chưa nghe; làm thanh tịnh điều đã nghe; vượt qua nghi hoặc; làm cho kiến ngay thẳng; tâm được tịnh tín. Này các thầy, đó là năm lợi ích của sự nghe pháp."
 
 === AN 5.203. Ngựa Thuần Chủng (Assājānīyasuttaṃ)
 
-#super[1] "Này các thầy, con ngựa thuần chủng hiền thiện của vua hội đủ năm chi phần thì xứng đáng làm ngựa vua, đáng vua dùng, được kể là thuộc về vua. Những gì là năm? Bằng sự ngay thẳng, bằng sự nhanh nhẹn, bằng sự nhu hòa, bằng sự kham nhẫn, bằng sự thuần thục — này các thầy, con ngựa thuần chủng hiền thiện của vua hội đủ năm chi phần này thì xứng đáng làm ngựa vua, đáng vua dùng, được kể là thuộc về vua.
+#super[1] "Này các thầy, con ngựa thuần chủng hiền thiện của vua hội đủ năm chi phần thì xứng đáng làm ngựa vua, đáng vua dùng, được kể là thuộc về vua. Những gì là năm? Bằng sự ngay thẳng, bằng sự nhanh nhẹn, bằng sự nhu hòa, bằng sự kham nhẫn, bằng sự hòa nhã — này các thầy, con ngựa thuần chủng hiền thiện của vua hội đủ năm chi phần này thì xứng đáng làm ngựa vua, đáng vua dùng, được kể là thuộc về vua.
 
-Cũng vậy, này các thầy, Tỷ-kheo hội đủ năm pháp thì đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời. Những gì là năm? Bằng sự ngay thẳng, bằng sự nhanh nhẹn, bằng sự nhu hòa, bằng sự kham nhẫn, bằng sự thuần thục — này các thầy, Tỷ-kheo hội đủ năm pháp này thì đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời."
+Cũng vậy, này các thầy, Tỷ-kheo hội đủ năm pháp thì đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời. Những gì là năm? Bằng sự ngay thẳng, bằng sự nhanh nhẹn, bằng sự nhu hòa, bằng sự kham nhẫn, bằng sự hòa nhã — này các thầy, Tỷ-kheo hội đủ năm pháp này thì đáng được cung kính, đáng được đón tiếp, đáng được cúng dường, đáng được chắp tay lễ bái, là ruộng phước vô thượng ở đời."
 
 === AN 5.204. Sức Mạnh (Balasuttaṃ)
 
@@ -2715,7 +2715,7 @@ Này các thầy, có năm lợi ích này của sự tịnh tín. Những gì l
 
 === AN 5.219. Lửa (Aggisuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của lửa. Những gì là năm? Không tốt cho mắt; làm xấu sắc; làm suy yếu; tăng trưởng sự tụ họp; dẫn đến những câu chuyện súc sinh. Này các thầy, đó là năm tai hại của lửa."
+#super[1] "Này các thầy, có năm tai hại này của lửa. Những gì là năm? Không tốt cho mắt; làm xấu sắc; làm suy yếu; tăng trưởng sự tụ họp; dẫn đến những câu chuyện tầm thường. Này các thầy, đó là năm tai hại của lửa."
 
 === AN 5.220. Ma-đu-la (Madhurāsuttaṃ)
 
@@ -2821,7 +2821,7 @@ Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp này thì được 
 
 === AN 5.233. Làm Đẹp (Sobhanasuttaṃ)
 
-#super[1] "Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp thì làm đẹp trú xứ. Những gì là năm? Có giới, sống thu thúc với sự thu thúc của Ba-la-đề-mộc-xoa, đầy đủ oai nghi chánh hạnh, thấy sợ hãi trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới. Đa văn, thọ trì điều đã nghe, tích tập điều đã nghe; những pháp sơ thiện, trung thiện, hậu thiện, có nghĩa, có văn, tuyên thuyết Phạm hạnh hoàn toàn viên mãn, thanh tịnh — những pháp như vậy vị ấy nghe nhiều, nắm giữ, thuộc nằm lòng, quán sát bằng ý, khéo thể nhập bằng kiến. Có lời tốt, có cách nói tốt, thành tựu lời nói nhã nhặn, lưu loát, không vấp, khiến hiểu được nghĩa. Có khả năng khi có người đến thì bằng pháp thoại khiến thấy rõ, khiến thọ trì, khiến phấn chấn, khiến hoan hỷ. Tùy ý chứng đắc, không khó khăn, không mệt nhọc bốn thiền, thuộc tăng thượng tâm, hiện pháp lạc trú. Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp này thì làm đẹp trú xứ."
+#super[1] "Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp thì làm đẹp trú xứ. Những gì là năm? Có giới, sống thu thúc với sự thu thúc của Ba-la-đề-mộc-xoa, đầy đủ oai nghi chánh hạnh, thấy sợ hãi trong những lỗi nhỏ nhặt, thọ trì và học tập trong các học giới. Đa văn, thọ trì điều đã nghe, tích tập điều đã nghe; những pháp sơ thiện, trung thiện, hậu thiện, có nghĩa, có văn, tuyên thuyết Phạm hạnh hoàn toàn viên mãn, thanh tịnh — những pháp như vậy vị ấy nghe nhiều, nắm giữ, thuộc nằm lòng, quán sát bằng ý, khéo thể nhập bằng kiến. Có lời tốt, có cách nói tốt, thành tựu lời nói nhã nhặn, lưu loát, không vấp, khiến hiểu được nghĩa. Có khả năng khi có người đến thì bằng pháp thoại khiến thấy rõ, khuyến khích, khiến phấn chấn, khiến hoan hỷ. Tùy ý chứng đắc, không khó khăn, không mệt nhọc bốn thiền, thuộc tăng thượng tâm, hiện pháp lạc trú. Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp này thì làm đẹp trú xứ."
 
 === AN 5.234. Nhiều Lợi Ích (Bahūpakārasuttaṃ)
 
@@ -2829,7 +2829,7 @@ Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp này thì được 
 
 === AN 5.235. Lòng Thương (Anukampasuttaṃ)
 
-#super[1] "Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp thì thương xót các cư sĩ. Những gì là năm? Khuyến khích tăng thượng giới; an trú trong sự thấy pháp; đến với người bệnh, khiến khởi niệm: 'Các tôn giả hãy an trú niệm hướng đến chỗ đã đi đến.' Khi có đại chúng Tỷ-kheo từ nhiều nước khác đến, vị ấy đến nói với các cư sĩ: 'Này các hiền giả, đại chúng Tỷ-kheo từ nhiều nước khác đã đến; hãy làm các việc phước, nay là thời làm các việc phước.' Đồ ăn nào họ cúng — thô hay tinh — vị ấy tự thọ dụng, không làm hư vật thí do tín. Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp này thì thương xót các cư sĩ."
+#super[1] "Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp thì thương xót các cư sĩ. Những gì là năm? Khuyến khích tăng thượng giới; an trú trong sự thấy pháp; đến với người bệnh, khiến khởi niệm: 'Các tôn giả hãy an trú niệm hướng đến quả A-la-hán.' Khi có đại chúng Tỷ-kheo từ nhiều nước khác đến, vị ấy đến nói với các cư sĩ: 'Này các hiền giả, đại chúng Tỷ-kheo từ nhiều nước khác đã đến; hãy làm các việc phước, nay là thời làm các việc phước.' Đồ ăn nào họ cúng — thô hay tinh — vị ấy tự thọ dụng, không làm hư vật thí do tín. Này các thầy, Tỷ-kheo trú xứ hội đủ năm pháp này thì thương xót các cư sĩ."
 
 === AN 5.236. Không Đáng Khen (1) (Paṭhamaavaṇṇārahasuttaṃ)
 
@@ -3053,9 +3053,9 @@ Với mỗi chức sự ấy, cùng năm pháp đối nghịch, còn áp dụng:
 
 #strong[Trùng tụng về học giới]
 
-#super[1] "Này các thầy, Tỷ-kheo hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; không Phạm hạnh; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, Tỷ-kheo hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
+#super[1] "Này các thầy, Tỷ-kheo hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; không sống Phạm hạnh; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, Tỷ-kheo hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, Tỷ-kheo hội đủ năm pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là năm? Từ bỏ sát sinh; từ bỏ lấy của không cho; từ bỏ không Phạm hạnh; từ bỏ nói dối; từ bỏ uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, Tỷ-kheo hội đủ năm pháp này thì chẳng khác nào được đưa thẳng lên cõi trời."
+Này các thầy, Tỷ-kheo hội đủ năm pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là năm? Từ bỏ sát sinh; từ bỏ lấy của không cho; từ bỏ không sống Phạm hạnh; từ bỏ nói dối; từ bỏ uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, Tỷ-kheo hội đủ năm pháp này thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 5.287–5.292 (nhóm kinh viết tắt trùng tụng)
 
@@ -3065,11 +3065,11 @@ Này các thầy, nữ cư sĩ hội đủ năm pháp thì chẳng khác nào đ
 
 === AN 5.293. Tà mạng ngoại đạo (Ājīvakasuttaṃ)
 
-#super[1] "Này các thầy, người tà mạng ngoại đạo (Ājīvaka) hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; không Phạm hạnh; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, người Ājīvaka hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục."
+#super[1] "Này các thầy, người tà mạng ngoại đạo (Ājīvaka) hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; không sống Phạm hạnh; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, người Ājīvaka hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục."
 
 === AN 5.294–5.302 (nhóm kinh viết tắt trùng tụng)
 
-#super[1] "Này các thầy, Ni kiền tử (Nigaṇṭha), đệ tử đầu trọc, khổ hạnh bện tóc, du sĩ, Māgaṇḍika, người cầm ba gậy, Āruddhaka, Gô-đa-ma-ca (Gotamaka), Devadhammika hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; không Phạm hạnh; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, người Devadhammika hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục."
+#super[1] "Này các thầy, Ni kiền tử (Nigaṇṭha), đệ tử đầu trọc, khổ hạnh bện tóc, du sĩ, Māgaṇḍika, người cầm ba gậy, Āruddhaka, Gô-đa-ma-ca (Gotamaka), Devadhammika hội đủ năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là năm? Sát sinh; lấy của không cho; không sống Phạm hạnh; nói dối; uống rượu men, rượu nấu, là chỗ phóng dật. Này các thầy, người Devadhammika hội đủ năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục."
 
 #strong[(Hết trùng tụng về học giới.)]
 
@@ -3079,7 +3079,7 @@ Này các thầy, nữ cư sĩ hội đủ năm pháp thì chẳng khác nào đ
 
 #strong[Trùng tụng về tham]
 
-#super[1] "Này các thầy, để thắng tri tham, cần tu tập năm pháp. Những gì là năm? Tưởng bất tịnh, tưởng chết, tưởng tai hại, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian — này các thầy, để thắng tri tham, năm pháp này cần được tu tập."
+#super[1] "Này các thầy, để thắng tri tham, cần tu tập năm pháp. Những gì là năm? Tưởng bất tịnh, tưởng chết, tưởng quá họa, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian — này các thầy, để thắng tri tham, năm pháp này cần được tu tập."
 
 === AN 5.304
 
@@ -3101,7 +3101,7 @@ Này các thầy, nữ cư sĩ hội đủ năm pháp thì chẳng khác nào đ
 
 #super[1] "Này các thầy, để liễu tri, đoạn tận, đoạn trừ, diệt tận, tàn lụi, ly tham, diệt, xả, từ bỏ tham, cần tu tập năm pháp. Cũng vậy, để thắng tri, liễu tri, đoạn tận, đoạn trừ, diệt tận, tàn lụi, ly tham, diệt, xả, từ bỏ sân, si, phẫn nộ, hận, che giấu, hiềm khích, ganh tỵ, xan tham, lừa dối, xảo trá, ngoan cố, hung hăng, mạn, tăng thượng mạn, kiêu, phóng dật, cần tu tập năm pháp.
 
-Năm pháp ấy là một trong các nhóm sau: tưởng bất tịnh, tưởng chết, tưởng tai hại, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian; tưởng vô thường, tưởng vô ngã, tưởng chết, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian; tưởng vô thường, tưởng khổ trong vô thường, tưởng vô ngã trong khổ, tưởng đoạn trừ, tưởng ly tham; tín căn, tấn căn, niệm căn, định căn, tuệ căn; tín lực, tấn lực, niệm lực, định lực, tuệ lực.
+Năm pháp ấy là một trong các nhóm sau: tưởng bất tịnh, tưởng chết, tưởng quá họa, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian; tưởng vô thường, tưởng vô ngã, tưởng chết, tưởng nhàm chán trong món ăn, tưởng không ưa thích đối với tất cả thế gian; tưởng vô thường, tưởng khổ trong vô thường, tưởng vô ngã trong khổ, tưởng đoạn trừ, tưởng ly tham; tín căn, tấn căn, niệm căn, định căn, tuệ căn; tín lực, tấn lực, niệm lực, định lực, tuệ lực.
 
 Này các thầy, để từ bỏ phóng dật, năm pháp ấy cần được tu tập."
 
