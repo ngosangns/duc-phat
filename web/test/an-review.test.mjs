@@ -47,6 +47,7 @@ test('vn chương 9-11 không còn lỗi số hóa tên riêng và gạch nối'
 });
 
 const an9 = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/navakanipata-chin-phap.typ', import.meta.url), 'utf8');
+const an10 = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/dasakanipata-muoi-phap.typ', import.meta.url), 'utf8');
 
 test('AN 9.21 đủ ba sự của người Uttarakuru', () => {
   const passage = an9.split('=== AN 9.21.')[1].split('\n=== AN ')[0];
@@ -60,4 +61,13 @@ test('AN 9.72, 9.82, 9.92 sửa passasukha thành nằm nghiêng', () => {
     assert.match(passage, /lạc của nằm nghiêng/);
     assert.doesNotMatch(passage, /lạc của xúc chạm/);
   }
+});
+
+test('AN 10.77 và 10.79 sửa necayiko và āghātaṃ bandhati', () => {
+  const kaka = an10.split('=== AN 10.77.')[1].split('\n=== AN ')[0];
+  assert.match(kaka, /ưa tích trữ/);
+  assert.doesNotMatch(kaka, /sống nhờ đồ thừa/);
+  const aghata = an10.split('=== AN 10.79.')[1].split('\n=== AN ')[0];
+  assert.match(aghata, /khởi lên hiềm hận/);
+  assert.doesNotMatch(aghata, /cột hiềm hận/);
 });

@@ -1176,9 +1176,9 @@ Này các thầy, người có tàm, có quý thì không phóng dật. Không p
 
 === AN 10.77. Con Quạ (Kākasuttaṃ)
 
-#super[1] "Này các thầy, con quạ thành tựu mười phi pháp. Mười pháp nào? Hung hăng, xấc xược, tham ăn, háu ăn, hung ác, không từ bi, yếu đuối, kêu la, thất niệm, sống nhờ đồ thừa — này các thầy, con quạ thành tựu mười phi pháp này.
+#super[1] "Này các thầy, con quạ thành tựu mười phi pháp. Mười pháp nào? Hung hăng, xấc xược, tham ăn, háu ăn, hung ác, không từ bi, yếu đuối, kêu la, thất niệm, ưa tích trữ — này các thầy, con quạ thành tựu mười phi pháp này.
 
-Cũng vậy, này các thầy, Tỷ-kheo ác thành tựu mười phi pháp. Mười pháp nào? Hung hăng, xấc xược, tham ăn, háu ăn, hung ác, không từ bi, yếu đuối, kêu la, thất niệm, sống nhờ đồ thừa — này các thầy, Tỷ-kheo ác thành tựu mười phi pháp này."
+Cũng vậy, này các thầy, Tỷ-kheo ác thành tựu mười phi pháp. Mười pháp nào? Hung hăng, xấc xược, tham ăn, háu ăn, hung ác, không từ bi, yếu đuối, kêu la, thất niệm, ưa tích trữ — này các thầy, Tỷ-kheo ác thành tựu mười phi pháp này."
 
 === AN 10.78. Ni-kiền (Nigaṇṭhasuttaṃ)
 
@@ -1186,7 +1186,7 @@ Cũng vậy, này các thầy, Tỷ-kheo ác thành tựu mười phi pháp. Mư
 
 === AN 10.79. Căn Cứ Hiềm Hận (Āghātavatthusuttaṃ)
 
-#super[1] "Này các thầy, có mười căn cứ hiềm hận này. Mười căn cứ nào? 'Nó đã làm hại ta' — cột hiềm hận. 'Nó đang làm hại ta' — cột hiềm hận. 'Nó sẽ làm hại ta' — cột hiềm hận. 'Nó đã làm hại người thương mến, vừa ý của ta' — cột hiềm hận. 'Nó đang làm hại người thương mến, vừa ý của ta' — cột hiềm hận. 'Nó sẽ làm hại người thương mến, vừa ý của ta' — cột hiềm hận. 'Nó đã làm lợi cho người không thương, không vừa ý của ta' — cột hiềm hận. 'Nó đang làm lợi cho người không thương, không vừa ý của ta' — cột hiềm hận. 'Nó sẽ làm lợi cho người không thương, không vừa ý của ta' — cột hiềm hận. Và nổi giận không đúng chỗ — này các thầy, đó là mười căn cứ hiềm hận."
+#super[1] "Này các thầy, có mười căn cứ hiềm hận này. Mười căn cứ nào? 'Nó đã làm hại ta' — khởi lên hiềm hận. 'Nó đang làm hại ta' — khởi lên hiềm hận. 'Nó sẽ làm hại ta' — khởi lên hiềm hận. 'Nó đã làm hại người thương mến, vừa ý của ta' — khởi lên hiềm hận. 'Nó đang làm hại người thương mến, vừa ý của ta' — khởi lên hiềm hận. 'Nó sẽ làm hại người thương mến, vừa ý của ta' — khởi lên hiềm hận. 'Nó đã làm lợi cho người không thương, không vừa ý của ta' — khởi lên hiềm hận. 'Nó đang làm lợi cho người không thương, không vừa ý của ta' — khởi lên hiềm hận. 'Nó sẽ làm lợi cho người không thương, không vừa ý của ta' — khởi lên hiềm hận. Và nổi giận không đúng chỗ — này các thầy, đó là mười căn cứ hiềm hận."
 
 === AN 10.80. Điều Phục Hiềm Hận (Āghātapaṭivinayasuttaṃ)
 

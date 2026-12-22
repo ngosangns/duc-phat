@@ -405,3 +405,14 @@ Còn lại của chương 4: 1–6, 10–12, 14, 17, 20–24, 28–33, 35, 37, 4
 | vn chương 8–11 | Lỗi số hóa: “Anurudha”, “Sàvathi”, “Anàthapindikam”, “Aụnanda”, “Sariputta”, “Tỷ- kheo”, “Tỷ kheo”/“Tỳ kheo”, “Tỷ-Kheo”, “Tỷ-kheo- ni”, “Tôn gia”, “Savatthi”, “Jeta-vana”, “Ty-kheo”, “Thế tôn”, “đi đén Thế tôn”, “thể giới”, “đầu đủ”, “giới bốn”, “Hhiện”, “cha1nh”, “cắc”, “Tông giả”, “Thề Tôn”, “Dây là”, “toàn thân củ”; “Tôn giả Anàthapindika” (Anāthapiṇḍika là gia chủ); dấu câu `”?.`, `,.`, `..`, `…\.+` | Bản Việt sưu tầm `kinh/kinh-tieng-viet-suu-tam/kinh-tang-chi-bo-tron-bo-11-chuong.typ`; Pāli và Sujato các bài tương ứng | Sửa khoảng 240 chỗ; chuẩn hóa tên riêng, gạch nối, dấu câu và dấu thanh |
 
 Nghi vấn chưa sửa: 9.17 “không đứng dậy đón một cách dễ chịu” cho `na manāpena paccuṭṭhenti` là cách diễn đạt gần nghĩa, chưa đủ căn cứ đổi. Còn lại cần đọc thủ công các bài dài chương 9–11 và các nhóm công thức lặp chưa đối chiếu.
+
+## Rà soát thủ công chương 9–11, đơn vị ngắn và nhóm trùng tụng (lượt 2026-12-22)
+
+Đối chiếu thủ công các đơn vị ngắn và nhóm trùng tụng chương 9–11 (khoảng 126 đơn vị), gồm 9.9–9.10, 9.23, 9.29, 9.32, 9.62–9.71, 9.83–9.95; 10.13, 10.16, 10.19, 10.25, 10.31–10.32, 10.37–10.38, 10.42–10.43, 10.49, 10.56–10.57, 10.74, 10.77–10.79, 10.88, 10.100–10.102, 10.111–10.113, 10.121–10.133, 10.134–10.155, 10.174–10.175, 10.178–10.198, 10.213–10.215, 10.221, 10.225–10.239; 11.15, 11.30–11.117, 11.118–11.501, 11.982–11.991. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an` và bản Việt sưu tầm.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 10.77 | `necayiko` dịch “sống nhờ đồ thừa” (2 chỗ), sai nghĩa; `necayika` là người tích trữ, không phải sống nhờ đồ thừa | Pāli `an10.77:1.2`, `2.2` `necayiko`; Sujato “acquisitive”; bản Việt sưu tầm “cất chứa tài sản” | Sửa thành “ưa tích trữ” (2 chỗ) |
+| 10.79 | `āghātaṃ bandhati` dịch “cột hiềm hận” (9 chỗ), tối nghĩa và lệch cách dùng “khởi sân hận” của AN 9.29 | Pāli `an10.79:1.2–1.10` `āghātaṃ bandhati`; Sujato “you harbor resentment”; AN 9.29 | Sửa thành “khởi lên hiềm hận” (9 chỗ) |
+
+Nghi vấn chưa sửa: 10.102 “siêu nhân” cho `atikkantamānusaka` theo cách dịch Phật học quen dùng của bản Việt sưu tầm, giữ nguyên; các nhóm 10.134–10.155, 10.178–10.198 và 11.30–11.501 dùng đúng công thức Pali. Còn lại cần đọc thủ công các bài dài chương 9–11.
