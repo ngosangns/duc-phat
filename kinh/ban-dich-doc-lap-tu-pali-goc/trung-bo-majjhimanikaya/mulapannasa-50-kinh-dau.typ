@@ -1671,7 +1671,9 @@ tựu lòng tịnh tín bất động đối với Pháp, và đã đến với 
 biết rõ khổ tập khởi, biết rõ khổ diệt, biết rõ con đường đưa đến khổ diệt —
 chỉ đến mức ấy, chư Hiền giả, vị Thánh đệ tử được gọi là có chánh kiến, có tri
 kiến ngay thẳng, thành tựu lòng tịnh tín bất động đối với Pháp, và đã đến với
-Chánh pháp này. Sanh là khổ, già là khổ, chết là khổ; sầu, bi, khổ, ưu, não là
+Chánh pháp này. Chư Hiền giả, thế nào là khổ, thế nào là khổ tập khởi, thế nào
+là khổ diệt, thế nào là con đường đưa đến khổ diệt? Sanh là khổ, già là khổ,
+chết là khổ; sầu, bi, khổ, ưu, não là
 khổ; gặp điều không ưa là khổ; xa lìa điều ưa là khổ; cầu mà không được là
 khổ; tóm lại, năm thủ uẩn là khổ — đây gọi là khổ. Chư Hiền giả, thế nào là
 khổ tập khởi? Chính là ái này, đưa đến tái sanh, câu hữu với hỷ và tham, tìm
@@ -1697,7 +1699,9 @@ tựu lòng tịnh tín bất động đối với Pháp, và đã đến với 
 chết, biết rõ già chết tập khởi, biết rõ già chết diệt, biết rõ con đường đưa
 đến già chết diệt — chỉ đến mức ấy, chư Hiền giả, vị Thánh đệ tử được gọi là
 có chánh kiến, có tri kiến ngay thẳng, thành tựu lòng tịnh tín bất động đối
-với Pháp, và đã đến với Chánh pháp này. Đối với các loài hữu tình thuộc mỗi
+với Pháp, và đã đến với Chánh pháp này. Chư Hiền giả, thế nào là già chết, thế
+nào là già chết tập khởi, thế nào là già chết diệt, thế nào là con đường đưa
+đến già chết diệt? Đối với các loài hữu tình thuộc mỗi
 loại chúng sanh, sự già, sự suy hao, sự rụng răng, sự bạc tóc, sự nhăn da, sự
 giảm thọ mạng, sự suy yếu các căn — đây gọi là già. Chư Hiền giả, thế nào là
 chết? Đối với các loài hữu tình thuộc mỗi loại chúng sanh, sự chết, sự tử
@@ -4228,7 +4232,7 @@ nói như vầy và tuyên bố như vầy là gì: trong thế giới với ch�
 với Māra, với Phạm thiên, giữa đám đông Sa-môn, Bà-la-môn, chư thiên
 và loài người, không tranh chấp với ai? Và thế nào, bạch Thế Tôn, là
 vị Bà-la-môn sống không hệ lụy với các dục, không còn nghi hoặc, đã dứt trừ hối hận, đã đoạn tận ái đối với các hữu, mà các tưởng không còn
-ám ảnh?" "Này Tỷ-kheo, do duyên nào các tưởng hý luận chi phối tràn đến người ấy? Nếu ở đây không có sự hoan hỷ, không có sự tán thán, không
+ám ảnh?" "Này Tỷ-kheo, do bất cứ duyên nào các tưởng hý luận chi phối tràn đến người ấy. Nếu ở đây không có sự hoan hỷ, không có sự tán thán, không
 có sự chấp thủ, thì đây là sự đoạn tận của các tùy miên tham, đây là
 sự đoạn tận của các tùy miên sân, đây là sự đoạn tận của các tùy miên
 kiến, đây là sự đoạn tận của các tùy miên nghi, đây là sự đoạn tận
@@ -4242,7 +4246,7 @@ khỏi chỗ ngồi và đi vào tinh xá.
 #super[4] Rồi các Tỷ-kheo ấy, không lâu sau khi Thế Tôn rời đi, suy
 nghĩ như vầy: "Này các Hiền giả, Thế Tôn đã nêu lên đề mục tóm tắt
 nhưng không giải thích chi tiết ý nghĩa, rồi đứng dậy đi vào tinh xá:
-'Do duyên nào các tưởng hý luận chi phối tràn đến người ấy? Nếu ở đây
+'Do bất cứ duyên nào các tưởng hý luận chi phối tràn đến người ấy. Nếu ở đây
 không có sự hoan hỷ, không có sự tán thán, không có sự chấp thủ, thì
 đây là sự đoạn tận của các tùy miên tham … Ở đây, những ác bất thiện
 pháp ấy đoạn diệt không còn dư tàn.' Ai có thể giải thích chi tiết ý
@@ -4257,7 +4261,7 @@ khi đến, thăm hỏi Tôn giả Mahākaccāna. Sau khi trao đổi những l�
 hỏi thân thiện, họ ngồi xuống một bên. Ngồi một bên, các Tỷ-kheo ấy
 nói với Tôn giả Mahākaccāna: "Thưa Hiền giả Ma- ha Ca-chiên-diên (Kaccāna), Thế Tôn đã nêu
 lên đề mục tóm tắt nhưng không giải thích chi tiết ý nghĩa, rồi đứng
-dậy đi vào tinh xá: 'Do duyên nào các tưởng hý luận chi phối tràn đến người ấy? Nếu ở đây không có sự hoan hỷ, không có sự tán thán, không
+dậy đi vào tinh xá: 'Do bất cứ duyên nào các tưởng hý luận chi phối tràn đến người ấy. Nếu ở đây không có sự hoan hỷ, không có sự tán thán, không
 có sự chấp thủ, thì đây là sự đoạn tận của các tùy miên tham … Ở đây,
 những ác bất thiện pháp ấy đoạn diệt không còn dư tàn.' Không lâu sau
 khi Thế Tôn rời đi, chúng tôi suy nghĩ: 'Thế Tôn đã nêu lên đề mục
@@ -4289,7 +4293,7 @@ nghe và khéo tác ý, tôi sẽ nói." Các Tỷ-kheo ấy đáp lại Tôn gi
 Mahākaccāna: "Thưa vâng, Hiền giả." Tôn giả Mahākaccāna nói như vầy:
 
 #super[6] "Này các Hiền giả, Thế Tôn đã nêu lên đề mục tóm tắt nhưng
-không giải thích chi tiết ý nghĩa, rồi đứng dậy đi vào tinh xá: 'Do duyên nào các tưởng hý luận chi phối tràn đến người ấy? Nếu ở đây không
+không giải thích chi tiết ý nghĩa, rồi đứng dậy đi vào tinh xá: 'Do bất cứ duyên nào các tưởng hý luận chi phối tràn đến người ấy. Nếu ở đây không
 có sự hoan hỷ, không có sự tán thán, không có sự chấp thủ, thì đây là
 sự đoạn tận của các tùy miên tham … Ở đây, những ác bất thiện pháp ấy
 đoạn diệt không còn dư tàn.' Này các Hiền giả, tôi hiểu chi tiết ý
@@ -4332,7 +4336,7 @@ không thể xảy ra. Nếu xúc không có … nếu thọ không có … nế
 không có … nếu tầm không có, thì không thể chế định sự khởi lên của
 các tưởng hý luận — sự kiện ấy không thể xảy ra.
 "Này các Hiền giả, Thế Tôn đã nêu lên đề mục tóm tắt nhưng không giải
-thích chi tiết ý nghĩa, rồi đứng dậy đi vào tinh xá: 'Do duyên nào các tưởng hý luận chi phối tràn đến người ấy? Nếu ở đây không có sự hoan
+thích chi tiết ý nghĩa, rồi đứng dậy đi vào tinh xá: 'Do bất cứ duyên nào các tưởng hý luận chi phối tràn đến người ấy. Nếu ở đây không có sự hoan
 hỷ, không có sự tán thán, không có sự chấp thủ, thì đây là sự đoạn tận
 của các tùy miên tham … Ở đây, những ác bất thiện pháp ấy đoạn diệt
 không còn dư tàn.' Này các Hiền giả, tôi hiểu chi tiết ý nghĩa của đề
@@ -4344,7 +4348,7 @@ vậy."
 đứng dậy khỏi chỗ ngồi, đi đến chỗ Thế Tôn; sau khi đến, đảnh lễ Thế
 Tôn rồi ngồi xuống một bên. Ngồi một bên, các Tỷ-kheo ấy bạch Thế Tôn:
 "Bạch Thế Tôn, Thế Tôn đã nêu lên đề mục tóm tắt nhưng không giải
-thích chi tiết ý nghĩa, rồi đứng dậy đi vào tinh xá: 'Do duyên nào các tưởng hý luận chi phối tràn đến người ấy? Nếu ở đây không có sự hoan
+thích chi tiết ý nghĩa, rồi đứng dậy đi vào tinh xá: 'Do bất cứ duyên nào các tưởng hý luận chi phối tràn đến người ấy. Nếu ở đây không có sự hoan
 hỷ, không có sự tán thán, không có sự chấp thủ, thì đây là sự đoạn tận
 của các tùy miên tham, đây là sự đoạn tận của các tùy miên sân, đây là
 sự đoạn tận của các tùy miên kiến, đây là sự đoạn tận của các tùy miên
@@ -6715,7 +6719,7 @@ như vậy, vị ấy nhàm chán phong đại, làm cho tâm ly tham đối v�
 chư Hiền giả, có thời phong đại bên ngoài bùng lên. Nó cuốn trôi làng, cuốn
 trôi thị trấn, cuốn trôi thành phố, cuốn trôi xứ sở, cuốn trôi các vùng của xứ
 sở. Này chư Hiền giả, có thời vào những tháng cuối mùa hè, người ta tìm gió
-bằng quạt lá thốt nốt và bằng quạt, và ngay cả những ngọn cỏ ở mép mái tranh cũng không động đậy. Đối với phong
+bằng quạt làm từ lá thốt nốt và bằng quạt, và ngay cả những ngọn cỏ ở mép mái tranh cũng không động đậy. Đối với phong
 đại bên ngoài to lớn như vậy, này chư Hiền giả, người ta sẽ thấy rõ sự vô
 thường, thấy rõ pháp tiêu hoại, thấy rõ pháp hoại diệt, thấy rõ pháp biến đổi.
 Huống nữa là với cái thân bé nhỏ này, do ái chấp thủ, thì 'ta là', 'của ta',

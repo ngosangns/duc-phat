@@ -5205,7 +5205,7 @@ bằng xuất ly, cần được chứng nghiệm bằng xuất ly, mà Hoàng t
 nóng của dục thiêu đốt, hăng say tìm cầu các dục, lại có thể biết, thấy hay
 chứng nghiệm được — điều ấy không thể có. Này Aggivessana, nếu hai ví dụ này khởi lên cho con khi nói với Hoàng tử Jayasena, thì không có gì lạ nếu Hoàng tử Jayasena tịnh
 tín nơi con, và khi đã tịnh tín thì làm những việc biểu lộ lòng tịnh tín."
-"Bạch Thế Tôn, làm sao hai ví dụ này — không phải điều kỳ diệu, trước đây chưa từng được nghe — lại khởi lên cho con đối với Hoàng tử Jayasena được, trừ phi là từ Thế
+"Bạch Thế Tôn, làm sao hai ví dụ này — không phải điều kỳ diệu, trước đây chưa từng được nghe — lại khởi lên cho con đối với Hoàng tử Jayasena được, như Thế
 Tôn?"
 
 #super[5] "Này Aggivessana, ví như một vua Sát-đế-lợi đã làm lễ quán đảnh gọi
@@ -5535,7 +5535,7 @@ hạnh, họ đều có khả năng chứng đắc quả. Vì sao? Này Bhūmija
 (yoni) cho sự chứng đắc quả. Này Bhūmija, nếu bốn ví dụ này khởi lên cho con khi nói với Hoàng tử Jayasena, thì không có gì lạ nếu Hoàng tử Jayasena tịnh tín nơi con, và khi
 đã tịnh tín thì làm những việc biểu lộ lòng tịnh tín." "Bạch Thế Tôn, làm sao
 bốn ví dụ này — không phải điều kỳ diệu, trước đây chưa từng được nghe — lại khởi lên cho
-con đối với Hoàng tử Jayasena được, trừ phi là từ Thế Tôn?" Thế Tôn nói như
+con đối với Hoàng tử Jayasena được, như Thế Tôn?" Thế Tôn nói như
 vậy. Tôn giả Bhūmija hoan hỷ, tín thọ lời Thế Tôn dạy.
 
 #strong[(Kinh Bhūmija, thứ sáu, đã hết.)]

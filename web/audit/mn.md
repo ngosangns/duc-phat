@@ -189,7 +189,7 @@ Ngoài 30 bài mẫu đã đọc lại, 122 bài còn lại được chia thành
 | 28 | 4, 6 | Nước biển "chỉ còn ướt đầu ngón tay" ngược nghĩa `na hoti`; thiếu chi tiết mép mái tranh (`ossavane`) | "không còn đủ để làm ướt đầu ngón chân"; "ngay cả những ngọn cỏ ở mép mái tranh cũng không động đậy" | [Pāli](https://suttacentral.net/mn28/pli/ms), [Sujato](https://suttacentral.net/mn28/en/sujato) |
 | 31 | 3 | `vaccaghaṭa` là chum nước dùng ở nhà vệ sinh, không phải "chum nước tiểu"; `hatthavilaṅghakena` là góp sức nâng, không phải "ra hiệu" | "chum nước dùng ở nhà vệ sinh"; "hai người cùng góp sức nâng lên" | [Pāli](https://suttacentral.net/mn31/pli/ms), [Sujato](https://suttacentral.net/mn31/en/sujato) |
 
-Các đoạn đã sửa ở các bài 6, 8, 9, 11, 14, 16, 18, 19, 20, 21 trước lượt này được giữ nguyên sau khi đối chiếu lại Pāli và Sujato. Những điểm còn nghi vấn nhưng chưa đủ căn cứ sửa: MN 9 thiếu câu hỏi `Katamaṃ panāvuso, dukkhaṃ...` ở một số đoạn lặp; MN 18 câu `Yatonidānaṃ` vẫn mang dạng câu hỏi tu từ ở đoạn 3 dù đã sửa ở các đoạn khác; MN 28 cụm `tālavaṇṭena` có thể hiểu là quạt lá thốt nốt hoặc quạt làm từ lá thốt nốt. Giữ bản hiện tại, ghi để lượt sau xem.
+Các đoạn đã sửa ở các bài 6, 8, 9, 11, 14, 16, 18, 19, 20, 21 trước lượt này được giữ nguyên sau khi đối chiếu lại Pāli và Sujato. Ba nghi vấn còn treo ở MN 9, MN 18 và MN 28 đã xử lý trong mục Xử lý bốn nghi vấn còn treo: bổ sung câu hỏi lặp ở MN 9, đổi `Yatonidānaṃ` thành câu kể ở MN 18, và chọn cách dịch "quạt làm từ lá thốt nốt" cho `tālavaṇṭa` ở MN 28.
 
 
 ### Kết quả lô 6–25 (MN 32–152)
@@ -222,7 +222,18 @@ Các đoạn đã sửa ở các bài 6, 8, 9, 11, 14, 16, 18, 19, 20, 21 trư�
 | 120–129 | Bổ sung công thức kết còn thiếu ở MN 120 đoạn 6–7; `darathamattā`; `cīvarakamma`/`bhesajja`/`saraṇa`; chủ thể ở MN 125–126; `anacchariyā`; `Sabhiya`; `rasāda`; `gaṇḍuppāda`; `iddhi`. | [Pāli](https://suttacentral.net/mn120/pli/ms), [MN 121](https://suttacentral.net/mn121/pli/ms), [MN 124](https://suttacentral.net/mn124/pli/ms), [MN 125](https://suttacentral.net/mn125/pli/ms), [MN 126](https://suttacentral.net/mn126/pli/ms), [MN 129](https://suttacentral.net/mn129/pli/ms) |
 | 135, 137, 139, 140, 142, 143 | `kammassaka`; thiếu `atīta`; `sasakkaṃ`; lặp "#strong[...]" và "ái" ở `tañhissa`; chiều chỉ định ở MN 142; lặp khối kệ ở MN 143. | [Pāli](https://suttacentral.net/mn135/pli/ms), [MN 137](https://suttacentral.net/mn137/pli/ms), [MN 139](https://suttacentral.net/mn139/pli/ms), [MN 140](https://suttacentral.net/mn140/pli/ms), [MN 142](https://suttacentral.net/mn142/pli/ms), [MN 143](https://suttacentral.net/mn143/pli/ms) |
 
-Sau sửa: không còn chuỗi lỗi đã ghi trong hai tệp phân tích cũ xuất hiện nguyên văn trong bản độc lập; 152 bài giữ đúng dãy `#super[1..N]`; bản sưu tầm không bị sửa trong lượt này. Còn nghi vấn chưa sửa: MN 9 câu hỏi lặp `Katamaṃ panāvuso, dukkhaṃ...`; MN 18 câu `Yatonidānaṃ` vẫn là câu hỏi tu từ ở đoạn 3; MN 28 cách hiểu `tālavaṇṭa`; MN 125–126 câu `seyyathāpi bhagavantaṃ` giữ cách dịch hiện tại.
+Sau sửa: không còn chuỗi lỗi đã ghi trong hai tệp phân tích cũ xuất hiện nguyên văn trong bản độc lập; 152 bài giữ đúng dãy `#super[1..N]`; bản sưu tầm không bị sửa trong lượt này. Bốn nghi vấn còn treo (MN 9, MN 18, MN 28, MN 125–126) đã xử lý trong mục Xử lý bốn nghi vấn còn treo.
+
+## Xử lý bốn nghi vấn còn treo
+
+Đã đối chiếu Pāli Mahāsaṅgīti, bản Sujato, bản Minh Châu trong repo, và từ điển/chú giải khi cần. Các sửa được kiểm bằng `web/test/mn-review.test.mjs`.
+
+| Mục | Kết quả tra cứu và quyết định | Thay đổi | Nguồn |
+|---|---|---|---|
+| MN 9 | Pāli có câu hỏi bốn phần `Katamaṃ panāvuso, dukkhaṃ...` ở đoạn khổ và `Katamaṃ panāvuso, jarāmaraṇaṃ...` ở đoạn già chết; bản độc lập thiếu cả hai. Sujato và Minh Châu đều dịch đủ. | Bổ sung câu hỏi ở đoạn 3 và 4 của bản độc lập. | [Pāli](https://suttacentral.net/mn9/pli/ms), [Sujato](https://suttacentral.net/mn9/en/sujato), Minh Châu MN 9 trong repo |
+| MN 18 | `Yatonidānaṃ` là mệnh đề "do bất cứ duyên nào", không phải câu hỏi. Sujato dịch thành câu kể; Minh Châu dịch "do bất cứ nhân duyên gì ... ám ảnh một người". | Đổi cả sáu chỗ trong bản độc lập từ câu hỏi sang câu kể. | [Pāli](https://suttacentral.net/mn18/pli/ms), [Sujato](https://suttacentral.net/mn18/en/sujato), Minh Châu MN 18 trong repo |
+| MN 28 | CPED/NCPED ghi `tālavaṇṭa` là "fan (made of palm leaf)"; PTS PED ghi "a fan", gốc `tāla + vaṇṭa`. Chú giải Cūḷavagga-aṭṭhakathā §269 nói `tālavaṇṭa` có thể làm bằng lá thốt nốt hoặc vật liệu khác; biến thể Pāli có `tālapaṇṇena`. Sujato dịch "palm-leaf or fan", Minh Châu dịch "lá cây ta-la, cây quạt". | Chọn "quạt làm từ lá thốt nốt" cho `tālavaṇṭa` và giữ "quạt" cho `vidhūpana` để tránh hiểu nhầm là chiếc lá thốt nốt nguyên. | [Pāli](https://suttacentral.net/mn28/pli/ms), [Sujato](https://suttacentral.net/mn28/en/sujato), [CPED/PED](https://www.wisdomlib.org/definition/talavanta), [Cūḷavagga-aṭṭhakathā §269](https://tipitakapali.org/chapter/vin02a3.att4), Minh Châu MN 28 trong repo |
+| MN 125–126 | `seyyathāpi bhagavantaṃ` nghĩa "như Thế Tôn / như đối với Thế Tôn", không phải "trừ phi là từ Thế Tôn". Sujato dịch "as they did to the Buddha"; Minh Châu dịch "như Thế Tôn được"; Horner dịch "spontaneous, that is to say to the Lord"; Thanissaro dịch "as they are natural to the Blessed One". | Sửa câu cuối MN 125 và MN 126 thành "... như Thế Tôn?". | [Pāli MN 125](https://suttacentral.net/mn125/pli/ms), [MN 126](https://suttacentral.net/mn126/pli/ms), [Sujato MN 125](https://suttacentral.net/mn125/en/sujato), [Sujato MN 126](https://suttacentral.net/mn126/en/sujato), Minh Châu MN 125–126 trong repo |
 
 ## Phạm vi và phần còn nghi vấn
 
