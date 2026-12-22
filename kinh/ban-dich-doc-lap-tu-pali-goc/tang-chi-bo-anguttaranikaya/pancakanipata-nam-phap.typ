@@ -137,7 +137,7 @@ Nếu vị ấy muốn: 'Với tâm, Ta biết tâm của các chúng sinh, các
 
 Nếu vị ấy muốn: 'Ta nhớ lại nhiều đời sống quá khứ, như một đời, hai đời, ba đời, bốn đời, năm đời, mười đời, hai mươi đời, ba mươi đời, bốn mươi đời, năm mươi đời, một trăm đời, một ngàn đời, một trăm ngàn đời, nhiều hoại kiếp, nhiều thành kiếp, nhiều hoại kiếp và thành kiếp: 'Tại chỗ kia Ta đã từng là người như vậy tên, như vậy họ, như vậy giai cấp, như vậy ăn uống, như vậy thọ khổ lạc, như vậy tuổi thọ. Từ chỗ ấy chết đi, Ta sinh ra tại chỗ nọ. Tại chỗ ấy Ta đã từng là người như vậy tên, như vậy họ, như vậy giai cấp, như vậy ăn uống, như vậy thọ khổ lạc, như vậy tuổi thọ. Từ chỗ ấy chết đi, Ta sinh ra ở đây.' Như vậy, Ta nhớ lại nhiều đời sống quá khứ cùng với các nét tướng, các chi tiết', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp.
 
-Nếu vị ấy muốn: 'Với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp theo tà kiến; sau khi thân hoại mạng chung, chúng sinh vào đọa xứ, ác thú, địa ngục. Còn những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp theo chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp.
+Nếu vị ấy muốn: 'Với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp theo tà kiến; sau khi thân hoại mạng chung, chúng sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Còn những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp theo chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp.
 
 Nếu vị ấy muốn: 'Do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp."
 
@@ -201,7 +201,7 @@ Nếu vị ấy muốn: 'Với tâm, Ta biết tâm của các chúng sinh, các
 
 Nếu vị ấy muốn: 'Ta nhớ lại nhiều đời sống quá khứ, như một đời, hai đời, ba đời, bốn đời, năm đời, mười đời, hai mươi đời, ba mươi đời, bốn mươi đời, năm mươi đời, một trăm đời, một ngàn đời, một trăm ngàn đời, nhiều hoại kiếp, nhiều thành kiếp, nhiều hoại kiếp và thành kiếp: 'Tại chỗ kia Ta đã từng là người như vậy tên, như vậy họ, như vậy giai cấp, như vậy ăn uống, như vậy thọ khổ lạc, như vậy tuổi thọ. Từ chỗ ấy chết đi, Ta sinh ra tại chỗ nọ. Tại chỗ ấy Ta đã từng là người như vậy tên, như vậy họ, như vậy giai cấp, như vậy ăn uống, như vậy thọ khổ lạc, như vậy tuổi thọ. Từ chỗ ấy chết đi, Ta sinh ra ở đây.' Như vậy, Ta nhớ lại nhiều đời sống quá khứ cùng với các nét tướng, các chi tiết', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp.
 
-Nếu vị ấy muốn: 'Với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp theo tà kiến; sau khi thân hoại mạng chung, chúng sinh vào đọa xứ, ác thú, địa ngục. Còn những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp theo chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp.
+Nếu vị ấy muốn: 'Với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp theo tà kiến; sau khi thân hoại mạng chung, chúng sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Còn những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp theo chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp.
 
 Nếu vị ấy muốn: 'Do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc', thì ngay tại chỗ ấy vị ấy đạt được khả năng tự chứng, hễ có xứ thích hợp."
 
@@ -283,7 +283,7 @@ chết đi vui ở thiên giới."
 
 #super[1] Một thời Thế Tôn trú ở Vương Xá (Rājagaha), tại Trúc Lâm (Veḷuvana), chỗ nuôi sóc. Rồi công chúa Chuẩn Đề (Cundī), được năm trăm cỗ xe và năm trăm công chúa vây quanh, đi đến Thế Tôn; đến rồi đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi một bên, công chúa Cundī bạch Thế Tôn:
 
-"Bạch Thế Tôn, anh chúng con tên Thuần-đà (Cunda), là vương tử, nói như vầy: 'Người nữ hay người nam nào quy y Phật, quy y Pháp, quy y Tăng, từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ rượu men rượu nấu là gốc phóng dật, người ấy sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào ác thú.' Bạch Thế Tôn, con xin hỏi Thế Tôn: 'Bạch Thế Tôn, tin tưởng nơi bậc Đạo sư như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào ác thú? Tin tưởng nơi pháp như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào ác thú? Tin tưởng nơi Tăng như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào ác thú? Viên mãn các giới như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào ác thú?'"
+"Bạch Thế Tôn, anh chúng con tên Thuần-đà (Cunda), là vương tử, nói như vầy: 'Người nữ hay người nam nào quy y Phật, quy y Pháp, quy y Tăng, từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ rượu men rượu nấu là gốc phóng dật, người ấy sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào đọa xứ.' Bạch Thế Tôn, con xin hỏi Thế Tôn: 'Bạch Thế Tôn, tin tưởng nơi bậc Đạo sư như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào đọa xứ? Tin tưởng nơi pháp như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào đọa xứ? Tin tưởng nơi Tăng như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào đọa xứ? Viên mãn các giới như thế nào thì sau khi thân hoại mạng chung sinh vào thiện thú, không sinh vào đọa xứ?'"
 
 "Này Cundī, phàm các chúng sinh không chân, hai chân, bốn chân hay nhiều chân, có sắc hay không sắc, có tưởng hay không tưởng, hay phi tưởng phi phi tưởng, Như Lai, bậc A-la-hán, Chánh Đẳng Giác, được tuyên bố là tối thượng trong các chúng sinh ấy. Này Cundī, những ai tin tưởng nơi Phật, những người ấy tin tưởng nơi cái tối thượng. Mà tin tưởng nơi cái tối thượng thì có quả dị thục tối thượng.
 
@@ -1113,7 +1113,7 @@ Nếu Ta muốn: 'Với tâm, Ta biết tâm của các chúng sinh, các hạng
 
 Nếu Ta muốn: 'Ta nhớ lại nhiều đời sống quá khứ, như một đời, hai đời, ba đời, bốn đời, năm đời, mười đời, hai mươi đời, ba mươi đời, bốn mươi đời, năm mươi đời, một trăm đời, một ngàn đời, một trăm ngàn đời, nhiều hoại kiếp, nhiều thành kiếp, nhiều hoại kiếp và thành kiếp: 'Tại chỗ kia Ta đã từng là người như vậy tên, như vậy họ, như vậy giai cấp, như vậy ăn uống, như vậy thọ khổ lạc, như vậy tuổi thọ. Từ chỗ ấy chết đi, Ta sinh ra tại chỗ nọ. Tại chỗ ấy Ta đã từng là người như vậy tên, như vậy họ, như vậy giai cấp, như vậy ăn uống, như vậy thọ khổ lạc, như vậy tuổi thọ. Từ chỗ ấy chết đi, Ta sinh ra ở đây.' Như vậy, Ta nhớ lại nhiều đời sống quá khứ cùng với các nét tướng, các chi tiết', thì ngay tại chỗ ấy Ta đạt được khả năng tự chứng, hễ có xứ thích hợp.
 
-Nếu Ta muốn: 'Với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp theo tà kiến; sau khi thân hoại mạng chung, chúng sinh vào đọa xứ, ác thú, địa ngục. Còn những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp theo chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp', thì ngay tại chỗ ấy Ta đạt được khả năng tự chứng, hễ có xứ thích hợp.
+Nếu Ta muốn: 'Với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp theo tà kiến; sau khi thân hoại mạng chung, chúng sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Còn những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp theo chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, Ta thấy chúng sinh chết đi, sinh ra, hạ liệt, cao quý, đẹp, xấu, thiện thú, ác thú, đều biết chúng sinh đi theo nghiệp', thì ngay tại chỗ ấy Ta đạt được khả năng tự chứng, hễ có xứ thích hợp.
 
 Nếu Ta muốn: 'Do đoạn tận các lậu hoặc, ngay trong hiện tại, tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không còn lậu hoặc', thì ngay tại chỗ ấy Ta đạt được khả năng tự chứng, hễ có xứ thích hợp."
 
@@ -1665,7 +1665,7 @@ Thế nào là năm? Ở đây, này các thầy, nội tâm Tỷ-kheo niệm đ
 
 === AN 5.130. Tai Họa (Byasanasuttaṃ)
 
-#super[1] "Này các thầy, có năm tai họa này. Thế nào là năm? Tai họa về thân quyến, tai họa về tài sản, tai họa về bệnh, tai họa về giới, tai họa về kiến. Này các thầy, chúng sanh không vì tai họa về thân quyến, không vì tai họa về tài sản, không vì tai họa về bệnh, sau khi thân hoại mạng chung, sanh vào đọa xứ, ác thú, đọa lạc, địa ngục. Này các thầy, chúng sanh vì tai họa về giới, vì tai họa về kiến, sau khi thân hoại mạng chung, sanh vào đọa xứ, ác thú, đọa lạc, địa ngục. Này các thầy, đó là năm tai họa.
+#super[1] "Này các thầy, có năm tai họa này. Thế nào là năm? Tai họa về thân quyến, tai họa về tài sản, tai họa về bệnh, tai họa về giới, tai họa về kiến. Này các thầy, chúng sanh không vì tai họa về thân quyến, không vì tai họa về tài sản, không vì tai họa về bệnh, sau khi thân hoại mạng chung, sanh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, chúng sanh vì tai họa về giới, vì tai họa về kiến, sau khi thân hoại mạng chung, sanh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai họa.
 
 Này các thầy, có năm sự thành tựu này. Thế nào là năm? Thành tựu thân quyến, thành tựu tài sản, thành tựu không bệnh, thành tựu giới, thành tựu kiến. Này các thầy, chúng sanh không vì thành tựu thân quyến, không vì thành tựu tài sản, không vì thành tựu không bệnh, sau khi thân hoại mạng chung, sanh vào thiện thú, thiên giới. Này các thầy, chúng sanh vì thành tựu giới, vì thành tựu kiến, sau khi thân hoại mạng chung, sanh vào thiện thú, thiên giới. Này các thầy, đó là năm sự thành tựu."
 
@@ -1859,9 +1859,9 @@ Tỷ-kheo vì lợi ích gì mà từ bỏ cả cái đáng ghê tởm lẫn cá
 
 === AN 5.145. Địa Ngục (Nirayasuttaṃ)
 
-#super[1] Này các thầy, thành tựu năm pháp thì như bị dẫn đi, bị quăng vào địa ngục. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói dối, uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì như bị dẫn đi, bị quăng vào địa ngục.
+#super[1] Này các thầy, thành tựu năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói dối, uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu năm pháp thì như bị dẫn đi, được đặt vào thiên giới. Thế nào là năm? Từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì như bị dẫn đi, được đặt vào thiên giới.
+Này các thầy, thành tựu năm pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Thế nào là năm? Từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì chẳng khác nào được đưa thẳng lên cõi trời.
 
 === AN 5.146. Bạn (Mittasuttaṃ)
 
@@ -2051,7 +2051,7 @@ Này hiền giả, người khẩu hành không thanh tịnh, thân hành thanh 
 
 Này hiền giả, người thân hành không thanh tịnh, khẩu hành không thanh tịnh, nhưng thỉnh thoảng có được sự mở bày của tâm, sự tịnh tín của tâm, làm thế nào dẹp trừ sân hận đối với người ấy? Ví như một ít nước trong dấu chân bò. Có người đến, bị nắng bức, bị nắng hành, mệt mỏi, khát, khô cổ. Người ấy nghĩ: 'Đây chỉ là một ít nước trong dấu chân bò. Nếu ta uống bằng hai bàn tay hay bằng đồ chứa, ta sẽ khuấy đục, làm cho vẩn, khiến không uống được. Hay ta hãy bốn chân phủ phục, uống như bò rồi đi.' Người ấy bốn chân phủ phục, uống như bò rồi đi. Cũng vậy, đối với người ấy, sự không thanh tịnh về thân hành, lúc ấy không nên tác ý; sự không thanh tịnh về khẩu hành, lúc ấy không nên tác ý. Còn điều người ấy thỉnh thoảng có được — sự mở bày của tâm, sự tịnh tín của tâm — lúc ấy nên tác ý. Như vậy sân hận đối với người ấy được dẹp trừ.
 
-Này hiền giả, người thân hành không thanh tịnh, khẩu hành không thanh tịnh, và không thỉnh thoảng có được sự mở bày của tâm, sự tịnh tín của tâm, làm thế nào dẹp trừ sân hận đối với người ấy? Ví như người bệnh, khổ sở, bệnh nặng, đang đi đường. Phía trước làng còn xa, phía sau làng cũng xa. Người ấy không có được thức ăn thích hợp, không có được thuốc men thích hợp, không có được người hầu thích hợp, không có được người dẫn đến làng. Có người khác đang đi đường thấy vậy. Người ấy khởi lòng thương, khởi lòng xót, khởi lòng từ mẫn đối với người bệnh: 'Mong sao người này có được thức ăn thích hợp, có được thuốc men thích hợp, có được người hầu thích hợp, có được người dẫn đến làng! Vì sao vậy? Mong người này đừng ngay tại đây gặp phải tai họa, suy vong!' Cũng vậy, đối với người như thế, hãy khởi lòng thương, khởi lòng xót, khởi lòng từ mẫn: 'Mong sao tôn giả này từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh! Vì sao vậy? Mong tôn giả này, khi thân hoại mạng chung, đừng sanh vào cõi dữ, ác thú, đọa xứ, địa ngục!' Như vậy sân hận đối với người ấy được dẹp trừ.
+Này hiền giả, người thân hành không thanh tịnh, khẩu hành không thanh tịnh, và không thỉnh thoảng có được sự mở bày của tâm, sự tịnh tín của tâm, làm thế nào dẹp trừ sân hận đối với người ấy? Ví như người bệnh, khổ sở, bệnh nặng, đang đi đường. Phía trước làng còn xa, phía sau làng cũng xa. Người ấy không có được thức ăn thích hợp, không có được thuốc men thích hợp, không có được người hầu thích hợp, không có được người dẫn đến làng. Có người khác đang đi đường thấy vậy. Người ấy khởi lòng thương, khởi lòng xót, khởi lòng từ mẫn đối với người bệnh: 'Mong sao người này có được thức ăn thích hợp, có được thuốc men thích hợp, có được người hầu thích hợp, có được người dẫn đến làng! Vì sao vậy? Mong người này đừng ngay tại đây gặp phải tai họa, suy vong!' Cũng vậy, đối với người như thế, hãy khởi lòng thương, khởi lòng xót, khởi lòng từ mẫn: 'Mong sao tôn giả này từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh! Vì sao vậy? Mong tôn giả này, khi thân hoại mạng chung, đừng sanh vào cõi dữ, đọa xứ, đọa lạc, địa ngục!' Như vậy sân hận đối với người ấy được dẹp trừ.
 
 Này hiền giả, người thân hành thanh tịnh, khẩu hành thanh tịnh, và thỉnh thoảng có được sự mở bày của tâm, sự tịnh tín của tâm, làm thế nào dẹp trừ sân hận đối với người ấy? Ví như một hồ sen, nước trong, nước ngọt, nước mát, nước trắng, chỗ lội tốt, đáng ưa, được nhiều cây che phủ. Có người đến, bị nắng bức, bị nắng hành, mệt mỏi, khát, khô cổ. Người ấy xuống hồ, tắm, uống, rồi lên bờ, ngồi hoặc nằm ngay dưới bóng cây ấy. Cũng vậy, đối với người ấy, sự thanh tịnh về thân hành, lúc ấy nên tác ý; sự thanh tịnh về khẩu hành, lúc ấy nên tác ý; sự mở bày của tâm, sự tịnh tín của tâm mà người ấy thỉnh thoảng có được, lúc ấy nên tác ý. Như vậy sân hận đối với người ấy được dẹp trừ. Này hiền giả, do nương người hoàn toàn khả ái, tâm được tịnh tín.
 
@@ -2142,9 +2142,9 @@ Này các thầy, cư sĩ thành tựu năm pháp thì sống tại gia tự tin
 
 === AN 5.173. Địa Ngục (Nirayasuttaṃ)
 
-#super[1] Này các thầy, cư sĩ thành tựu năm pháp thì như bị dẫn đi, bị quăng vào địa ngục. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói dối, uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì cư sĩ như bị dẫn đi, bị quăng vào địa ngục.
+#super[1] Này các thầy, cư sĩ thành tựu năm pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói dối, uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì cư sĩ chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, cư sĩ thành tựu năm pháp thì như bị dẫn đi, được đặt vào thiên giới. Thế nào là năm? Từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì cư sĩ như bị dẫn đi, được đặt vào thiên giới.
+Này các thầy, cư sĩ thành tựu năm pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Thế nào là năm? Từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ uống rượu men rượu nấu đưa đến phóng dật. Thành tựu năm pháp này thì cư sĩ chẳng khác nào được đưa thẳng lên cõi trời.
 
 === AN 5.174. Oán Thù (Verasuttaṃ)
 
@@ -2203,7 +2203,7 @@ Bạch Thế Tôn, khi Thánh đệ tử chứng đạt và an trú hỷ do vi�
 
 === AN 5.179. Cư Sĩ (Gihisuttaṃ)
 
-#super[1] Rồi gia chủ Cấp Cô Độc (Anāthapiṇḍika), được khoảng năm trăm cư sĩ vây quanh, đi đến chỗ Thế Tôn, đảnh lễ Thế Tôn, rồi ngồi một bên. Rồi Thế Tôn gọi Tôn giả Xá-lợi-phất (Sāriputta): "Này Sāriputta, thầy biết cư sĩ nào mặc áo trắng, thân hành được phòng hộ trong năm học giới, tùy ý chứng đạt, không khó khăn, không mệt nhọc bốn sự an trú lạc thuộc tăng thượng tâm ngay trong hiện tại, thì nếu muốn, người ấy có thể tự mình ghi nhận về mình: 'Địa ngục đã đoạn tận nơi ta, thai sanh súc sanh đã đoạn tận, cõi ngạ quỷ đã đoạn tận, các đọa xứ, ác thú, đọa lạc đã đoạn tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến Chánh giác.'
+#super[1] Rồi gia chủ Cấp Cô Độc (Anāthapiṇḍika), được khoảng năm trăm cư sĩ vây quanh, đi đến chỗ Thế Tôn, đảnh lễ Thế Tôn, rồi ngồi một bên. Rồi Thế Tôn gọi Tôn giả Xá-lợi-phất (Sāriputta): "Này Sāriputta, thầy biết cư sĩ nào mặc áo trắng, thân hành được phòng hộ trong năm học giới, tùy ý chứng đạt, không khó khăn, không mệt nhọc bốn sự an trú lạc thuộc tăng thượng tâm ngay trong hiện tại, thì nếu muốn, người ấy có thể tự mình ghi nhận về mình: 'Địa ngục đã đoạn tận nơi ta, loài bàng sinh đã đoạn tận, cõi ngạ quỷ đã đoạn tận, cõi dữ, đọa xứ, đọa lạc đã đoạn tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến Chánh giác.'
 
 Thân hành được phòng hộ trong năm học giới nào? Ở đây, này Sāriputta, Thánh đệ tử từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối, từ bỏ uống rượu men rượu nấu đưa đến phóng dật. Thân hành được phòng hộ trong năm học giới này.
 
@@ -2215,7 +2215,7 @@ Lại nữa, này Sāriputta, Thánh đệ tử thành tựu lòng tịnh tín b
 
 Lại nữa, này Sāriputta, Thánh đệ tử thành tựu các giới được các bậc Thánh ái kính, không bị bể vụn, không bị đâm thủng, không bị tỳ vết, không bị ô nhiễm, đưa đến tự do, được người trí tán thán, không bị chấp thủ, đưa đến định. Đây là sự an trú lạc thuộc tăng thượng tâm thứ tư ngay trong hiện tại mà vị ấy đã chứng được, để tâm chưa thanh tịnh được thanh tịnh, tâm chưa trong sạch được trong sạch. Đó là bốn sự an trú lạc thuộc tăng thượng tâm ngay trong hiện tại mà vị ấy tùy ý chứng đạt, không khó khăn, không mệt nhọc.
 
-Này Sāriputta, thầy biết cư sĩ nào mặc áo trắng, thân hành được phòng hộ trong năm học giới này, tùy ý chứng đạt, không khó khăn, không mệt nhọc bốn sự an trú lạc thuộc tăng thượng tâm ngay trong hiện tại này, thì nếu muốn, người ấy có thể tự mình ghi nhận về mình: 'Địa ngục đã đoạn tận nơi ta, thai sanh súc sanh đã đoạn tận, cõi ngạ quỷ đã đoạn tận, các đọa xứ, ác thú, đọa lạc đã đoạn tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến Chánh giác.'"
+Này Sāriputta, thầy biết cư sĩ nào mặc áo trắng, thân hành được phòng hộ trong năm học giới này, tùy ý chứng đạt, không khó khăn, không mệt nhọc bốn sự an trú lạc thuộc tăng thượng tâm ngay trong hiện tại này, thì nếu muốn, người ấy có thể tự mình ghi nhận về mình: 'Địa ngục đã đoạn tận nơi ta, loài bàng sinh đã đoạn tận, cõi ngạ quỷ đã đoạn tận, cõi dữ, đọa xứ, đọa lạc đã đoạn tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến Chánh giác.'"
 
 Thấy sợ hãi trong các địa ngục, hãy tránh xa các nghiệp ác; \
 Thọ trì pháp của bậc Thánh, người trí hãy tránh xa. \
@@ -2531,15 +2531,15 @@ Này các thầy, khi các vị xuất gia trì giới đi đến một gia đì
 
 #super[1] "Này các thầy, có năm giới xuất ly này. Những gì là năm?
 
-Ở đây, này các thầy, Tỷ-kheo tác ý dục, tâm không nhảy vào các dục, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý xuất ly, tâm nhảy vào xuất ly, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với các dục; những lậu hoặc, ưu não, nhiệt não nào sinh ra do duyên dục, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi các dục.
+Ở đây, này các thầy, Tỷ-kheo tác ý dục, tâm không nhảy vào các dục, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý xuất ly, tâm nhảy vào xuất ly, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với các dục; những lậu hoặc, tổn hại, nhiệt não nào sinh ra do duyên dục, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi các dục.
 
-Lại nữa, Tỷ-kheo tác ý sân, tâm không nhảy vào sân, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý không sân, tâm nhảy vào không sân, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với sân; những lậu hoặc, ưu não, nhiệt não nào sinh ra do duyên sân, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi sân.
+Lại nữa, Tỷ-kheo tác ý sân, tâm không nhảy vào sân, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý không sân, tâm nhảy vào không sân, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với sân; những lậu hoặc, tổn hại, nhiệt não nào sinh ra do duyên sân, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi sân.
 
-Lại nữa, Tỷ-kheo tác ý hại, tâm không nhảy vào hại, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý không hại, tâm nhảy vào không hại, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với hại; những lậu hoặc, ưu não, nhiệt não nào sinh ra do duyên hại, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi hại.
+Lại nữa, Tỷ-kheo tác ý hại, tâm không nhảy vào hại, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý không hại, tâm nhảy vào không hại, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với hại; những lậu hoặc, tổn hại, nhiệt não nào sinh ra do duyên hại, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi hại.
 
-Lại nữa, Tỷ-kheo tác ý sắc, tâm không nhảy vào sắc, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý vô sắc, tâm nhảy vào vô sắc, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với các sắc; những lậu hoặc, ưu não, nhiệt não nào sinh ra do duyên sắc, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi các sắc.
+Lại nữa, Tỷ-kheo tác ý sắc, tâm không nhảy vào sắc, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý vô sắc, tâm nhảy vào vô sắc, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với các sắc; những lậu hoặc, tổn hại, nhiệt não nào sinh ra do duyên sắc, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi các sắc.
 
-Lại nữa, Tỷ-kheo tác ý hữu thân, tâm không nhảy vào hữu thân, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý diệt hữu thân, tâm nhảy vào diệt hữu thân, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với hữu thân; những lậu hoặc, ưu não, nhiệt não nào sinh ra do duyên hữu thân, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi hữu thân.
+Lại nữa, Tỷ-kheo tác ý hữu thân, tâm không nhảy vào hữu thân, không tịnh tín, không an trú, không giải thoát. Nhưng khi tác ý diệt hữu thân, tâm nhảy vào diệt hữu thân, tịnh tín, an trú, giải thoát. Tâm ấy đã khéo đi, khéo tu tập, khéo xuất khởi, khéo giải thoát, khéo ly hệ đối với hữu thân; những lậu hoặc, tổn hại, nhiệt não nào sinh ra do duyên hữu thân, vị ấy đã thoát khỏi chúng, không còn cảm nhận cảm thọ ấy. Đây được gọi là sự xuất ly khỏi hữu thân.
 
 Đối với vị ấy, hỷ ái đối với dục không còn tùy miên, hỷ ái đối với sân không còn tùy miên, hỷ ái đối với hại không còn tùy miên, hỷ ái đối với sắc không còn tùy miên, hỷ ái đối với hữu thân không còn tùy miên. Vị ấy không còn tùy miên của hỷ ái đối với dục, sân, hại, sắc, hữu thân. Này các thầy, vị ấy được gọi là Tỷ-kheo không còn tùy miên, đã cắt đứt ái, đã tháo tung kiết sử, do chánh quán mạn mà chấm dứt khổ. Này các thầy, đó là năm giới xuất ly."
 
@@ -2647,11 +2647,11 @@ hát, cùng với thất niệm.
 
 === AN 5.211. Mắng Nhiếc (Akkosakasuttaṃ)
 
-#super[1] "Này các thầy, Tỷ-kheo nào mắng nhiếc, mạ lỵ, phỉ báng bậc Thánh đối với các vị đồng Phạm hạnh, thì năm tai hại đáng chờ đợi nơi vị ấy. Những gì là năm? Phạm Ba-la-di, bị cắt đứt con đường; hoặc phạm một tội ô nhiễm nào đó; hoặc mắc bệnh nặng; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, Tỷ-kheo nào mắng nhiếc, mạ lỵ, phỉ báng bậc Thánh đối với các vị đồng Phạm hạnh, thì năm tai hại này đáng chờ đợi nơi vị ấy."
+#super[1] "Này các thầy, Tỷ-kheo nào mắng nhiếc, mạ lỵ, phỉ báng bậc Thánh đối với các vị đồng Phạm hạnh, thì năm tai hại đáng chờ đợi nơi vị ấy. Những gì là năm? Phạm Ba-la-di, bị cắt đứt con đường; hoặc phạm một tội ô nhiễm nào đó; hoặc mắc bệnh nặng; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, Tỷ-kheo nào mắng nhiếc, mạ lỵ, phỉ báng bậc Thánh đối với các vị đồng Phạm hạnh, thì năm tai hại này đáng chờ đợi nơi vị ấy."
 
 === AN 5.212. Gây Gỗ (Bhaṇḍanakārakasuttaṃ)
 
-#super[1] "Này các thầy, Tỷ-kheo nào gây gỗ, gây cãi, gây tranh chấp, gây lời qua tiếng lại, gây kiện tụng trong Tăng, thì năm tai hại đáng chờ đợi nơi vị ấy. Những gì là năm? Không chứng được điều chưa chứng; điều đã chứng bị thối thất; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, Tỷ-kheo nào gây gỗ, gây cãi, gây tranh chấp, gây lời qua tiếng lại, gây kiện tụng trong Tăng, thì năm tai hại này đáng chờ đợi nơi vị ấy."
+#super[1] "Này các thầy, Tỷ-kheo nào gây gỗ, gây cãi, gây tranh chấp, gây lời qua tiếng lại, gây kiện tụng trong Tăng, thì năm tai hại đáng chờ đợi nơi vị ấy. Những gì là năm? Không chứng được điều chưa chứng; điều đã chứng bị thối thất; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, Tỷ-kheo nào gây gỗ, gây cãi, gây tranh chấp, gây lời qua tiếng lại, gây kiện tụng trong Tăng, thì năm tai hại này đáng chờ đợi nơi vị ấy."
 
 === AN 5.213. Giới (Sīlasuttaṃ)
 
@@ -2665,7 +2665,7 @@ Lại nữa, người phá giới, giới đổ vỡ, đi đến hội chúng n�
 
 Lại nữa, người phá giới, giới đổ vỡ, chết trong mê loạn. Đây là tai hại thứ tư.
 
-Lại nữa, người phá giới, giới đổ vỡ, khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Đây là tai hại thứ năm.
+Lại nữa, người phá giới, giới đổ vỡ, khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Đây là tai hại thứ năm.
 
 Này các thầy, đó là năm tai hại của người phá giới, do sự đổ vỡ giới.
 
@@ -2685,25 +2685,25 @@ Này các thầy, đó là năm lợi ích của người trì giới, do sự t
 
 === AN 5.214. Nói Nhiều (Bahubhāṇisuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này nơi người nói nhiều. Những gì là năm? Nói dối; nói hai lưỡi; nói lời độc ác; nói lời phù phiếm; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại nơi người nói nhiều.
+#super[1] "Này các thầy, có năm tai hại này nơi người nói nhiều. Những gì là năm? Nói dối; nói hai lưỡi; nói lời độc ác; nói lời phù phiếm; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại nơi người nói nhiều.
 
 Này các thầy, có năm lợi ích này nơi người nói có suy nghĩ. Những gì là năm? Không nói dối; không nói hai lưỡi; không nói lời độc ác; không nói lời phù phiếm; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích nơi người nói có suy nghĩ."
 
 === AN 5.215. Không Nhẫn (1) (Paṭhamaakkhantisuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của sự không nhẫn. Những gì là năm? Không được nhiều người thương, không được ưa thích; nhiều oán; nhiều lỗi; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại của sự không nhẫn.
+#super[1] "Này các thầy, có năm tai hại này của sự không nhẫn. Những gì là năm? Không được nhiều người thương, không được ưa thích; nhiều oán; nhiều lỗi; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại của sự không nhẫn.
 
 Này các thầy, có năm lợi ích này của sự nhẫn. Những gì là năm? Được nhiều người thương, được ưa thích; không nhiều oán; không nhiều lỗi; chết không mê loạn; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích của sự nhẫn."
 
 === AN 5.216. Không Nhẫn (2) (Dutiyaakkhantisuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của sự không nhẫn. Những gì là năm? Không được nhiều người thương, không được ưa thích; hung dữ; hối hận; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại của sự không nhẫn.
+#super[1] "Này các thầy, có năm tai hại này của sự không nhẫn. Những gì là năm? Không được nhiều người thương, không được ưa thích; hung dữ; hối hận; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại của sự không nhẫn.
 
 Này các thầy, có năm lợi ích này của sự nhẫn. Những gì là năm? Được nhiều người thương, được ưa thích; không hung dữ; không hối hận; chết không mê loạn; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích của sự nhẫn."
 
 === AN 5.217. Không Tịnh Tín (1) (Paṭhamaapāsādikasuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của sự không tịnh tín. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại của sự không tịnh tín.
+#super[1] "Này các thầy, có năm tai hại này của sự không tịnh tín. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại của sự không tịnh tín.
 
 Này các thầy, có năm lợi ích này của sự tịnh tín. Những gì là năm? Tự mình không chê trách mình; các bậc trí xét rồi khen ngợi; tiếng tốt đồn xa; chết không mê loạn; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích của sự tịnh tín."
 
@@ -2874,25 +2874,25 @@ cùng hai kinh xan tham.
 
 === AN 5.241. Ác Hạnh (1) (Paṭhamaduccaritasuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại của ác hạnh.
+#super[1] "Này các thầy, có năm tai hại này của ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại của ác hạnh.
 
 Này các thầy, có năm lợi ích này của thiện hạnh. Những gì là năm? Tự mình không chê trách mình; các bậc trí xét rồi khen ngợi; tiếng tốt đồn xa; chết không mê loạn; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích của thiện hạnh."
 
 === AN 5.242. Thân Ác Hạnh (1) (Paṭhamakāyaduccaritasuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của thân ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại của thân ác hạnh.
+#super[1] "Này các thầy, có năm tai hại này của thân ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại của thân ác hạnh.
 
 Này các thầy, có năm lợi ích này của thân thiện hạnh. Những gì là năm? Tự mình không chê trách mình; các bậc trí xét rồi khen ngợi; tiếng tốt đồn xa; chết không mê loạn; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích của thân thiện hạnh."
 
 === AN 5.243. Khẩu Ác Hạnh (1) (Paṭhamavacīduccaritasuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của khẩu ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại của khẩu ác hạnh.
+#super[1] "Này các thầy, có năm tai hại này của khẩu ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại của khẩu ác hạnh.
 
 Này các thầy, có năm lợi ích này của khẩu thiện hạnh. Những gì là năm? Tự mình không chê trách mình; các bậc trí xét rồi khen ngợi; tiếng tốt đồn xa; chết không mê loạn; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích của khẩu thiện hạnh."
 
 === AN 5.244. Ý Ác Hạnh (1) (Paṭhamamanoduccaritasuttaṃ)
 
-#super[1] "Này các thầy, có năm tai hại này của ý ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Này các thầy, đó là năm tai hại của ý ác hạnh.
+#super[1] "Này các thầy, có năm tai hại này của ý ác hạnh. Những gì là năm? Tự mình chê trách mình; các bậc trí xét rồi khiển trách; tiếng xấu đồn xa; chết trong mê loạn; khi thân hoại mạng chung sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Này các thầy, đó là năm tai hại của ý ác hạnh.
 
 Này các thầy, có năm lợi ích này của ý thiện hạnh. Những gì là năm? Tự mình không chê trách mình; các bậc trí xét rồi khen ngợi; tiếng tốt đồn xa; chết không mê loạn; khi thân hoại mạng chung sinh vào cõi lành, thiên giới. Này các thầy, đó là năm lợi ích của ý thiện hạnh."
 

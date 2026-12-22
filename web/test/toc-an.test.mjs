@@ -409,3 +409,53 @@ test("AN 4, 8 and 9 reviewed passages keep corrected saṅgaha and related wordi
   assert.ok(ten.includes("nhà lửa"));
   assert.ok(!ten.includes("nhà thờ lửa"));
 });
+
+test("AN 4-11 repeated formulas keep corrected Pali terminology", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const four = read("catukkanipata-bon-phap.typ");
+  const five = read("pancakanipata-nam-phap.typ");
+  const six = read("chakkanipata-sau-phap.typ");
+  const seven = read("sattakanipata-bay-phap.typ");
+  const eight = read("atthakanipata-tam-phap.typ");
+  const nine = read("navakanipata-chin-phap.typ");
+  const ten = read("dasakanipata-muoi-phap.typ");
+  const eleven = read("ekadasakanipata-muoi-mot-phap.typ");
+  for (const text of [four, five, six, seven, eight, nine, ten, eleven]) {
+    assert.ok(text.includes("cõi dữ, đọa xứ, đọa lạc, địa ngục"));
+    assert.ok(!text.includes("như bị quăng vào, phải sinh vào địa ngục"));
+    assert.ok(!text.includes("như được đặt để, được sinh lên cõi trời"));
+    assert.ok(!text.includes("cõi dữ, ác thú, đọa xứ, địa ngục"));
+    assert.ok(!text.includes("đọa xứ, ác thú, đọa lạc"));
+    assert.ok(!text.includes("đọa xứ, ác thú, địa ngục"));
+  }
+  for (const text of [four, five, six, ten]) {
+    assert.ok(text.includes("chẳng khác nào bị quăng thẳng vào địa ngục"));
+    assert.ok(text.includes("chẳng khác nào được đưa thẳng lên cõi trời"));
+  }
+  assert.ok(four.includes("tổn hại, nhiệt não"));
+  assert.ok(five.includes("tổn hại, nhiệt não"));
+  assert.ok(eight.includes("tổn hại, nhiệt não"));
+  assert.ok(!four.includes("ưu não, nhiệt não"));
+  assert.ok(!five.includes("ưu não, nhiệt não"));
+  assert.ok(!eight.includes("bức bách, nhiệt não"));
+  assert.ok(five.includes("loài bàng sinh đã đoạn tận"));
+  assert.ok(ten.includes("loài bàng sinh đã tận"));
+  assert.ok(eight.includes("loài bàng sinh"));
+  assert.ok(!five.includes("thai sanh súc sanh"));
+  assert.ok(!eight.includes("thai súc sinh"));
+  assert.ok(!ten.includes("thai sanh súc sanh"));
+  assert.ok(!ten.includes("cặp vải gai mới"));
+  assert.ok(ten.includes("cặp vải lanh mới"));
+  assert.ok(!five.includes("sinh vào thiện thú, không sinh vào ác thú"));
+  assert.ok(five.includes("sinh vào thiện thú, không sinh vào đọa xứ"));
+  assert.ok(!six.includes("bất cứ ác thú nào khác"));
+  assert.ok(six.includes("bất cứ đọa xứ nào khác"));
+  assert.ok(!seven.includes("tìm đường ác thú"));
+  assert.ok(seven.includes("tìm đường đọa xứ"));
+  assert.ok(seven.includes("sự nhập Niết-bàn nhờ không chấp thủ"));
+  assert.ok(!seven.includes("sự nhập Niết-bàn không còn chấp thủ"));
+  assert.ok(eleven.includes("không biết sự thỏa mãn"));
+  assert.ok(eleven.includes("biết sự thỏa mãn"));
+  assert.ok(!eleven.includes("chỗ uống"));
+});

@@ -285,35 +285,35 @@ Rồi Thế Tôn nói với Tôn giả Sāriputta: "Này Sāriputta, hãy tha th
 
 #super[1] Một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Kỳ-đà Lâm (Jetavana), khu vườn ông Cấp Cô Độc (Anāthapiṇḍika). Rồi Tôn giả Xá-lợi-phất (Sāriputta) buổi sáng đắp y, cầm bát và y, vào Sāvatthī để khất thực. Tôn giả Sāriputta nghĩ: "Còn quá sớm để khất thực ở Sāvatthī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo."
 
-Rồi Tôn giả Sāriputta đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng những du sĩ ngoại đạo ấy chào hỏi. Sau khi nói những lời chào hỏi thân hữu, Tôn giả ngồi xuống một bên. Lúc bấy giờ, giữa những du sĩ ngoại đạo đang ngồi họp, câu chuyện này khởi lên: "Này hiền giả, bất cứ ai còn dư y mà mạng chung, tất cả đều chưa thoát khỏi địa ngục, chưa thoát khỏi loài bàng sinh, chưa thoát khỏi cõi ngạ quỷ, chưa thoát khỏi đọa xứ, ác thú, đọa lạc."
+Rồi Tôn giả Sāriputta đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng những du sĩ ngoại đạo ấy chào hỏi. Sau khi nói những lời chào hỏi thân hữu, Tôn giả ngồi xuống một bên. Lúc bấy giờ, giữa những du sĩ ngoại đạo đang ngồi họp, câu chuyện này khởi lên: "Này hiền giả, bất cứ ai còn dư y mà mạng chung, tất cả đều chưa thoát khỏi địa ngục, chưa thoát khỏi loài bàng sinh, chưa thoát khỏi cõi ngạ quỷ, chưa thoát khỏi cõi dữ, đọa xứ, đọa lạc."
 
 Tôn giả Sāriputta không tùy hỷ cũng không phản bác lời nói của những du sĩ ngoại đạo ấy. Không tùy hỷ, không phản bác, Tôn giả từ chỗ ngồi đứng dậy ra đi, nghĩ: "Ta sẽ biết ý nghĩa lời nói ấy nơi Thế Tôn."
 
-Rồi Tôn giả Sāriputta khất thực ở Sāvatthī xong, sau buổi ăn, trên đường đi khất thực trở về, đi đến chỗ Thế Tôn; đến nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Sāriputta bạch Thế Tôn: "Bạch Thế Tôn, buổi sáng con đắp y, cầm bát và y, vào Sāvatthī để khất thực. Bạch Thế Tôn, con nghĩ: 'Còn quá sớm để khất thực ở Sāvatthī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo.' Rồi con đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng những du sĩ ngoại đạo ấy chào hỏi. Sau khi nói những lời chào hỏi thân hữu, con ngồi xuống một bên. Lúc bấy giờ, giữa những du sĩ ngoại đạo đang ngồi họp, câu chuyện này khởi lên: 'Này hiền giả, bất cứ ai còn dư y mà mạng chung, tất cả đều chưa thoát khỏi địa ngục, chưa thoát khỏi loài bàng sinh, chưa thoát khỏi cõi ngạ quỷ, chưa thoát khỏi đọa xứ, ác thú, đọa lạc.' Bạch Thế Tôn, con không tùy hỷ cũng không phản bác lời nói của những du sĩ ngoại đạo ấy. Không tùy hỷ, không phản bác, con từ chỗ ngồi đứng dậy ra đi, nghĩ: 'Ta sẽ biết ý nghĩa lời nói ấy nơi Thế Tôn.'"
+Rồi Tôn giả Sāriputta khất thực ở Sāvatthī xong, sau buổi ăn, trên đường đi khất thực trở về, đi đến chỗ Thế Tôn; đến nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Sāriputta bạch Thế Tôn: "Bạch Thế Tôn, buổi sáng con đắp y, cầm bát và y, vào Sāvatthī để khất thực. Bạch Thế Tôn, con nghĩ: 'Còn quá sớm để khất thực ở Sāvatthī. Ta hãy đi đến khu vườn của những du sĩ ngoại đạo.' Rồi con đi đến khu vườn của những du sĩ ngoại đạo; đến nơi, cùng những du sĩ ngoại đạo ấy chào hỏi. Sau khi nói những lời chào hỏi thân hữu, con ngồi xuống một bên. Lúc bấy giờ, giữa những du sĩ ngoại đạo đang ngồi họp, câu chuyện này khởi lên: 'Này hiền giả, bất cứ ai còn dư y mà mạng chung, tất cả đều chưa thoát khỏi địa ngục, chưa thoát khỏi loài bàng sinh, chưa thoát khỏi cõi ngạ quỷ, chưa thoát khỏi cõi dữ, đọa xứ, đọa lạc.' Bạch Thế Tôn, con không tùy hỷ cũng không phản bác lời nói của những du sĩ ngoại đạo ấy. Không tùy hỷ, không phản bác, con từ chỗ ngồi đứng dậy ra đi, nghĩ: 'Ta sẽ biết ý nghĩa lời nói ấy nơi Thế Tôn.'"
 
 "Này Sāriputta, những du sĩ ngoại đạo ấy là kẻ ngu, không thông suốt. Làm sao họ biết được người còn dư y là còn dư y, người không dư y là không dư y?
 
-Này Sāriputta, có chín hạng người này còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc. Chín hạng nào?
+Này Sāriputta, có chín hạng người này còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc. Chín hạng nào?
 
-Ở đây, này Sāriputta, có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Trung Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ nhất còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Ở đây, này Sāriputta, có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Trung Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ nhất còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Sinh Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ hai còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Sinh Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ hai còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Vô Hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ ba còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Vô Hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ ba còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Hữu Hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ tư còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Hữu Hành Bát-niết-bàn. Này Sāriputta, đây là hạng người thứ tư còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Thượng lưu, đi đến Sắc Cứu Kính thiên (Akaniṭṭha). Này Sāriputta, đây là hạng người thứ năm còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, viên mãn định, thực hành tuệ vừa phải. Do đoạn tận năm hạ phần kiết sử, vị ấy là bậc Thượng lưu, đi đến Sắc Cứu Kính thiên (Akaniṭṭha). Này Sāriputta, đây là hạng người thứ năm còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, do tham sân si mỏng, vị ấy là bậc Nhất lai, trở lại đời này một lần rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ sáu còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, do tham sân si mỏng, vị ấy là bậc Nhất lai, trở lại đời này một lần rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ sáu còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, vị ấy là bậc Nhất chủng, chỉ sinh một hữu người rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ bảy còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, vị ấy là bậc Nhất chủng, chỉ sinh một hữu người rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ bảy còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, vị ấy là bậc Gia gia, lưu chuyển hai hoặc ba gia tộc rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ tám còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, vị ấy là bậc Gia gia, lưu chuyển hai hoặc ba gia tộc rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ tám còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, vị ấy là bậc Cực thất, tối đa bảy lần lưu chuyển giữa chư thiên và loài người rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ chín còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Lại nữa, này Sāriputta, ở đây có người viên mãn giới, thực hành định vừa phải, thực hành tuệ vừa phải. Do đoạn tận ba kiết sử, vị ấy là bậc Cực thất, tối đa bảy lần lưu chuyển giữa chư thiên và loài người rồi làm chấm dứt khổ. Này Sāriputta, đây là hạng người thứ chín còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
-Này Sāriputta, những du sĩ ngoại đạo ấy là kẻ ngu, không thông suốt. Làm sao họ biết được người còn dư y là còn dư y, người không dư y là không dư y? Này Sāriputta, chín hạng người này còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi đọa xứ, ác thú, đọa lạc.
+Này Sāriputta, những du sĩ ngoại đạo ấy là kẻ ngu, không thông suốt. Làm sao họ biết được người còn dư y là còn dư y, người không dư y là không dư y? Này Sāriputta, chín hạng người này còn dư y, khi mạng chung đã thoát khỏi địa ngục, thoát khỏi loài bàng sinh, thoát khỏi cõi ngạ quỷ, thoát khỏi cõi dữ, đọa xứ, đọa lạc.
 
 Này Sāriputta, pháp môn này chưa được nêu ra cho Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ cư sĩ. Vì sao? Đừng để họ nghe pháp môn này rồi sống phóng dật. Nhưng này Sāriputta, pháp môn này được Ta nói vì mục đích trả lời câu hỏi."
 
@@ -652,7 +652,7 @@ Dù các pháp do ý thức biết, mạnh mẽ, đi vào tầm ý, cũng không
 
 #super[1] Rồi cư sĩ Cấp Cô Độc (Anāthapiṇḍika) đi đến chỗ Thế Tôn; đến nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn nói với cư sĩ Anāthapiṇḍika đang ngồi một bên:
 
-"Này cư sĩ, khi nào năm sợ hãi thù hận của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, đọa xứ, ác thú, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'
+"Này cư sĩ, khi nào năm sợ hãi thù hận của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, cõi dữ, đọa xứ, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'
 
 Này cư sĩ, năm sợ hãi thù hận nào được lắng dịu?
 
@@ -680,11 +680,11 @@ Thành tựu các giới được bậc Thánh ái kính, không bị bể, khô
 
 Này cư sĩ, đó là bốn Dự lưu chi vị ấy thành tựu.
 
-Này cư sĩ, khi nào năm sợ hãi thù hận này của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi này, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, đọa xứ, ác thú, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'"
+Này cư sĩ, khi nào năm sợ hãi thù hận này của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi này, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, cõi dữ, đọa xứ, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'"
 
 === AN 9.28. Thù Hận (2) (Dutiyaverasuttaṃ)
 
-#super[1] "Này các thầy, khi nào năm sợ hãi thù hận của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, đọa xứ, ác thú, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'
+#super[1] "Này các thầy, khi nào năm sợ hãi thù hận của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, cõi dữ, đọa xứ, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'
 
 Này các thầy, năm sợ hãi thù hận nào được lắng dịu?
 
@@ -712,7 +712,7 @@ Thành tựu các giới được bậc Thánh ái kính, không bị bể, khô
 
 Này các thầy, đó là bốn Dự lưu chi vị ấy thành tựu.
 
-Này các thầy, khi nào năm sợ hãi thù hận này của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi này, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, đọa xứ, ác thú, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'"
+Này các thầy, khi nào năm sợ hãi thù hận này của Thánh đệ tử được lắng dịu, và vị ấy thành tựu bốn Dự lưu chi này, thì nếu muốn, vị ấy có thể tự mình tuyên bố về mình: 'Địa ngục đã tận đối với ta, loài bàng sinh đã tận, cõi ngạ quỷ đã tận, cõi dữ, đọa xứ, đọa lạc đã tận; ta là bậc Dự lưu, không còn đọa lạc, quyết định, hướng đến chánh giác.'"
 
 === AN 9.29. Sự Việc Sân Hận (Āghātavatthusuttaṃ)
 
@@ -833,7 +833,7 @@ Nếu vị ấy muốn: 'Ta muốn, với tâm của mình biết rõ tâm của
 
 Nếu vị ấy muốn: 'Ta muốn nhớ lại nhiều đời sống quá khứ, như một đời, hai đời, ba đời, bốn đời, năm đời, mười đời, hai mươi đời, ba mươi đời, bốn mươi đời, năm mươi đời, một trăm đời, một ngàn đời, một trăm ngàn đời, nhiều hoại kiếp, nhiều thành kiếp, nhiều hoại thành kiếp: 'Tại chỗ kia ta đã có tên như vậy, dòng họ như vậy, sắc tướng như vậy, ăn uống như vậy, thọ khổ lạc như vậy, thọ mạng như vậy. Từ chỗ kia ta chết, sinh ra tại chỗ này. Tại chỗ này ta đã có tên như vậy, dòng họ như vậy, sắc tướng như vậy, ăn uống như vậy, thọ khổ lạc như vậy, thọ mạng như vậy. Từ chỗ này ta chết, sinh ra tại chỗ kia.' Như vậy nhớ lại nhiều đời sống quá khứ với các nét, với các chi tiết', thì ngay tại đó vị ấy đạt được khả năng tự chứng, mỗi khi có xứ.
 
-Nếu vị ấy muốn: 'Ta muốn, với thiên nhãn thanh tịnh siêu nhân, thấy chúng sinh chết, chúng sinh sinh, hạ liệt, cao sang, đẹp, xấu, thiện thú, ác thú, biết chúng sinh tùy nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp tà kiến; sau khi thân hoại mạng chung, chúng sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới, cõi đời này.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, thấy chúng sinh chết, chúng sinh sinh, hạ liệt, cao sang, đẹp, xấu, thiện thú, ác thú, biết chúng sinh tùy nghiệp', thì ngay tại đó vị ấy đạt được khả năng tự chứng, mỗi khi có xứ.
+Nếu vị ấy muốn: 'Ta muốn, với thiên nhãn thanh tịnh siêu nhân, thấy chúng sinh chết, chúng sinh sinh, hạ liệt, cao sang, đẹp, xấu, thiện thú, ác thú, biết chúng sinh tùy nghiệp: 'Những chúng sinh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng các bậc Thánh, theo tà kiến, thọ trì nghiệp tà kiến; sau khi thân hoại mạng chung, chúng sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Những chúng sinh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng các bậc Thánh, theo chánh kiến, thọ trì nghiệp chánh kiến; sau khi thân hoại mạng chung, chúng sinh vào thiện thú, thiên giới, cõi đời này.' Như vậy, với thiên nhãn thanh tịnh siêu nhân, thấy chúng sinh chết, chúng sinh sinh, hạ liệt, cao sang, đẹp, xấu, thiện thú, ác thú, biết chúng sinh tùy nghiệp', thì ngay tại đó vị ấy đạt được khả năng tự chứng, mỗi khi có xứ.
 
 Nếu vị ấy muốn: 'Ta muốn, do đoạn tận các lậu hoặc, ngay trong hiện tại tự mình thắng tri, chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát không lậu hoặc', thì ngay tại đó vị ấy đạt được khả năng tự chứng, mỗi khi có xứ."
 

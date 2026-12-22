@@ -363,9 +363,9 @@ Như trăng trong thời kỳ sáng."
 
 === AN 4.20. Người Phân Thực (Bhattuddesakasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp, người phân thực như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Thiên vị vì dục, thiên vị vì sân, thiên vị vì si, thiên vị vì sợ. Này các thầy, thành tựu bốn pháp này, người phân thực như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp, người phân thực chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Thiên vị vì dục, thiên vị vì sân, thiên vị vì si, thiên vị vì sợ. Này các thầy, thành tựu bốn pháp này, người phân thực chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp, người phân thực như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Không thiên vị vì dục, không thiên vị vì sân, không thiên vị vì si, không thiên vị vì sợ. Này các thầy, thành tựu bốn pháp này, người phân thực như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp, người phân thực chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Không thiên vị vì dục, không thiên vị vì sân, không thiên vị vì si, không thiên vị vì sợ. Này các thầy, thành tựu bốn pháp này, người phân thực chẳng khác nào được đưa thẳng lên cõi trời."
 "Những người không chế ngự đối với dục, \
 Phi pháp, không kính trọng pháp; \
 Đi theo dục, sân, si và sợ, \
@@ -1322,7 +1322,7 @@ Sau khi chết hoan hỷ trên cõi trời."
 
 === AN 4.64. Địa Ngục (Nirayasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Sát sinh, lấy của không cho, tà hạnh trong dục, nói dối — này các thầy, thành tựu bốn pháp này thì như bị quăng vào, phải sinh vào địa ngục."
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Sát sinh, lấy của không cho, tà hạnh trong dục, nói dối — này các thầy, thành tựu bốn pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục."
 "Sát sinh, lấy của không cho, \
 Nói dối được kể; \
 Và đi đến vợ người khác, \
@@ -1548,37 +1548,37 @@ Này Sāriputta, đó là nhân, đó là duyên, khiến ở đây có người
 
 === AN 4.81. Sát Sinh (Pāṇātipātasuttaṃ)
 
-#super[1] Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Những gì là bốn? Sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối — này các thầy, thành tựu bốn pháp này thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là bốn? Sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối — này các thầy, thành tựu bốn pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Những gì là bốn? Từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối — này các thầy, thành tựu bốn pháp này thì như được đặt để, được sinh lên cõi trời.
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là bốn? Từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối — này các thầy, thành tựu bốn pháp này thì chẳng khác nào được đưa thẳng lên cõi trời.
 
 === AN 4.82. Nói Dối (Musāvādasuttaṃ)
 
-#super[1] Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Những gì là bốn? Nói dối, nói hai lưỡi, nói lời độc ác, nói lời phù phiếm — này các thầy, thành tựu bốn pháp này thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là bốn? Nói dối, nói hai lưỡi, nói lời độc ác, nói lời phù phiếm — này các thầy, thành tựu bốn pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Những gì là bốn? Từ bỏ nói dối, từ bỏ nói hai lưỡi, từ bỏ nói lời độc ác, từ bỏ nói lời phù phiếm — này các thầy, thành tựu bốn pháp này thì như được đặt để, được sinh lên cõi trời.
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là bốn? Từ bỏ nói dối, từ bỏ nói hai lưỡi, từ bỏ nói lời độc ác, từ bỏ nói lời phù phiếm — này các thầy, thành tựu bốn pháp này thì chẳng khác nào được đưa thẳng lên cõi trời.
 
 === AN 4.83. Không Đáng Khen (Avaṇṇārahasuttaṃ)
 
-#super[1] Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Những gì là bốn? Không suy xét, không thẩm sát mà khen người không đáng khen; không suy xét, không thẩm sát mà chê người đáng khen; không suy xét, không thẩm sát mà bày tỏ tín tâm đối với chỗ không đáng tin; không suy xét, không thẩm sát mà bày tỏ không tín tâm đối với chỗ đáng tin — này các thầy, thành tựu bốn pháp này thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là bốn? Không suy xét, không thẩm sát mà khen người không đáng khen; không suy xét, không thẩm sát mà chê người đáng khen; không suy xét, không thẩm sát mà bày tỏ tín tâm đối với chỗ không đáng tin; không suy xét, không thẩm sát mà bày tỏ không tín tâm đối với chỗ đáng tin — này các thầy, thành tựu bốn pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Những gì là bốn? Suy xét, thẩm sát rồi chê người không đáng khen; suy xét, thẩm sát rồi khen người đáng khen; suy xét, thẩm sát rồi bày tỏ không tín tâm đối với chỗ không đáng tin; suy xét, thẩm sát rồi bày tỏ tín tâm đối với chỗ đáng tin — này các thầy, thành tựu bốn pháp này thì như được đặt để, được sinh lên cõi trời.
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là bốn? Suy xét, thẩm sát rồi chê người không đáng khen; suy xét, thẩm sát rồi khen người đáng khen; suy xét, thẩm sát rồi bày tỏ không tín tâm đối với chỗ không đáng tin; suy xét, thẩm sát rồi bày tỏ tín tâm đối với chỗ đáng tin — này các thầy, thành tựu bốn pháp này thì chẳng khác nào được đưa thẳng lên cõi trời.
 
 === AN 4.84. Coi Trọng Phẫn Nộ (Kodhagarusuttaṃ)
 
-#super[1] Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Những gì là bốn? Coi trọng phẫn nộ, không coi trọng Chánh pháp; coi trọng sự che giấu, không coi trọng Chánh pháp; coi trọng lợi dưỡng, không coi trọng Chánh pháp; coi trọng sự cung kính, không coi trọng Chánh pháp — này các thầy, thành tựu bốn pháp này thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Những gì là bốn? Coi trọng phẫn nộ, không coi trọng Chánh pháp; coi trọng sự che giấu, không coi trọng Chánh pháp; coi trọng lợi dưỡng, không coi trọng Chánh pháp; coi trọng sự cung kính, không coi trọng Chánh pháp — này các thầy, thành tựu bốn pháp này thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Những gì là bốn? Coi trọng Chánh pháp, không coi trọng phẫn nộ; coi trọng Chánh pháp, không coi trọng sự che giấu; coi trọng Chánh pháp, không coi trọng lợi dưỡng; coi trọng Chánh pháp, không coi trọng sự cung kính — này các thầy, thành tựu bốn pháp này thì như được đặt để, được sinh lên cõi trời.
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Những gì là bốn? Coi trọng Chánh pháp, không coi trọng phẫn nộ; coi trọng Chánh pháp, không coi trọng sự che giấu; coi trọng Chánh pháp, không coi trọng lợi dưỡng; coi trọng Chánh pháp, không coi trọng sự cung kính — này các thầy, thành tựu bốn pháp này thì chẳng khác nào được đưa thẳng lên cõi trời.
 
 === AN 4.85. Bóng Tối Đến Bóng Tối (Tamotamasuttaṃ)
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Bóng tối, hướng đến bóng tối; bóng tối, hướng đến ánh sáng; ánh sáng, hướng đến bóng tối; ánh sáng, hướng đến ánh sáng.
 
-Này các thầy, thế nào là người bóng tối, hướng đến bóng tối? Ở đây, này các thầy, có người sinh vào gia đình thấp kém — gia đình caṇḍāla, gia đình thợ đan, gia đình thợ săn, gia đình thợ xe, hay gia đình người đổ rác — nghèo khó, thiếu ăn thiếu uống, sống vất vả, chỗ ấy khó kiếm được miếng ăn manh áo. Người ấy xấu xí, khó nhìn, lùn thấp, nhiều bệnh, hoặc mù, hoặc cụt tay, hoặc què, hoặc bại; không được ăn, uống, y phục, xe cộ, hương hoa dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Người ấy làm ác hạnh về thân, về lời nói, về ý. Sau khi làm ác hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Như vậy, này các thầy, là người bóng tối, hướng đến bóng tối.
+Này các thầy, thế nào là người bóng tối, hướng đến bóng tối? Ở đây, này các thầy, có người sinh vào gia đình thấp kém — gia đình caṇḍāla, gia đình thợ đan, gia đình thợ săn, gia đình thợ xe, hay gia đình người đổ rác — nghèo khó, thiếu ăn thiếu uống, sống vất vả, chỗ ấy khó kiếm được miếng ăn manh áo. Người ấy xấu xí, khó nhìn, lùn thấp, nhiều bệnh, hoặc mù, hoặc cụt tay, hoặc què, hoặc bại; không được ăn, uống, y phục, xe cộ, hương hoa dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Người ấy làm ác hạnh về thân, về lời nói, về ý. Sau khi làm ác hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Như vậy, này các thầy, là người bóng tối, hướng đến bóng tối.
 
 Này các thầy, thế nào là người bóng tối, hướng đến ánh sáng? Ở đây, này các thầy, có người sinh vào gia đình thấp kém như trên, xấu xí, khó nhìn, lùn thấp, nhiều bệnh, hoặc mù, hoặc cụt tay, hoặc què, hoặc bại, không được ăn uống y phục xe cộ hương hoa dầu thoa chỗ nằm chỗ ở đèn đuốc. Người ấy làm thiện hạnh về thân, về lời nói, về ý. Sau khi làm thiện hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào thiện thú, thiên giới. Như vậy, này các thầy, là người bóng tối, hướng đến ánh sáng.
 
-Này các thầy, thế nào là người ánh sáng, hướng đến bóng tối? Ở đây, này các thầy, có người sinh vào gia đình cao quý — đại gia đình Sát-đế-lỵ, đại gia đình Bà-la-môn, hay đại gia đình gia chủ — giàu có, nhiều của, nhiều hưởng thụ, nhiều vàng bạc, nhiều tài sản vật dụng, nhiều lúa thóc. Người ấy đẹp đẽ, đáng nhìn, đáng mến, thành tựu dung sắc tối thắng; được ăn, uống, y phục, xe cộ, hương hoa dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Người ấy làm ác hạnh về thân, về lời nói, về ý. Sau khi làm ác hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào cõi dữ, ác thú, đọa xứ, địa ngục. Như vậy, này các thầy, là người ánh sáng, hướng đến bóng tối.
+Này các thầy, thế nào là người ánh sáng, hướng đến bóng tối? Ở đây, này các thầy, có người sinh vào gia đình cao quý — đại gia đình Sát-đế-lỵ, đại gia đình Bà-la-môn, hay đại gia đình gia chủ — giàu có, nhiều của, nhiều hưởng thụ, nhiều vàng bạc, nhiều tài sản vật dụng, nhiều lúa thóc. Người ấy đẹp đẽ, đáng nhìn, đáng mến, thành tựu dung sắc tối thắng; được ăn, uống, y phục, xe cộ, hương hoa dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Người ấy làm ác hạnh về thân, về lời nói, về ý. Sau khi làm ác hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Như vậy, này các thầy, là người ánh sáng, hướng đến bóng tối.
 
 Này các thầy, thế nào là người ánh sáng, hướng đến ánh sáng? Ở đây, này các thầy, có người sinh vào gia đình cao quý như trên, đẹp đẽ, đáng nhìn, đáng mến, thành tựu dung sắc tối thắng, được ăn uống y phục xe cộ hương hoa dầu thoa chỗ nằm chỗ ở đèn đuốc. Người ấy làm thiện hạnh về thân, về lời nói, về ý. Sau khi làm thiện hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào thiện thú, thiên giới. Như vậy, này các thầy, là người ánh sáng, hướng đến ánh sáng. Này các thầy, đó là bốn hạng người hiện hữu, có mặt ở đời.
 
@@ -1974,7 +1974,7 @@ Này các thầy, thế nào là sợ hình phạt? Ở đây, này các thầy,
 
 Người ấy nghĩ: “Do những nghiệp ác như vậy mà vua chúa bắt kẻ trộm cướp, kẻ gây tội ác rồi áp dụng nhiều hình phạt khác nhau: đánh bằng roi, đánh bằng gậy, đánh bằng côn; chặt tay, chặt chân, chặt cả tay lẫn chân; cắt tai, cắt mũi, cắt cả tai lẫn mũi; nấu trong vạc, cạo đầu sáng loáng như vỏ sò, banh miệng nhét lửa như miệng quỷ La-hầu, đốt tay như ngọn đuốc, lột da từ cổ xuống thành dải như áo tơi cỏ, trói vào cọc như dê, móc thịt bằng lưỡi câu, khoét từng miếng thịt tròn như đồng tiền, rạch da tẩm nước muối cho ăn mòn, xoay trên chốt cối đến gãy xương, trải nằm trên đệm rơm rồi đốt, tưới dầu sôi lên người, cho chó dữ cắn xé, đóng cọc nhọn xuyên người khi còn sống, dùng gươm chặt đầu. Nếu ta cũng làm một nghiệp ác như vậy, vua chúa cũng sẽ bắt ta rồi áp dụng những hình phạt tương tự.” Người ấy vì sợ hình phạt nên không đi cướp đoạt tài sản của người khác. Từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ hình phạt.
 
-Này các thầy, thế nào là sợ đọa xứ? Ở đây, này các thầy, có người suy xét: “Thân ác hạnh có quả báo xấu ác trong đời sau; khẩu ác hạnh có quả báo xấu ác trong đời sau; ý ác hạnh có quả báo xấu ác trong đời sau. Nếu ta làm ác hạnh về thân, về lời nói, về ý, thì làm sao ta tránh khỏi, sau khi thân hoại mạng chung, sinh vào cõi dữ, ác thú, đọa xứ, địa ngục?” Người ấy vì sợ đọa xứ nên từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ đọa xứ. Này các thầy, đó là bốn sự sợ hãi.
+Này các thầy, thế nào là sợ đọa xứ? Ở đây, này các thầy, có người suy xét: “Thân ác hạnh có quả báo xấu ác trong đời sau; khẩu ác hạnh có quả báo xấu ác trong đời sau; ý ác hạnh có quả báo xấu ác trong đời sau. Nếu ta làm ác hạnh về thân, về lời nói, về ý, thì làm sao ta tránh khỏi, sau khi thân hoại mạng chung, sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục?” Người ấy vì sợ đọa xứ nên từ bỏ thân ác hạnh, tu tập thân thiện hạnh; từ bỏ khẩu ác hạnh, tu tập khẩu thiện hạnh; từ bỏ ý ác hạnh, tu tập ý thiện hạnh, giữ mình trong sạch. Này các thầy, đó gọi là sợ đọa xứ. Này các thầy, đó là bốn sự sợ hãi.
 
 === AN 4.122. Sợ Sóng (Ūmibhayasuttaṃ)
 
@@ -3054,19 +3054,19 @@ Rồi Thế Tôn nói với Vappa người Sakka, đệ tử của Nigaṇṭha:
 
 "Bạch Thế Tôn, con sẽ chấp nhận điều nên chấp nhận của Thế Tôn, bác bỏ điều nên bác bỏ, và điều gì trong lời Thế Tôn nói mà con không hiểu nghĩa, con sẽ hỏi Thế Tôn thêm: 'Bạch Thế Tôn, điều này thế nào, ý nghĩa của điều này là gì?' Xin hãy để cuộc đàm luận được tiến hành."
 
-"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, ưu não, nhiệt não sinh khởi do duyên sự tạo tác nơi thân — với người đã từ bỏ sự tạo tác nơi thân, những lậu hoặc, ưu não, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
+"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, tổn hại, nhiệt não sinh khởi do duyên sự tạo tác nơi thân — với người đã từ bỏ sự tạo tác nơi thân, những lậu hoặc, tổn hại, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
 
 "Thưa không, bạch Thế Tôn."
 
-"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, ưu não, nhiệt não sinh khởi do duyên sự tạo tác nơi lời — với người đã từ bỏ sự tạo tác nơi lời, những lậu hoặc, ưu não, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
+"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, tổn hại, nhiệt não sinh khởi do duyên sự tạo tác nơi lời — với người đã từ bỏ sự tạo tác nơi lời, những lậu hoặc, tổn hại, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
 
 "Thưa không, bạch Thế Tôn."
 
-"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, ưu não, nhiệt não sinh khởi do duyên sự tạo tác nơi ý — với người đã từ bỏ sự tạo tác nơi ý, những lậu hoặc, ưu não, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
+"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, tổn hại, nhiệt não sinh khởi do duyên sự tạo tác nơi ý — với người đã từ bỏ sự tạo tác nơi ý, những lậu hoặc, tổn hại, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
 
 "Thưa không, bạch Thế Tôn."
 
-"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, ưu não, nhiệt não sinh khởi do duyên vô minh — do vô minh ly tham, do minh sinh khởi, những lậu hoặc, ưu não, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
+"Này Vappa, ông nghĩ thế nào? Những lậu hoặc, tổn hại, nhiệt não sinh khởi do duyên vô minh — do vô minh ly tham, do minh sinh khởi, những lậu hoặc, tổn hại, nhiệt não ấy không còn. Người ấy không làm nghiệp mới, và nghiệp cũ thì chạm đến rồi chạm đến mà làm cho đoạn tận. Sự đoạn tận ấy hiện thấy, không bị thời gian chi phối, đến để mà thấy, hướng thượng, được người trí tự mình chứng biết. Này Vappa, ông có thấy chỗ nào, từ đó các lậu hoặc đưa đến cảm thọ khổ có thể chảy vào người ấy trong đời sau không?"
 
 "Thưa không, bạch Thế Tôn."
 
@@ -3182,9 +3182,9 @@ Khi vị ấy biết như vậy, thấy như vậy, tâm được giải thoát 
 
 === AN 4.199. Ái (Taṇhāsuttaṃ)
 
-#super[1] Thế Tôn nói như vầy: "Này các thầy, Ta sẽ thuyết cho các thầy về ái — có lưới, chảy lan, lan rộng, bám chặt — do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi ác thú, đọa xứ, đọa lạc, luân hồi. Hãy nghe và khéo tác ý, Ta sẽ nói." "Thưa vâng, bạch Thế Tôn." Các Tỷ-kheo ấy đáp lại Thế Tôn. Thế Tôn nói như vầy:
+#super[1] Thế Tôn nói như vầy: "Này các thầy, Ta sẽ thuyết cho các thầy về ái — có lưới, chảy lan, lan rộng, bám chặt — do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi cõi dữ, đọa xứ, đọa lạc, luân hồi. Hãy nghe và khéo tác ý, Ta sẽ nói." "Thưa vâng, bạch Thế Tôn." Các Tỷ-kheo ấy đáp lại Thế Tôn. Thế Tôn nói như vầy:
 
-"Này các thầy, thế nào là ái có lưới, chảy lan, lan rộng, bám chặt, do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi ác thú, đọa xứ, đọa lạc, luân hồi? Này các thầy, có mười tám sự du hành của ái lấy nội phần làm sở y, và mười tám sự du hành của ái lấy ngoại phần làm sở y.
+"Này các thầy, thế nào là ái có lưới, chảy lan, lan rộng, bám chặt, do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi cõi dữ, đọa xứ, đọa lạc, luân hồi? Này các thầy, có mười tám sự du hành của ái lấy nội phần làm sở y, và mười tám sự du hành của ái lấy ngoại phần làm sở y.
 
 Này các thầy, thế nào là mười tám sự du hành của ái lấy nội phần làm sở y? Này các thầy, khi có 'Tôi là', thì có 'Tôi là như thế này', có 'Tôi là như vậy', có 'Tôi là khác đi', có 'Tôi không thường còn', có 'Tôi thường còn', có 'Mong tôi được hiện hữu', có 'Mong tôi được hiện hữu như thế này', có 'Mong tôi được hiện hữu như vậy', có 'Mong tôi được hiện hữu khác đi', có 'Phải chăng tôi được hiện hữu', có 'Phải chăng tôi được hiện hữu như thế này', có 'Phải chăng tôi được hiện hữu như vậy', có 'Phải chăng tôi được hiện hữu khác đi', có 'Tôi sẽ hiện hữu', có 'Tôi sẽ hiện hữu như thế này', có 'Tôi sẽ hiện hữu như vậy', có 'Tôi sẽ hiện hữu khác đi'. Đó là mười tám sự du hành của ái lấy nội phần làm sở y.
 
@@ -3192,7 +3192,7 @@ Này các thầy, thế nào là mười tám sự du hành của ái lấy ngo�
 
 Như vậy, mười tám sự du hành của ái lấy nội phần làm sở y, mười tám sự du hành của ái lấy ngoại phần làm sở y. Này các thầy, những cái ấy được gọi là ba mươi sáu sự du hành của ái. Như vậy, có ba mươi sáu sự du hành của ái thuộc quá khứ, ba mươi sáu sự du hành của ái thuộc vị lai, ba mươi sáu sự du hành của ái thuộc hiện tại. Như thế là một trăm tám sự du hành của ái.
 
-Này các thầy, đây là ái có lưới, chảy lan, lan rộng, bám chặt, do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi ác thú, đọa xứ, đọa lạc, luân hồi."
+Này các thầy, đây là ái có lưới, chảy lan, lan rộng, bám chặt, do ái ấy thế gian này bị rối loạn, bị bao phủ, trở thành một mớ chỉ rối, một nút thắt rối, như cỏ muñja và pabbaja, không vượt khỏi cõi dữ, đọa xứ, đọa lạc, luân hồi."
 
 === AN 4.200. Thương Mến (Pemasuttaṃ)
 
@@ -3382,45 +3382,45 @@ Này các thầy, có bốn hạng làm trang nghiêm hội chúng. Bốn hạng
 
 === AN 4.212. Kiến (Diṭṭhisuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, tà kiến. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, tà kiến. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, chánh kiến. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, chánh kiến. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.213. Vong Ân (Akataññutāsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, vong ân không biết ơn. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Ác hạnh về thân, ác hạnh về lời, ác hạnh về ý, vong ân không biết ơn. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, biết ơn biết nghĩa. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Thiện hạnh về thân, thiện hạnh về lời, thiện hạnh về ý, biết ơn biết nghĩa. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.214. Sát Sinh (Pāṇātipātīsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối."
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Sát sinh, lấy của không cho, tà hạnh trong các dục, nói dối. Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Từ bỏ sát sinh, từ bỏ lấy của không cho, từ bỏ tà hạnh trong các dục, từ bỏ nói dối."
 
 === AN 4.215. Đạo (1) (Paṭhamamaggasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tà kiến, tà tư duy, tà ngữ, tà nghiệp. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp."
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tà kiến, tà tư duy, tà ngữ, tà nghiệp. Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp."
 
 === AN 4.216. Đạo (2) (Dutiyamaggasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tà mạng, tà tinh tấn, tà niệm, tà định. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tà mạng, tà tinh tấn, tà niệm, tà định. Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 
 === AN 4.217. Đường Ngôn Ngữ (1) (Paṭhamavohārapathasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Nói đã thấy với điều không thấy, nói đã nghe với điều không nghe, nói đã cảm với điều không cảm, nói đã biết với điều không biết. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Nói không thấy với điều không thấy, nói không nghe với điều không nghe, nói không cảm với điều không cảm, nói không biết với điều không biết."
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Nói đã thấy với điều không thấy, nói đã nghe với điều không nghe, nói đã cảm với điều không cảm, nói đã biết với điều không biết. Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Nói không thấy với điều không thấy, nói không nghe với điều không nghe, nói không cảm với điều không cảm, nói không biết với điều không biết."
 
 === AN 4.218. Đường Ngôn Ngữ (2) (Dutiyavohārapathasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Nói không thấy với điều đã thấy, nói không nghe với điều đã nghe, nói không cảm với điều đã cảm, nói không biết với điều đã biết. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Nói đã thấy với điều đã thấy, nói đã nghe với điều đã nghe, nói đã cảm với điều đã cảm, nói đã biết với điều đã biết."
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Nói không thấy với điều đã thấy, nói không nghe với điều đã nghe, nói không cảm với điều đã cảm, nói không biết với điều đã biết. Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Nói đã thấy với điều đã thấy, nói đã nghe với điều đã nghe, nói đã cảm với điều đã cảm, nói đã biết với điều đã biết."
 
 === AN 4.219. Không Tàm (Ahirikasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Không có tín, phá giới, không tàm, không quý. Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Có tín, có giới, có tàm, có quý."
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Không có tín, phá giới, không tàm, không quý. Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Có tín, có giới, có tàm, có quý."
 
 === AN 4.220. Phá Giới (Dussīlasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Không có tín, phá giới, biếng nhác, ác tuệ. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Không có tín, phá giới, biếng nhác, ác tuệ. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Có tín, có giới, tinh cần, có tuệ. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Có tín, có giới, tinh cần, có tuệ. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 #strong[(Hết phẩm Hội Chúng.)]
 
@@ -3567,15 +3567,15 @@ Này các thầy, thế nào là nghiệp không đen không trắng, quả khô
 
 === AN 4.239. Có Tội (Sāvajjasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Thân nghiệp có tội, khẩu nghiệp có tội, ý nghiệp có tội, kiến có tội. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Thân nghiệp có tội, khẩu nghiệp có tội, ý nghiệp có tội, kiến có tội. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thân nghiệp không tội, khẩu nghiệp không tội, ý nghiệp không tội, kiến không tội. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Thân nghiệp không tội, khẩu nghiệp không tội, ý nghiệp không tội, kiến không tội. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.240. Không Não Hại (Abyābajjhasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Thân nghiệp có não hại, khẩu nghiệp có não hại, ý nghiệp có não hại, kiến có não hại. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Thân nghiệp có não hại, khẩu nghiệp có não hại, ý nghiệp có não hại, kiến có não hại. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Thân nghiệp không não hại, khẩu nghiệp không não hại, ý nghiệp không não hại, kiến không não hại. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Thân nghiệp không não hại, khẩu nghiệp không não hại, ý nghiệp không não hại, kiến không não hại. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.241. Sa-môn (Samaṇasuttaṃ)
 
@@ -3802,63 +3802,63 @@ Gia tộc, hai Ngựa thuần chủng, Lực, Rừng và Nghiệp.
 
 === AN 4.264. Sát Sinh (Pāṇātipātīsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình sát sinh, xúi người khác sát sinh, tùy hỷ sát sinh, và nói lời khen ngợi sát sinh. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình sát sinh, xúi người khác sát sinh, tùy hỷ sát sinh, và nói lời khen ngợi sát sinh. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ sát sinh, khuyến hóa người khác từ bỏ sát sinh, tùy hỷ từ bỏ sát sinh, và nói lời khen ngợi từ bỏ sát sinh. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình từ bỏ sát sinh, khuyến hóa người khác từ bỏ sát sinh, tùy hỷ từ bỏ sát sinh, và nói lời khen ngợi từ bỏ sát sinh. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.265. Lấy Của Không Cho (Adinnādāyīsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình lấy của không cho, xúi người khác lấy của không cho, tùy hỷ lấy của không cho, và nói lời khen ngợi lấy của không cho. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình lấy của không cho, xúi người khác lấy của không cho, tùy hỷ lấy của không cho, và nói lời khen ngợi lấy của không cho. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ lấy của không cho, khuyến hóa người khác từ bỏ lấy của không cho, tùy hỷ từ bỏ lấy của không cho, và nói lời khen ngợi từ bỏ lấy của không cho. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình từ bỏ lấy của không cho, khuyến hóa người khác từ bỏ lấy của không cho, tùy hỷ từ bỏ lấy của không cho, và nói lời khen ngợi từ bỏ lấy của không cho. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.266. Tà Hạnh (Micchācārīsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình tà hạnh trong các dục, xúi người khác tà hạnh trong các dục, tùy hỷ tà hạnh trong các dục, và nói lời khen ngợi tà hạnh trong các dục. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình tà hạnh trong các dục, xúi người khác tà hạnh trong các dục, tùy hỷ tà hạnh trong các dục, và nói lời khen ngợi tà hạnh trong các dục. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ tà hạnh trong các dục, khuyến hóa người khác từ bỏ tà hạnh trong các dục, tùy hỷ từ bỏ tà hạnh trong các dục, và nói lời khen ngợi từ bỏ tà hạnh trong các dục. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình từ bỏ tà hạnh trong các dục, khuyến hóa người khác từ bỏ tà hạnh trong các dục, tùy hỷ từ bỏ tà hạnh trong các dục, và nói lời khen ngợi từ bỏ tà hạnh trong các dục. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.267. Nói Dối (Musāvādīsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói dối, xúi người khác nói dối, tùy hỷ nói dối, và nói lời khen ngợi nói dối. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình nói dối, xúi người khác nói dối, tùy hỷ nói dối, và nói lời khen ngợi nói dối. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói dối, khuyến hóa người khác từ bỏ nói dối, tùy hỷ từ bỏ nói dối, và nói lời khen ngợi từ bỏ nói dối. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói dối, khuyến hóa người khác từ bỏ nói dối, tùy hỷ từ bỏ nói dối, và nói lời khen ngợi từ bỏ nói dối. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.268. Nói Hai Lưỡi (Pisuṇavācāsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói hai lưỡi, xúi người khác nói hai lưỡi, tùy hỷ nói hai lưỡi, và nói lời khen ngợi nói hai lưỡi. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình nói hai lưỡi, xúi người khác nói hai lưỡi, tùy hỷ nói hai lưỡi, và nói lời khen ngợi nói hai lưỡi. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói hai lưỡi, khuyến hóa người khác từ bỏ nói hai lưỡi, tùy hỷ từ bỏ nói hai lưỡi, và nói lời khen ngợi từ bỏ nói hai lưỡi. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói hai lưỡi, khuyến hóa người khác từ bỏ nói hai lưỡi, tùy hỷ từ bỏ nói hai lưỡi, và nói lời khen ngợi từ bỏ nói hai lưỡi. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.269. Nói Lời Thô Ác (Pharusavācāsuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói lời thô ác, xúi người khác nói lời thô ác, tùy hỷ nói lời thô ác, và nói lời khen ngợi nói lời thô ác. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình nói lời thô ác, xúi người khác nói lời thô ác, tùy hỷ nói lời thô ác, và nói lời khen ngợi nói lời thô ác. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói lời thô ác, khuyến hóa người khác từ bỏ nói lời thô ác, tùy hỷ từ bỏ nói lời thô ác, và nói lời khen ngợi từ bỏ nói lời thô ác. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói lời thô ác, khuyến hóa người khác từ bỏ nói lời thô ác, tùy hỷ từ bỏ nói lời thô ác, và nói lời khen ngợi từ bỏ nói lời thô ác. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.270. Nói Lời Phù Phiếm (Samphappalāpasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình nói lời phù phiếm, xúi người khác nói lời phù phiếm, tùy hỷ nói lời phù phiếm, và nói lời khen ngợi nói lời phù phiếm. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình nói lời phù phiếm, xúi người khác nói lời phù phiếm, tùy hỷ nói lời phù phiếm, và nói lời khen ngợi nói lời phù phiếm. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói lời phù phiếm, khuyến hóa người khác từ bỏ nói lời phù phiếm, tùy hỷ từ bỏ nói lời phù phiếm, và nói lời khen ngợi từ bỏ nói lời phù phiếm. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình từ bỏ nói lời phù phiếm, khuyến hóa người khác từ bỏ nói lời phù phiếm, tùy hỷ từ bỏ nói lời phù phiếm, và nói lời khen ngợi từ bỏ nói lời phù phiếm. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.271. Tham Lam (Abhijjhālusuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình tham lam, xúi người khác tham lam, tùy hỷ tham lam, và nói lời khen ngợi tham lam. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình tham lam, xúi người khác tham lam, tùy hỷ tham lam, và nói lời khen ngợi tham lam. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình không tham lam, khuyến hóa người khác không tham lam, tùy hỷ không tham lam, và nói lời khen ngợi không tham lam. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình không tham lam, khuyến hóa người khác không tham lam, tùy hỷ không tham lam, và nói lời khen ngợi không tham lam. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.272. Sân Tâm (Byāpannacittasuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình sân tâm, xúi người khác sân tâm, tùy hỷ sân tâm, và nói lời khen ngợi sân tâm. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình sân tâm, xúi người khác sân tâm, tùy hỷ sân tâm, và nói lời khen ngợi sân tâm. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình không sân tâm, khuyến hóa người khác không sân tâm, tùy hỷ không sân tâm, và nói lời khen ngợi không sân tâm. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình không sân tâm, khuyến hóa người khác không sân tâm, tùy hỷ không sân tâm, và nói lời khen ngợi không sân tâm. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 === AN 4.273. Tà Kiến (Micchādiṭṭhisuttaṃ)
 
-#super[1] "Này các thầy, thành tựu bốn pháp thì như bị quăng vào, phải sinh vào địa ngục. Bốn pháp nào? Tự mình tà kiến, xúi người khác tà kiến, tùy hỷ tà kiến, và nói lời khen ngợi tà kiến. Này các thầy, thành tựu bốn pháp ấy thì như bị quăng vào, phải sinh vào địa ngục.
+#super[1] "Này các thầy, thành tựu bốn pháp thì chẳng khác nào bị quăng thẳng vào địa ngục. Bốn pháp nào? Tự mình tà kiến, xúi người khác tà kiến, tùy hỷ tà kiến, và nói lời khen ngợi tà kiến. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào bị quăng thẳng vào địa ngục.
 
-Này các thầy, thành tựu bốn pháp thì như được đặt để, được sinh lên cõi trời. Bốn pháp nào? Tự mình chánh kiến, khuyến hóa người khác chánh kiến, tùy hỷ chánh kiến, và nói lời khen ngợi chánh kiến. Này các thầy, thành tựu bốn pháp ấy thì như được đặt để, được sinh lên cõi trời."
+Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đưa thẳng lên cõi trời. Bốn pháp nào? Tự mình chánh kiến, khuyến hóa người khác chánh kiến, tùy hỷ chánh kiến, và nói lời khen ngợi chánh kiến. Này các thầy, thành tựu bốn pháp ấy thì chẳng khác nào được đưa thẳng lên cõi trời."
 
 #strong[(Hết phẩm Con Đường Nghiệp.)]
 

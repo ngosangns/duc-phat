@@ -170,7 +170,7 @@ Lành thay, này các thầy, Tỷ-kheo hãy sống chế ngự, chế ngự l�
 
 Này các thầy, Tỷ-kheo do duyên lợi ích gì mà sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi?
 
-Này các thầy, nếu sống không chế ngự lợi dưỡng đã khởi, các lậu hoặc, bức bách, nhiệt não sẽ khởi lên; sống chế ngự lợi dưỡng đã khởi, các lậu hoặc, bức bách, nhiệt não ấy không có. Nếu sống không chế ngự không lợi dưỡng đã khởi, danh vọng đã khởi, không danh vọng đã khởi, cung kính đã khởi, không cung kính đã khởi, ác dục đã khởi, ác hữu đã khởi, các lậu hoặc, bức bách, nhiệt não sẽ khởi lên; sống chế ngự ác hữu đã khởi, các lậu hoặc, bức bách, nhiệt não ấy không có. Này các thầy, chính do duyên lợi ích ấy mà Tỷ-kheo sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi.
+Này các thầy, nếu sống không chế ngự lợi dưỡng đã khởi, các lậu hoặc, tổn hại, nhiệt não sẽ khởi lên; sống chế ngự lợi dưỡng đã khởi, các lậu hoặc, tổn hại, nhiệt não ấy không có. Nếu sống không chế ngự không lợi dưỡng đã khởi, danh vọng đã khởi, không danh vọng đã khởi, cung kính đã khởi, không cung kính đã khởi, ác dục đã khởi, ác hữu đã khởi, các lậu hoặc, tổn hại, nhiệt não sẽ khởi lên; sống chế ngự ác hữu đã khởi, các lậu hoặc, tổn hại, nhiệt não ấy không có. Này các thầy, chính do duyên lợi ích ấy mà Tỷ-kheo sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi.
 
 Do vậy, này các thầy, các thầy cần tu học như vầy: 'Chúng ta sẽ sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi.' Này các thầy, các thầy cần tu học như vậy."
 
@@ -214,7 +214,7 @@ Lành thay, này các thầy, Tỷ-kheo hãy sống chế ngự, chế ngự l�
 
 Này các thầy, Tỷ-kheo do duyên lợi ích gì mà sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi?
 
-Này các thầy, nếu sống không chế ngự lợi dưỡng đã khởi, các lậu hoặc, bức bách, nhiệt não sẽ khởi lên; sống chế ngự lợi dưỡng đã khởi, các lậu hoặc, bức bách, nhiệt não ấy không có. Nếu sống không chế ngự không lợi dưỡng đã khởi, danh vọng đã khởi, không danh vọng đã khởi, cung kính đã khởi, không cung kính đã khởi, ác dục đã khởi, ác hữu đã khởi, các lậu hoặc, bức bách, nhiệt não sẽ khởi lên; sống chế ngự ác hữu đã khởi, các lậu hoặc, bức bách, nhiệt não ấy không có. Này các thầy, chính do duyên lợi ích ấy mà Tỷ-kheo sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi.
+Này các thầy, nếu sống không chế ngự lợi dưỡng đã khởi, các lậu hoặc, tổn hại, nhiệt não sẽ khởi lên; sống chế ngự lợi dưỡng đã khởi, các lậu hoặc, tổn hại, nhiệt não ấy không có. Nếu sống không chế ngự không lợi dưỡng đã khởi, danh vọng đã khởi, không danh vọng đã khởi, cung kính đã khởi, không cung kính đã khởi, ác dục đã khởi, ác hữu đã khởi, các lậu hoặc, tổn hại, nhiệt não sẽ khởi lên; sống chế ngự ác hữu đã khởi, các lậu hoặc, tổn hại, nhiệt não ấy không có. Này các thầy, chính do duyên lợi ích ấy mà Tỷ-kheo sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi.
 
 Do vậy, này các thầy, các thầy cần tu học như vầy: Chúng ta sẽ sống chế ngự, chế ngự lợi dưỡng đã khởi, chế ngự không lợi dưỡng đã khởi, chế ngự danh vọng đã khởi, chế ngự không danh vọng đã khởi, chế ngự cung kính đã khởi, chế ngự không cung kính đã khởi, chế ngự ác dục đã khởi, chế ngự ác hữu đã khởi. Này các thầy, các thầy cần tu học như vậy.'
 
@@ -337,7 +337,7 @@ Với tâm định tĩnh như vậy, thanh tịnh, trong sáng, không uế nhi�
 
 Này Bà-la-môn, đây là minh thứ nhất Ta chứng được trong canh đầu đêm; vô minh bị diệt, minh sanh khởi; bóng tối bị diệt, ánh sáng sanh khởi, như đối với người không phóng dật, nhiệt tâm, tinh cần an trú. Này Bà-la-môn, đây là lần phá vỏ thứ nhất của Ta, như gà con phá vỏ trứng.
 
-Với tâm định tĩnh như vậy, thanh tịnh, trong sáng, không uế nhiễm, không cấu uế, nhu nhuyến, dễ sử dụng, vững chắc, bất động, Ta hướng tâm đến trí biết sự sanh tử của các chúng sanh. Với thiên nhãn thanh tịnh, siêu phàm, Ta thấy các chúng sanh đang chết, đang sanh, hạ liệt, cao quý, đẹp đẽ, xấu xí, thiện thú, ác thú; Ta biết các chúng sanh tùy theo nghiệp: 'Những chúng sanh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng bậc Thánh, có tà kiến, thọ trì nghiệp tà kiến. Sau khi thân hoại mạng chung, họ sanh vào đọa xứ, ác thú, đọa lạc, địa ngục. Còn những chúng sanh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng bậc Thánh, có chánh kiến, thọ trì nghiệp chánh kiến. Sau khi thân hoại mạng chung, họ sanh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh, siêu phàm, Ta thấy các chúng sanh đang chết, đang sanh, hạ liệt, cao quý, đẹp đẽ, xấu xí, thiện thú, ác thú; Ta biết các chúng sanh tùy theo nghiệp.
+Với tâm định tĩnh như vậy, thanh tịnh, trong sáng, không uế nhiễm, không cấu uế, nhu nhuyến, dễ sử dụng, vững chắc, bất động, Ta hướng tâm đến trí biết sự sanh tử của các chúng sanh. Với thiên nhãn thanh tịnh, siêu phàm, Ta thấy các chúng sanh đang chết, đang sanh, hạ liệt, cao quý, đẹp đẽ, xấu xí, thiện thú, ác thú; Ta biết các chúng sanh tùy theo nghiệp: 'Những chúng sanh này thành tựu thân ác hạnh, khẩu ác hạnh, ý ác hạnh, phỉ báng bậc Thánh, có tà kiến, thọ trì nghiệp tà kiến. Sau khi thân hoại mạng chung, họ sanh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Còn những chúng sanh này thành tựu thân thiện hạnh, khẩu thiện hạnh, ý thiện hạnh, không phỉ báng bậc Thánh, có chánh kiến, thọ trì nghiệp chánh kiến. Sau khi thân hoại mạng chung, họ sanh vào thiện thú, thiên giới.' Như vậy, với thiên nhãn thanh tịnh, siêu phàm, Ta thấy các chúng sanh đang chết, đang sanh, hạ liệt, cao quý, đẹp đẽ, xấu xí, thiện thú, ác thú; Ta biết các chúng sanh tùy theo nghiệp.
 
 Này Bà-la-môn, đây là minh thứ hai Ta chứng được trong canh giữa đêm; vô minh bị diệt, minh sanh khởi; bóng tối bị diệt, ánh sáng sanh khởi, như đối với người không phóng dật, nhiệt tâm, tinh cần an trú. Này Bà-la-môn, đây là lần phá vỏ thứ hai của Ta, như gà con phá vỏ trứng.
 
@@ -823,7 +823,7 @@ Bạch Thế Tôn, đó là tám sức mạnh của Tỷ-kheo đã đoạn tận
 
 Ở đây, này các thầy, Như Lai xuất hiện ở đời, là bậc A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn; Pháp được thuyết giảng, đưa đến tịch tịnh, đưa đến Niết-bàn hoàn toàn, đưa đến giác ngộ, do bậc Thiện Thệ công bố — nhưng người này sinh vào địa ngục. Này các thầy, đây là thời không thích hợp thứ nhất, phi thời để sống Phạm hạnh.
 
-Lại nữa, này các thầy, Như Lai xuất hiện ở đời, là bậc A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn; Pháp được thuyết giảng, đưa đến tịch tịnh, đưa đến Niết-bàn hoàn toàn, đưa đến giác ngộ, do bậc Thiện Thệ công bố — nhưng người này sinh vào thai súc sinh. Này các thầy, đây là thời không thích hợp thứ hai, phi thời để sống Phạm hạnh.
+Lại nữa, này các thầy, Như Lai xuất hiện ở đời, là bậc A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn; Pháp được thuyết giảng, đưa đến tịch tịnh, đưa đến Niết-bàn hoàn toàn, đưa đến giác ngộ, do bậc Thiện Thệ công bố — nhưng người này sinh vào loài bàng sinh. Này các thầy, đây là thời không thích hợp thứ hai, phi thời để sống Phạm hạnh.
 
 Lại nữa, này các thầy, Như Lai xuất hiện ở đời như vậy, Pháp được thuyết giảng như vậy — nhưng người này sinh vào cõi ngạ quỷ. Này các thầy, đây là thời không thích hợp thứ ba, phi thời để sống Phạm hạnh.
 
@@ -1145,21 +1145,21 @@ Này các thầy, đó là tám dòng phước, dòng thiện, là nguồn nuôi
 
 === AN 8.40. Quả Báo Ác Hạnh (Duccaritavipākasuttaṃ)
 
-#super[1] "Này các thầy, sát sinh được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của sát sinh, đối với người sinh làm người, là đưa đến thọ mạng ngắn.
+#super[1] "Này các thầy, sát sinh được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của sát sinh, đối với người sinh làm người, là đưa đến thọ mạng ngắn.
 
-Này các thầy, lấy của không cho được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của lấy của không cho, đối với người sinh làm người, là đưa đến sự tan nát tài sản.
+Này các thầy, lấy của không cho được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của lấy của không cho, đối với người sinh làm người, là đưa đến sự tan nát tài sản.
 
-Này các thầy, tà hạnh trong các dục được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của tà hạnh trong các dục, đối với người sinh làm người, là đưa đến sự thù oán của đối thủ.
+Này các thầy, tà hạnh trong các dục được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của tà hạnh trong các dục, đối với người sinh làm người, là đưa đến sự thù oán của đối thủ.
 
-Này các thầy, nói dối được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói dối, đối với người sinh làm người, là đưa đến sự bị vu khống không thật.
+Này các thầy, nói dối được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói dối, đối với người sinh làm người, là đưa đến sự bị vu khống không thật.
 
-Này các thầy, nói hai lưỡi được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói hai lưỡi, đối với người sinh làm người, là đưa đến sự chia lìa bạn bè.
+Này các thầy, nói hai lưỡi được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói hai lưỡi, đối với người sinh làm người, là đưa đến sự chia lìa bạn bè.
 
-Này các thầy, nói lời độc ác được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói lời độc ác, đối với người sinh làm người, là đưa đến nghe âm thanh không khả ý.
+Này các thầy, nói lời độc ác được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói lời độc ác, đối với người sinh làm người, là đưa đến nghe âm thanh không khả ý.
 
-Này các thầy, nói lời phù phiếm được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói lời phù phiếm, đối với người sinh làm người, là đưa đến lời nói không được tin nhận.
+Này các thầy, nói lời phù phiếm được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của nói lời phù phiếm, đối với người sinh làm người, là đưa đến lời nói không được tin nhận.
 
-Này các thầy, uống rượu men rượu nấu được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến thai súc sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của uống rượu men rượu nấu, đối với người sinh làm người, là đưa đến điên loạn."
+Này các thầy, uống rượu men rượu nấu được tập, được tu, được làm nhiều thì đưa đến địa ngục, đưa đến loài bàng sinh, đưa đến cõi ngạ quỷ. Quả báo nhẹ nhất của uống rượu men rượu nấu, đối với người sinh làm người, là đưa đến điên loạn."
 
 #strong[(Hết phẩm Bố Thí.)]
 
