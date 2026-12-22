@@ -542,6 +542,10 @@ test("AN 4 aggañña, sense-faculty restraint and tiracchānagata wording match 
   assert.ok(four.includes("có bốn pháp cú này, tối sơ"));
   assert.ok(four.includes("không tham là pháp cú tối sơ"));
   assert.ok(!four.includes("pháp cú tối thượng"));
+  assert.ok(four.includes("chính pháp mà Ta đã chứng ngộ"));
+  assert.ok(!four.includes("chính pháp mà Ta đã chứng ngộ Chánh Đẳng Giác"));
+  assert.ok(four.includes("thế gian đã được Như Lai giác ngộ"));
+  assert.ok(!four.includes("thế gian đã được Như Lai chứng ngộ Chánh Đẳng Giác"));
   assert.ok(four.includes("Không sân là pháp cú tối sơ"));
   assert.ok(four.includes("Chánh niệm là pháp cú tối sơ"));
   assert.ok(!four.includes("Không sân là pháp cú; chánh niệm là pháp cú;"));

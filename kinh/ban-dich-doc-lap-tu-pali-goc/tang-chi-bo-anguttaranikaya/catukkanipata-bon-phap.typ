@@ -399,7 +399,7 @@ Này các thầy, Ta nghĩ: 'Nếu giới uẩn chưa viên mãn, Ta sẽ tôn k
 
 'Ta sẽ tôn kính, trọng vọng, nương tựa Sa-môn hay Bà-la-môn khác để viên mãn giải thoát uẩn chưa viên mãn. Nhưng Ta không thấy ai thành tựu giải thoát hơn mình, để Ta tôn kính, trọng vọng, nương tựa mà sống.'
 
-Này các thầy, Ta nghĩ: 'Hay là Ta hãy tôn kính, trọng vọng, nương tựa chính pháp mà Ta đã chứng ngộ Chánh Đẳng Giác, rồi sống?'
+Này các thầy, Ta nghĩ: 'Hay là Ta hãy tôn kính, trọng vọng, nương tựa chính pháp mà Ta đã chứng ngộ, rồi sống?'
 
 Này các thầy, khi ấy Phạm thiên Sahampati, biết tâm tư của Ta bằng tâm của mình — như người lực sĩ duỗi cánh tay đang co, hay co cánh tay đang duỗi — biến mất khỏi Phạm thiên giới, hiện ra trước mặt Ta. Này các thầy, Phạm thiên Sahampati đắp thượng y một bên vai, quỳ gối phải xuống đất, chắp tay hướng về Ta, nói với Ta: 'Đúng vậy, bạch Thế Tôn! Đúng vậy, bạch Thiện Thệ! Bạch Thế Tôn, những bậc A-la-hán, Chánh Đẳng Giác trong quá khứ cũng tôn kính, trọng vọng, nương tựa chính pháp mà sống. Những bậc A-la-hán, Chánh Đẳng Giác trong vị lai cũng tôn kính, trọng vọng, nương tựa chính pháp mà sống. Bạch Thế Tôn, Thế Tôn hiện nay, bậc A-la-hán, Chánh Đẳng Giác, cũng hãy tôn kính, trọng vọng, nương tựa chính pháp mà sống.' Phạm thiên Sahampati nói như vậy. Nói xong, vị ấy lại nói thêm:
 "Những bậc Chánh Đẳng Giác đã qua, \
@@ -415,7 +415,7 @@ Mong cầu sự vĩ đại, \
 Hãy kính trọng Chánh pháp, \
 Nhớ lời dạy của chư Phật."
 
-"Này các thầy, Phạm thiên Sahampati nói như vậy. Nói xong, đảnh lễ Ta, thân bên phải hướng về Ta, rồi biến mất tại chỗ. Này các thầy, biết lời thỉnh cầu của Phạm thiên, và thấy điều ấy là thích hợp, Ta tôn kính, trọng vọng, nương tựa chính pháp mà Ta đã chứng ngộ Chánh Đẳng Giác, rồi sống. Và này các thầy, khi chúng Tăng cũng thành tựu sự vĩ đại, Ta cũng có lòng kính trọng đối với chúng Tăng."
+"Này các thầy, Phạm thiên Sahampati nói như vậy. Nói xong, đảnh lễ Ta, thân bên phải hướng về Ta, rồi biến mất tại chỗ. Này các thầy, biết lời thỉnh cầu của Phạm thiên, và thấy điều ấy là thích hợp, Ta tôn kính, trọng vọng, nương tựa chính pháp mà Ta đã chứng ngộ, rồi sống. Và này các thầy, khi chúng Tăng cũng thành tựu sự vĩ đại, Ta cũng có lòng kính trọng đối với chúng Tăng."
 
 === AN 4.22. Ưu-lâu-tần-la (2) (Dutiyauruvelasuttaṃ)
 
@@ -445,9 +445,9 @@ Tỷ-kheo ấy được gọi là trưởng lão."
 
 === AN 4.23. Thế Gian (Lokasuttaṃ)
 
-#super[1] "Này các thầy, thế gian đã được Như Lai chứng ngộ Chánh Đẳng Giác. Như Lai đã ly triền khỏi thế gian. Này các thầy, tập khởi của thế gian đã được Như Lai chứng ngộ Chánh Đẳng Giác. Tập khởi của thế gian đã được Như Lai đoạn trừ. Này các thầy, diệt của thế gian đã được Như Lai chứng ngộ Chánh Đẳng Giác. Diệt của thế gian đã được Như Lai chứng ngộ. Này các thầy, con đường đưa đến diệt của thế gian đã được Như Lai chứng ngộ Chánh Đẳng Giác. Con đường đưa đến diệt của thế gian đã được Như Lai tu tập.
+#super[1] "Này các thầy, thế gian đã được Như Lai giác ngộ. Như Lai đã ly triền khỏi thế gian. Này các thầy, tập khởi của thế gian đã được Như Lai giác ngộ. Tập khởi của thế gian đã được Như Lai đoạn trừ. Này các thầy, diệt của thế gian đã được Như Lai giác ngộ. Diệt của thế gian đã được Như Lai chứng ngộ. Này các thầy, con đường đưa đến diệt của thế gian đã được Như Lai giác ngộ. Con đường đưa đến diệt của thế gian đã được Như Lai tu tập.
 
-Này các thầy, phàm cái gì trong thế giới cùng với chư thiên, Ma, Phạm thiên, giữa quần sanh gồm Sa-môn, Bà-la-môn, trời, người, được thấy, được nghe, được cảm nhận, được nhận biết, được đạt đến, được tìm cầu, được ý suy tầm — tất cả đều đã được Như Lai chứng ngộ Chánh Đẳng Giác. Vì vậy được gọi là 'Như Lai'.
+Này các thầy, phàm cái gì trong thế giới cùng với chư thiên, Ma, Phạm thiên, giữa quần sanh gồm Sa-môn, Bà-la-môn, trời, người, được thấy, được nghe, được cảm nhận, được nhận biết, được đạt đến, được tìm cầu, được ý suy tầm — tất cả đều đã được Như Lai giác ngộ. Vì vậy được gọi là 'Như Lai'.
 
 Này các thầy, đêm Như Lai chứng ngộ vô thượng Chánh Đẳng Giác, và đêm Như Lai nhập Niết-bàn giới không còn dư y, trong khoảng ấy phàm điều gì Ngài nói, giảng, chỉ bày, tất cả đều như vậy, không khác. Vì vậy được gọi là 'Như Lai'.
 
