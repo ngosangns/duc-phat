@@ -298,3 +298,19 @@ test("AN 4 and 5 musical instrument list matches Pali", async () => {
   assert.ok(!four.includes("tiếng reo hò"));
   assert.ok(!five.includes("tiếng reo hò"));
 });
+
+test("AN 9.20 and 9.25-9.26 keep corrected Pali terminology", async () => {
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => readFileSync(new URL(`../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+  const nine = read("navakanipata-chin-phap.typ");
+  assert.ok(nine.includes("tri kiến về quả sẽ đến"));
+  assert.ok(!nine.includes("kiến chấp về sự đến lại"));
+  assert.ok(nine.includes("tuệ khéo củng cố"));
+  assert.ok(nine.includes("tâm khéo củng cố"));
+  assert.ok(!nine.includes("khéo quán sát"));
+  const ten = read("dasakanipata-muoi-phap.typ");
+  assert.ok(ten.includes("Vị Trung Bát-niết-bàn, vị Sinh Bát-niết-bàn, vị Vô Hành Bát-niết-bàn, vị Hữu Hành Bát-niết-bàn"));
+  assert.ok(!ten.includes("diệt giữa chừng"));
+  assert.ok(ten.includes("nhân một Tỷ-kheo đã chết"));
+  assert.ok(!ten.includes("Tỷ-kheo Kālaṅkata"));
+});

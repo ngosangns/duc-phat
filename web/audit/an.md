@@ -191,3 +191,16 @@ Nghi vấn chưa sửa: 10.117–10.118, 10.169–10.170 đã dùng “ưa thíc
 | 4.114, 5.139–5.140 | `bheripaṇavasaṅkhatiṇavaninnāda` dịch thành “tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ, tiếng reo hò” / “tiếng trống, chập chõa, tù và, tiếng reo hò vang dội”, thêm “tiếng reo hò” không có trong Pāli; 4 chỗ | Pāli `an4.114:4.2`, `an5.139:3.2`, `17.2`, `an5.140:5.2`, Sujato “the thunder of the drums, kettledrums, horns, and cymbals”; MN 125 `bheripaṇavavaṃsasaṅkhaḍiṇḍimaninnāda` | Sửa theo bốn loại nhạc cụ và thống nhất với AN 6.60: “tiếng trống, tiếng thanh la, tiếng ốc, tiếng trống nhỏ vang dội” / “tiếng trống, chập chõa, tù và, trống nhỏ vang dội” (4 chỗ) |
 
 Nghi vấn chưa sửa: 6.60 đã dùng bốn loại nhạc cụ, giữ nguyên; 10.117–10.118, 10.169–10.170 đã dùng “ưa thích từ bỏ chấp thủ, không chấp thủ” theo công thức thi kệ, chưa đủ căn cứ sửa. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 9)
+
+Đối chiếu thêm các đơn vị: 9.20, 9.25–9.26; 10.63–10.64, 10.87. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an`; đối chiếu chéo AN 5.147, AN 7.16–7.19, AN 9.12 cho `anāgamanadiṭṭhika` và bốn hạng Bát-niết-bàn.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 9.25–9.26 | `suparicita` / `cetasā cita` dịch thành “tuệ khéo quán sát” / “chất chứa bởi tâm” / “tâm khéo quán sát”; `paricita` nghĩa là củng cố, không phải quán sát; AN 9.26 còn lặp “tâm của vị Tỷ-kheo được tâm khéo quán sát” | Pāli `an9.25:1.1`, `2.1–2.10`, `an9.26:1.5`, `2.6`, `5.1–5.10`, Sujato “well consolidated with wisdom / by heart” | Sửa thành “tuệ khéo củng cố”, “tâm củng cố”, “tâm khéo củng cố” (36 chỗ) |
+| 10.63–10.64 | Bốn hạng Bát-niết-bàn dùng thuật ngữ mới “diệt giữa chừng / diệt khi vừa đến / diệt không cần gia hành / diệt với gia hành”, lệch thuật ngữ đã thống nhất AN 7.16–7.19 và 9.12; 2 chỗ | Pāli `an10.63:1.7`, `an10.64:1.7` `antarāparinibbāyissa … upahaccaparinibbāyissa … asaṅkhāraparinibbāyissa … sasaṅkhāraparinibbāyissa`; Sujato “extinguished between one life and the next / upon landing / without extra effort / with extra effort” | Sửa thành “Vị Trung Bát-niết-bàn, vị Sinh Bát-niết-bàn, vị Vô Hành Bát-niết-bàn, vị Hữu Hành Bát-niết-bàn” (2 chỗ) |
+| 10.87 | “nhân Tỷ-kheo Kālaṅkata” để nguyên Pali như tên riêng, tối nghĩa | Pāli `an10.87` `kālaṅkataṁ bhikkhuṁ ārabbha`, Sujato “regarding a deceased mendicant” | Sửa thành “nhân một Tỷ-kheo đã chết” |
+| 9.20 | `anāgamanadiṭṭhiko` dịch thành “cho không có kiến chấp về sự đến lại”, sai nghĩa; AN 5.147 dùng “không có tri kiến về quả sẽ đến” | Pāli `an9.20:2.5`, `3.2`, Sujato “without consideration for consequences” / “with consideration for consequences”; AN 5.147 | Sửa thành “tri kiến về quả sẽ đến” (2 chỗ) |
+
+Nghi vấn chưa sửa: 9.20 “cơm tấm với nước tương” cho `kaṇājakaṃ biḷaṅgadutiyan` (Sujato “coarse sour gruel with false black pepper”) là cách diễn đạt gần đúng, chưa đủ chắc để đổi; 10.63–10.64 và 10.87 đã sửa theo quy ước thuật ngữ hiện có. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.

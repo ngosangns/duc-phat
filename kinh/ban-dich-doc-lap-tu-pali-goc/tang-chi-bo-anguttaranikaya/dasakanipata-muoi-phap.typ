@@ -891,7 +891,7 @@ Cũng vậy, này các thầy, thân cận thiện sĩ viên mãn thì làm viê
 
 Năm vị nào đạt cứu cánh ngay tại đây? Vị tối đa bảy lần, vị từ gia tộc này sang gia tộc kia, vị một chủng tử, vị Nhất lai, và vị A-la-hán ngay trong đời này — năm vị này đạt cứu cánh ngay tại đây.
 
-Năm vị nào đạt cứu cánh sau khi rời khỏi đây? Vị diệt giữa chừng, vị diệt khi vừa đến, vị diệt không cần gia hành, vị diệt với gia hành, vị thượng lưu đi đến Sắc Cứu Kính thiên (Akaniṭṭha) — năm vị này đạt cứu cánh sau khi rời khỏi đây.
+Năm vị nào đạt cứu cánh sau khi rời khỏi đây? Vị Trung Bát-niết-bàn, vị Sinh Bát-niết-bàn, vị Vô Hành Bát-niết-bàn, vị Hữu Hành Bát-niết-bàn, vị thượng lưu đi đến Sắc Cứu Kính thiên (Akaniṭṭha) — năm vị này đạt cứu cánh sau khi rời khỏi đây.
 
 Này các thầy, những ai đã đi đến chỗ cứu cánh nơi Ta, tất cả đều thành tựu tri kiến. Trong những vị thành tựu tri kiến ấy, năm vị này đạt cứu cánh ngay tại đây, năm vị này đạt cứu cánh sau khi rời khỏi đây."
 
@@ -901,7 +901,7 @@ Này các thầy, những ai đã đi đến chỗ cứu cánh nơi Ta, tất c�
 
 Năm vị nào đạt cứu cánh ngay tại đây? Vị tối đa bảy lần, vị từ gia tộc này sang gia tộc kia, vị một chủng tử, vị Nhất lai, và vị A-la-hán ngay trong đời này — năm vị này đạt cứu cánh ngay tại đây.
 
-Năm vị nào đạt cứu cánh sau khi rời khỏi đây? Vị diệt giữa chừng, vị diệt khi vừa đến, vị diệt không cần gia hành, vị diệt với gia hành, vị thượng lưu đi đến Sắc Cứu Kính thiên (Akaniṭṭha) — năm vị này đạt cứu cánh sau khi rời khỏi đây.
+Năm vị nào đạt cứu cánh sau khi rời khỏi đây? Vị Trung Bát-niết-bàn, vị Sinh Bát-niết-bàn, vị Vô Hành Bát-niết-bàn, vị Hữu Hành Bát-niết-bàn, vị thượng lưu đi đến Sắc Cứu Kính thiên (Akaniṭṭha) — năm vị này đạt cứu cánh sau khi rời khỏi đây.
 
 Này các thầy, những ai có tịnh tín bất động nơi Ta, tất cả đều là bậc Dự lưu. Trong những vị Dự lưu ấy, năm vị này đạt cứu cánh ngay tại đây, năm vị này đạt cứu cánh sau khi rời khỏi đây."
 
@@ -1323,7 +1323,7 @@ Này các hiền giả, không có trường hợp Tỷ-kheo không đoạn tr�
 
 === AN 10.87. Không Được Mến (Nappiyasuttaṃ)
 
-#super[1] Tại đó Thế Tôn, nhân Tỷ-kheo Kālaṅkata, gọi các Tỷ-kheo: "Này các thầy." Các Tỷ-kheo ấy đáp lại Thế Tôn: "Bạch Thế Tôn." Thế Tôn nói như vầy:
+#super[1] Tại đó Thế Tôn, nhân một Tỷ-kheo đã chết, gọi các Tỷ-kheo: "Này các thầy." Các Tỷ-kheo ấy đáp lại Thế Tôn: "Bạch Thế Tôn." Thế Tôn nói như vầy:
 
 "Ở đây, này các thầy, Tỷ-kheo ưa kiện tụng, không tán thán sự dàn xếp kiện tụng. Pháp ấy không đưa đến được mến, được kính, được tu tập, được Sa-môn hạnh, được đồng nhất.
 
