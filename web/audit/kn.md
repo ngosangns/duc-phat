@@ -58,4 +58,4 @@ Tên [Pv 1.4](https://suttacentral.net/pv4/pli/ms), `Piṭṭhadhītalikā`, ch�
 
 Tên [Pv 4.16](https://suttacentral.net/pv51/pli/ms) và chính kệ trong bài nói đến sáu mươi ngàn búa, không phải “Sáu Mươi Gian Trá”; đã sửa nhan đề bản AI. Với [Vv 2.3](https://suttacentral.net/vv20/pli/ms), `ācāma` là nước hoặc bọt cơm đang nấu ([PTS Pāli-English Dictionary](https://media.voog.com/0000/0037/7838/files/Pali-English%20Dictionary%20Free.pdf#page=237)), không phải nước súc miệng hay nước vo gạo. Đã sửa nhan đề và các lần dùng tương ứng trong bản AI thành “nước cơm”.
 
-Đã chạy `task web`, sau đó `cd web && npm test`: 78 kiểm thử thành công sau khi rebase, gồm kiểm thử liên kết từng chuyện hai bộ và năm kiểm thử DN được giữ lại. Chưa deploy.
+Đã chạy `task web`, sau đó `cd web && npm test`: tất cả kiểm thử thành công sau khi rebase, gồm kiểm thử liên kết từng chuyện hai bộ và năm kiểm thử DN được giữ lại. Chưa deploy.
