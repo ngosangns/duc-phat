@@ -75,7 +75,10 @@ after(async () => {
 });
 
 async function newPage(viewport) {
-  return browser.newPage({ viewport: { width: viewport.width, height: viewport.height } });
+  const page = await browser.newPage({ viewport: { width: viewport.width, height: viewport.height } });
+  // The comments widget is a third-party module; whether it loads in time must not decide our layout checks.
+  await page.route("https://comments.sang.id.vn/**", (route) => route.abort());
+  return page;
 }
 
 async function openReader(page, path) {
@@ -239,6 +242,11 @@ test("mobile and tablet use the drawer, return focus to its button and never ove
 
       await page.locator(".toc-drawer").click();
       await page.waitForSelector(".reader-toc.open");
+      // Let the slide-in finish before measuring.
+      await page.waitForFunction(() => {
+        const drawer = document.querySelector(".reader-toc");
+        return drawer.getBoundingClientRect().right <= window.innerWidth + 1;
+      });
       state = await layoutState(page);
       assert.equal(state.sidebar.visibility, "visible");
       assert.ok(state.sidebar.left >= -1 && state.sidebar.right <= viewport.width + 1, `${viewport.name}: open drawer overflows`);

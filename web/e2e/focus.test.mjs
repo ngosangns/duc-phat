@@ -75,6 +75,10 @@ async function open(path, viewport) {
   return page;
 }
 
+async function waitFocus(page, text) {
+  await page.waitForFunction((want) => document.activeElement?.textContent.trim() === want, text);
+}
+
 async function waitPath(page, path) {
   await page.waitForFunction((want) => location.pathname === want, path);
 }
@@ -184,6 +188,7 @@ test("keyboard arrows roam the tablist, Enter switches and Tab reaches the readi
 
     await page.locator('.edition-tabs [aria-selected="true"]').focus();
     await page.keyboard.press("ArrowRight");
+    await waitFocus(page, "Bản dịch sưu tầm");
     state = await tabState(page);
     assert.equal(state.path, DN2_NEW, "ArrowRight in the tablist must not change the sutta");
     assert.equal(state.focus?.text, "Bản dịch sưu tầm");
@@ -191,6 +196,7 @@ test("keyboard arrows roam the tablist, Enter switches and Tab reaches the readi
     assert.deepEqual(state.selected, ["Bản dịch AI"]);
 
     await page.keyboard.press("ArrowRight");
+    await waitFocus(page, "Tiếng Pali gốc");
     state = await tabState(page);
     assert.equal(state.focus?.text, "Tiếng Pali gốc");
     assert.equal(state.path, DN2_NEW);
@@ -226,6 +232,7 @@ test("Space activates a focused tab and focus stays on the selected tab", async 
   try {
     await page.locator('.edition-tabs [aria-selected="true"]').focus();
     await page.keyboard.press("ArrowRight");
+    await waitFocus(page, "Bản dịch sưu tầm");
     await page.keyboard.press("Space");
     await waitPath(page, DN2_VN);
     const state = await tabState(page);
@@ -570,6 +577,140 @@ test("grouped pali page: picked sidebar row stays current across edition switche
     assert.match(pos, /^\d+(–\d+)? \/ \d+$/);
     assert.equal(Number(pos.split("/")[1]), leafCount, "counter total equals the sidebar's leaf rows");
     assert.ok(titles.length >= 3);
+  } finally {
+    await page.close();
+  }
+});
+
+const drawerState = (page) =>
+  page.evaluate(() => {
+    const aside = document.getElementById("reader-toc");
+    const active = document.activeElement;
+    return {
+      open: aside.classList.contains("open"),
+      role: aside.getAttribute("role"),
+      modal: aside.getAttribute("aria-modal"),
+      label: aside.getAttribute("aria-label"),
+      expanded: document.querySelector(".toc-drawer").getAttribute("aria-expanded"),
+      focusInDrawer: aside.contains(active),
+      focusIsToggle: active.classList.contains("toc-drawer"),
+      focusCurrent: active.getAttribute("aria-current"),
+      scrollLocked: getComputedStyle(document.body).overflow === "hidden" || getComputedStyle(document.documentElement).overflow === "hidden",
+    };
+  });
+
+async function openDrawer(page) {
+  await page.locator(".toc-drawer").click();
+  await page.waitForFunction(() => document.getElementById("reader-toc").contains(document.activeElement));
+}
+
+async function waitClosed(page) {
+  await page.waitForFunction(() => !document.getElementById("reader-toc").classList.contains("open"));
+  await page.waitForFunction(() => document.activeElement?.classList.contains("toc-drawer"));
+}
+
+test("mobile drawer is a modal dialog: current row focused, focus trapped, Escape and close button return focus", async () => {
+  const page = await open(DN2_NEW, { width: 390, height: 844 });
+  try {
+    await openDrawer(page);
+    let state = await drawerState(page);
+    assert.equal(state.role, "dialog");
+    assert.equal(state.modal, "true");
+    assert.equal(state.label, "Mục lục");
+    assert.equal(state.expanded, "true");
+    assert.equal(state.focusCurrent, "page", "focus starts on the row being read");
+    assert.equal(state.scrollLocked, true);
+
+    for (let i = 0; i < 20; i++) await page.keyboard.press("Tab");
+    assert.equal((await drawerState(page)).focusInDrawer, true, "Tab stays inside the drawer");
+
+    await page.keyboard.press("Escape");
+    await waitClosed(page);
+    state = await drawerState(page);
+    assert.equal(state.role, null);
+    assert.equal(state.expanded, "false");
+    assert.equal(state.scrollLocked, false);
+
+    await openDrawer(page);
+    await page.locator(".toc-close").click();
+    await waitClosed(page);
+
+    await openDrawer(page);
+    await page.mouse.click(20, 500);
+    await page.waitForFunction(() => !document.getElementById("reader-toc").classList.contains("open"));
+
+    // The top bar stays usable above the open drawer, including its toggle.
+    await openDrawer(page);
+    await page.locator('.top button[aria-label="Chữ lớn hơn"]').click();
+    assert.equal((await drawerState(page)).open, true);
+    await page.locator(".toc-drawer").click();
+    await page.waitForFunction(() => !document.getElementById("reader-toc").classList.contains("open"));
+  } finally {
+    await page.close();
+  }
+});
+
+test("desktop sidebar is a plain sidebar: the T key opens no dialog and locks no scroll", async () => {
+  const page = await open(DN2_NEW);
+  try {
+    await page.keyboard.press("t");
+    const state = await drawerState(page);
+    assert.equal(state.open, false);
+    assert.equal(state.role, null);
+    assert.equal(state.scrollLocked, false);
+  } finally {
+    await page.close();
+  }
+});
+
+test("edition tabs answer to both arrow pairs, Home and End, and the tab stop returns to the selected tab", async () => {
+  const page = await open(DN2_NEW);
+  const focused = (text) =>
+    page.waitForFunction(
+      (want) => document.activeElement?.textContent.trim() === want && document.activeElement.getAttribute("tabindex") === "0",
+      text,
+    );
+  try {
+    await page.locator('.edition-tabs [aria-selected="true"]').focus();
+    for (const [key, text] of [
+      ["ArrowDown", "Bản dịch sưu tầm"],
+      ["ArrowRight", "Tiếng Pali gốc"],
+      ["ArrowUp", "Bản dịch sưu tầm"],
+      ["ArrowLeft", "Bản dịch AI"],
+      ["End", "Giải nghĩa"],
+      ["Home", "Bản dịch AI"],
+      ["ArrowLeft", "Giải nghĩa"],
+    ]) {
+      await page.keyboard.press(key);
+      await focused(text);
+    }
+    assert.equal(await page.evaluate(() => location.pathname), DN2_NEW, "moving focus never switches edition");
+    await page.keyboard.press("Tab");
+    await page.waitForFunction(
+      () => document.querySelector('.edition-tabs [tabindex="0"]')?.getAttribute("aria-selected") === "true",
+    );
+  } finally {
+    await page.close();
+  }
+});
+
+test("leaving the reader with the drawer open releases scroll lock, pointer blocking and aria-hidden", async () => {
+  const page = await open(DN2_NEW, { width: 390, height: 844 });
+  try {
+    await openDrawer(page);
+    await page.locator(".top a.brand").click();
+    await page.waitForSelector("a.cover");
+    await page.waitForFunction(() => {
+      const style = (el) => getComputedStyle(el);
+      return (
+        style(document.body).overflow !== "hidden" &&
+        style(document.body).pointerEvents !== "none" &&
+        !document.querySelector("#app [aria-hidden='true'] a.cover, #app[aria-hidden='true'], #app[inert], #app [inert]")
+      );
+    });
+    // A real click still reaches the page.
+    await page.locator("a.cover").first().click();
+    await page.waitForSelector("#toc-list");
   } finally {
     await page.close();
   }

@@ -56,9 +56,6 @@ export function AppProvider(props: ParentProps<{ catalog: Catalog }>) {
     toggleToc: () => setTocOpen((open) => !open),
   };
   createEffect(() => applySettings(settings()));
-  createEffect(() => {
-    document.body.classList.toggle("overflow-hidden", tocOpen());
-  });
   return <AppContext.Provider value={api}>{props.children}</AppContext.Provider>;
 }
 

@@ -47,6 +47,9 @@ export function TopBar(props: {
             type="button"
             title="Mục lục (T)"
             aria-label="Mục lục"
+            aria-haspopup="dialog"
+            aria-controls="reader-toc"
+            aria-expanded={app.tocOpen() ? "true" : "false"}
             onClick={() => app.toggleToc()}
           >
             <IconList />

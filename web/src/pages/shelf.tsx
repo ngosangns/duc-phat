@@ -99,12 +99,12 @@ export function Shelf() {
       <Show when={marks().length > 0}>
         <section class="marks-shelf mb-8">
           <h2 class="mb-2 font-serif text-xl font-semibold">Đánh dấu</h2>
-          <ul class="divide-y divide-base-300 overflow-hidden rounded-box border border-base-300 bg-base-100">
+          <ul class="list divide-y divide-base-300 overflow-hidden rounded-box border border-base-300 bg-base-100 text-base">
             <For each={marks()}>
               {(mark) => (
-                <li class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 p-3">
+                <li class="list-row items-center gap-2 rounded-none p-3 after:hidden">
                   <AppLink
-                    class="min-w-0 transition hover:text-primary"
+                    class="list-col-grow min-w-0 transition hover:text-primary"
                     href={pathOf(mark.route)}
                     onClick={() => armPlace(mark)}
                   >

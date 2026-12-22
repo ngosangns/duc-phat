@@ -1,14 +1,12 @@
-import { createEffect, createMemo, createSignal, For, on, onCleanup, onMount, Show } from "solid-js";
+import { createEffect, createMemo, createSignal, on, onCleanup, onMount, Show } from "solid-js";
 import { useNavigate } from "@solidjs/router";
 import { displayTitle } from "../catalog";
-import type { CatNode } from "../types";
-import { parallelEdition, type Edition } from "../editions";
 import { useApp } from "../app-state";
 import { arm, inFrames, motionOk, navDir, outFrames, type Dir } from "../nav";
 import { dataUrl, pathOf, SUTTA_CLOSE, SUTTA_OPEN } from "../paths";
 import { pinned, setPinned } from "../pin";
 import { readingFrame, type Hop } from "../reading";
-import { asEdition, type ReaderView } from "../resolve";
+import type { ReaderView } from "../resolve";
 import { flushSession, setSession, takePlace } from "../session";
 import {
   bookmarksFor,
@@ -19,26 +17,15 @@ import {
   restorePlace,
   toggleBookmark,
 } from "../store";
+import { EditionTabs, selectedTab, tabId } from "../components/edition-tabs";
 import { AppLink } from "../components/link";
+import { ReaderShell } from "../components/reader-shell";
 import { ReaderToc } from "../components/toc";
 import { TopBar } from "../components/top-bar";
 import { Comments } from "../components/comments";
 
-const EDITIONS = [
-  ["new", "Bản dịch AI"],
-  ["vn", "Bản dịch sưu tầm"],
-  ["pali", "Tiếng Pali gốc"],
-  ["note", "Giải nghĩa"],
-] as const;
-
 const NOTE_HTML =
   "<h1>Giải nghĩa</h1><p>Thư viện chưa có bản giải nghĩa riêng cho bài này.</p>";
-
-type TabId = Edition | "note";
-
-const tabId = (id: TabId): string => `edition-tab-${id}`;
-const selectedTab = (view: ReaderView): TabId =>
-  view.commentary ? "note" : asEdition(view.col.id);
 
 function escapeHtml(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -202,23 +189,6 @@ export function Reader(props: { view: ReaderView }) {
     }),
   );
 
-  createEffect(
-    on(
-      app.tocOpen,
-      (open, wasOpen) => {
-        if (open || !wasOpen) return;
-        if (!window.matchMedia("(max-width: 1024px)").matches) return;
-        const focused = document.activeElement;
-        const drawer = document.getElementById("reader-toc");
-        if (!focused || !drawer?.contains(focused)) return;
-        // The mobile drawer just closed (navigation or toggle). Keep keyboard
-        // focus on the visible drawer button instead of dropping it to body.
-        document.querySelector<HTMLElement>(".toc-drawer")?.focus({ preventScroll: true });
-      },
-      { defer: true },
-    ),
-  );
-
   async function present(job: number, view: ReaderView, dir: Dir) {
     const root = article;
     const el = body;
@@ -292,188 +262,66 @@ export function Reader(props: { view: ReaderView }) {
         marked={marked()}
         onMark={toggleMark}
       />
-      <div
-        class="reader grid min-h-[calc(100dvh-var(--top-h,3.5rem))] lg:grid-cols-[minmax(16rem,22rem)_minmax(0,1fr)]"
-        classList={{ "toc-open": app.tocOpen() }}
-      >
-        <button
-          class={`toc-scrim fixed inset-x-0 bottom-0 top-[var(--top-h,3.5rem)] z-20 cursor-pointer border-0 bg-ink/30 transition-opacity duration-300 lg:hidden ${
-            app.tocOpen() ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
-          }`}
-          type="button"
-          tabindex={-1}
-          aria-label="Đóng mục lục"
-          onClick={() => app.setTocOpen(false)}
-        />
-        <aside
-          class={`reader-toc fixed bottom-0 right-0 top-[var(--top-h,3.5rem)] z-30 flex w-[min(22rem,86vw)] flex-col overflow-hidden border-l border-rule bg-paper shadow-2xl transition-[transform,visibility] duration-300 lg:sticky lg:top-[var(--top-h,3.5rem)] lg:z-auto lg:h-[calc(100dvh-var(--top-h,3.5rem))] lg:w-auto lg:translate-x-0 lg:visible lg:border-l-0 lg:border-r lg:bg-base-200/40 lg:shadow-none ${
-            app.tocOpen() ? "visible translate-x-0" : "invisible translate-x-full"
-          }`}
-          classList={{ open: app.tocOpen() }}
-          id="reader-toc"
-        >
-          <p class="rtoc-kicker px-4 pb-1 pt-4 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-muted">
-            Mục lục
-          </p>
+      <ReaderShell
+        sidebar={
           <ReaderToc
             outline={frame().outline}
             active={() => frame().here}
             hrefOf={frame().hrefOf}
             current={() => frame().current}
           />
-        </aside>
-        <div class="reader-main min-w-0">
-          <div class="reading-row lg:mx-auto lg:mt-5 lg:grid lg:w-[min(52rem,calc(100%-1.5rem))] lg:grid-cols-[8.6rem_minmax(0,1fr)] lg:items-start lg:gap-4">
-            <EditionTabs view={props.view} here={frame().currentLeaf} />
-            <article
-              class="paper sutta mb-20 mt-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
-              classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
-              id="sutta"
-              role="tabpanel"
-              tabindex={0}
-              aria-labelledby={tabId(selectedTab(props.view))}
-              ref={article}
-              onClick={onArticleClick}
-            >
-              <div class="sutta-body" ref={body} />
-            </article>
-          </div>
-          <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t border-rule bg-paper/90 px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur-md">
-            <Show when={frame().prev} fallback={<span />}>
-              {(hop) => (
-                <AppLink
-                  class="flex min-h-11 min-w-0 flex-1 items-center justify-start rounded-lg px-2 py-2 text-left text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
-                  href={pathOf(hop().href)}
-                  rel="prev"
-                  onClick={() => {
-                    setPinned(null);
-                    arm("back");
-                  }}
-                >
-                  ← {hop().title}
-                </AppLink>
-              )}
-            </Show>
-            <span class="pos hidden shrink-0 text-xs text-muted md:block">{frame().pos}</span>
-            <Show when={frame().next} fallback={<span />}>
-              {(hop) => (
-                <AppLink
-                  class="flex min-h-11 min-w-0 flex-1 items-center justify-end rounded-lg px-2 py-2 text-right text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
-                  href={pathOf(hop().href)}
-                  rel="next"
-                  onClick={() => {
-                    setPinned(null);
-                    arm("forward");
-                  }}
-                >
-                  {hop().title} →
-                </AppLink>
-              )}
-            </Show>
-          </nav>
-          <Comments />
+        }
+      >
+        <div class="reading-row lg:mx-auto lg:mt-5 lg:grid lg:w-[min(52rem,calc(100%-1.5rem))] lg:grid-cols-[8.6rem_minmax(0,1fr)] lg:items-start lg:gap-4">
+          <EditionTabs view={props.view} here={frame().currentLeaf} />
+          <article
+            class="paper sutta mb-20 mt-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
+            id="sutta"
+            role="tabpanel"
+            tabindex={0}
+            aria-labelledby={tabId(selectedTab(props.view))}
+            ref={article}
+            onClick={onArticleClick}
+          >
+            <div class="sutta-body" ref={body} />
+          </article>
         </div>
-      </div>
+        <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t border-rule bg-paper/90 px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur-md">
+          <Show when={frame().prev} fallback={<span />}>
+            {(hop) => (
+              <AppLink
+                class="flex min-h-11 min-w-0 flex-1 items-center justify-start rounded-lg px-2 py-2 text-left text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
+                href={pathOf(hop().href)}
+                rel="prev"
+                onClick={() => {
+                  setPinned(null);
+                  arm("back");
+                }}
+              >
+                ← {hop().title}
+              </AppLink>
+            )}
+          </Show>
+          <span class="pos hidden shrink-0 text-xs text-muted md:block">{frame().pos}</span>
+          <Show when={frame().next} fallback={<span />}>
+            {(hop) => (
+              <AppLink
+                class="flex min-h-11 min-w-0 flex-1 items-center justify-end rounded-lg px-2 py-2 text-right text-sm leading-snug hover:bg-primary/10 hover:text-primary [overflow-wrap:anywhere] sm:text-[0.88rem]"
+                href={pathOf(hop().href)}
+                rel="next"
+                onClick={() => {
+                  setPinned(null);
+                  arm("forward");
+                }}
+              >
+                {hop().title} →
+              </AppLink>
+            )}
+          </Show>
+        </nav>
+        <Comments />
+      </ReaderShell>
     </>
-  );
-}
-
-function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
-  const app = useApp();
-  const [focused, setFocused] = createSignal<TabId | null>(null);
-  let nav!: HTMLElement;
-  const hrefFor = (id: TabId): string | null => {
-    const view = props.view;
-    if (id === "note") return `note/${view.node.route}`;
-    // The commentary is hosted on whichever edition was open. That edition's
-    // own route is the text; looking up a parallel would discard it.
-    if (id === view.col.id) return view.node.route;
-    // Follow the sidebar row being read, so switching edition keeps the place
-    // even when several rows share one page of this edition.
-    const row = props.here;
-    const byRow = row ? (id === "new" ? row.route : parallelEdition(app.catalog, row, view.vol.id, id)) : null;
-    return byRow ?? parallelEdition(app.catalog, view.node, view.vol.id, id);
-  };
-  const selected = (id: TabId) => selectedTab(props.view) === id;
-  const tabbable = (id: TabId) => (focused() ?? selectedTab(props.view)) === id;
-  const moveFocus = (from: TabId, to: "next" | "prev" | "first" | "last") => {
-    const list = [...nav.querySelectorAll<HTMLAnchorElement>('a[role="tab"]:not([aria-disabled="true"])')];
-    const at = list.findIndex((el) => el.id === tabId(from));
-    if (at < 0 || !list.length) return;
-    const index =
-      to === "first" ? 0 : to === "last" ? list.length - 1 : (at + (to === "next" ? 1 : -1) + list.length) % list.length;
-    list[index].focus();
-  };
-  const onTabKey = (event: KeyboardEvent & { currentTarget: HTMLAnchorElement }, id: TabId) => {
-    const keys: Record<string, "next" | "prev" | "first" | "last"> = {
-      ArrowRight: "next",
-      ArrowDown: "next",
-      ArrowLeft: "prev",
-      ArrowUp: "prev",
-      Home: "first",
-      End: "last",
-    };
-    if (event.key in keys) {
-      event.preventDefault();
-      moveFocus(id, keys[event.key]);
-    } else if (event.key === " ") {
-      event.preventDefault();
-      event.currentTarget.click();
-    }
-  };
-  return (
-    <nav
-      class="edition-tabs sticky top-[var(--top-h,3.5rem)] z-20 flex flex-row gap-1.5 overflow-x-auto bg-paper/90 px-2 py-2 backdrop-blur-md lg:top-[calc(var(--top-h,3.5rem)+1.2rem)] lg:z-auto lg:flex-col lg:overflow-visible lg:bg-transparent lg:p-0 lg:backdrop-blur-none"
-      role="tablist"
-      aria-label="Phiên bản"
-      ref={nav}
-      onFocusOut={(event) => {
-        if (!nav.contains(event.relatedTarget as Node | null)) setFocused(null);
-      }}
-    >
-      <For each={EDITIONS}>
-        {([id, label]) => {
-          const href = () => hrefFor(id);
-          return (
-            <Show
-              when={href()}
-              fallback={
-                <span
-                  class="is-missing flex min-h-11 shrink-0 items-center justify-center rounded-full border border-rule bg-base-100/80 px-3 py-2 text-center text-[0.78rem] leading-tight text-muted opacity-40 lg:w-full lg:shrink lg:justify-start lg:rounded-xl lg:text-left"
-                  role="tab"
-                  aria-selected="false"
-                  aria-disabled="true"
-                  tabindex={-1}
-                >
-                  {label}
-                </span>
-              }
-            >
-              {(dest) => (
-                <a
-                  id={tabId(id)}
-                  class="flex min-h-11 shrink-0 items-center justify-center rounded-full border border-rule bg-base-100/80 px-3 py-2 text-center text-[0.78rem] leading-tight text-muted transition hover:border-primary hover:text-ink aria-selected:border-primary aria-selected:bg-primary/15 aria-selected:text-ink lg:w-full lg:shrink lg:justify-start lg:rounded-xl lg:text-left"
-                  href={pathOf(dest())}
-                  role="tab"
-                  aria-selected={selected(id) ? "true" : "false"}
-                  aria-controls="sutta"
-                  tabindex={tabbable(id) ? 0 : -1}
-                  ref={(el) => el.setAttribute("noscroll", "")}
-                  onClick={(event) => {
-                    setPinned(props.here?.route ?? null);
-                    event.currentTarget.focus({ preventScroll: true });
-                    arm("fade");
-                  }}
-                  onFocus={() => setFocused(id)}
-                  onKeyDown={(event) => onTabKey(event, id)}
-                >
-                  {label}
-                </a>
-              )}
-            </Show>
-          );
-        }}
-      </For>
-    </nav>
   );
 }
