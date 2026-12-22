@@ -463,3 +463,38 @@ Nghi vấn chưa sửa: 7.22 `sannipātabahulā` dịch “tụ họp đông đ�
 | 7.38, 7.39 | `kaṇhasukkasappaṭibhāgesu` bị dịch “đen và trắng tương đối”; `paṭibhāga` là phần/tương ứng, không phải “tương đối” | Pāli `an7.38:1.3`, `an7.39:1.3` `kaṇhasukkasappaṭibhāgesu`; Sujato “those with a portion of dark or bright”; Minh Châu “dự phần đen hay dự phần trắng” | Sửa thành “dự phần đen hay dự phần trắng” (2 chỗ) |
 
 Nghi vấn chưa sửa: 5.139 `vimānito` dịch “bị bỏ đói” thay vì “bị cắt mất/thiếu”, nhưng giữ vì sát cảnh thiếu cỏ nước; 5.126/5.125 `apariṇatabhojī` dịch “ăn khi chưa tiêu” khớp nghĩa “chưa tiêu hóa”. Các đơn vị dài 5.134, 5.174, 5.192–5.193, 6.45, 6.52, 6.55–6.57, 6.60, 6.62–6.63, 7.16–7.19, 7.21, 7.35, 7.47, 7.49, 7.52, 7.55, 7.61, 7.63–7.68 đã đọc lại, không thấy lỗi nghĩa chắc chắn ngoài các lỗi đã nêu. Còn mở: chưa đối chiếu toàn văn với một ấn bản Pali độc lập thứ hai (VRI/CST) để bắt dị bản dấu và peyyāla.
+## Rà soát chương 4, 21 đơn vị còn lại và xử lý AN 4.145 (lượt 2026-12-22)
+
+Đọc thủ công 21 đơn vị còn lại của chương 4: 4.87, 4.100, 4.113, 4.122, 4.125, 4.159–160, 4.171, 4.180, 4.184, 4.187, 4.190–198, 4.200. Đối chiếu `root/pli/ms/sutta/an/an4` (Mahāsaṅgīti), `translation/en/sujato/sutta/an/an4` và bản Việt sưu tầm. Sửa 7 chỗ trong `kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/catukkanipata-bon-phap.typ` và thêm test hồi quy vào `web/test/an-translation.test.mjs`.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.122 | `susukā` còn để nguyên Pali 6 chỗ; đây là loài cá dữ trong ví dụ về sợ hãi khi xuống nước | Pāli `an4.122:1.1–1.2`, `4.1`, `4.7` `susukā`; Sujato “dangerous fish” | Sửa thành “cá dữ” (6 chỗ) |
+| 4.198 | Danh sách con vật tế đàn bỏ `assā` giữa `urabbhā` (cừu) và `rukkhā` (cây) | Pāli `an4.198:7.9` `ettakā assā haññantu`; Sujato “horses” | Thêm “hãy giết bấy nhiêu ngựa để tế đàn,” (1 chỗ) |
+
+AN 4.145: thay đổi chưa commit được giữ nguyên và đã hoàn tất. `pajjota` là đèn/ánh sáng, Sujato dịch “lamps”, nên sửa “ánh chói” thành “đèn” trong đoạn văn và câu kệ là hợp lý. Đã commit cùng đợt này.
+
+Còn lại của chương 4: không còn đơn vị chưa đọc thủ công. Chưa rà thủ công toàn văn Pali gốc các chương 1–11; đã chạy đối chiếu tự động toàn bộ Pali gốc AN, xem mục dưới.
+
+## Rà Pali gốc toàn văn AN: đối chiếu tự động 11 file (lượt 2026-12-22)
+
+Chuẩn hóa văn bản Pali trong `kinh/tam-tang-pali-goc/tang-chi-bo-anguttaranikaya/*.typ` (bỏ tiêu đề, ghi chú dị bản `\[…\]`, chuẩn hóa `ṃ`/`ṁ` và đồng hóa mũi thường gặp) rồi so từng ký tự với toàn bộ `root/pli/ms/sutta/an` (Mahāsaṅgīti, 1.408 JSON, gồm các dải `…pe…`). Phần lớn chênh lệch là khác biệt quy ước giữa bản VRI/Chaṭṭha và Mahāsaṅgīti: vị trí tiêu đề phẩm và paṇṇāsaka, cách đánh số phẩm, mức rút gọn `…pe…`, chính tả anusvāra và sandhi (`sikkhitabba''nti` / `sikkhitabban”ti`).
+
+Đã đọc và sửa các lỗi Pali chắc chắn ở chương 1–4. Không sửa Pali chương 5–11 để giữ phạm vi được giao.
+
+| Vị trí Pali | Vấn đề | Tham chiếu | Xử lý |
+|---|---|---|---|
+| 2.45 | `pajānantntti` thừa `nt` ở cuối câu | Mahāsaṅgīti `an2.45:2.2` `pajānanti` | Sửa thành `pajānanti` |
+| 3.13 | Thiếu `‘itthannāmo kira bhikkhu` sau `So suṇāti` | Mahāsaṅgīti `an3.13:5.4`; các đoạn song song trong cùng file | Thêm lại đoạn thiếu |
+| 3.53 (ghi chú) | `rāge pahīnā` sai cách, cần locative `pahīne` | Mahāsaṅgīti `an3.53` và cùng công thức trong file | Sửa thành `rāge pahīne` |
+| 3.57 | `vuttavādino ca bhavantaṃ … abhūtena abbhācikkhanti`: thiếu `na`, làm đảo nghĩa | Mahāsaṅgīti `an3.57:1.13` `vuttavādino na ca`; Sujato “not misrepresenting” | Thêm `na` |
+| 3.63 | `nikāmalāmī bhavissati`: thiếu `bh`, lệch công thức | Cùng file dùng `nikāmalābhī`; Mahāsaṅgīti `an3.63:11.2` | Sửa thành `nikāmalābhī` |
+| 4.2 | `sukha''ntntti` thừa `nt` | Mahāsaṅgīti `an4.2:3.4` `sukhan”ti` | Sửa thành `sukha''nti` |
+| 4.24 | `tathāgatāna''ntntti` thừa `nt` | Mahāsaṅgīti `an4.24:9.4` `tathāgatānan”ti` | Sửa thành `tathāgatāna''nti` |
+| 4.103 | `dukkha'ntntti` thừa `nt` | Mahāsaṅgīti `an4.103:5.3` `dukkhan”ti` | Sửa thành `dukkha'nti` |
+| 4.185 | `sabbe bhavā aniccā…pe… bhavānaṃyeva`: thiếu `tadabhiññāya` sau `…pe…` | Mahāsaṅgīti `an4.185:6.2` `…pe… tadabhiññāya bhavānaṃyeva` | Thêm `tadabhiññāya` |
+| 4.195 | `manasā dhammaṃ viññā neva sumano`: thiếu `ya` của `viññāya` | Mahāsaṅgīti `an4.195` `viññāya`; cùng file đoạn trước dùng `viññāya` | Sửa thành `viññāya` |
+| 4.198 | `bhūtavādī attavādī dhammavādī`: `attavādī` sai, công thức là `atthavādī` | Mahāsaṅgīti `an4.198:8.7`; AN 10 và AN 3 cùng công thức | Sửa thành `atthavādī` |
+| 4.256 | Thiếu số kết thúc `Tatiyaṃ.` sau đoạn kinh | Mahāsaṅgīti `an4.256:1.5`; các bài liền trước có số kết thúc | Thêm `Tatiyaṃ.` |
+
+Ghi chú Pali chưa sửa vì là dị bản hoặc do Mahāsaṅgīti bất nhất: `an4.23:12.4` bản Mahāsaṅgīti ghi `natthi me paṭipuggalo`, bản VRI ghi `natthi te paṭipuggalo` (Sujato “no one like you” ủng hộ `te`); `an4.199:6.1` Mahāsaṅgīti ghi `guṇāguṇṭhikajāto` trong khi `an4.199:1.2`, `2.1` của chính bản này và bản VRI ghi `gulāguṇṭhikajāto`; các khác biệt `saṃ`/`saṅ`, `yaṃnūna`/`yannūna`, `taṃ`/`ta`, mức rút gọn `pe` và tên phẩm giữ theo bản nguồn. Chưa đọc thủ công toàn bộ Pali chương 5–11 và chưa xử lý các chênh lệch còn lại của các chương này.

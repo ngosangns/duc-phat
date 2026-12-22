@@ -878,7 +878,7 @@ yadidaṃ aggavatī parisā''ti.
 
 ‘‘Katamā ca, bhikkhave, ariyā parisā? Idha, bhikkhave, yassaṃ parisāyaṃ
 bhikkhū ‘idaṃ dukkha'nti yathābhūtaṃ pajānanti, ‘ayaṃ dukkhasamudayo'ti
-yathābhūtaṃ pajānanti, ‘ayaṃ dukkhanirodho'ti yathābhūtaṃ pajānantntti,
+yathābhūtaṃ pajānanti, ‘ayaṃ dukkhanirodho'ti yathābhūtaṃ pajānanti,
 ‘ayaṃ dukkhanirodhagāminī paṭipadā'ti yathābhūtaṃ pajānanti. Ayaṃ
 vuccati, bhikkhave, ariyā parisā. Imā kho, bhikkhave, dve parisā.
 Etadaggaṃ, bhikkhave, imāsaṃ dvinnaṃ parisānaṃ yadidaṃ ariyā parisā''ti.

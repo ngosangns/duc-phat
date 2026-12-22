@@ -53,7 +53,7 @@ apapatito'ti vuccati. Imehi kho, bhikkhave, catūhi dhammehi samannāgato
 ‘imasmā dhammavinayā apapatito'ti vuccatī''ti.
 
 ‘‘Cutā patanti patitā, giddhā ca punarāgatā; Kataṃ kiccaṃ rataṃ rammaṃ,
-sukhenānvāgataṃ sukha''ntntti. dutiyaṃ;
+sukhenānvāgataṃ sukha''nti. dutiyaṃ;
 
 === 3. Paṭhamakhatasuttaṃ
 #block[
@@ -943,7 +943,7 @@ tesu tādī sayasaṃvutesu, Saccaṃ musā vāpi paraṃ daheyya.
 
 ‘‘Etañca sallaṃ paṭikacca \[paṭigacca (sī. pī.)\] disvā, Ajjhositā
 yattha pajā visattā; Jānāmi passāmi tatheva etaṃ, Ajjhositaṃ natthi
-tathāgatāna''ntntti. catutthaṃ;
+tathāgatāna''nti. catutthaṃ;
 
 === 5. Brahmacariyasuttaṃ
 #block[
@@ -3955,7 +3955,7 @@ tathūpamāhaṃ, bhikkhave, imaṃ puggalaṃ vadāmi.
 ‘‘Kathañca, bhikkhave, puggalo pūro hoti pihito? Idha, bhikkhave,
 ekaccassa puggalassa pāsādikaṃ hoti abhikkantaṃ paṭikkantaṃ ālokitaṃ
 vilokitaṃ samiñjitaṃ pasāritaṃ saṅghāṭipattacīvaradhāraṇaṃ. So ‘idaṃ
-dukkha'ntntti yathābhūtaṃ pajānāti…pe… ‘ayaṃ dukkhanirodhagāminī
+dukkha'nti yathābhūtaṃ pajānāti…pe… ‘ayaṃ dukkhanirodhagāminī
 paṭipadā'ti yathābhūtaṃ pajānāti. Evaṃ kho, bhikkhave, puggalo pūro hoti
 pihito. Seyyathāpi so, bhikkhave, kumbho pūro pihito; tathūpamāhaṃ,
 bhikkhave, imaṃ puggalaṃ vadāmi. Ime kho, bhikkhave, cattāro kumbhūpamā
@@ -6856,7 +6856,7 @@ yadeva tattha saccaṃ tadabhiññāya kāmānaṃyeva nibbidāya virāgāya
 nirodhāya paṭipanno hoti.
 
 ‘‘Puna caparaṃ, paribbājakā, brāhmaṇo evamāha -- ‘sabbe bhavā aniccā…pe…
-bhavānaṃyeva nibbidāya virāgāya nirodhāya paṭipanno hoti.
+tadabhiññāya bhavānaṃyeva nibbidāya virāgāya nirodhāya paṭipanno hoti.
 
 ‘‘Puna caparaṃ, paribbājakā, brāhmaṇo evamāha -- ‘nāhaṃ kvacani
 \[kvacana (sī. syā.)\] kassaci kiñcanatasmiṃ na ca mama kvacani katthaci
@@ -7652,7 +7652,7 @@ yatonidānaṃ purisaṃ dukkhavedaniyā āsavā assaveyyuṃ abhisamparāya''nt
 adhigatā honti. So cakkhunā rūpaṃ disvā neva sumano hoti na dummano;
 upekkhako viharati sato sampajāno. Sotena saddaṃ sutvā…pe… ghānena
 gandhaṃ ghāyitvā…pe… jivhāya rasaṃ sāyitvā…pe… kāyena phoṭṭhabbaṃ
-phusitvā…pe… manasā dhammaṃ viññā neva sumano hoti na dummano; upekkhako
+phusitvā…pe… manasā dhammaṃ viññāya neva sumano hoti na dummano; upekkhako
 viharati sato sampajāno. So kāyapariyantikaṃ vedanaṃ vediyamāno
 ‘kāyapariyantikaṃ vedanaṃ vediyāmī'ti pajānāti; jīvitapariyantikaṃ
 vedanaṃ vediyamāno ‘jīvitapariyantikaṃ vedanaṃ vediyāmī'ti pajānāti;
@@ -8005,7 +8005,7 @@ samaggārāmo samaggarato samagganandī samaggakaraṇiṃ vācaṃ bhāsitā ho
 Pharusaṃ vācaṃ pahāya pharusāya vācāya paṭivirato hoti; yā sā vācā nelā
 kaṇṇasukhā pemanīyā hadayaṅgamā porī bahujanakantā bahujanamanāpā
 tathārūpiṃ vācaṃ bhāsitā hoti. Samphappalāpaṃ pahāya samphappalāpā
-paṭivirato hoti kālavādī bhūtavādī attavādī dhammavādī vinayavādī;
+paṭivirato hoti kālavādī bhūtavādī atthavādī dhammavādī vinayavādī;
 nidhānavatiṃ vācaṃ bhāsitā hoti kālena sāpadesaṃ pariyantavatiṃ
 atthasaṃhitaṃ.
 
@@ -9548,6 +9548,7 @@ ariyapariyesanā''ti. Dutiyaṃ.
 + ‘‘Cattārimāni, bhikkhave, saṅgahavatthūni. Katamāni cattāri? Dānaṃ,
   peyyavajjaṃ \[piyavācā (ka.) a. ni. 4.32 passitabbaṃ\], atthacariyā,
   samānattatā -- imāni kho, bhikkhave, cattāri saṅgahavatthūnī''ti.
+  Tatiyaṃ.
 ]
 
 === 4. Mālukyaputtasuttaṃ

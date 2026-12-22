@@ -292,7 +292,7 @@ sacchikatvā upasampajja viharissāmī'ti! Ayaṃ vuccati, bhikkhave, puggalo
 nirāso.
 
 ‘‘Katamo ca, bhikkhave, puggalo āsaṃso? Idha, bhikkhave, bhikkhu sīlavā
-hoti kalyāṇadhammo. So suṇāti āsavānaṃ khayā anāsavaṃ cetovimuttiṃ
+hoti kalyāṇadhammo. So suṇāti -- ‘itthannāmo kira bhikkhu āsavānaṃ khayā anāsavaṃ cetovimuttiṃ
 paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā sacchikatvā upasampajja
 viharatī'ti. Tassa evaṃ hoti -- ‘kudāssu nāma ahampi āsavānaṃ khayā
 anāsavaṃ cetovimuttiṃ paññāvimuttiṃ diṭṭheva dhamme sayaṃ abhiññā
@@ -2046,7 +2046,7 @@ ceteti, cetasikampi dukkhaṃ domanassaṃ paṭisaṃvedeti. Rāge pahīne
 nevattabyābādhāyapi ceteti, na parabyābādhāyapi ceteti, na
 ubhayabyābādhāyapi ceteti, na cetasikaṃ dukkhaṃ domanassaṃ
 paṭisaṃvedeti. (Ratto kho…pe… kāyena duccaritaṃ carati, vācāya
-duccaritaṃ carati, manasā duccaritaṃ carati. Rāge pahīnā neva kāyena
+duccaritaṃ carati, manasā duccaritaṃ carati. Rāge pahīne neva kāyena
 duccaritaṃ carati, na vācāya duccaritaṃ carati, na manasā duccaritaṃ
 carati. Ratto kho…pe… attatthampi yathābhūtaṃ nappajānāti, paratthampi
 yathābhūtaṃ nappajānāti, ubhayatthampi yathābhūtaṃ nappajānāti. Rāge
@@ -2227,7 +2227,7 @@ evamāha mayhameva dānaṃ dātabbaṃ, nāññesaṃ dānaṃ dātabbaṃ. May
 sāvakānaṃ dānaṃ dātabbaṃ, nāññesaṃ sāvakānaṃ dānaṃ dātabbaṃ. Mayhameva
 dinnaṃ mahapphalaṃ, nāññesaṃ dinnaṃ mahapphalaṃ. Mayhameva sāvakānaṃ
 dinnaṃ mahapphalaṃ, nāññesaṃ sāvakānaṃ dinnaṃ mahapphala'nti. Kacci te
-bhoto gotamassa vuttavādino ca bhavantaṃ gotamaṃ abhūtena
+bhoto gotamassa vuttavādino na ca bhavantaṃ gotamaṃ abhūtena
 abbhācikkhanti, dhammassa cānudhammaṃ byākaronti, na ca koci
 sahadhammiko vādānupāto \[vādānuvādo (ka.)\] gārayhaṃ ṭhānaṃ āgacchati?
 Anabbhakkhātukāmā hi mayaṃ bhavantaṃ gotama''nti.
@@ -3051,7 +3051,7 @@ Idaṃ kho, brāhmaṇa, ariyaṃ uccāsayanamahāsayanaṃ, yassāhaṃ etarahi
 nikāmalābhī akicchalābhī akasiralābhī''ti.
 
 ‘‘Acchariyaṃ, bho gotama, abbhutaṃ, bho gotama! Ko cañño evarūpassa
-ariyassa uccāsayanamahāsayanassa nikāmalāmī bhavissati akicchalābhī
+ariyassa uccāsayanamahāsayanassa nikāmalābhī bhavissati akicchalābhī
 akasiralābhī, aññatra bhotā gotamena!
 
 ‘‘Abhikkantaṃ, bho gotama, abhikkantaṃ, bho gotama! Seyyathāpi, bho

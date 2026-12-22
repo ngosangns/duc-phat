@@ -79,3 +79,46 @@ test("AN 4.178 swamp breaks its bank, not its mud", () => {
   assert.match(passage, /vũng lầy ấy vỡ bờ/);
   assert.doesNotMatch(passage, /vỡ bùn/);
 });
+
+test("AN 4.145 describes the four lamps, not four lights", () => {
+  const passage = section("4.145", "4.146");
+  assert.match(passage, /bốn thứ đèn/);
+  assert.match(passage, /Đèn mặt trăng, đèn mặt trời, đèn lửa, đèn trí tuệ/);
+  assert.doesNotMatch(passage, /ánh chói/);
+});
+
+test("AN 4.122 names the dangerous fish in Vietnamese", () => {
+  const passage = section("4.122", "4.123");
+  assert.match(passage, /sợ cá dữ/);
+  assert.doesNotMatch(passage, /susukā/);
+});
+
+test("AN 4.198 includes horses in the sacrifice list", () => {
+  const passage = section("4.198", "4.199");
+  assert.match(passage, /bấy nhiêu cừu để tế đàn, hãy giết bấy nhiêu ngựa để tế đàn/);
+});
+
+const paliSource = (name) =>
+  readFileSync(new URL(`../../kinh/tam-tang-pali-goc/tang-chi-bo-anguttaranikaya/${name}`, import.meta.url), "utf8");
+
+test("AN Pali source keeps the reviewed typo corrections", () => {
+  const duka = paliSource("dukanipata-hai-phap.typ");
+  const tika = paliSource("tikanipata-ba-phap.typ");
+  const catukka = paliSource("catukkanipata-bon-phap.typ");
+
+  assert.match(duka, /yathābhūtaṃ pajānanti, ‘ayaṃ dukkhanirodho'ti/);
+  assert.doesNotMatch(duka, /pajānantntti/);
+
+  assert.match(tika, /So suṇāti -- ‘itthannāmo kira bhikkhu āsavānaṃ khayā/);
+  assert.match(tika, /vuttavādino na ca bhavantaṃ gotamaṃ/);
+  assert.match(tika, /nikāmalābhī bhavissati akicchalābhī/);
+  assert.doesNotMatch(tika, /nikāmalāmī/);
+
+  assert.doesNotMatch(catukka, /ntntti/);
+  assert.match(catukka, /sukha''nti\. dutiyaṃ/);
+  assert.match(catukka, /tathāgatāna''nti\. catutthaṃ/);
+  assert.match(catukka, /manasā dhammaṃ viññāya neva sumano/);
+  assert.match(catukka, /bhūtavādī atthavādī dhammavādī/);
+  assert.match(catukka, /tadabhiññāya bhavānaṃyeva nibbidāya/);
+  assert.match(catukka, /saṅgahavatthūnī''ti\.\n  Tatiyaṃ\./);
+});
