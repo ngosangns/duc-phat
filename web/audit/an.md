@@ -369,3 +369,13 @@ Nghi vấn chưa sửa: 5.192 phần hạng “phá ranh giới” và “Chiên
 | 6.27, 6.28 | `yaṃ nimittaṃ āgamma yaṃ nimittaṃ manasikaroto anantarā āsavānaṃ khayo hoti` dịch “không biết tướng ấy, nương tướng ấy, tác ý tướng ấy thì liền diệt tận…”, đọc thành vị ấy vừa không biết vừa nương tác ý | Pāli `an6.27:7.1`, `an6.28:12.1`; Sujato “doesn’t understand what kind of meditation they need to focus on in order to end the defilements without delay” | Sửa thành “không biết tướng ấy — tướng mà nương vào đó, tác ý đến đó thì các lậu hoặc được diệt tận ngay lập tức” (4 chỗ) |
 
 Nghi vấn chưa sửa: 6.80 `vedabahulo` dịch “nhiều hiểu biết” có thể nên là “nhiều phấn khởi” theo Sujato “full of inspiration”, chưa đủ chắc để đổi; 7.74 `kapimiddhopi` dịch “ngủ say như khỉ” giữ theo Pali Mahāsaṅgīti dù Sujato dịch “anger”. Còn lại các bài dài và các nhóm viết tắt chưa đối chiếu từng câu.
+
+## Rà soát chương 4, AN 4.141–4.150 (lượt 2026-12-22)
+
+Đọc đối chiếu 10 đơn vị AN 4.141–4.150 với Pāli Mahāsaṅgīti và Sujato. AN 4.141–4.149 không thấy lỗi nghĩa chắc chắn cần sửa; riêng 4.145 có thay đổi chưa commit từ trước lượt này được giữ nguyên.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.150 | `sāra` chỉ điều cốt yếu trong danh sách giới, định, tuệ, giải thoát; “lõi cây” thêm hình ảnh cây vào danh sách này | Pāli `an4.150:1.1–1.5`; Sujato “essentials” | Sửa thành “điều tinh túy” và “tinh túy của giới / định / tuệ / giải thoát”. |
+
+Các đơn vị khác của chương 4 chưa được xác nhận đã rà từng câu trong lượt này vẫn cần tiếp tục rà; không kết luận toàn bộ chương đã hoàn tất.

@@ -2216,7 +2216,7 @@ Này các thầy, ví như trên đỉnh núi mưa lớn đổ xuống với nh�
 
 === AN 4.150. Tinh Túy (Sārasuttaṃ)
 
-#super[1] Này các thầy, có bốn lõi cây này. Thế nào là bốn? Lõi giới, lõi định, lõi tuệ, lõi giải thoát — đó là bốn lõi cây.
+#super[1] Này các thầy, có bốn điều tinh túy này. Thế nào là bốn? Tinh túy của giới, tinh túy của định, tinh túy của tuệ, tinh túy của giải thoát — đó là bốn điều tinh túy.
 
 #strong[Đây là các câu kệ tóm tắt]
 
