@@ -521,5 +521,5 @@ Phạm vi: quét 344 đơn vị trang SN 35–44 trong `new`; đối chiếu th�
 
 Nghi vấn chưa sửa: SN 35.248 bản `new` gộp bốn mục cuối (`iñjita`, `phandita`, `papañcita`, `mānagata`) thành một đoạn tóm tắt; giữ nguyên vì không sai nghĩa cốt lõi nhưng chưa dịch đủ từng mục. SN 42.5 bản `new` tóm tắt theo 42.3, không nêu tên địa ngục `parajito`. SN 35.17 dùng "tai hại" cho `ādīnava` thay vì "nguy hại"; giữ nguyên vì nhất quán trong bài. SN 44.8 bản `new` vẫn tóm tắt câu hỏi thay vì dịch đủ mười câu. Các bài SN 35–44 còn lại chủ yếu là peyyāla; đã kiểm công thức, chưa dịch lại từng dòng.
 
-Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL sitemap, 10001 note routes); `cd web && npm test` đạt 88/88, gồm `web/test/sn40-pronouns.test.mjs` và `web/test/sn35-44-review.test.mjs`.
+Kiểm thử sau lô (sau rebase): `task web` hoàn tất (prerender 10994 trang, 10986 URL sitemap, 10008 note routes); `cd web && npm test` đạt 116/116, gồm `web/test/sn40-pronouns.test.mjs` và `web/test/sn35-44-review.test.mjs`.
 
