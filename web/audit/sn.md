@@ -419,3 +419,23 @@ Phạm vi: đối chiếu SN 45 (các bài có nội dung riêng và các nhóm 
 Nghi vấn chưa sửa: SN 45.4 kệ "xe Phạm thiên" có cách diễn đạt khác giữa các bản dịch; SN 46.42 tên bảy báu vật lặp từ "báu" nhưng đúng nghĩa; SN 47.19 tên `Medakathālikā` giữ nguyên theo Pāli; bản `new` SN 54.14–16 tóm tắt các kinh lặp của Pāli (sẽ ghi ở lô sau).
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 45–47 và redirect hai tiêu đề đổi tên.
+
+### Lô rà nội dung SN 22 (Năm uẩn, 159 kinh)
+
+| Kinh | Bản | Lỗi | Nguồn đối chiếu | Sửa |
+|---|---|---|---|---|
+| SN 22.1 | vn | `Bhayga` sai chính tả so với Pāli `Bhagga` | [Pāli 22.1](https://suttacentral.net/sn22.1/pli/ms), [Sujato 22.1](https://suttacentral.net/sn22.1/en/sujato) | Sửa thành `Bhagga`. |
+| SN 22.53 | new | Câu đầu thêm "thức" làm chủ thể; Pāli `upayo ... avimutto, anupayo vimutto` không có `viññāṇa` | [Pāli 22.53](https://suttacentral.net/sn22.53/pli/ms), [Sujato 22.53](https://suttacentral.net/sn22.53/en/sujato) | Sửa thành "ai có chỗ dựa thì không giải thoát; ai không có chỗ dựa thì giải thoát". |
+| SN 22.60, 22.90, 22.95, 22.96 | new | Khoảng trắng thừa sau gạch nối trong `Ly- xa`, `Ma- ha`, `Câu-xá- bà- đề` và ngắt dòng giữa `Tỷ-\nkheo` | [Pāli 22.60](https://suttacentral.net/sn22.60/pli/ms), [Pāli 22.96](https://suttacentral.net/sn22.96/pli/ms) | Bỏ khoảng trắng và nối từ. |
+| SN 22.79 | new | `khārika`/`akhārika` là "có kiềm/không có kiềm"; bản cũ dịch "vị mặn có kiềm" | [Pāli 22.79](https://suttacentral.net/sn22.79/pli/ms), [Sujato 22.79](https://suttacentral.net/sn22.79/en/sujato) | Sửa thành "vị có kiềm, ... vị không có kiềm". |
+| SN 22.80 | new | `vaccha` là bê con, không phải "nghê"; `ekadvīhikāya sārajjamānarūpā` là "từng một vị hay từng đôi, với vẻ rụt rè", không phải "dù chỉ mới xa cách một, hai ngày, vẫn cảm thấy tôn kính" | [Pāli 22.80](https://suttacentral.net/sn22.80/pli/ms), [Sujato 22.80](https://suttacentral.net/sn22.80/en/sujato) | Sửa "con bê nhỏ"; sửa hai chỗ về cách đi đến chỗ Thế Tôn. |
+| SN 22.96 | new | `caturāsīti vatthakoṭisahassāni` là 84.000 ức (Sujato 8,4 tỷ), bản mới ghi "84 ức"; `thālipāka` là phần cơm, không phải "mâm"; `nāḷikodanaparama` là tối đa một bát cơm, không phải "một lóng tay" | [Pāli 22.96](https://suttacentral.net/sn22.96/pli/ms), [Sujato 22.96](https://suttacentral.net/sn22.96/en/sujato) | Sửa thành "tám mươi bốn ngàn ức", "phần cơm", "một bát". |
+| SN 22.96 | vn | "84.000 áo" thiếu `koṭi` (Pāli `vatthakoṭisahassāni`, 2 chỗ) | [Pāli 22.96](https://suttacentral.net/sn22.96/pli/ms), [Sujato 22.96](https://suttacentral.net/sn22.96/en/sujato) | Sửa thành "84.000 ức áo" (2 chỗ). |
+| SN 22.100 | new | `caraṇa` là "Hạnh"; bản cũ dịch thành "con vật/con thú tranh vẽ" | [Pāli 22.100](https://suttacentral.net/sn22.100/pli/ms), [Sujato 22.100](https://suttacentral.net/sn22.100/en/sujato) | Sửa thành "bức tranh gọi là 'Hạnh' (Caraṇa)". |
+| SN 22.102 | new | Bản cũ dùng "hương cây tagara"; Pāli nói `kāḷānusāri` là tối cao trong các hương rễ | [Pāli 22.102](https://suttacentral.net/sn22.102/pli/ms), [Sujato 22.102](https://suttacentral.net/sn22.102/en/sujato) | Sửa thành "hương cây kāḷānusāri". |
+
+Sửa chính tả số hóa `vn` trong SN 22–34: bỏ khoảng trắng sau gạch nối trong `Tỷ- kheo`, `Sa- môn`, `Bà- la-môn`, `A- la`, `Sát- đế`, `Xá- vệ`, `Ma- ha`, `Ca- diếp`, `bồ- đề`, `Niết- bàn`, `Càn- thát`, `Ly- xa`, `Câu-xá- bà- đề`, số `29- 30`, `II- XXV`; sửa `Bhayga` → `Bhagga`, `Gỉải` → `Giải`, `bựt` → `bứt`, `thưòng` → `thường`; thêm khoảng trắng sau dấu phẩy trong `Sắc,này`, `Tôn,con`, `thức,hay`, `Tissa,là`, `nhiều,của`, `dài,tâm`; bỏ `?.` ở SN 22.90; nối các từ bị ngắt dòng giữa từ. Tổng 172 dòng `vn` thay đổi (gồm 15 dòng gộp). Không thay đổi văn phong bản Minh Châu.
+
+Nghi vấn chưa sửa: SN 22.3–4 và một số kinh khác trong `new` dùng "giới sắc" thay vì "sắc giới" (giữ nhất quán với bản mới hiện có; cần quyết định thuật ngữ toàn cục); các công thức `peyyāla` dài vẫn dịch gọn theo quy ước mục 4 của hướng dẫn.
+
+Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL sitemap, 10001 note routes); `cd web && npm test` đạt 75/75, gồm test mới cho nội dung SN 22 và số hóa `vn`. Chưa chạy lô SN 23–34.

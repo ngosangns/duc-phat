@@ -1529,8 +1529,8 @@ Và Ngọn Đèn Tự Thân — đủ năm mươi kinh, \
 
 ==== Kinh 22.53. Chỗ Dựa (Upayasuttaṃ)
 
-#super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, thức có chỗ dựa thì không
-giải thoát; thức không có chỗ dựa thì giải thoát. Này các thầy, nếu thức
+#super[1] Nhân duyên tại Xá-vệ (Sāvatthi). "Này các thầy, ai có chỗ dựa thì không
+giải thoát; ai không có chỗ dựa thì giải thoát. Này các thầy, nếu thức
 đứng vững mà lấy sắc làm chỗ dựa, thì nó đứng vững với sắc làm đối tượng,
 sắc làm nền tảng, được tẩm ướt bằng hỷ, đi đến tăng trưởng, lớn mạnh, sung
 mãn. Hoặc nếu lấy thọ làm chỗ dựa… lấy tưởng làm chỗ dựa… hoặc nếu thức
@@ -1923,7 +1923,7 @@ giải thoát khỏi các lậu hoặc, không còn chấp thủ.
 ==== Kinh 22.60. Ma-ha-li (Mahālisuttaṃ)
 
 #super[1] Một thời, Thế Tôn trú tại Tỳ-xá-ly (Vesāli), trong Đại Lâm, ở giảng đường
-Trùng Các (Kūṭāgāra). Bấy giờ, Ma-ha-li (Mahāli), người Ly- xa tử (Licchavi), đi đến Thế Tôn… ngồi xuống
+Trùng Các (Kūṭāgāra). Bấy giờ, Ma-ha-li (Mahāli), người Ly-xa tử (Licchavi), đi đến Thế Tôn… ngồi xuống
 một bên, Mahāli, người Licchavi, bạch Thế Tôn: "Bạch Thế Tôn, Phú-lan-na (Pūraṇa)
 Ca-diếp (Kassapa) nói như vầy: 'Không có nhân, không có duyên cho sự ô nhiễm của
 chúng sanh; chúng sanh ô nhiễm không có nhân, không có duyên. Không có
@@ -2382,7 +2382,7 @@ là 'các hành.'
 Này các thầy, các thầy gọi thức là gì? 'Nhận thức rõ' — này các thầy, do
 đó được gọi là 'thức.' Nhận thức rõ điều gì? Nhận thức rõ vị chua, nhận
 thức rõ vị đắng, nhận thức rõ vị cay, nhận thức rõ vị ngọt, nhận thức rõ
-vị mặn có kiềm, nhận thức rõ vị không kiềm, nhận thức rõ vị có muối,
+vị có kiềm, nhận thức rõ vị không có kiềm, nhận thức rõ vị có muối,
 nhận thức rõ vị không có muối. 'Nhận thức rõ' — này các thầy, do đó
 được gọi là 'thức.'
 
@@ -2469,7 +2469,7 @@ Kapilavatthu khất thực. Khất thực xong, sau bữa ăn, Ngài đi đến 
 Beluvalaṭṭhika. Rồi Thế Tôn, khi đang ở nơi thanh vắng, khởi lên ý nghĩ:
 "Ta đã giải tán chúng Tỷ-kheo. Ở đây có những Tỷ-kheo mới, mới xuất gia,
 mới đến với pháp và luật này; nếu không được thấy Ta, các vị ấy có thể
-thay đổi, biến chuyển theo hướng khác. Giống như con nghê nhỏ không
+thay đổi, biến chuyển theo hướng khác. Giống như con bê nhỏ không
 thấy mẹ có thể thay đổi, biến chuyển theo hướng khác; cũng vậy, những
 Tỷ-kheo mới ấy, nếu không được thấy Ta, có thể thay đổi, biến chuyển
 theo hướng khác. Giống như hạt giống non không có nước có thể thay đổi,
@@ -2494,9 +2494,9 @@ nhận lời, đảnh lễ Thế Tôn, đi vòng quanh theo phía bên phải, r
 mất ngay tại đó. Rồi Thế Tôn, vào buổi chiều, xuất khỏi thiền tịnh, đi
 đến khu vườn Nigrodha; đến rồi, ngồi xuống trên chỗ đã soạn sẵn. Ngồi
 xuống rồi, Thế Tôn thực hiện một loại thần thông sao cho các Tỷ-kheo
-ấy, dù chỉ mới xa cách một, hai ngày, vẫn cảm thấy tôn kính mà đi đến
-chỗ Ta. Các Tỷ-kheo ấy, dù chỉ mới xa cách một, hai ngày, cảm thấy tôn
-kính, đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn, ngồi xuống một bên.
+ấy, từng một vị hay từng đôi, với vẻ rụt rè, đi đến chỗ Ta. Các Tỷ-kheo
+ấy, từng một vị hay từng đôi, với vẻ rụt rè, đi đến chỗ Thế Tôn; đến
+rồi, đảnh lễ Thế Tôn, ngồi xuống một bên.
 
 Ngồi xuống một bên như vậy, Thế Tôn nói với các Tỷ-kheo ấy: "Này các
 thầy, đây là chỗ cùng cực của các nghề sinh sống, tức là đi xin ăn. Này
@@ -3246,7 +3246,7 @@ khởi niềm vui, hoan hỷ lớn: "Ta có khả năng hiểu được Pháp."
 
 "Này hiền giả Channa, tôi đã nghe điều này trực tiếp từ Thế Tôn, đã
 lãnh hội trực tiếp, khi Thế Tôn khuyên dạy Tỷ-kheo Ca-xa-na-gô-đa (Kaccānagotta):
-'Thế gian này, này Ma- ha Ca-chiên-diên (Kaccāna), phần lớn dựa vào hai cực đoan: có và không
+'Thế gian này, này Ma-ha Ca-chiên-diên (Kaccāna), phần lớn dựa vào hai cực đoan: có và không
 có. Nhưng, này Kaccāna, khi thấy như thật với chánh trí tuệ sự tập khởi
 của thế gian, thì "không có" đối với thế gian sẽ không còn. Khi thấy
 như thật với chánh trí tuệ sự đoạn diệt của thế gian, thì "có" đối với
@@ -3407,8 +3407,7 @@ thực chất. Vì có thực chất gì trong sắc?
 Này các thầy, ví như vào mùa thu, khi trời đổ mưa nặng hạt, một bọt
 nước sanh lên rồi tan biến ngay trên mặt nước. Có người mắt sáng nhìn
 thấy, quan sát, suy xét kỹ lưỡng bọt nước ấy; nó chỉ hiện ra là rỗng
-tuếch, trống không, không có thực chất. Cũng vậy, bất kỳ thọ nào — Tỷ-
-kheo nhìn thấy, quan sát, suy xét kỹ lưỡng thọ ấy; nó chỉ hiện ra là
+tuếch, trống không, không có thực chất. Cũng vậy, bất kỳ thọ nào — Tỷ-kheo nhìn thấy, quan sát, suy xét kỹ lưỡng thọ ấy; nó chỉ hiện ra là
 rỗng tuếch, trống không, không có thực chất. Vì có thực chất gì trong
 thọ?
 
@@ -3502,7 +3501,7 @@ Phạm hạnh được biết đến để chấm dứt khổ đau một cách c
 
 Này Tỷ-kheo, thuở xưa Ta đã từng là một vị vua Sát-đế-lỵ đã làm lễ quán
 đảnh. Khi ấy Ta có tám mươi bốn ngàn kinh thành, đứng đầu là kinh thành
-Câu-xá- bà-đề (Kusāvatī); có tám mươi bốn ngàn lầu các, đứng đầu là lầu các Pháp; có tám
+Câu-xá-bà-đề (Kusāvatī); có tám mươi bốn ngàn lầu các, đứng đầu là lầu các Pháp; có tám
 mươi bốn ngàn nhà nóc nhọn, đứng đầu là nhà nóc nhọn Đại Bố Trí; có tám
 mươi bốn ngàn chiếc sàng tọa, làm bằng ngà voi, bằng gỗ quý, bằng vàng,
 bằng bạc, trải nệm lông dài, nệm len trắng, nệm thêu hoa, có đệm bằng
@@ -3516,8 +3515,8 @@ vàng, đứng đầu là ngựa chúa Vân Mã vương (Valāhaka); có tám m�
 viên ngọc báu; có tám mươi bốn ngàn người nữ, đứng đầu là hoàng hậu
 Thiện Hiền phi (Subhaddā); có tám mươi bốn ngàn vị Sát-đế-lỵ theo hầu, đứng đầu là vị
 tướng quân báu; có tám mươi bốn ngàn con bò cái sữa, với dây cương lụa
-mịn và bình đựng bằng đồng; có tám mươi bốn ức tấm vải, gồm vải lanh
-mịn, vải lụa mịn, vải len mịn, vải bông mịn; có tám mươi bốn ngàn mâm
+mịn và bình đựng bằng đồng; có tám mươi bốn ngàn ức tấm vải, gồm vải lanh
+mịn, vải lụa mịn, vải len mịn, vải bông mịn; có tám mươi bốn ngàn phần
 cơm, sáng và chiều được dâng lên.
 
 Trong tám mươi bốn ngàn kinh thành ấy, này Tỷ-kheo, chỉ có một kinh
@@ -3533,10 +3532,10 @@ con ngựa mà Ta thực sự cưỡi, đó là ngựa chúa Valāhaka. Trong t�
 bốn ngàn chiếc xe ấy, chỉ có một chiếc xe mà Ta thực sự đi, đó là xe
 Vejayanta. Trong tám mươi bốn ngàn người nữ ấy, chỉ có một người nữ mà
 Ta thực sự được hầu hạ, dòng dõi Sát-đế-lỵ hoặc thị nữ. Trong tám mươi
-bốn ức tấm vải ấy, chỉ có một cặp vải mà Ta thực sự mặc, vải lanh mịn,
+ngàn ức tấm vải ấy, chỉ có một cặp vải mà Ta thực sự mặc, vải lanh mịn,
 hay vải lụa mịn, hay vải len mịn, hay vải bông mịn. Trong tám mươi bốn
-ngàn mâm cơm ấy, chỉ có một mâm cơm mà Ta thực sự ăn, với lượng cơm tối
-đa một lóng tay và món canh tương ứng.
+ngàn phần cơm ấy, chỉ có một phần cơm mà Ta thực sự ăn, với lượng cơm tối
+đa một bát và món canh tương ứng.
 
 Này Tỷ-kheo, như vậy tất cả các hành ấy đều đã qua, đã diệt, đã biến
 đổi. Các hành là vô thường như vậy, này Tỷ-kheo. Các hành là không bền
@@ -3633,10 +3632,10 @@ mình như vầy: 'Tâm này đã bị ô nhiễm từ lâu bởi tham, sân, si
 thầy, do sự ô nhiễm của tâm mà chúng sanh bị ô nhiễm; do sự thanh tịnh
 của tâm mà chúng sanh được thanh tịnh.
 
-Này các thầy, các thầy đã thấy con vật được gọi là 'con thú tranh vẽ'
-chưa?" "Đã thấy, bạch Thế Tôn." "Này các thầy, con thú tranh vẽ ấy cũng
-được vẽ ra bởi chính cái tâm. Nhưng tâm còn phức tạp, biến hóa hơn cả
-con thú tranh vẽ ấy. Vì vậy, này các thầy, cần phải thường xuyên xem
+Này các thầy, các thầy đã thấy bức tranh gọi là 'Hạnh' (Caraṇa) chưa?"
+"Đã thấy, bạch Thế Tôn." "Này các thầy, bức tranh gọi là 'Hạnh' ấy cũng
+do chính cái tâm vẽ ra. Nhưng tâm còn phức tạp, biến hóa hơn cả bức tranh
+gọi là 'Hạnh' ấy. Vì vậy, này các thầy, cần phải thường xuyên xem
 xét lại tâm của chính mình như vầy: 'Tâm này đã bị ô nhiễm từ lâu bởi
 tham, sân, si.' Này các thầy, do sự ô nhiễm của tâm mà chúng sanh bị ô
 nhiễm; do sự thanh tịnh của tâm mà chúng sanh được thanh tịnh.
@@ -3754,7 +3753,7 @@ cả đều hướng về nóc nhà, đổ dồn về nóc nhà, quy tụ về n
 được xem là phần tối cao nhất của các cây rui ấy; cũng vậy, tưởng vô
 thường được tu tập… nhổ bật hoàn toàn tất cả ngã mạn 'ta là.'
 
-Này các thầy, ví như trong các loại hương rễ, hương cây tagara được xem
+Này các thầy, ví như trong các loại hương rễ, hương cây kāḷānusāri được xem
 là tối cao nhất; cũng vậy, tưởng vô thường được tu tập… nhổ bật hoàn
 toàn tất cả ngã mạn 'ta là.'
 

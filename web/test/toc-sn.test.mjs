@@ -243,6 +243,39 @@ test('SN 12-21 content corrections stay in the built pages', async () => {
   assert.match(redirects, /\/kinh-19-15-bi-do-than-hong-okilinisuttam \/new\/sn\/.*\/kinh-19-15-nguoi-nu-kho-heo-okilinisuttam 301/);
 });
 
+test('SN 22 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const vnVol = catalog.collections.find((c) => c.id === 'vn').volumes.find((v) => v.id === 'sn');
+  const text = async (prefix, collection = vol) => {
+    const node = walk(collection).find((n) => n.title.startsWith(prefix));
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 22.53.'), /ai có chỗ dựa thì không giải thoát/);
+  assert.match(await text('Kinh 22.53.'), /ai không có chỗ dựa thì giải thoát/);
+  assert.match(await text('Kinh 22.60.'), /Ly-xa tử/);
+  assert.match(await text('Kinh 22.79.'), /vị có kiềm/);
+  assert.match(await text('Kinh 22.79.'), /vị không có kiềm/);
+  assert.match(await text('Kinh 22.80.'), /con bê nhỏ/);
+  assert.match(await text('Kinh 22.80.'), /từng một vị hay từng đôi, với vẻ rụt rè/);
+  assert.match(await text('Kinh 22.96.'), /tám mươi bốn ngàn ức tấm vải/);
+  assert.match(await text('Kinh 22.96.'), /tám mươi bốn ngàn phần/);
+  assert.match(await text('Kinh 22.96.'), /một bát/);
+  assert.match(await text('Kinh 22.100.'), /bức tranh gọi là/);
+  assert.match(await text('Kinh 22.100.'), /Caraṇa/);
+  assert.match(await text('Kinh 22.102.'), /kāḷānusāri/);
+  const vn1 = await text('I. Phẩm Nakulapità', vnVol);
+  assert.match(vn1, /dân chúng Bhagga/);
+  assert.doesNotMatch(vn1, /Bhayga|Tỷ- kheo/);
+  const vn96 = await text('IV. Phân Bò', vnVol);
+  assert.match(vn96, /84\.000 ức áo/);
+  assert.match(vn96, /84\.000 ức áo mặc/);
+});
+
 test('partial overlap is not reported as a fully labelled canonical range', () => {
   const catalog = { collections: [{ id: 'new', volumes: [{ id: 'sn', children: [
     { title: 'Kinh 1.2. Hai', route: 'new/sn/a', path: 'a' },
