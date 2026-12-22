@@ -849,11 +849,11 @@ biết như vậy, thấy như vậy thì các kiết sử được nhổ tận 
 
 #super[1] "Bạch Thế Tôn, biết như thế nào, thấy như thế nào thì các
 lậu hoặc được đoạn trừ?" — như trên đã nói (theo cách thức của kinh
-"Đoạn Trừ Vô Minh") — thay "vô minh được đoạn trừ, minh sanh khởi"
-bằng "các lậu hoặc được đoạn trừ": biết, thấy mắt, các sắc, nhãn thức,
-nhãn xúc và cảm thọ sanh từ nhãn xúc là vô thường; tai… mũi… lưỡi…
-thân… ý, các pháp, ý thức, ý xúc và cảm thọ sanh từ ý xúc là vô
-thường — như vậy thì các lậu hoặc được đoạn trừ.
+"Đoạn Trừ Kiết Sử") — thay "các kiết sử" bằng "các lậu hoặc": biết,
+thấy mắt, các sắc, nhãn thức, nhãn xúc và cảm thọ sanh từ nhãn xúc là
+vô thường; tai… mũi… lưỡi… thân… ý, các pháp, ý thức, ý xúc và cảm
+thọ sanh từ ý xúc là vô thường — như vậy thì các lậu hoặc được đoạn
+trừ.
 
 ==== Kinh 35.57. Nhổ Tận Gốc Lậu Hoặc (Āsavasamugghātasuttaṃ)
 
@@ -867,8 +867,9 @@ nhổ tận gốc.
 
 #super[1] "Bạch Thế Tôn, biết như thế nào, thấy như thế nào thì các
 tùy miên được đoạn trừ?" — như trên đã nói (theo cách thức của kinh
-"Đoạn Trừ Vô Minh") — thay "vô minh" bằng "các tùy miên": biết, thấy
-mắt và các pháp còn lại là vô thường thì các tùy miên được đoạn trừ.
+"Đoạn Trừ Kiết Sử") — thay "các kiết sử" bằng "các tùy miên": biết,
+thấy mắt và các pháp còn lại là vô thường thì các tùy miên được đoạn
+trừ.
 
 ==== Kinh 35.59. Nhổ Tận Gốc Tùy Miên (Anusayasamugghātasuttaṃ)
 
@@ -4860,19 +4861,47 @@ phố của A-tu-la' — thì tự thấy mình vẫn còn bị trói bởi năm
 buộc, và mất đi năm dục công đức của chư thiên. Này các thầy, trói
 buộc của Vepacitti vi tế như vậy. Nhưng trói buộc của Ác ma còn vi tế
 hơn thế nữa. Này các thầy, ai còn tưởng tượng (còn chấp) thì bị Ác ma
-trói buộc; ai không còn tưởng tượng thì đã thoát khỏi Ác ma. 'Ta là',
-này các thầy, đó là một sự tưởng tượng; 'ta là cái này', đó là một sự
-tưởng tượng; 'ta sẽ là', 'ta sẽ không là', 'ta sẽ có sắc', 'ta sẽ
-không có sắc', 'ta sẽ có tưởng', 'ta sẽ không có tưởng', 'ta sẽ chẳng
-có tưởng chẳng không có tưởng' — tất cả đều là sự tưởng tượng. Sự
-tưởng tượng, này các thầy, là bệnh, là ung nhọt, là mũi tên nhọn. Vì
-vậy, này các thầy, các thầy cần tu học: 'Ta sẽ sống với tâm không còn
-tưởng tượng.' Cũng vậy, tất cả những ý niệm 'ta là', 'ta là cái này'…
-cho đến 'ta sẽ chẳng có tưởng chẳng không có tưởng', đều là sự dao
-động, là sự rung động, là sự lan tràn (hý luận), đều là bệnh, là ung
-nhọt, là mũi tên nhọn, đều là ngã mạn. Vì vậy, các thầy cần tu học: 'Ta
-sẽ sống với tâm không dao động, không rung động, không lan tràn, đã
-đoạn trừ ngã mạn.' Các thầy cần tu học như vậy."
+trói buộc; ai không còn tưởng tượng thì đã thoát khỏi Ác ma.
+
+'Ta là', này các thầy, đó là một sự tưởng tượng; 'ta là cái này', đó
+là một sự tưởng tượng; 'ta sẽ là', 'ta sẽ không là', 'ta sẽ có sắc',
+'ta sẽ không có sắc', 'ta sẽ có tưởng', 'ta sẽ không có tưởng', 'ta sẽ
+chẳng có tưởng chẳng không có tưởng' — tất cả đều là sự tưởng tượng.
+Sự tưởng tượng, này các thầy, là bệnh, là ung nhọt, là mũi tên nhọn.
+Vì vậy, này các thầy, các thầy cần tu học: 'Ta sẽ sống với tâm không
+còn tưởng tượng.' Các thầy cần tu học như vậy.
+
+'Ta là', này các thầy, đó là sự dao động; 'ta là cái này', đó là sự
+dao động; 'ta sẽ là', 'ta sẽ không là', 'ta sẽ có sắc', 'ta sẽ không
+có sắc', 'ta sẽ có tưởng', 'ta sẽ không có tưởng', 'ta sẽ chẳng có
+tưởng chẳng không có tưởng' — tất cả đều là sự dao động. Sự dao động,
+này các thầy, là bệnh, là ung nhọt, là mũi tên nhọn. Vì vậy, này các
+thầy, các thầy cần tu học: 'Ta sẽ sống với tâm không dao động.' Các
+thầy cần tu học như vậy.
+
+'Ta là', này các thầy, đó là sự rung động; 'ta là cái này', đó là sự
+rung động; 'ta sẽ là', 'ta sẽ không là', 'ta sẽ có sắc', 'ta sẽ không
+có sắc', 'ta sẽ có tưởng', 'ta sẽ không có tưởng', 'ta sẽ chẳng có
+tưởng chẳng không có tưởng' — tất cả đều là sự rung động. Sự rung
+động, này các thầy, là bệnh, là ung nhọt, là mũi tên nhọn. Vì vậy,
+này các thầy, các thầy cần tu học: 'Ta sẽ sống với tâm không rung
+động.' Các thầy cần tu học như vậy.
+
+'Ta là', này các thầy, đó là sự hý luận; 'ta là cái này', đó là sự hý
+luận; 'ta sẽ là', 'ta sẽ không là', 'ta sẽ có sắc', 'ta sẽ không có
+sắc', 'ta sẽ có tưởng', 'ta sẽ không có tưởng', 'ta sẽ chẳng có tưởng
+chẳng không có tưởng' — tất cả đều là sự hý luận. Sự hý luận, này các
+thầy, là bệnh, là ung nhọt, là mũi tên nhọn. Vì vậy, này các thầy,
+các thầy cần tu học: 'Ta sẽ sống với tâm không hý luận.' Các thầy cần
+tu học như vậy.
+
+'Ta là', này các thầy, đó là ngã mạn; 'ta là cái này', đó là ngã mạn;
+'ta sẽ là', 'ta sẽ không là', 'ta sẽ có sắc', 'ta sẽ không có sắc',
+'ta sẽ có tưởng', 'ta sẽ không có tưởng', 'ta sẽ chẳng có tưởng chẳng
+không có tưởng' — tất cả đều là ngã mạn. Ngã mạn, này các thầy, là
+bệnh, là ung nhọt, là mũi tên nhọn. Vì vậy, này các thầy, các thầy
+cần tu học: 'Ta sẽ sống với tâm đã đoạn trừ ngã mạn.' Các thầy cần tu
+học như vậy."
 
 #strong[Phẩm Rắn Độc, thứ mười chín.]
 
@@ -6959,12 +6988,19 @@ người ấy từ trước đã bị chiếm giữ, đã bị đặt sai lầm,
 'Mong những chúng sanh này bị giết, hay bị trói, hay bị đoạn diệt, hay
 bị hủy hoại, hay mong chúng đừng có mặt.' Khi người ấy cố gắng dốc
 sức, bị người khác giết chết, đánh gục, thì sau khi thân hoại mạng
-chung, người ấy sanh vào địa ngục gọi là địa ngục Bại trận. Nếu người
-ấy có tà kiến như vầy: 'Người chiến binh nào… sanh làm bạn với chư
-thiên Bại trận' — đó là tà kiến của người ấy. Này thôn trưởng, Ta nói
-rằng người có tà kiến sẽ đi đến một trong hai cảnh giới: địa ngục hay
-bàng sanh." Nghe vậy, thôn trưởng Yodhājīva khóc, rơi lệ, rồi cũng
-bạch tương tự như trên, xin quy y Tam bảo.
+chung, người ấy sanh vào địa ngục gọi là địa ngục Bại trận (parajito).
+Nếu người ấy có tà kiến như vầy: 'Người chiến binh nào… sanh làm bạn
+với chư thiên Bại trận' — đó là tà kiến của người ấy. Này thôn trưởng,
+Ta nói rằng người có tà kiến sẽ đi đến một trong hai cảnh giới: địa
+ngục hay bàng sanh." Nghe vậy, thôn trưởng Yodhājīva khóc, rơi lệ.
+"Chính vì điều ấy, thôn trưởng, mà Ta không thể có được câu trả lời:
+'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi.'" "Bạch Thế Tôn,
+con không khóc vì điều Thế Tôn đã nói với con; nhưng vì con đã bị các
+vị thầy cũ, các vị thầy của thầy cũ trong nghề chiến binh, từ lâu lừa
+dối, gạt gẫm, khiến mê muội bằng lời rằng: 'Người chiến binh nào… sanh
+làm bạn với chư thiên Bại trận.'" "Thật vi diệu, bạch Thế Tôn! … Con
+xin quy y Thế Tôn, quy y Pháp và chúng Tỷ-kheo; từ nay trở đi cho đến
+mạng chung, con trọn đời quy ngưỡng."
 
 ==== Kinh 42.4. Người Điều Voi (Hatthārohasuttaṃ)
 
@@ -6974,14 +7010,33 @@ cách thức như trên, và cuối cùng xin quy y Tam bảo.
 
 ==== Kinh 42.5. Người Điều Ngựa (Assārohasuttaṃ)
 
-#super[1] Thôn trưởng Assāroha (người điều ngựa) cũng đi đến chỗ Thế
-Tôn; bạch: "Bạch Thế Tôn, con đã được nghe các vị thầy cũ trong nghề
+#super[1] Thôn trưởng Assāroha (người điều ngựa) đi đến chỗ Thế Tôn;
+đến rồi, ngồi xuống một bên. Ngồi một bên, thôn trưởng Assāroha bạch
+Thế Tôn: "Bạch Thế Tôn, con đã được nghe các vị thầy cũ trong nghề
 điều ngựa nói như vầy: 'Người điều ngựa nào, ở nơi trận mạc, cố gắng
 dốc sức, bị người khác giết chết, đánh gục, thì sau khi thân hoại mạng
 chung, vị ấy sanh làm bạn với chư thiên Bại trận.' Ở đây, Thế Tôn nói
-gì?" Thế Tôn trả lời theo đúng cách thức như trên đối với thôn trưởng
-Yodhājīva. Nghe vậy, thôn trưởng Assāroha khóc, rơi lệ, rồi cũng bạch
-tương tự, xin quy y Tam bảo.
+gì?" "Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi. Đừng hỏi Ta
+điều ấy." Hỏi lần thứ hai, thứ ba cũng vậy. "Quả thật, thôn trưởng,
+Ta không thể có được câu trả lời ấy nữa. Vậy Ta sẽ trả lời. Này thôn
+trưởng, người điều ngựa nào ở nơi trận mạc, cố gắng dốc sức, thì tâm
+của người ấy từ trước đã bị chiếm giữ, đã bị đặt sai lầm, xấu ác rằng:
+'Mong những chúng sanh này bị giết, hay bị trói, hay bị đoạn diệt, hay
+bị hủy hoại, hay mong chúng đừng có mặt.' Khi người ấy cố gắng dốc
+sức, bị người khác giết chết, đánh gục, thì sau khi thân hoại mạng
+chung, người ấy sanh vào địa ngục gọi là địa ngục Bại trận (parajito).
+Nếu người ấy có tà kiến như vầy: 'Người điều ngựa nào… sanh làm bạn
+với chư thiên Bại trận' — đó là tà kiến của người ấy. Này thôn trưởng,
+Ta nói rằng người có tà kiến sẽ đi đến một trong hai cảnh giới: địa
+ngục hay bàng sanh." Nghe vậy, thôn trưởng Assāroha khóc, rơi lệ.
+"Chính vì điều ấy, thôn trưởng, mà Ta không thể có được câu trả lời:
+'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi.'" "Bạch Thế Tôn,
+con không khóc vì điều Thế Tôn đã nói với con; nhưng vì con đã bị các
+vị thầy cũ, các vị thầy của thầy cũ trong nghề điều ngựa, từ lâu lừa
+dối, gạt gẫm, khiến mê muội bằng lời rằng: 'Người điều ngựa nào… sanh
+làm bạn với chư thiên Bại trận.'" "Thật vi diệu, bạch Thế Tôn! … Con
+xin quy y Thế Tôn, quy y Pháp và chúng Tỷ-kheo; từ nay trở đi cho đến
+mạng chung, con trọn đời quy ngưỡng."
 
 ==== Kinh 42.6. A-si-ban-đa-ca-bu-đa (Asibandhakaputtasuttaṃ)
 
@@ -7619,9 +7674,9 @@ và con đường đưa đến bờ kia… về pháp vi tế và con đường 
 vi tế… về pháp cực khó thấy và con đường đưa đến pháp cực khó thấy…
 về pháp không suy tàn và con đường đưa đến pháp không suy tàn… về
 pháp thường tồn và con đường đưa đến pháp thường tồn… về pháp không
-tan hoại và con đường đưa đến pháp không tan hoại… về pháp không thể
-thấy được bằng dấu hiệu và con đường đưa đến pháp ấy… về pháp không
-còn hý luận và con đường đưa đến pháp ấy.
+tan hoại và con đường đưa đến pháp không tan hoại… về pháp không thấy
+được và con đường đưa đến pháp ấy… về pháp không còn hý luận và con
+đường đưa đến pháp ấy.
 
 "Này các thầy, Ta sẽ giảng cho các thầy về pháp an tịnh và con đường
 đưa đến pháp an tịnh… về pháp bất tử và con đường đưa đến pháp bất
@@ -7669,7 +7724,7 @@ như trên.)
 Pháp vô vi, chỗ đến cuối cùng, pháp vô lậu; \
 Chân lý, bờ kia, pháp vi tế, pháp cực khó thấy; \
 Pháp không suy tàn, pháp thường tồn, pháp không tan hoại; \
-Pháp không thấy được bằng dấu hiệu, pháp không còn hý luận.
+Pháp không thấy được, pháp không còn hý luận.
 
 Pháp bất tử, pháp vi diệu, pháp an lành, pháp an ổn; \
 Sự đoạn tận ái, pháp kỳ diệu, pháp lạ thường; \
@@ -7974,26 +8029,67 @@ lạ!"
 
 ==== Kinh 44.8. Ba-xa-gôt-ta (Vacchagottasuttaṃ)
 
-#super[1] Rồi du sĩ Vacchagotta đi đến chỗ Thế Tôn; hỏi những câu hỏi
-như trên — về thế gian và về Như Lai sau khi chết — và Thế Tôn cũng
-trả lời rằng những điều ấy không được xác định. "Nhưng vì nhân gì, vì duyên gì,
-thưa Tôn giả Cù-đàm (Gotama), mà khi các du sĩ ngoại đạo được hỏi, họ đều có
-câu trả lời xác định, còn Tôn giả Gotama lại không?" "Này Vaccha,
-các du sĩ ngoại đạo xem sắc là tự ngã, hoặc tự ngã có sắc, hoặc sắc ở
-trong tự ngã, hoặc tự ngã ở trong sắc. Xem thọ … tưởng … các hành …
-xem thức là tự ngã, hoặc tự ngã có thức, hoặc thức ở trong tự ngã,
-hoặc tự ngã ở trong thức. Do đó họ có câu trả lời xác định. Còn Như
-Lai, bậc A-la-hán, Chánh Đẳng Giác, không xem sắc là tự ngã, không
-xem tự ngã có sắc, không xem sắc ở trong tự ngã, không xem tự ngã ở
-trong sắc. Không xem thọ … tưởng … các hành … không xem thức là tự
-ngã, không xem tự ngã có thức, không xem thức ở trong tự ngã, không
-xem tự ngã ở trong thức. Do đó Như Lai không có câu trả lời xác
-định." Rồi du sĩ Vacchagotta đi đến Tôn giả Mục Kiền Liên (Mahāmoggallāna), hỏi cùng
-câu hỏi ấy, và Tôn giả Mahāmoggallāna cũng trả lời hoàn toàn giống
-như Thế Tôn đã trả lời. "Thật vi diệu, thưa Tôn giả Mục-kiền-liên (Moggallāna)! …
-Giờ đây con đã đến hỏi Sa-môn Gotama về ý nghĩa này. Sa-môn Gotama
-cũng đã trả lời cho con đúng bằng những câu chữ này, giống như Tôn
-giả Moggallāna vậy."
+#super[1] Rồi du sĩ Vacchagotta đi đến chỗ Thế Tôn; đến rồi, chào hỏi
+thân thiện với Thế Tôn. Sau khi chào hỏi thân thiện xong, ngồi xuống
+một bên. Ngồi một bên, du sĩ Vacchagotta bạch Thế Tôn:
+"Thưa Tôn giả Cù-đàm (Gotama), thế gian là thường còn chăng?" "Này
+Vaccha, điều ấy Ta không xác định: 'thế gian là thường còn.'" "Thế
+gian là vô thường chăng?" "Điều ấy Ta không xác định: 'thế gian là vô
+thường.'" "Thế gian là có giới hạn chăng?" "Điều ấy Ta không xác định:
+'thế gian là có giới hạn.'" "Thế gian là không có giới hạn chăng?"
+"Điều ấy Ta không xác định: 'thế gian là không có giới hạn.'" "Sinh
+mạng và thân thể là một chăng?" "Điều ấy Ta không xác định: 'sinh mạng
+và thân thể là một.'" "Sinh mạng và thân thể là khác chăng?" "Điều ấy
+Ta không xác định: 'sinh mạng và thân thể là khác.'" "Như Lai có tồn
+tại sau khi chết chăng?" "Điều ấy Ta không xác định: 'Như Lai có tồn
+tại sau khi chết.'" "Như Lai không tồn tại sau khi chết chăng?" "Điều
+ấy Ta không xác định: 'Như Lai không tồn tại sau khi chết.'" "Như Lai
+vừa tồn tại vừa không tồn tại sau khi chết chăng?" "Điều ấy Ta không
+xác định: 'Như Lai vừa tồn tại vừa không tồn tại sau khi chết.'" "Như
+Lai không tồn tại và không không tồn tại sau khi chết chăng?" "Này
+Vaccha, điều ấy Ta cũng không xác định: 'Như Lai không tồn tại và
+không không tồn tại sau khi chết.'"
+
+"Thưa Tôn giả Cù-đàm, do nhân gì, do duyên gì mà khi các du sĩ ngoại
+đạo được hỏi mười câu hỏi ấy, họ trả lời xác định — từ 'thế gian là
+thường còn' cho đến 'Như Lai không tồn tại và không không tồn tại sau
+khi chết'? Còn do nhân gì, do duyên gì mà khi Tôn giả Cù-đàm được hỏi
+mười câu hỏi ấy, Ngài lại không trả lời xác định như vậy — từ 'thế
+gian là thường còn' cho đến 'Như Lai không tồn tại và không không tồn
+tại sau khi chết'?" "Này Vaccha, các du sĩ ngoại đạo xem sắc là tự
+ngã, hoặc tự ngã có sắc, hoặc sắc ở trong tự ngã, hoặc tự ngã ở trong
+sắc. Xem thọ … tưởng … các hành … xem thức là tự ngã, hoặc tự ngã có
+thức, hoặc thức ở trong tự ngã, hoặc tự ngã ở trong thức. Do đó họ có
+câu trả lời xác định — từ 'thế gian là thường còn' cho đến 'Như Lai
+không tồn tại và không không tồn tại sau khi chết.' Còn Như Lai, bậc
+A-la-hán, Chánh Đẳng Giác, không xem sắc là tự ngã, không xem tự ngã
+có sắc, không xem sắc ở trong tự ngã, không xem tự ngã ở trong sắc.
+Không xem thọ … tưởng … các hành … không xem thức là tự ngã, không xem
+tự ngã có thức, không xem thức ở trong tự ngã, không xem tự ngã ở
+trong thức. Do đó Như Lai không trả lời xác định — từ 'thế gian là
+thường còn' cho đến 'Như Lai không tồn tại và không không tồn tại sau
+khi chết.'"
+
+Rồi du sĩ Vacchagotta từ chỗ ngồi đứng dậy, đi đến Tôn giả Mục Kiền
+Liên (Mahāmoggallāna); đến rồi, chào hỏi thân thiện với Tôn giả
+Mahāmoggallāna. Sau khi chào hỏi thân thiện xong, ngồi xuống một bên.
+Ngồi một bên, du sĩ Vacchagotta hỏi Tôn giả Mahāmoggallāna mười câu
+hỏi ấy — từ 'thế gian là thường còn' cho đến 'Như Lai không tồn tại
+và không không tồn tại sau khi chết.' Tôn giả Mahāmoggallāna trả lời:
+"Này Vaccha, điều ấy Thế Tôn không xác định: 'thế gian là thường còn'…
+cho đến… 'Như Lai không tồn tại và không không tồn tại sau khi chết.'"
+Rồi du sĩ Vacchagotta hỏi Tôn giả Mahāmoggallāna câu hỏi về nhân
+duyên ấy, và Tôn giả Mahāmoggallāna cũng trả lời hoàn toàn giống như
+Thế Tôn đã trả lời. "Thật vi diệu thay, thưa Tôn giả Mục-kiền-liên
+(Moggallāna)! Thật hy hữu thay, thưa Tôn giả Mục-kiền-liên! Vì rằng
+giữa Đạo sư và đệ tử, ý nghĩa với ý nghĩa, văn cú với văn cú tương
+hợp, hòa hợp, không mâu thuẫn, tức là tối thượng văn cú. Giờ đây con
+đã đến hỏi Sa-môn Gotama về ý nghĩa này. Sa-môn Gotama cũng đã trả lời
+cho con bằng những câu chữ này, đúng như Tôn giả Mục-kiền-liên vậy.
+Thật vi diệu thay, thưa Tôn giả Mục-kiền-liên! Thật hy hữu thay, thưa
+Tôn giả Mục-kiền-liên! Vì rằng giữa Đạo sư và đệ tử, ý nghĩa với ý
+nghĩa, văn cú với văn cú tương hợp, hòa hợp, không mâu thuẫn, tức là
+tối thượng văn cú."
 
 ==== Kinh 44.9. Giảng Đường Cu-đu-ha-la-sa-la (Kutūhalasālāsuttaṃ)
 

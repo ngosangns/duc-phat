@@ -523,3 +523,23 @@ Nghi vấn chưa sửa: SN 35.248 bản `new` gộp bốn mục cuối (`iñjita
 
 Kiểm thử sau lô (sau rebase): `task web` hoàn tất (prerender 10994 trang, 10986 URL sitemap, 10008 note routes); `cd web && npm test` đạt 116/116, gồm `web/test/sn40-pronouns.test.mjs` và `web/test/sn35-44-review.test.mjs`.
 
+### Lô SN 35–44: xử lý điểm mở và rà peyyāla
+
+Phạm vi: xử lý bốn điểm mở của lô trước và rà lại các nhóm peyyāla SN 35–44. Đối chiếu Pāli VRI/SC, Sujato và bản Minh Châu. Các sửa chắc chắn:
+
+| Vị trí | Nhánh | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|---|
+| SN 35.248 | new | Bốn mục cuối `iñjita`, `phandita`, `papañcita`, `mānagata` bị gộp thành một đoạn tóm tắt | [Pāli 35.248](https://suttacentral.net/sn35.248/pli/ms), [Sujato 35.248](https://suttacentral.net/sn35.248/en/sujato) | Dịch đủ bốn mục, mỗi mục có danh sách chín ý niệm, ba ví dụ bệnh/ung nhọt/mũi tên và câu tu học riêng. |
+| SN 42.5 | new | Tóm tắt theo 42.3, không nêu địa ngục `parajito` và thiếu lời giải thích của thôn trưởng | [Pāli 42.5](https://suttacentral.net/sn42.5/pli/ms), [Sujato 42.5](https://suttacentral.net/sn42.5/en/sujato) | Dịch đầy đủ câu hỏi, lời Thế Tôn từ chối, câu trả lời, địa ngục Bại trận (parajito), lời thôn trưởng và quy y. |
+| SN 42.3 | new | Phần kết tóm tắt mất lời giải thích "con không khóc vì điều Thế Tôn nói" và thiếu tên `parajito` | [Pāli 42.3](https://suttacentral.net/sn42.3/pli/ms), [Sujato 42.3](https://suttacentral.net/sn42.3/en/sujato) | Bổ sung lời giải thích, tên địa ngục Bại trận (parajito), và lời quy y. |
+| SN 35.56, 35.58 | new | Dẫn nhầm kinh mẫu "Đoạn Trừ Vô Minh" thay vì "Đoạn Trừ Kiết Sử" | [Pāli 35.56](https://suttacentral.net/sn35.56/pli/ms), [Pāli 35.58](https://suttacentral.net/sn35.58/pli/ms) | Sửa dẫn chiếu sang 35.54 và thay đúng từ khoá "các kiết sử". |
+| SN 44.8 | new | Tóm tắt mười câu hỏi và phần kết "ý nghĩa với ý nghĩa..." | [Pāli 44.8](https://suttacentral.net/sn44.8/pli/ms), [Sujato 44.8](https://suttacentral.net/sn44.8/en/sujato) | Dịch đủ mười câu hỏi một lần, nêu rõ các lần hỏi lại, và bổ sung lời tán thán tương hợp giữa Đạo sư và đệ tử. |
+| SN 43.14–43.43, 43.44 | new | `anidassana` bị thêm "bằng dấu hiệu" | [Pāli 43.22](https://suttacentral.net/sn43.22/pli/ms), [Pāli 43.44](https://suttacentral.net/sn43.44/pli/ms) | Sửa thành "pháp không thấy được" (2 chỗ). |
+| SN 35.17 | new | `ādīnava` dịch "tai hại" | [Pāli 35.17](https://suttacentral.net/sn35.17/pli/ms), [Sujato 35.17](https://suttacentral.net/sn35.17/en/sujato) | Giữ "tai hại": đây là lựa chọn dịch thuật hợp lệ, nhất quán với 35.18–35.24 và các kinh khác trong SN 35; "nguy hại" là phương án tương đương, không sửa hàng loạt. |
+
+Đã rà các nhóm peyyāla 35.33–42, 35.43–51, 35.53–62, 35.101–102, 35.138–139, 35.147–150, 35.168–170, 35.171–185, 35.186–227, 39.1–15 và 43.14–43.43. Các nhóm khớp Pāli về danh mục, số thứ tự và công thức; sửa hai dẫn chiếu 35.56/35.58 và `anidassana` 43.22/43.44. Các chỗ còn rút gọn bằng `…pe…` hoặc "cũng theo phương thức như trên" bám sát chính văn Pāli.
+
+Phần còn mở: chỉ còn lựa chọn dịch thuật "tai hại" cho `ādīnava` ở SN 35.17; không có lỗi nghĩa/người nói/chủ thể/số/chính tả đã xác nhận trong các nhóm peyyāla đã rà.
+
+Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới bổ sung trong `web/test/sn35-44-review.test.mjs` kiểm SN 35.17, 35.56, 35.58, 35.248, 42.3, 42.5, 43.14–43.43 và 44.8.
+

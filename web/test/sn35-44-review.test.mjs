@@ -30,6 +30,34 @@ test('SN 35.248: byābhaṅgi là cây đập lúa', () => {
   assert.doesNotMatch(s, /đòn gánh/u);
 });
 
+test('SN 35.248: bốn mục cuối được dịch đủ', () => {
+  const s = section('==== Kinh 35.248.', '#strong[Phẩm Rắn Độc');
+  const flat = s.replace(/\s+/g, ' ');
+  for (const term of ['sự tưởng tượng', 'sự dao động', 'sự rung động', 'sự hý luận', 'ngã mạn']) {
+    assert.ok(flat.includes(term), `missing ${term}`);
+  }
+  assert.match(flat, /Ta sẽ sống với tâm không dao động/u);
+  assert.match(flat, /Ta sẽ sống với tâm không rung động/u);
+  assert.match(flat, /Ta sẽ sống với tâm không hý luận/u);
+  assert.match(flat, /Ta sẽ sống với tâm đã đoạn trừ ngã mạn/u);
+  assert.doesNotMatch(flat, /Cũng vậy, tất cả những ý niệm/u);
+});
+
+test('SN 35.17: giữ lựa chọn dịch thuật tai hại cho ādīnava', () => {
+  const s = section('==== Kinh 35.17.', '==== Kinh 35.18.');
+  assert.match(s, /tai hại/u);
+  assert.doesNotMatch(s, /nguy hại/u);
+});
+
+test('SN 35.56, 35.58: dẫn đúng kinh Đoạn Trừ Kiết Sử', () => {
+  const s56 = section('==== Kinh 35.56.', '==== Kinh 35.57.');
+  const s58 = section('==== Kinh 35.58.', '==== Kinh 35.59.');
+  assert.match(s56, /Đoạn Trừ Kiết Sử/u);
+  assert.match(s58, /Đoạn Trừ Kiết Sử/u);
+  assert.doesNotMatch(s56, /Đoạn Trừ Vô Minh/u);
+  assert.doesNotMatch(s58, /Đoạn Trừ Vô Minh/u);
+});
+
 test('SN 36.15–18, 36.26: tuần tự đoạn diệt, lắng dịu, an tịnh', () => {
   const s15 = section('==== Kinh 36.15.', '==== Kinh 36.16.');
   const s16 = section('==== Kinh 36.16.', '==== Kinh 36.17.');
@@ -50,6 +78,20 @@ test('Sakka là Đế Thích; dòng họ là Sakya; không lặp Ni-kiền-tử'
   assert.match(text, /dòng họ Thích-ca \(Sakya\)/u);
   assert.doesNotMatch(text, /Ni-kiền-tử Ni-kiền-tử/u);
   assert.doesNotMatch(text, /Ma- ha/u);
+});
+
+test('SN 42.3: giữ lời giải thích và tên địa ngục parajito', () => {
+  const s = section('==== Kinh 42.3.', '==== Kinh 42.4.');
+  assert.match(s, /địa ngục Bại trận \(parajito\)/u);
+  assert.match(s, /con không khóc vì điều Thế Tôn đã nói với con/u);
+});
+
+test('SN 42.5: dịch đủ câu trả lời và nêu địa ngục parajito', () => {
+  const s = section('==== Kinh 42.5.', '==== Kinh 42.6.');
+  assert.match(s, /địa ngục Bại trận \(parajito\)/u);
+  assert.match(s, /tà kiến/u);
+  assert.match(s, /bàng sanh/u);
+  assert.doesNotMatch(s, /theo đúng cách thức như trên đối với thôn trưởng Yodhājīva/u);
 });
 
 test('SN 42.7: ẩn dụ ba bình nước', () => {
@@ -82,6 +124,14 @@ test('SN 43.13: nhóm kinh 43.14–43.43', () => {
   assert.match(text, /Nhóm kinh 43\.14–43\.43/u);
 });
 
+test('SN 43.14–43.43: anidassana là pháp không thấy được', () => {
+  const s = section('#strong[Nhóm kinh 43.14–43.43', '==== Kinh 43.44.');
+  const flat = s.replace(/\s+/g, ' ');
+  assert.match(flat, /pháp không thấy được/u);
+  assert.doesNotMatch(flat, /bằng dấu hiệu/u);
+  assert.doesNotMatch(text, /Pháp không thấy được bằng dấu hiệu/u);
+});
+
 test('SN 44.2, 44.9: bậc thượng nhân, tối thượng nhân', () => {
   const s2 = section('==== Kinh 44.2.', '==== Kinh 44.3.');
   const s9 = section('==== Kinh 44.9.', '==== Kinh 44.10.');
@@ -97,9 +147,21 @@ test('SN 44.6: Sāriputta là người hỏi', () => {
   assert.doesNotMatch(s, /còn cách giải thích nào khác nữa không, này hiền giả Sāriputta\?"/u);
 });
 
-test('SN 44.8: câu hỏi về thế gian và Như Lai', () => {
+test('SN 44.8: mười câu hỏi được dịch đủ', () => {
   const s = section('==== Kinh 44.8.', '==== Kinh 44.9.');
-  assert.match(s, /về thế gian và về Như Lai sau khi chết/u);
+  const flat = s.replace(/\s+/g, ' ');
+  assert.match(flat, /thế gian là thường còn/u);
+  assert.match(flat, /thế gian là vô thường/u);
+  assert.match(flat, /thế gian là có giới hạn/u);
+  assert.match(flat, /thế gian là không có giới hạn/u);
+  assert.match(flat, /sinh mạng và thân thể là một/u);
+  assert.match(flat, /sinh mạng và thân thể là khác/u);
+  assert.match(flat, /Như Lai có tồn tại sau khi chết/u);
+  assert.match(flat, /Như Lai không tồn tại sau khi chết/u);
+  assert.match(flat, /Như Lai vừa tồn tại vừa không tồn tại sau khi chết/u);
+  assert.match(flat, /Như Lai không tồn tại và không không tồn tại sau khi chết/u);
+  assert.match(flat, /ý nghĩa với ý nghĩa, văn cú với văn cú/u);
+  assert.doesNotMatch(flat, /hỏi cùng bốn câu hỏi/u);
 });
 
 test('SN 44.11: Sabhiya Kaccāna, không thêm Mahā', () => {
