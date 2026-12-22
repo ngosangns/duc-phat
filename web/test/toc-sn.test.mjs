@@ -364,3 +364,35 @@ test('SN 45-47 content corrections stay in the built pages', async () => {
   assert.match(redirects, /\/kinh-46-8-u-ba-va-na-upavanasuttam \/new\/sn\/.*\/kinh-46-8-uu-ba-ma-na-upavanasuttam 301/);
   assert.match(redirects, /\/kinh-47-48-ban-be-cung-cam-tho-mittasutt \/new\/sn\/.*\/kinh-47-48-ban-be-mittasuttam 301/);
 });
+
+test('SN 48-51 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 48.15.'), /bậc đi ngược dòng đến cõi Vô Phiền/);
+  assert.doesNotMatch(await text('Kinh 48.15.'), /luồng nước/);
+  assert.match(await text('Kinh 48.54.'), /bước tiến nào đưa đến giác ngộ/);
+  assert.doesNotMatch(await text('Kinh 48.54.'), /dấu chân nào đưa đến giác ngộ/);
+  assert.match(await text('Kinh 48.68.'), /cây san hô/);
+  assert.doesNotMatch(await text('Kinh 48.68.'), /cây cây/);
+  assert.match(await text('Kinh 51.26.'), /vị nhập Niết-bàn khi vừa chạm cõi cao/);
+  assert.doesNotMatch(await text('Kinh 51.26.'), /Sanh Bát-niết-bàn/);
+  assert.match(await text('Kinh 54.5.'), /vị nhập Niết-bàn khi vừa chạm cõi cao/);
+  assert.doesNotMatch(await text('Kinh 54.5.'), /Sanh Bát-niết-bàn/);
+  assert.match(await text('Kinh 56.11.'), /Câu-ly-nhã/);
+  assert.doesNotMatch(await text('Kinh 56.11.'), /Câu- ly-nhã/);
+  const vn48a = await readFile(new URL('../public/data/texts/vn/sn/48/ii.html', import.meta.url), 'utf8');
+  assert.match(vn48a, /Với sự toàn diện/);
+  assert.doesNotMatch(vn48a, /Với sự đoạn diệt/);
+  assert.doesNotMatch(vn48a, /Tổn hại/);
+  const vn48b = await readFile(new URL('../public/data/texts/vn/sn/48/iii.html', import.meta.url), 'utf8');
+  assert.doesNotMatch(vn48b, /Tổn hại/);
+});

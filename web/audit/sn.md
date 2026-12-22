@@ -452,3 +452,22 @@ Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL s
 Nghi vấn chưa sửa: SN 24.8 dùng lối nói số lượng theo kiểu Pāli ("mười bốn trăm ngàn", "sáu mươi trăm", "bốn mươi chín trăm"...) thay vì đọc gọn; SN 31.23–112, 32.13–52 và các nhóm `peyyāla` dùng tên loại cuối làm ví dụ đại diện (giữ theo quy ước rút gọn mục 4 của hướng dẫn); SN 24.5 bản `vn` ghi "bốn người gánh quan tài với người nằm trong là năm" còn bản `new` theo Sujato "bốn người khiêng cái giường mang xác đi".
 
 Kiểm thử sau lô: `task web` hoàn tất (prerender 10994 trang, 10986 URL sitemap, 10008 note routes); `cd web && npm test` đạt 92/92, gồm test mới cho nội dung SN 23–34 và redirect tiêu đề SN 23.3.
+
+### Lô rà nội dung SN 48–51 (Căn, Chánh cần, Lực, Thần túc)
+
+Phạm vi: đối chiếu SN 48 (80 đơn vị, gồm các phẩm trùng tụng), SN 49–50 (các nhóm peyyāla), và SN 51 (37 đơn vị) với Pāli, bản Anh Sujato và bản Minh Châu. Các sửa trong `kinh/ban-dich-doc-lap-tu-pali-goc/tuong-ung-bo-samyuttanikaya/mahavagga-dai-pham.typ` và bản `vn`:
+
+| Vị trí | Nhánh | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|---|
+| SN 48.15–17, 48.24, 48.66 | new | `uddhaṃsota` dịch "bậc có luồng nước ngược dòng", hiểu `sota` là dòng nước thay vì "đi ngược dòng" | [Pāli 48.15](https://suttacentral.net/sn48.15/pli/ms), [Sujato 48.15](https://suttacentral.net/sn48.15/en/sujato), [Pāli 48.24](https://suttacentral.net/sn48.24/pli/ms) | Sửa thành "bậc đi ngược dòng đến cõi Vô Phiền" (5 chỗ). |
+| SN 48.54 | new | `padāni bodhāya saṃvattanti` dịch "dấu chân nào đưa đến giác ngộ"; đây là các bước/pháp đưa đến giác ngộ, không phải dấu chân | [Pāli 48.54](https://suttacentral.net/sn48.54/pli/ms), [Sujato 48.54](https://suttacentral.net/sn48.54/en/sujato) | Sửa thành "bước tiến nào đưa đến giác ngộ" và "là bước tiến, đưa đến giác ngộ" (8 chỗ). |
+| SN 48.68 | new | Lặp từ "cây cây san hô" | Pāli/Sujato | Sửa thành "cây san hô". |
+| SN 51.26, 54.5 | new | `upahaccaparinibbāyī` dịch "Sanh Bát-niết-bàn" | [Pāli 51.26](https://suttacentral.net/sn51.26/pli/ms), [Sujato 51.26](https://suttacentral.net/sn51.26/en/sujato) | Sửa thành "vị nhập Niết-bàn khi vừa chạm cõi cao" (2 chỗ). |
+| SN 45–56 | new | Khoảng trắng thừa sau gạch nối: `Diệm-mâu- na`, `Mạt- la`, `Ly- xa`, `Câu- ly-nhã` | Pāli/name map | Chuẩn hóa thành `Diệm-mâu-na`, `Mạt-la`, `Ly-xa`, `Câu-ly-nhã` (11 chỗ). |
+| SN 48–56 `vn` | vn | "Tổn hại Bát-niết-bàn" dịch sai `upahacca`; "Với sự đoạn diệt" thay vì `samattā` "toàn diện"; các lỗi số hóa "hạ phầm", "Bát-niết-hàn", "Niết-hàn", "Tổn hại bát" | [Pāli 46.3](https://suttacentral.net/sn46.3/pli/ms), [Pāli 48.15](https://suttacentral.net/sn48.15/pli/ms), [VN 48](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Sửa "Tổn hại Bát-niết-bàn" → "Bát-niết-bàn khi vừa chạm cõi cao" (7 chỗ); "Với sự đoạn diệt" → "Với sự toàn diện"; sửa các lỗi số hóa. |
+
+Ghi chú SN 49–50 và 53: các phẩm là peyyāla; đối chiếu thứ tự phẩm, số kinh và công thức bốn chánh cần/năm lực/bốn thiền khớp Pāli. SN 51 có đủ 37 đơn vị; các nhóm 51.33–44, 51.45–54, 51.55–66, 51.67–76, 51.77–86 là peyyāla, không phát hiện lỗi số/người nói.
+
+Nghi vấn chưa sửa: SN 48.57 `sahako bhikkhu` giữ "Tỷ-kheo Sahaka" theo Pāli; SN 48.68 tên cây `Pāricchattaka` giữ "cây san hô" theo cách dịch hiện có; SN 51.10 kệ `tulamatulaṃ` có nhiều cách hiểu giữa các bản dịch, giữ nguyên; SN 54.14–16 bản `new` tóm tắt các kinh lặp của Pāli.
+
+Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 48–51, SN 54.5 và các trang `vn` liên quan.

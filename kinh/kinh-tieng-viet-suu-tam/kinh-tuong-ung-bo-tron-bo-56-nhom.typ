@@ -43563,31 +43563,31 @@ tu tập khinh an giác chi; trong khi ấy, nhờ tu tập, khinh an giác chi 
 #super[15] Nếu ngay trong hiện tại, lập tức không thành tựu được chánh trí; nếu
   khi lâm chung, không thành tựu được chánh trí; nếu sau khi đoạn tận
   năm hạ phần kiết sử, không chứng được Trung gian bát Niết-bàn, thời
-  sau khi đoạn tận năm hạ phần kiết sử, chứng được Tổn hại (upahacca)
-  Bát-niết-bàn.
+  sau khi đoạn tận năm hạ phần kiết sử, chứng được Bát-niết-bàn khi vừa
+  chạm cõi cao (upahacca).
 
 #super[16] Nếu ngay trong hiện tại, lập tức không chứng được chánh trí; nếu khi
   lâm chung, không chứng được chánh
 
 trí; nếu sau khi đoạn tận năm hạ phần kiết sử, không chứng được Trung
 gian Bát-niết-bàn; nếu sau khi đoạn tận năm hạ phần kiết sử, không chứng
-được Tổn hại Bát-niết-bàn, thời sau khi đoạn tận năm hạ phầm kiết sử,
+được Bát-niết-bàn khi vừa chạm cõi cao, thời sau khi đoạn tận năm hạ phần kiết sử,
 chứng được Vô hành Bát-niết-bàn (asankhàraparinibbàyii)
 
 #super[17] Nếu ngay trong hiện tại, lập tức không thành tựu chánh trí; nếu khi
   lâm chung, không chứng được chánh trí; nếu sau khi đoạn tận năm hạ
   phần kiết sử, không chứng được Trung gian Bát-niết-bàn; nếu sau khi
-  đoạn diệt được năm hạ phần kiết sử, không chứng được Tổn hại
-  Bát-niết-bàn; nếu sau khi đoạn tận năm hạ phần kiết sử, không chứng
-  được Vô hành Bát-niết-hàn; thời
+  đoạn diệt được năm hạ phần kiết sử, không chứng được Bát-niết-bàn khi
+  vừa chạm cõi cao; nếu sau khi đoạn tận năm hạ phần kiết sử, không chứng
+  được Vô hành Bát-niết-bàn; thời
 
 sau khi đoạn tận năm hạ phần kiết sử, chứng được Hữu hành Bát-niết-bàn.
 
 #super[18] Nếu ngay trong hiện tại, lập tức không thành tựu chánh trí; nếu khi
   lâm chung, không chứng được chánh trí; nếu sau khi đoạn tận năm hạ
   phần kiết sử, không chứng được Trung gian Bát-niết-bàn; nếu sau khi
-  đoạn diệt năm hạ phần kiết sử, không chứng được Tổn hại bát
-  Bát-niết-bàn; nếu sau khi đoạn tận năm hạ phần kiết sử, không chứng
+  đoạn diệt năm hạ phần kiết sử, không chứng được Bát-niết-bàn khi vừa
+  chạm cõi cao; nếu sau khi đoạn tận năm hạ phần kiết sử, không chứng
   được Vô hành Bát-niết-bàn; nếu sau khi đoạn tận năm hạ phần kiết sử,
   không chứng được Hữu hành Bát-niết-bàn; thời sau khi đoạn tận năm hạ
   phần kiết sử, vị ấy là bậc thượng lưu (uddhamsoto), đạt được Sắc cứu
@@ -48176,9 +48176,9 @@ V. Rộng Thuyết(1) (S.v,201)
 #super[2] -- Này các Tỷ-kheo, có năm căn này. Thế nào là năm? Tín căn… tuệ căn.
   Những pháp này, này các Tỷ-kheo, là năm căn.
 
-#super[3] Với sự đoạn diệt, này các Tỷ-kheo, với sự viên mãn năm căn này, là bậc
+#super[3] Với sự toàn diện, này các Tỷ-kheo, với sự viên mãn năm căn này, là bậc
   A-la-hán. Yếu nhẹ hơn là bậc Trung gian Bát-niết-bàn. Yếu nhẹ hơn là
-  bậc Tổn hại Bát-niết-bàn (Upahacca parinibhàvii). Yếu nhẹ hơn là bậc
+  bậc Bát-niết-bàn khi vừa chạm cõi cao (Upahacca parinibhàvii). Yếu nhẹ hơn là bậc
   Vô
 
 hành Niết-bàn. Yếu nhẹ hơn là bậc Hữu hành Niết-bàn. Yếu nhẹ hơn là bậc
@@ -48317,7 +48317,7 @@ IV. Nhứt Thắng Trí, hay Nhứt Chủng Tử (Tạp 26. 12, Ðại 1,183)
 #super[3] Với sự toàn diện, này các Tỷ-kheo, với sự viên mãn năm căn này là bậc
   A-la-hán. Yếu nhẹ hơn là bậc Trung gian
 
-Bát-niết-bàn. Yếu nhẹ hơn là bậc Tổn hại Bát-niết-bàn. Yếu nhẹ hơn là
+Bát-niết-bàn. Yếu nhẹ hơn là bậc Bát-niết-bàn khi vừa chạm cõi cao. Yếu nhẹ hơn là
 bậc Vô hành Niết-bàn. Yếu nhẹ hơn là bậc Hữu hành Niết-bàn. Yếu nhẹ hơn
 là bậc Thượng lưu đạt tới Sắc cứu cánh thiên. Yếu nhẹ hơn là bậc Nhất
 lai. Yếu nhẹ hơn là bậc Nhứt chủng. Yếu nhẹ hơn là bậc gia gia
@@ -50852,8 +50852,8 @@ câu hữu với dục định tinh cần hành… tinh tấn định… tâm đ
 
 không lập tức thành tựu chánh trí, thời khi mạng chung, thành tựu chánh
 trí; nếu khi mạng chung, không thành tựu chánh trí, thì sau khi diệt năm
-hạ phần kiết sử, được Trung gian Bát-niết-bàn, được Tổn hại
-Bát-niết-bàn, được Vô hành Niết-hàn, được Hữu hành Niết-bàn, được chứng
+hạ phần kiết sử, được Trung gian Bát-niết-bàn, được Bát-niết-bàn khi
+vừa chạm cõi cao, được Vô hành Niết-bàn, được Hữu hành Niết-bàn, được chứng
 thượng lưu, sanh Cứu cánh thiên.
 
 27.VII. Ananda (1) (S.v,285)
@@ -53454,7 +53454,7 @@ quỷ, không có đi đến cõi dữ, ác thú, đọa xứ.
   Phật: "Ðây là Như Lai, bậc A-la-hán… Phật, Thế Tôn"… đối với Pháp, đối
   với chúng Tăng, có trí tuệ hoan hỷ, có trí tuệ tốc hành, thành tựu
   giải thoát. Vị này sau khi đoạn diệt năm hạ phần kiết sử, chứng được
-  Trung gian Bát-niết-bàn, chứng được Tổn hại Bát-niết-bàn, chứng được
+  Trung gian Bát-niết-bàn, chứng được Bát-niết-bàn khi vừa chạm cõi cao, chứng được
   Vô hành Niết-bàn, chứng được Hữu hành Niết-bàn, chứng được Thượng lưu,
   sanh ở Sắc cứu cánh
 

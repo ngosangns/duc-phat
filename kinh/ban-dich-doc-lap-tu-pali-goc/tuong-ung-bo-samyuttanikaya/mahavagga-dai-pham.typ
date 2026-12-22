@@ -1054,7 +1054,7 @@ về Niết-bàn, nghiêng về Niết-bàn."
 
 #strong[Nhóm kinh 45.92–95 — Bốn Sông Chảy Về Hướng Đông (Dutiyādipācīnaninnasuttacatukkaṃ)]
 
-#super[1] "Này các thầy, ví như sông Diệm-mâu- na (Yamunā)… sông A-trí-la-phạt-để (Aciravatī)… sông
+#super[1] "Này các thầy, ví như sông Diệm-mâu-na (Yamunā)… sông A-trí-la-phạt-để (Aciravatī)… sông
 Sa-la-bu (Sarabhū)… sông Ma-hi (Mahī) chảy về hướng đông, xuôi về hướng đông, nghiêng về
 hướng đông; cũng vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo, làm
 cho Bát Thánh đạo sung mãn, thì hướng về Niết-bàn, xuôi về Niết-bàn,
@@ -1064,7 +1064,7 @@ kinh về sông Gaṅgā."
 ==== Kinh 45.96. Tất Cả Sông Chảy Về Hướng Đông (Chaṭṭhapācīnaninnasuttaṃ)
 
 #super[1] "Này các thầy, ví như những con sông lớn nào — tức là sông
-Hằng (Gaṅgā), sông Diệm-mâu- na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông Sa-la-bu (Sarabhū), sông Ma-hi (Mahī) — tất cả
+Hằng (Gaṅgā), sông Diệm-mâu-na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông Sa-la-bu (Sarabhū), sông Ma-hi (Mahī) — tất cả
 đều chảy về hướng đông, xuôi về hướng đông, nghiêng về hướng đông;
 cũng vậy, này các thầy, Tỷ-kheo tu tập Bát Thánh đạo, làm cho Bát
 Thánh đạo sung mãn, thì hướng về Niết-bàn, xuôi về Niết-bàn, nghiêng
@@ -1092,7 +1092,7 @@ nghiêng về Niết-bàn."
 
 #strong[Nhóm kinh 45.98–102 — Các Sông Chảy Về Hướng Biển (Dutiyādisamuddaninnasuttapañcakaṃ)]
 
-#super[1] "Này các thầy, ví như sông Diệm-mâu- na (Yamunā)… sông A-trí-la-phạt-để (Aciravatī)… sông
+#super[1] "Này các thầy, ví như sông Diệm-mâu-na (Yamunā)… sông A-trí-la-phạt-để (Aciravatī)… sông
 Sa-la-bu (Sarabhū)… sông Ma-hi (Mahī), và những con sông lớn nào — tức là sông Gaṅgā,
 sông Yamunā, sông Aciravatī, sông Sarabhū, sông Mahī — tất cả đều
 chảy về hướng biển, xuôi về hướng biển, nghiêng về hướng biển; cũng
@@ -5596,8 +5596,7 @@ căn — này các thầy, đó là năm căn. Do năm căn này được đầy
 mãn mà thành bậc nhập Niết-bàn ở khoảng giữa; kém hơn mức đó thì thành
 bậc nhập Niết-bàn khi vừa chạm cõi cao; kém hơn nữa thì thành bậc nhập
 Niết-bàn không cần dụng công; kém hơn nữa thì thành bậc nhập Niết-bàn
-cần có dụng công; kém hơn nữa thì thành bậc có luồng nước ngược dòng
-đi đến cõi Vô Phiền; kém hơn nữa thì thành bậc Nhất lai; kém hơn nữa
+cần có dụng công; kém hơn nữa thì thành bậc đi ngược dòng đến cõi Vô Phiền; kém hơn nữa thì thành bậc Nhất lai; kém hơn nữa
 thì thành bậc Dự lưu; kém hơn nữa thì thành người tùy pháp hành; kém
 hơn nữa thì thành người tùy tín hành."
 
@@ -5608,8 +5607,7 @@ căn — này các thầy, đó là năm căn. Do năm căn này được đầy
 mãn mà thành bậc nhập Niết-bàn ở khoảng giữa; kém hơn mức đó thì thành
 bậc nhập Niết-bàn khi vừa chạm cõi cao; kém hơn nữa thì thành bậc nhập
 Niết-bàn không cần dụng công; kém hơn nữa thì thành bậc nhập Niết-bàn
-cần có dụng công; kém hơn nữa thì thành bậc có luồng nước ngược dòng
-đi đến cõi Vô Phiền; kém hơn nữa thì thành bậc Nhất lai; kém hơn nữa
+cần có dụng công; kém hơn nữa thì thành bậc đi ngược dòng đến cõi Vô Phiền; kém hơn nữa thì thành bậc Nhất lai; kém hơn nữa
 thì thành bậc Dự lưu; kém hơn nữa thì thành người tùy pháp hành; kém
 hơn nữa thì thành người tùy tín hành. Như vậy, này các thầy, có sự sai
 biệt về căn nên có sự sai biệt về quả; có sự sai biệt về quả nên có
@@ -5622,8 +5620,7 @@ căn — này các thầy, đó là năm căn. Do năm căn này được đầy
 mãn mà thành bậc nhập Niết-bàn ở khoảng giữa; kém hơn mức đó thì thành
 bậc nhập Niết-bàn khi vừa chạm cõi cao; kém hơn nữa thì thành bậc nhập
 Niết-bàn không cần dụng công; kém hơn nữa thì thành bậc nhập Niết-bàn
-cần có dụng công; kém hơn nữa thì thành bậc có luồng nước ngược dòng
-đi đến cõi Vô Phiền; kém hơn nữa thì thành bậc Nhất lai; kém hơn nữa
+cần có dụng công; kém hơn nữa thì thành bậc đi ngược dòng đến cõi Vô Phiền; kém hơn nữa thì thành bậc Nhất lai; kém hơn nữa
 thì thành bậc Dự lưu; kém hơn nữa thì thành người tùy pháp hành; kém
 hơn nữa thì thành người tùy tín hành. Như vậy, này các thầy, ai làm
 đầy đủ thì đạt đầy đủ, ai làm một phần thì đạt một phần. Ta nói rằng
@@ -5707,7 +5704,7 @@ mãn mà thành bậc A-la-hán; kém hơn mức đó thì thành bậc nhập N
 ở khoảng giữa; kém hơn nữa thì thành bậc nhập Niết-bàn khi vừa chạm
 cõi cao; kém hơn nữa thì thành bậc nhập Niết-bàn không cần dụng công;
 kém hơn nữa thì thành bậc nhập Niết-bàn cần có dụng công; kém hơn nữa
-thì thành bậc có luồng nước ngược dòng đi đến cõi Vô Phiền; kém hơn
+thì thành bậc đi ngược dòng đến cõi Vô Phiền; kém hơn
 nữa thì thành bậc Nhất lai; kém hơn nữa thì thành bậc Nhất chủng; kém
 hơn nữa thì thành bậc chỉ còn tái sanh giữa các gia tộc; kém hơn nữa
 thì thành bậc chỉ còn tối đa bảy lần tái sanh; kém hơn nữa thì thành
@@ -5778,8 +5775,7 @@ của nhãn căn, không biết con đường đưa đến sự đoạn diệt c
 không biết nhĩ căn… không biết tỷ căn… không biết thiệt căn… không
 biết thân căn… không biết ý căn, không biết sự tập khởi của ý căn,
 không biết sự đoạn diệt của ý căn, không biết con đường đưa đến sự
-đoạn diệt của ý căn — này các thầy, Ta không xem những Sa-môn, Bà-la-
-môn ấy là Sa-môn giữa các Sa-môn, hay là Bà-la-môn giữa các Bà-la-môn;
+đoạn diệt của ý căn — này các thầy, Ta không xem những Sa-môn, Bà-la-môn ấy là Sa-môn giữa các Sa-môn, hay là Bà-la-môn giữa các Bà-la-môn;
 và những Tôn giả ấy cũng không phải là những người ngay trong hiện tại
 tự mình chứng ngộ và an trú mục đích của Sa-môn hạnh hay mục đích của
 Phạm hạnh. Còn những Sa-môn hay Bà-la-môn nào biết nhãn căn, biết sự
@@ -5832,8 +5828,7 @@ trí."
 #super[1] "Này các thầy, có năm căn này. Thế nào là năm? Lạc căn, khổ
 căn, hỷ căn, ưu căn, xả căn. Này các thầy, những Sa-môn hay Bà-la-môn
 nào không biết như thật sự tập khởi, sự đoạn diệt, vị ngọt, sự nguy
-hại và sự xuất ly của năm căn này, Ta không xem những Sa-môn, Bà-la-
-môn ấy là Sa-môn giữa các Sa-môn, hay là Bà-la-môn giữa các Bà-la-môn;
+hại và sự xuất ly của năm căn này, Ta không xem những Sa-môn, Bà-la-môn ấy là Sa-môn giữa các Sa-môn, hay là Bà-la-môn giữa các Bà-la-môn;
 và những Tôn giả ấy cũng không phải là những người ngay trong hiện tại
 tự mình chứng ngộ và an trú mục đích của Sa-môn hạnh hay mục đích của
 Phạm hạnh. Còn những Sa-môn hay Bà-la-môn nào biết như thật sự tập
@@ -6357,7 +6352,7 @@ ngộ."
 ==== Kinh 48.52. Ma-li-ca (Mallikasuttaṃ)
 
 #super[1] Tôi nghe như vầy: một thời, Thế Tôn trú giữa dân chúng
-Mạt- la (Malla), tại thị trấn của dân Malla tên là U-lu-vê-la-ca-ba (Uruvelakappa). Tại đó, Thế
+Mạt-la (Malla), tại thị trấn của dân Malla tên là U-lu-vê-la-ca-ba (Uruvelakappa). Tại đó, Thế
 Tôn gọi các Tỷ-kheo: "Này các thầy, chừng nào trí tuệ bậc Thánh chưa
 sanh khởi ở vị Thánh đệ tử, thì chừng đó bốn căn còn chưa được thiết
 lập, chưa được an trú. Nhưng từ khi trí tuệ bậc Thánh đã sanh khởi ở
@@ -6434,17 +6429,17 @@ một phương thức trình bày mà nhờ đó, vị Tỷ-kheo vô học, đan
 #super[1] "Này các thầy, ví như bất cứ dấu chân nào của các loài thú
 sống trong rừng, tất cả đều gồm trong dấu chân voi, và dấu chân voi
 được xem là lớn nhất trong các dấu chân ấy, vì kích thước to lớn của
-nó; cũng vậy, này các thầy, bất cứ dấu chân nào đưa đến giác ngộ, tuệ
+nó; cũng vậy, này các thầy, bất cứ bước tiến nào đưa đến giác ngộ, tuệ
 căn được xem là tối thắng trong chúng, hướng đến giác ngộ.
 
-Này các thầy, những dấu chân nào đưa đến giác ngộ? Tín căn, này các
-thầy, là dấu chân, đưa đến giác ngộ; tinh tấn căn là dấu chân, đưa
-đến giác ngộ; niệm căn là dấu chân, đưa đến giác ngộ; định căn là dấu
-chân, đưa đến giác ngộ; tuệ căn là dấu chân, đưa đến giác ngộ. Này
+Này các thầy, những bước tiến nào đưa đến giác ngộ? Tín căn, này các
+thầy, là bước tiến, đưa đến giác ngộ; tinh tấn căn là bước tiến, đưa
+đến giác ngộ; niệm căn là bước tiến, đưa đến giác ngộ; định căn là bước
+tiến, đưa đến giác ngộ; tuệ căn là bước tiến, đưa đến giác ngộ. Này
 các thầy, ví như bất cứ dấu chân nào của các loài thú sống trong rừng,
 tất cả đều gồm trong dấu chân voi, và dấu chân voi được xem là lớn
 nhất trong các dấu chân ấy, vì kích thước to lớn của nó; cũng vậy,
-này các thầy, bất cứ dấu chân nào đưa đến giác ngộ, tuệ căn được xem
+này các thầy, bất cứ bước tiến nào đưa đến giác ngộ, tuệ căn được xem
 là tối thắng trong chúng, hướng đến giác ngộ."
 
 ==== Kinh 48.55. Hương Lõi Cây (Sārasuttaṃ)
@@ -6627,8 +6622,8 @@ chánh trí vào lúc chết; nếu không đạt được chánh trí ngay tron
 này cũng không đạt được vào lúc chết, thì do sự đoạn tận năm hạ phần
 kiết sử, trở thành bậc nhập Niết-bàn ở khoảng giữa, hoặc bậc nhập
 Niết-bàn khi vừa chạm cõi cao, hoặc bậc nhập Niết-bàn không cần dụng
-công, hoặc bậc nhập Niết-bàn cần có dụng công, hoặc bậc có luồng nước
-ngược dòng đi đến cõi Vô Phiền. Này các thầy, do năm căn này được tu
+công, hoặc bậc nhập Niết-bàn cần có dụng công, hoặc bậc đi ngược dòng
+đến cõi Vô Phiền. Này các thầy, do năm căn này được tu
 tập, được làm cho sung mãn, bảy quả, bảy lợi ích này có thể được mong
 đợi."
 
@@ -6648,7 +6643,7 @@ chúng, hướng đến giác ngộ."
 ==== Kinh 48.68. Cây Thứ Hai (Dutiyarukkhasuttaṃ)
 
 #super[1] "Này các thầy, ví như trong các loại cây của chư thiên
-Tāvatiṃsa (Ba mươi ba cõi), cây cây san hô (Pāricchattaka) được xem là tối thắng
+Tāvatiṃsa (Ba mươi ba cõi), cây san hô (Pāricchattaka) được xem là tối thắng
 trong chúng; cũng vậy, này các thầy, trong các pháp trợ đạo, tuệ căn
 được xem là tối thắng trong chúng, hướng đến giác ngộ. Này các thầy,
 những gì là các pháp trợ đạo? Tín căn, này các thầy, là pháp trợ đạo,
@@ -7747,8 +7742,7 @@ túc này, Tỷ-kheo có thể mong đợi bảy quả, bảy lợi ích. Bảy 
 chứng đắc chánh trí sớm trong đời này, thì chứng đắc chánh trí vào lúc
 lâm chung; nếu không chứng đắc chánh trí sớm trong đời này, cũng không
 chứng đắc vào lúc lâm chung, thì do đoạn tận năm hạ phần kiết sử, trở
-thành vị Trung gian Bát-niết-bàn, Sanh Bát-niết-bàn, Vô hành Bát-niết-
-bàn, Hữu hành Bát-niết-bàn, hoặc Thượng lưu, hướng đến cõi Vô phiền
+thành vị Trung gian Bát-niết-bàn, vị nhập Niết-bàn khi vừa chạm cõi cao, Vô hành Bát-niết-bàn, Hữu hành Bát-niết-bàn, hoặc Thượng lưu, hướng đến cõi Vô phiền
 thiên. Này các thầy, do tu tập, làm cho sung mãn bốn thần túc này, đó là
 bảy quả, bảy lợi ích có thể mong đợi."
 
@@ -8498,7 +8492,7 @@ bảy lợi ích nào? Ngay trong đời này, sớm đạt được chánh trí
 đạt được chánh trí ngay trong đời này, thì đạt được chánh trí vào lúc
 lâm chung; nếu không đạt được chánh trí ngay trong đời này, cũng không
 đạt được vào lúc lâm chung, thì do đoạn tận năm hạ phần kiết sử, trở
-thành vị Trung gian Bát-niết-bàn, hoặc vị Sanh Bát-niết-bàn, hoặc vị Vô
+thành vị Trung gian Bát-niết-bàn, hoặc vị nhập Niết-bàn khi vừa chạm cõi cao, hoặc vị Vô
 hành Bát-niết-bàn, hoặc vị Hữu hành Bát-niết-bàn, hoặc vị Thượng lưu đi
 đến cõi Sắc Cứu Cánh Thiên. Này các thầy, niệm hơi thở vào hơi thở ra
 được tu tập như vậy, được làm cho sung mãn như vậy, bảy quả, bảy lợi
@@ -9149,7 +9143,7 @@ Câu-tát-la (Kosala),' chúng con không hoan hỷ, buồn khổ, nghĩ rằng 
 chúng con.' Khi chúng con nghe rằng 'Thế Tôn đã du hành từ Sāvatthi
 đến xứ Kosala,' chúng con cũng không hoan hỷ, buồn khổ, nghĩ rằng
 'Thế Tôn đang ở xa chúng con.'" (Rồi hai đô đốc kể tiếp lần lượt qua
-các xứ Kosala, Mạt- la (Malla), Bạt-kỳ (Vajji), Ca-thi (Kāsi), Ma-kiệt-đà (Māgadha), mỗi khi nghe tin Thế Tôn
+các xứ Kosala, Mạt-la (Malla), Bạt-kỳ (Vajji), Ca-thi (Kāsi), Ma-kiệt-đà (Māgadha), mỗi khi nghe tin Thế Tôn
 du hành xa dần, họ không hoan hỷ, buồn khổ; mỗi khi nghe tin Thế Tôn
 du hành gần lại, họ hoan hỷ, vui mừng — cho đến khi nghe tin Thế Tôn
 đang trú tại Sāvatthi, trong rừng Kỳ-đà, khu vườn Cấp Cô Độc, họ vô
@@ -9806,7 +9800,7 @@ Dự lưu, không còn thối đọa, chắc chắn hướng đến giác ngộ.
 ==== Kinh 55.30. Người Ly-trà-tỳ Nan-đa-ca (Nandakalicchavisuttaṃ)
 
 #super[1] Một thời, Thế Tôn trú tại Tỳ-xá-ly (Vesāli), trong Đại Lâm, tại giảng
-đường có nóc nhọn. Bấy giờ, đại thần Nandaka của dòng Ly- xa tử (Licchavi) đi đến
+đường có nóc nhọn. Bấy giờ, đại thần Nandaka của dòng Ly-xa tử (Licchavi) đi đến
 chỗ Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế
 Tôn nói với đại thần Nandaka đang ngồi một bên: "Này Nandaka, vị Thánh
 đệ tử đầy đủ bốn pháp là vị Dự lưu, không còn thối đọa, chắc chắn
@@ -10052,7 +10046,7 @@ thứ tư. … Này các thầy, đối với vị Thánh đệ tử đầy đ�
 phước đức này, không dễ gì tính đếm số lượng phước đức, mà chỉ có thể
 gọi đó là một khối phước đức lớn, không thể tính đếm, không thể đo
 lường. Ví như, này các thầy, tại nơi các con sông lớn — sông Hằng (Gaṅgā),
-sông Diệm-mâu- na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông Sa-la-bu (Sarabhū), sông Ma-hi (Mahī) — hợp lưu, chảy
+sông Diệm-mâu-na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông Sa-la-bu (Sarabhū), sông Ma-hi (Mahī) — hợp lưu, chảy
 chung với nhau, không dễ gì tính đếm số lượng nước ở đó… mà chỉ có
 thể gọi đó là một khối nước lớn, không thể tính đếm, không thể đo
 lường. Cũng vậy…" (kệ kết thúc giống như kinh trước).
@@ -10635,8 +10629,7 @@ khởi, tuệ đã sanh khởi, minh đã sanh khởi, ánh sáng đã sanh kh�
 "Cho đến khi nào, này các thầy, tri kiến như thật của Ta đối với bốn
 Thánh đế này, theo ba tầng mười hai phương thức, chưa được hoàn toàn
 thanh tịnh, thì cho đến khi ấy, này các thầy, Ta chưa tuyên bố với
-thế gian gồm chư thiên, Ác ma, Phạm thiên, cùng chúng Sa-môn, Bà-la-
-môn, loài người và chư thiên, rằng Ta đã giác ngộ Vô thượng Chánh
+thế gian gồm chư thiên, Ác ma, Phạm thiên, cùng chúng Sa-môn, Bà-la-môn, loài người và chư thiên, rằng Ta đã giác ngộ Vô thượng Chánh
 đẳng Giác. Nhưng khi, này các thầy, tri kiến như thật của Ta đối với
 bốn Thánh đế này, theo ba tầng mười hai phương thức, đã hoàn toàn
 thanh tịnh, thì khi ấy, này các thầy, Ta đã tuyên bố với thế gian gồm
@@ -10647,7 +10640,7 @@ chuyển, đây là đời sống cuối cùng, không còn tái sanh nữa.'"
 
 Thế Tôn nói như vậy. Năm vị Tỷ-kheo hoan hỷ, tín thọ lời Thế Tôn. Và
 khi bài giảng này đang được thuyết, pháp nhãn không còn cấu uế, không
-còn ô nhiễm đã sanh khởi ở Tôn giả Câu- ly-nhã (Koṇḍañña): "Bất cứ pháp gì có tánh
+còn ô nhiễm đã sanh khởi ở Tôn giả Câu-ly-nhã (Koṇḍañña): "Bất cứ pháp gì có tánh
 tập khởi, pháp ấy đều có tánh đoạn diệt."
 
 Khi bánh xe Pháp đã được Thế Tôn vận chuyển như vậy, các vị thần đất
@@ -11418,7 +11411,7 @@ phải cố gắng để biết 'đây là con đường đưa đến khổ di�
 #super[1] Một thời, Thế Tôn trú tại Tỳ-xá-ly (Vesāli), trong Đại Lâm, tại giảng
 đường Trùng Các. Rồi Tôn giả A-nan (Ānanda), vào buổi sáng đắp y, cầm y bát,
 đi vào Vesāli để khất thực. Tôn giả Ānanda thấy nhiều thanh niên
-Ly- xa tử (Licchavi) tại giảng đường đang tập bắn tên, từ xa bắn xuyên qua một lỗ
+Ly-xa tử (Licchavi) tại giảng đường đang tập bắn tên, từ xa bắn xuyên qua một lỗ
 khóa nhỏ, mũi tên nối tiếp mũi tên không sai trật. Thấy vậy, Tôn giả
 nghĩ: "Các thanh niên Licchavi này quả thật đã được huấn luyện, quả
 thật đã được huấn luyện kỹ, đến nỗi từ xa mà bắn xuyên qua một lỗ
@@ -11600,7 +11593,7 @@ nhiều nhất bảy lần tái sanh — thật chẳng đáng kể, không sán
 ==== Kinh 56.53. Nước Hợp Lưu Thứ Nhất (Paṭhamasaṃbhejjasuttaṃ)
 
 #super[1] "Ví như, này các thầy, tại nơi các con sông lớn hợp lưu,
-gặp nhau — tức là sông Hằng (Gaṅgā), sông Diệm-mâu- na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông
+gặp nhau — tức là sông Hằng (Gaṅgā), sông Diệm-mâu-na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông
 Sa-la-bu (Sarabhū), sông Ma-hi (Mahī) — có người vớt lên hai ba giọt nước. Các thầy
 nghĩ thế nào — cái nào nhiều hơn, hai ba giọt nước ấy, hay nước ở nơi
 hợp lưu?" "Bạch Thế Tôn, chính nước ở nơi hợp lưu nhiều hơn; hai ba
@@ -11613,7 +11606,7 @@ gắng để biết bốn Thánh đế."
 ==== Kinh 56.54. Nước Hợp Lưu Thứ Hai (Dutiyasaṃbhejjasuttaṃ)
 
 #super[1] "Ví như, này các thầy, nước ở nơi các con sông lớn hợp
-lưu — sông Hằng (Gaṅgā), sông Diệm-mâu- na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông Sa-la-bu (Sarabhū), sông
+lưu — sông Hằng (Gaṅgā), sông Diệm-mâu-na (Yamunā), sông A-trí-la-phạt-để (Aciravatī), sông Sa-la-bu (Sarabhū), sông
 Ma-hi (Mahī) — đi đến chỗ cùng tận, tiêu hết, chỉ trừ lại hai ba giọt nước.
 Các thầy nghĩ thế nào — cái nào nhiều hơn, phần nước đã cùng tận ấy,
 hay hai ba giọt nước còn lại?" "Bạch Thế Tôn, chính phần nước đã cùng
