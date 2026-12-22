@@ -1,4 +1,4 @@
-# Thư viện Kinh điển Nam Tông (Pāli)
+# ns-buddha — Thư viện Kinh điển Nam Tông (Pāli)
 
 Kho kinh điển Theravāda dạng Typst: bản Việt đã lưu hành, nguyên bản Pāli, và bản dịch Việt độc lập từ Pāli gốc. Chỉ tuyển những bản **do chính Đức Phật giảng**, hoặc được Đức Phật **trực tiếp xác chứng**. Không gồm Luận tạng, chú giải, Bổn Sanh, Trưởng Lão Tăng/Ni Kệ, và các tác phẩm do đệ tử đời sau biên soạn.
 
@@ -19,7 +19,7 @@ Người duy trì kho **không chịu trách nhiệm** nếu bản dịch sai, l
 | `scripts/` | Trích/gộp bản dịch, bảng tên, xuất dữ liệu web, kiểm tra và audit |
 | `web/` | Site đọc SolidJS/Vite, prerender SEO, kiểm thử và báo cáo audit |
 | `Taskfile.yml` | Các task build, dev, web và deploy |
-| `wrangler.toml` | Cấu hình Cloudflare Pages cho project `gn-duc-phat` |
+| `wrangler.toml` | Cấu hình Cloudflare Pages cho project `gn-duc-phat` (tên project Cloudflare giữ nguyên sau khi repo đổi tên thành `ns-buddha`) |
 | `.agents/skills/` | Skill biên tập tiếng Việt và phiên âm Pāli cho agent |
 
 `web/` gồm `src/` (giao diện SolidJS), `public/` (`_redirects`, `_headers`; dữ liệu sinh ra ở `public/data/`), `scripts/` (`prerender.mjs`, `audit-toc.mjs`, `dump-dn-review.py`), `prerender/`, `test/`, `e2e/`, `audit/`, `lastmod.json` và `package.json`. Script xuất dữ liệu web là `scripts/build-web.py` ở thư mục gốc.
@@ -135,7 +135,7 @@ node scripts/audit-toc.mjs kn --data dist/data --json /tmp/audit-kn.json
   ```
 
   `task build` biên thử toàn bộ `.typ`; `task web` sinh catalog và site; `npm test` kiểm tra SEO, mục lục, liên kết và các review hiện có. Nếu đổi đường dẫn, thêm chuyển hướng 301 vào `web/public/_redirects` và kiểm tra lại test.
-- Gửi thay đổi qua issue hoặc pull request trên GitHub (`ngosangns/duc-phat`), kèm vị trí và nguồn đối chiếu.
+- Gửi thay đổi qua issue hoặc pull request trên GitHub (`ngosangns/ns-buddha`), kèm vị trí và nguồn đối chiếu.
 
 ## Nguồn
 

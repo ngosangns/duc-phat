@@ -1,7 +1,7 @@
 import { readFileSync } from "fs";
 import { canonVolume, parallelEdition, canonRoutesFor, buildIndex, isFrontMatter } from "../web/src/editions.ts";
 import { leaves } from "../web/src/catalog.ts";
-const cat = JSON.parse(readFileSync("/Users/ngosangns/Github/ngosangns/duc-phat/web/public/data/catalog.json","utf8"));
+const cat = JSON.parse(readFileSync(new URL("./public/data/catalog.json", import.meta.url),"utf8"));
 const vol = (ed:string,nik:string)=>cat.collections.find((c:any)=>c.id===ed).volumes.find((v:any)=>v.id===nik);
 const index = buildIndex(cat);
 for (const nik of ["sn","an","kn","vinaya"]) {

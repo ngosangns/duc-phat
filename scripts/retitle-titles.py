@@ -15,13 +15,14 @@ Usage:
   retitle-titles.py          # dry run, prints proposed changes
   retitle-titles.py --apply  # rewrite tsvs, patch .typ headings, append GEN map rows
 """
+import os
 import re
 import glob
 import sys
 import unicodedata
 import importlib.util
 
-ROOT = '/Users/ngosangns/Github/ngosangns/duc-phat'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP = ROOT + '/scripts/name-map.tsv'
 EXTRA = ROOT + '/scripts/name-map-extra.tsv'
 

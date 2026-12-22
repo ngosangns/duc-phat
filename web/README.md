@@ -1,4 +1,4 @@
-# Thư viện đọc kinh
+# ns-buddha — thư viện đọc kinh
 
 Site tĩnh: kệ sách mở ra mặt đọc kiểu giấy. Kệ chỉ gồm bản dịch độc lập trong `kinh/ban-dich-doc-lap-tu-pali-goc/`. Pipeline không sửa file `.typ`.
 
@@ -35,6 +35,7 @@ Cũng sinh `robots.txt`, `sitemap.xml` (tự tách index khi quá 45.000 URL), `
 
 - `scripts/build-web.py` — Typst HTML export, cắt theo heading, ghi `public/data/`
 - `src/` — kệ sách, mục lục tập, mặt đọc (SolidJS, Vite)
+- Thư viện giao diện: Tailwind CSS + daisyUI (bố cục: `drawer`, `navbar`, `menu`, `breadcrumbs`, `list`) và [Zag.js](https://zagjs.com) (`@zag-js/solid`) cho hành vi: ngăn mục lục trên màn hẹp là `dialog` (giữ focus, Esc, khóa cuộn), tab bản đọc là `tabs` kích hoạt thủ công. Cả hai giấy phép MIT.
 - `public/data/` — artifact (gitignore)
 
 Đường dẫn đọc: `/new/dn/silakkhandhavagga/gioi-uan-silakkhandhavaggo/1` (Trường Bộ, kinh Phạm võng). Địa chỉ hash cũ (`#/…`) được mở thành đường dẫn này.

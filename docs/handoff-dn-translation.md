@@ -1,6 +1,6 @@
 # Prompt bàn giao: tiếp tục dịch Kinh Trường Bộ (Dīgha Nikāya)
 
-Dán toàn bộ nội dung dưới đây làm tin nhắn đầu tiên cho session Claude Code mới, trong thư mục dự án `/Users/ngosangns/Github/ngosangns/duc-phat`.
+Dán toàn bộ nội dung dưới đây làm tin nhắn đầu tiên cho session Claude Code mới, trong thư mục dự án `/Users/ngosangns/Github/ngosangns/ns-buddha`.
 
 ---
 

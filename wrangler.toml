@@ -1,3 +1,5 @@
+# Existing Cloudflare Pages project; it keeps its old name (repo is now ns-buddha)
+# because phat.gnas.dev and gn-duc-phat.pages.dev are bound to it.
 name = "gn-duc-phat"
 compatibility_date = "2026-09-21"
 pages_build_output_dir = "web/dist"

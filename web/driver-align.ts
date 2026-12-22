@@ -5,7 +5,7 @@ import {
 } from "../web/src/editions.ts";
 import { leaves } from "../web/src/catalog.ts";
 
-const CAT = "/Users/ngosangns/Github/ngosangns/duc-phat/web/public/data/catalog.json";
+const CAT = new URL("./public/data/catalog.json", import.meta.url);
 const cat = JSON.parse(readFileSync(CAT, "utf8"));
 const vol = (ed, nik) =>
   cat.collections.find((c) => c.id === ed).volumes.find((v) => v.id === nik);
