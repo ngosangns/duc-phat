@@ -270,7 +270,7 @@ Này các thầy, nếu khi Tỷ-kheo đang nằm thức, tham lam sân hận đ
 Ngồi có chế ngự, nằm có chế ngự; \
 Tỷ-kheo hãy co có chế ngự, \
 Hãy duỗi có chế ngự. \
-Trên, ngang, phía sau, \
+Trên, ngang, phía dưới, \
 Cho đến đâu thế gian vận hành; \
 Quán sát các pháp, \
 Sanh diệt của các uẩn. \
@@ -312,7 +312,7 @@ Tỷ-kheo nhiệt tâm ở đây, \
 Mandhātā giữa những người thọ hưởng dục; \
 Ma vương giữa các uy lực, \
 Chói sáng thần thông và danh vọng. \
-Trên, ngang, phía sau, \
+Trên, ngang, phía dưới, \
 Cho đến đâu thế gian vận hành; \
 Trong thế giới cùng với chư thiên, \
 Phật được gọi là tối thượng."
@@ -389,7 +389,7 @@ Cùng người phân thực — mười kinh.
 
 === AN 4.21. Ưu-lâu-tần-la (1) (Paṭhamauruvelasuttaṃ)
 
-#super[1] Tôi nghe như vầy: một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Kỳ-đà Lâm (Jetavana), khu vườn ông Cấp Cô Độc (Anāthapiṇḍika). Tại đó Thế Tôn gọi các Tỷ-kheo: "Này các thầy." Các Tỷ-kheo ấy đáp lại Thế Tôn: "Bạch Thế Tôn." Thế Tôn nói như vầy: "Này các thầy, một thời Ta trú ở Ưu lâu tần loa (Uruvelā), bên bờ sông Ni-liên-thiền (Nerañjarā), dưới cây đa người chăn dê, khi mới chứng Chánh Đẳng Giác. Này các thầy, khi Ta đang độc cư thiền tịnh, tâm khởi tư duy: 'Sống không kính trọng, không thuận theo thì khổ. Ta nên tôn kính, trọng vọng, nương tựa Sa-môn hay Bà-la-môn nào mà sống?'
+#super[1] Tôi nghe như vầy: một thời Thế Tôn trú ở Xá-vệ (Sāvatthī), tại Kỳ-đà Lâm (Jetavana), khu vườn ông Cấp Cô Độc (Anāthapiṇḍika). Tại đó Thế Tôn gọi các Tỷ-kheo: "Này các thầy." Các Tỷ-kheo ấy đáp lại Thế Tôn: "Bạch Thế Tôn." Thế Tôn nói như vầy: "Này các thầy, một thời Ta trú ở Ưu lâu tần loa (Uruvelā), bên bờ sông Ni-liên-thiền (Nerañjarā), dưới cây đa người chăn dê, khi mới chứng Chánh Đẳng Giác. Này các thầy, khi Ta đang độc cư thiền tịnh, tâm khởi tư duy: 'Sống không kính trọng, không vâng lời thì khổ. Ta nên tôn kính, trọng vọng, nương tựa Sa-môn hay Bà-la-môn nào mà sống?'
 
 Này các thầy, Ta nghĩ: 'Nếu giới uẩn chưa viên mãn, Ta sẽ tôn kính, trọng vọng, nương tựa Sa-môn hay Bà-la-môn khác để viên mãn giới uẩn. Nhưng trong thế giới cùng với chư thiên, Ma, Phạm thiên, giữa quần sanh gồm Sa-môn, Bà-la-môn, trời, người, Ta không thấy Sa-môn hay Bà-la-môn nào thành tựu giới hơn mình, để Ta tôn kính, trọng vọng, nương tựa mà sống.'
 
@@ -608,7 +608,7 @@ Pháp cú cùng du sĩ.
 
 === AN 4.31. Bánh Xe (Cakkasuttaṃ)
 
-#super[1] "Này các thầy, có bốn bánh xe này. Thành tựu bốn bánh xe ấy, bánh xe bốn phía của chư thiên và loài người vận hành; thành tựu bốn bánh xe ấy, chư thiên và loài người không bao lâu đạt sự vĩ đại, sự quảng đại về tài sản. Bốn bánh xe nào? Ở chỗ thích hợp, nương bậc chân nhân, tự mình nguyện chân chánh, và phước đã làm từ trước — này các thầy, đó là bốn bánh xe. Thành tựu bốn bánh xe ấy, bánh xe bốn phía của chư thiên và loài người vận hành; thành tựu bốn bánh xe ấy, chư thiên và loài người không bao lâu đạt sự vĩ đại, sự quảng đại về tài sản."
+#super[1] "Này các thầy, có bốn bánh xe này. Thành tựu bốn bánh xe ấy, cỗ xe bốn bánh của chư thiên và loài người vận hành; thành tựu bốn bánh xe ấy, chư thiên và loài người không bao lâu đạt sự vĩ đại, sự quảng đại về tài sản. Bốn bánh xe nào? Ở chỗ thích hợp, nương bậc chân nhân, tự mình nguyện chân chánh, và phước đã làm từ trước — này các thầy, đó là bốn bánh xe. Thành tựu bốn bánh xe ấy, cỗ xe bốn bánh của chư thiên và loài người vận hành; thành tựu bốn bánh xe ấy, chư thiên và loài người không bao lâu đạt sự vĩ đại, sự quảng đại về tài sản."
 "Hãy ở chỗ thích hợp, \
 Hãy kết bạn Thánh; \
 Thành tựu nguyện chân chánh, \
@@ -721,7 +721,7 @@ Này các thầy, thế nào là Tỷ-kheo thành tựu giới? Ở đây, này 
 
 Này các thầy, thế nào là Tỷ-kheo hộ trì các căn? Ở đây, này các thầy, khi mắt thấy sắc, Tỷ-kheo không nắm giữ tướng chung, không nắm giữ tướng riêng. Vì nếu sống không chế ngự nhãn căn thì các pháp ác, bất thiện như tham lam, ưu sầu có thể xâm nhập, nên vị ấy thực hành sự chế ngự, hộ trì nhãn căn, đạt được sự chế ngự nhãn căn. Khi tai nghe tiếng, khi mũi ngửi hương, khi lưỡi nếm vị, khi thân xúc chạm, khi ý nhận biết pháp, vị ấy không nắm giữ tướng chung, không nắm giữ tướng riêng; vì nếu sống không chế ngự các căn ấy thì các pháp ác, bất thiện như tham lam, ưu sầu có thể xâm nhập, nên vị ấy thực hành sự chế ngự, hộ trì các căn ấy, đạt được sự chế ngự các căn ấy. Này các thầy, như vậy là Tỷ-kheo hộ trì các căn.
 
-Này các thầy, thế nào là Tỷ-kheo biết tiết độ trong ăn uống? Ở đây, này các thầy, Tỷ-kheo quán sát khéo léo rồi mới thọ dụng thức ăn: không phải để vui đùa, không phải để đam mê, không phải để trang sức, không phải để tô điểm, mà chỉ để duy trì thân này, để thân được sống còn, để chấm dứt sự khó chịu, để hỗ trợ Phạm hạnh; nghĩ rằng: 'Như vậy ta sẽ trừ diệt cảm thọ cũ mà không gây cảm thọ mới, nhờ đó ta sẽ được sống lâu, không lỗi lầm, sống thoải mái.' Này các thầy, như vậy là Tỷ-kheo biết tiết độ trong ăn uống.
+Này các thầy, thế nào là Tỷ-kheo biết tiết độ trong ăn uống? Ở đây, này các thầy, Tỷ-kheo quán sát khéo léo rồi mới thọ dụng thức ăn: không phải để vui đùa, không phải để đam mê, không phải để trang sức, không phải để tô điểm, mà chỉ để duy trì thân này, để thân được sống còn, để chấm dứt sự khó chịu, để hỗ trợ Phạm hạnh; nghĩ rằng: 'Như vậy ta sẽ trừ diệt cảm thọ cũ mà không gây cảm thọ mới, nhờ đó ta sẽ được duy trì, không lỗi lầm, sống thoải mái.' Này các thầy, như vậy là Tỷ-kheo biết tiết độ trong ăn uống.
 
 Này các thầy, thế nào là Tỷ-kheo chuyên tâm tỉnh giác? Ở đây, này các thầy, ban ngày, khi đi kinh hành hay khi ngồi, Tỷ-kheo gột rửa tâm khỏi các pháp chướng ngại. Canh đầu của đêm, khi đi kinh hành hay khi ngồi, vị ấy cũng gột rửa tâm khỏi các pháp chướng ngại. Canh giữa của đêm, vị ấy nằm nghiêng bên phải theo tư thế sư tử, hai chân gác lên nhau, có niệm, có tỉnh giác, hướng tâm đến ý tưởng thức dậy. Canh cuối của đêm, sau khi thức dậy, vị ấy đi kinh hành hay ngồi, gột rửa tâm khỏi các pháp chướng ngại. Này các thầy, như vậy là Tỷ-kheo chuyên tâm tỉnh giác. Này các thầy, thành tựu bốn pháp này, Tỷ-kheo không thể thối đọa, đang ở gần Niết-bàn."
 "Tỷ-kheo an trú giới, \
@@ -799,7 +799,7 @@ Những vị đã vén màn ở đời, \
 Đã vượt dòng họ và thú hướng; \
 Chư Phật, thiện xảo về tế đàn, \
 Khen ngợi tế đàn ấy. \
-Dù trong tế đàn hay trong đức tin, \
+Dù trong tế đàn hay lễ cúng hương linh, \
 Đã làm lễ vật đúng cách; \
 Với tâm tịnh tín mà tế, \
 Trên ruộng tốt là những vị sống Phạm hạnh. \
@@ -1574,9 +1574,9 @@ Này các thầy, thành tựu bốn pháp thì chẳng khác nào được đư
 
 #super[1] Này các thầy, có bốn hạng người này hiện hữu, có mặt ở đời. Những gì là bốn? Bóng tối, hướng đến bóng tối; bóng tối, hướng đến ánh sáng; ánh sáng, hướng đến bóng tối; ánh sáng, hướng đến ánh sáng.
 
-Này các thầy, thế nào là người bóng tối, hướng đến bóng tối? Ở đây, này các thầy, có người sinh vào gia đình thấp kém — gia đình caṇḍāla, gia đình thợ đan, gia đình thợ săn, gia đình thợ xe, hay gia đình người đổ rác — nghèo khó, thiếu ăn thiếu uống, sống vất vả, chỗ ấy khó kiếm được miếng ăn manh áo. Người ấy xấu xí, khó nhìn, lùn thấp, nhiều bệnh, hoặc mù, hoặc cụt tay, hoặc què, hoặc bại; không được ăn, uống, y phục, xe cộ, hương hoa dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Người ấy làm ác hạnh về thân, về lời nói, về ý. Sau khi làm ác hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Như vậy, này các thầy, là người bóng tối, hướng đến bóng tối.
+Này các thầy, thế nào là người bóng tối, hướng đến bóng tối? Ở đây, này các thầy, có người sinh vào gia đình thấp kém — gia đình Chiên-đà-la, gia đình thợ đan, gia đình thợ săn, gia đình thợ xe, hay gia đình người đổ rác — nghèo khó, thiếu ăn thiếu uống, sống vất vả, chỗ ấy khó kiếm được miếng ăn manh áo. Người ấy xấu xí, khó nhìn, lùn thấp, nhiều bệnh, hoặc chột, hoặc cụt tay, hoặc què, hoặc bại; không được ăn, uống, y phục, xe cộ, hương hoa dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Người ấy làm ác hạnh về thân, về lời nói, về ý. Sau khi làm ác hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Như vậy, này các thầy, là người bóng tối, hướng đến bóng tối.
 
-Này các thầy, thế nào là người bóng tối, hướng đến ánh sáng? Ở đây, này các thầy, có người sinh vào gia đình thấp kém như trên, xấu xí, khó nhìn, lùn thấp, nhiều bệnh, hoặc mù, hoặc cụt tay, hoặc què, hoặc bại, không được ăn uống y phục xe cộ hương hoa dầu thoa chỗ nằm chỗ ở đèn đuốc. Người ấy làm thiện hạnh về thân, về lời nói, về ý. Sau khi làm thiện hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào thiện thú, thiên giới. Như vậy, này các thầy, là người bóng tối, hướng đến ánh sáng.
+Này các thầy, thế nào là người bóng tối, hướng đến ánh sáng? Ở đây, này các thầy, có người sinh vào gia đình thấp kém như trên, xấu xí, khó nhìn, lùn thấp, nhiều bệnh, hoặc chột, hoặc cụt tay, hoặc què, hoặc bại, không được ăn uống y phục xe cộ hương hoa dầu thoa chỗ nằm chỗ ở đèn đuốc. Người ấy làm thiện hạnh về thân, về lời nói, về ý. Sau khi làm thiện hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào thiện thú, thiên giới. Như vậy, này các thầy, là người bóng tối, hướng đến ánh sáng.
 
 Này các thầy, thế nào là người ánh sáng, hướng đến bóng tối? Ở đây, này các thầy, có người sinh vào gia đình cao quý — đại gia đình Sát-đế-lỵ, đại gia đình Bà-la-môn, hay đại gia đình gia chủ — giàu có, nhiều của, nhiều hưởng thụ, nhiều vàng bạc, nhiều tài sản vật dụng, nhiều lúa thóc. Người ấy đẹp đẽ, đáng nhìn, đáng mến, thành tựu dung sắc tối thắng; được ăn, uống, y phục, xe cộ, hương hoa dầu thoa, chỗ nằm, chỗ ở, đèn đuốc. Người ấy làm ác hạnh về thân, về lời nói, về ý. Sau khi làm ác hạnh về thân, lời nói, ý, khi thân hoại mạng chung, người ấy sinh vào cõi dữ, đọa xứ, đọa lạc, địa ngục. Như vậy, này các thầy, là người ánh sáng, hướng đến bóng tối.
 
@@ -2590,9 +2590,9 @@ Này Rāhula, khi Tỷ-kheo đối với bốn đại này không còn thấy t�
 
 Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt hữu thân. Khi tác ý sự diệt hữu thân, tâm hướng đến sự diệt hữu thân, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự diệt hữu thân. Ví như, này các thầy, một người dùng tay sạch nắm lấy một cành cây, tay người ấy sẽ không dính, không bị nắm, không bị buộc. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt hữu thân. Khi tác ý sự diệt hữu thân, tâm hướng đến sự diệt hữu thân, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự diệt hữu thân.
 
-Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm không hướng đến sự phá vỡ vô minh, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự phá vỡ vô minh. Ví như, này các thầy, một vũng lầy đã trải nhiều năm. Có người đóng các cửa nước vào, mở các cửa nước ra, và trời không mưa đúng lúc. Như vậy, này các thầy, không nên chờ đợi vũng lầy ấy vỡ bùn. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm không hướng đến sự phá vỡ vô minh, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự phá vỡ vô minh.
+Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm không hướng đến sự phá vỡ vô minh, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự phá vỡ vô minh. Ví như, này các thầy, một vũng lầy đã trải nhiều năm. Có người đóng các cửa nước vào, mở các cửa nước ra, và trời không mưa đúng lúc. Như vậy, này các thầy, không nên chờ đợi vũng lầy ấy vỡ bờ. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm không hướng đến sự phá vỡ vô minh, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự phá vỡ vô minh.
 
-Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm hướng đến sự phá vỡ vô minh, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự phá vỡ vô minh. Ví như, này các thầy, một vũng lầy đã trải nhiều năm. Có người mở các cửa nước vào, đóng các cửa nước ra, và trời mưa đúng lúc. Như vậy, này các thầy, nên chờ đợi vũng lầy ấy vỡ bùn. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm hướng đến sự phá vỡ vô minh, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự phá vỡ vô minh.
+Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm hướng đến sự phá vỡ vô minh, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự phá vỡ vô minh. Ví như, này các thầy, một vũng lầy đã trải nhiều năm. Có người mở các cửa nước vào, đóng các cửa nước ra, và trời mưa đúng lúc. Như vậy, này các thầy, nên chờ đợi vũng lầy ấy vỡ bờ. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm hướng đến sự phá vỡ vô minh, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự phá vỡ vô minh.
 
 Này các thầy, đó là bốn hạng người hiện diện, có mặt ở đời.
 

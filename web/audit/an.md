@@ -416,3 +416,19 @@ Nghi vấn chưa sửa: 9.17 “không đứng dậy đón một cách dễ ch�
 | 10.79 | `āghātaṃ bandhati` dịch “cột hiềm hận” (9 chỗ), tối nghĩa và lệch cách dùng “khởi sân hận” của AN 9.29 | Pāli `an10.79:1.2–1.10` `āghātaṃ bandhati`; Sujato “you harbor resentment”; AN 9.29 | Sửa thành “khởi lên hiềm hận” (9 chỗ) |
 
 Nghi vấn chưa sửa: 10.102 “siêu nhân” cho `atikkantamānusaka` theo cách dịch Phật học quen dùng của bản Việt sưu tầm, giữ nguyên; các nhóm 10.134–10.155, 10.178–10.198 và 11.30–11.501 dùng đúng công thức Pali. Còn lại cần đọc thủ công các bài dài chương 9–11.
+
+## Rà soát chương 4, đợt tiếp theo: 80 đơn vị ngắn và dài (lượt 2026-12-22)
+
+Đọc thủ công 80 đơn vị còn lại của chương 4: 36 đơn vị ngắn 1–3, 5, 17, 20, 29, 31–32, 40, 42–44, 47–48, 57–59, 63–64, 95, 110, 131, 141–150, 170, 175, 220 và 44 đơn vị dài hơn 4, 6, 10–12, 14, 21–24, 28, 30, 33, 35, 37, 50, 52–54, 61, 73, 85, 96–97, 99, 107, 111, 114, 121, 123–124, 126–127, 163, 173–174, 178, 181, 185–186, 199, 233–234, 244. Đối chiếu Pāli `root/pli/ms/sutta/an/an4`, Sujato `translation/en/sujato/sutta/an/an4` và bản Việt sưu tầm (Minh Châu). Thay đổi chưa commit của AN 4.145 được giữ nguyên.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.12, 4.15 | `apācīnaṃ` là phía dưới, không phải phía sau | Pāli `an4.12:7.1`, `an4.15:3.1` `uddhaṃ tiriyaṃ apācīnaṃ`; Sujato “above, below, across” | Sửa “phía sau” thành “phía dưới” (2 chỗ; 4.15 sửa kèm cùng lỗi) |
+| 4.21 | `agāravo appatisso` bị dịch “không thuận theo”; `appatisso` là không vâng lời/tôn trọng | Pāli `an4.21:2.3`; Sujato “without respect and reverence”; quy ước AN 5–7 “không vâng lời” | Sửa thành “không vâng lời” (1 chỗ) |
+| 4.31 | `catucakkaṃ vattati` dịch “bánh xe bốn phía”; `catu-cakka` là xe bốn bánh, không phải bốn phía | Pāli `an4.31:1.1`, `1.4`; Sujato “four situations”; bản Việt sưu tầm “bốn bánh xe” | Sửa thành “cỗ xe bốn bánh của chư thiên và loài người vận hành” (2 chỗ) |
+| 4.37 | `yātrā ca me bhavissati` dịch “ta sẽ được sống lâu”; `yātrā` là sự duy trì/sống còn của thân, không phải tuổi thọ dài | Pāli `an4.37:4.3`; Sujato “I will have the means to keep going” | Sửa thành “ta sẽ được duy trì” (1 chỗ) |
+| 4.40 | `saddhe` không phải “đức tin” mà là lễ cúng cho người quá cố (śrāddha) | Pāli `an4.40:5.1` `yaññe vā yadi vā saddhe`; Sujato “for ancestors”; bản Việt sưu tầm “tín thí vong linh” | Sửa “trong đức tin” thành “lễ cúng hương linh” (1 chỗ) |
+| 4.85 | `caṇḍālakule` còn để nguyên Pali; `kāṇo` là chột/một mắt, không phải mù | Pāli `an4.85:2.2`, `2.3`, `3.3` `caṇḍālakule`, `kāṇo`; Sujato “corpse-workers”, “one-eyed”; quy ước AN 5.192, 6.57 “Chiên-đà-la” | Sửa thành “gia đình Chiên-đà-la” (1 chỗ) và “chột” (2 chỗ) |
+| 4.178 | `āḷippabhedo` là vỡ bờ/đê, không phải vỡ bùn | Pāli `an4.178:3.7`, `4.7` `jambāliyā āḷippabhedo`; Sujato “break its banks” | Sửa “vỡ bùn” thành “vỡ bờ” (2 chỗ) |
+
+Còn lại của chương 4: 87, 100, 113, 122, 125, 159–160, 171, 180, 184, 187, 190–198, 200. Chưa rà Pali gốc toàn văn.
