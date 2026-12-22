@@ -1590,9 +1590,9 @@ vị ấy là gì?" "Này Sāriputta, có phải Tỷ-kheo Channa đã trực ti
 tuyên bố với ông rằng vị ấy không có gì đáng trách chăng?" "Bạch Thế
 Tôn, có một thôn làng tên là Búp-ba-bi-cha-na (Pubbavijjhana) thuộc bộ tộc Bạt-kỳ (Vajji). Ở đó
 có những gia đình là bạn của Tôn giả Channa, những gia đình thân
-thiết, những gia đình từng gây phiền hà cho Tôn giả Channa." "Này
+thiết, những gia đình thường lui tới của Tôn giả Channa." "Này
 Sāriputta, tuy Tỷ-kheo Channa có những gia đình là bạn, những gia
-đình thân thiết, những gia đình từng gây phiền hà, nhưng Ta không nói
+đình thân thiết, những gia đình thường lui tới, nhưng Ta không nói
 rằng vì vậy vị ấy đáng trách. Này Sāriputta, ai từ bỏ thân này rồi lại
 chấp thủ một thân khác, Ta gọi người ấy là đáng trách. Điều đó không
 có ở Tỷ-kheo Channa. Này Sāriputta, hãy ghi nhận như vầy: 'Tỷ-kheo
@@ -2554,7 +2554,7 @@ nhớ như vậy."
 ==== Kinh 35.118. Câu Hỏi Của Thiên Chủ Đế Thích (Sakkapañhasuttaṃ)
 
 #super[1] Một thời, Thế Tôn trú tại Vương Xá (Rājagaha), trên núi Linh Thứu (Gijjhakūṭa). Rồi
-Thiên chủ Thích-ca (Sakka) đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi đứng
+Thiên chủ Đế Thích (Sakka) đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi đứng
 qua một bên. Đứng một bên, Thiên chủ Sakka bạch Thế Tôn: "Bạch Thế
 Tôn, do nhân gì, do duyên gì mà ở đây có một số chúng sanh ngay trong
 đời này không được hoàn toàn giải thoát? Bạch Thế Tôn, do nhân gì, do
@@ -2751,7 +2751,7 @@ pháp bị chấp thủ. Sự tham muốn dục lạc nào ở đó, đó là s�
 #strong[Kệ tóm tắt (Tassuddānaṃ)]
 
 Hai kinh về Bẫy Ác Ma, và về lòng dục đối với thế gian; \
-Thiên chủ Thích-ca (Sakka), và Ngũ Kế (Pañcasikha); \
+Thiên chủ Đế Thích (Sakka), và Ngũ Kế (Pañcasikha); \
 Tôn giả Xá-lợi-phất (Sāriputta), và La-hầu-la (Rāhula); \
 Pháp trói buộc, pháp chấp thủ — đó là phẩm này.
 
@@ -3028,7 +3028,7 @@ Mahākaccāna. Ta hãy đi đến hỏi thẳng." Rồi Bà-la-môn Lohicca cùn
 thanh niên ấy đi đến Tôn giả Mahākaccāna; sau khi đến, chào hỏi Tôn
 giả Mahākaccāna. Sau khi trao đổi những lời chào hỏi thân hữu, ông
 ngồi xuống một bên. Ngồi một bên, Bà-la-môn Lohicca nói với Tôn giả
-Mahākaccāna: "Thưa Tôn giả Ma- ha Ca-chiên-diên (Kaccāna), có phải nhiều thanh niên đệ tử vác
+Mahākaccāna: "Thưa Tôn giả Ma-ha Ca-chiên-diên (Kaccāna), có phải nhiều thanh niên đệ tử vác
 gỗ của chúng tôi đã đến đây?" "Đúng vậy, này Bà-la-môn, nhiều thanh
 niên đệ tử vác gỗ của ông đã đến đây." "Có phải Tôn giả Kaccāna đã có
 một cuộc đối thoại nào với các thanh niên ấy?" "Đúng vậy, này
@@ -4579,15 +4579,15 @@ từ bên trong."
 
 ==== Kinh 35.243. Pháp Môn Bị Nhiễm Ướt (Avassutapariyāyasuttaṃ)
 
-#super[1] Một thời, Thế Tôn trú giữa dòng họ Thích-ca (Sakka), tại Ca-tỳ-la-vệ (Kapilavatthu),
+#super[1] Một thời, Thế Tôn trú giữa dòng họ Thích-ca (Sakya), tại Ca-tỳ-la-vệ (Kapilavatthu),
 trong khu vườn Ni-câu-luật Thọ Viên (Nigrodha). Bấy giờ, một tòa nhà họp mới của dòng họ
-Sakka ở Kapilavatthu vừa được xây xong, chưa có Sa-môn, Bà-la-môn, hay
-người nào ở lại đầu tiên. Những người dòng họ Sakka ở Kapilavatthu đến
+Sakya ở Kapilavatthu vừa được xây xong, chưa có Sa-môn, Bà-la-môn, hay
+người nào ở lại đầu tiên. Những người dòng họ Sakya ở Kapilavatthu đến
 gặp Thế Tôn, thỉnh Thế Tôn sử dụng tòa nhà ấy trước tiên, để họ được
 phước lành lâu dài. Thế Tôn im lặng nhận lời. Sau khi chuẩn bị chỗ ngồi
 xong, Thế Tôn cùng chúng Tỷ-kheo đến tòa nhà, ngồi dựa vào cột giữa,
 quay mặt về phía đông; chúng Tỷ-kheo ngồi dựa vào vách phía sau, quay
-mặt về phía đông, hướng về Thế Tôn; những người dòng họ Sakka ngồi dựa
+mặt về phía đông, hướng về Thế Tôn; những người dòng họ Sakya ngồi dựa
 vào vách phía đông, quay mặt về phía tây, hướng về Thế Tôn. Thế Tôn
 thuyết pháp cho họ suốt phần lớn đêm ấy, rồi cho họ về. Sau khi họ đi
 rồi, Thế Tôn gọi Tôn giả Mục Kiền Liên (Mahāmoggallāna): "Này Mục-kiền-liên (Moggallāna), chúng
@@ -4685,7 +4685,7 @@ là phòng hộ. Nếu Tỷ-kheo sống như vậy, đi như vậy mà đôi khi
 khởi lên những tư tưởng ác bất thiện gắn liền với trói buộc, thì đó
 chỉ là niệm khởi lên chậm chạp; ngay đó vị ấy nhanh chóng đoạn trừ,
 loại bỏ, chấm dứt, làm cho không còn nữa. Ví như, này các thầy, một
-người nhỏ vài giọt nước vào một chảo sắt bị đun nóng suốt ngày. Sự rơi
+người nhỏ hai hay ba giọt nước vào một chảo sắt bị đun nóng suốt ngày. Sự rơi
 xuống của những giọt nước ấy chậm chạp, nhưng chúng nhanh chóng bị
 tiêu tan, cạn hết. Cũng vậy, nếu có thất niệm khởi lên nơi Tỷ-kheo
 sống như vậy, thì niệm khởi lên chậm chạp nhưng được đoạn trừ nhanh
@@ -4832,14 +4832,14 @@ lũy, khéo phát triển.' Các thầy cần tu học như vậy."
 ==== Kinh 35.248. Ví Dụ Bó Lúa Mạch (Yavakalāpisuttaṃ)
 
 #super[1] "Này các thầy, ví như có một bó lúa mạch để tại giao lộ bốn
-phương. Sáu người cầm đòn gánh đến, đập bó lúa ấy bằng sáu đòn gánh.
+phương. Sáu người cầm cây đập lúa đến, đập bó lúa ấy bằng sáu cây đập lúa.
 Bó lúa mạch ấy sẽ bị đập nát dữ dội. Rồi người thứ bảy lại đến, đập
-bằng đòn gánh thứ bảy nữa. Bó lúa ấy sẽ càng bị đập nát dữ dội hơn.
+bằng cây đập lúa thứ bảy nữa. Bó lúa ấy sẽ càng bị đập nát dữ dội hơn.
 Cũng vậy, này các thầy, kẻ vô văn phàm phu bị hủy hoại nơi mắt bởi các
 sắc đáng ưa và không đáng ưa… bị hủy hoại nơi lưỡi bởi các vị… bị hủy
 hoại nơi ý bởi các pháp đáng ưa và không đáng ưa. Nếu kẻ vô văn phàm
 phu ấy còn có ý định tái sanh trong tương lai, thì kẻ ngu ấy càng bị
-hủy hoại nặng hơn nữa — như bó lúa mạch bị đập bằng đòn gánh thứ bảy.
+hủy hoại nặng hơn nữa — như bó lúa mạch bị đập bằng cây đập lúa thứ bảy.
 Thuở xưa, này các thầy, có một cuộc chiến giữa chư thiên và A-tu-la
 diễn ra. A-tu-la vương Vepacitti nói với các A-tu-la: 'Này các bạn,
 nếu trong cuộc chiến này A-tu-la thắng, chư thiên thua, hãy trói Đế
@@ -5251,10 +5251,10 @@ cho đến chánh định — là con đường đưa đến sự đoạn diệt
 hỷ sanh lên do duyên cảm thọ, đó là vị ngọt của cảm thọ. Cảm thọ là vô
 thường, khổ, có tánh biến đổi, đó là sự nguy hại của cảm thọ. Sự chế
 ngự, sự đoạn trừ dục tham đối với cảm thọ, đó là sự xuất ly của cảm
-thọ." Rồi Thế Tôn giảng tiếp về sự đoạn diệt tuần tự và sự lắng dịu
-tuần tự của các hành — hoàn toàn giống như đã giảng ở kinh thứ nhất
-của phẩm này (từ Thiền thứ nhất cho đến Diệt thọ tưởng định, và đối
-với vị lậu hoặc đã đoạn tận).
+thọ." Rồi Thế Tôn giảng tiếp về sự đoạn diệt, sự lắng dịu và sự an tịnh
+tuần tự của các hành — hoàn toàn giống như đã giảng ở kinh Ở Một Mình
+(36.11) của phẩm này (từ Thiền thứ nhất cho đến Diệt thọ tưởng định,
+và đối với vị lậu hoặc đã đoạn tận).
 
 ==== Kinh 36.16. A-nan Thứ Hai (Dutiyaānandasuttaṃ)
 
@@ -5264,21 +5264,42 @@ gì?" Tôn giả Ānanda bạch: "Bạch Thế Tôn, những pháp của chúng 
 bắt nguồn từ Thế Tôn… Mong Thế Tôn giảng giải, chúng con sẽ ghi nhớ."
 Thế Tôn giảng giải hoàn toàn giống như kinh trước — ba loại cảm thọ,
 xúc là nguồn tập khởi và đoạn diệt, Bát Thánh đạo là con đường, vị
-ngọt, sự nguy hại, sự xuất ly, và sự đoạn diệt tuần tự của các hành.
+ngọt, sự nguy hại, sự xuất ly, và sự đoạn diệt, sự lắng dịu, sự an tịnh
+tuần tự của các hành.
 
 ==== Kinh 36.17. Chúng Tỷ-kheo Thứ Nhất (Paṭhamasambahulasuttaṃ)
 
-#super[1] Nhiều vị Tỷ-kheo đi đến chỗ Thế Tôn, hỏi cùng câu hỏi: "Cảm
-thọ là gì… sự xuất ly là gì?" Thế Tôn giảng giải hoàn toàn giống như
-hai kinh trước.
+#super[1] Nhiều vị Tỷ-kheo đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn
+và ngồi xuống một bên. Ngồi một bên, các Tỷ-kheo ấy bạch Thế Tôn: "Bạch
+Thế Tôn, cảm thọ là gì, sự tập khởi của cảm thọ là gì, sự đoạn diệt của
+cảm thọ là gì, con đường đưa đến sự đoạn diệt cảm thọ là gì? Vị ngọt của
+cảm thọ là gì, sự nguy hại là gì, sự xuất ly là gì?" "Này các thầy, có
+ba loại cảm thọ này — thọ lạc, thọ khổ, thọ không khổ không lạc — đó gọi
+là cảm thọ. Do duyên xúc mà cảm thọ tập khởi; do xúc đoạn diệt mà cảm
+thọ đoạn diệt. Chính Bát Thánh đạo — chánh kiến… cho đến chánh định — là
+con đường đưa đến sự đoạn diệt cảm thọ. Lạc và hỷ sanh lên do duyên cảm
+thọ, đó là vị ngọt của cảm thọ. Cảm thọ là vô thường, khổ, có tánh biến
+đổi, đó là sự nguy hại của cảm thọ. Sự chế ngự, sự đoạn trừ dục tham
+đối với cảm thọ, đó là sự xuất ly của cảm thọ.
+
+Này các thầy, Ta đã tuyên bố sự đoạn diệt tuần tự của các hành: khi
+nhập Thiền thứ nhất, lời nói đoạn diệt… cho đến khi nhập Diệt thọ tưởng
+định, tưởng và thọ đoạn diệt; đối với vị Tỷ-kheo đã đoạn tận lậu hoặc,
+tham, sân, si đoạn diệt. Ta đã tuyên bố sự lắng dịu tuần tự của các
+hành… Ta đã tuyên bố sáu sự an tịnh: khi nhập Thiền thứ nhất, lời nói
+được an tịnh; khi nhập Thiền thứ hai, tầm và tứ được an tịnh; khi nhập
+Thiền thứ ba, hỷ được an tịnh; khi nhập Thiền thứ tư, hơi thở ra vào
+được an tịnh; khi nhập Diệt thọ tưởng định, tưởng và thọ được an tịnh;
+đối với vị Tỷ-kheo đã đoạn tận lậu hoặc, tham, sân, si được an tịnh."
 
 ==== Kinh 36.18. Chúng Tỷ-kheo Thứ Hai (Dutiyasambahulasuttaṃ)
 
 #super[1] Nhiều vị Tỷ-kheo đi đến chỗ Thế Tôn, thưa rằng những pháp
 của họ bắt nguồn từ Thế Tôn, xin Thế Tôn giảng giải. Thế Tôn giảng
-giải hoàn toàn giống như các kinh trước — về cảm thọ, sự tập khởi, sự
+giải hoàn toàn giống như kinh trước — về cảm thọ, sự tập khởi, sự
 đoạn diệt, con đường, vị ngọt, sự nguy hại, sự xuất ly, và sự đoạn
-diệt tuần tự của các hành.
+diệt, sự lắng dịu, sự an tịnh tuần tự của các hành, cùng sáu sự an
+tịnh.
 
 ==== Kinh 36.19. Thợ Mộc Ngũ Phần (Pañcakaṅgasuttaṃ)
 
@@ -5443,10 +5464,20 @@ trí, tuệ, minh, ánh sáng đều sanh khởi như vậy nơi Ta."
 
 ==== Kinh 36.26. Nhiều Vị Tỷ-kheo (Sambahulabhikkhusuttaṃ)
 
-#super[1] Nhiều vị Tỷ-kheo đi đến chỗ Thế Tôn, hỏi cùng câu hỏi về
-cảm thọ, sự tập khởi, con đường đưa đến tập khởi, sự đoạn diệt, con
-đường đưa đến đoạn diệt, vị ngọt, sự nguy hại, và sự xuất ly. Thế Tôn
-đáp hoàn toàn giống như hai kinh trước.
+#super[1] Nhiều vị Tỷ-kheo đi đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn
+và ngồi xuống một bên. Ngồi một bên, các Tỷ-kheo ấy bạch Thế Tôn: "Bạch
+Thế Tôn, cảm thọ là gì, sự tập khởi của cảm thọ là gì, con đường đưa
+đến sự tập khởi cảm thọ là gì? Sự đoạn diệt của cảm thọ là gì, con
+đường đưa đến sự đoạn diệt cảm thọ là gì? Vị ngọt của cảm thọ là gì, sự
+nguy hại là gì, sự xuất ly là gì?" "Này các thầy, có ba loại cảm thọ
+này — thọ lạc, thọ khổ, thọ không khổ không lạc — đó gọi là cảm thọ. Do
+duyên xúc mà cảm thọ tập khởi. Ái là con đường đưa đến sự tập khởi cảm
+thọ. Do xúc đoạn diệt mà cảm thọ đoạn diệt. Chính Bát Thánh đạo — chánh
+kiến… cho đến chánh định — là con đường đưa đến sự đoạn diệt cảm thọ.
+Lạc và hỷ sanh lên do duyên cảm thọ, đó là vị ngọt của cảm thọ. Cảm thọ
+là vô thường, khổ, có tánh biến đổi, đó là sự nguy hại của cảm thọ. Sự
+chế ngự, sự đoạn trừ dục tham đối với cảm thọ, đó là sự xuất ly của
+cảm thọ."
 
 ==== Kinh 36.27. Sa-môn Bà-la-môn Thứ Nhất (Paṭhamasamaṇabrāhmaṇasuttaṃ)
 
@@ -6294,7 +6325,7 @@ nói về con như vậy."
 #super[1] Rồi Tôn giả Mục Kiền Liên (Mahāmoggallāna) — ví như một người lực lưỡng duỗi
 cánh tay đang co lại, hay co cánh tay đang duỗi ra — biến mất khỏi
 rừng Kỳ-đà Lâm (Jetavana) và hiện ra giữa chư thiên cõi Ba mươi ba. Rồi Thiên chủ
-Thích-ca (Sakka) cùng với năm trăm vị chư thiên đi đến Tôn giả Mahāmoggallāna;
+Đế Thích (Sakka) cùng với năm trăm vị chư thiên đi đến Tôn giả Mahāmoggallāna;
 đến rồi, đảnh lễ Tôn giả Mahāmoggallāna và đứng qua một bên. Tôn giả
 Mahāmoggallāna nói với Thiên chủ Sakka đang đứng một bên: "Tốt đẹp
 thay, thưa Thiên chủ, sự quy y Phật. Nhờ nhân duyên quy y Phật ấy, có
@@ -6356,7 +6387,7 @@ vị chư thiên khác về mười phương diện như trên.
 #super[1] Rồi thiên tử Candana, rồi thiên tử Suyāma, rồi thiên tử
 Santusita, rồi thiên tử Sunimmita, rồi thiên tử Vasavattī, mỗi vị đều
 lại đi đến Tôn giả Mục Kiền Liên (Mahāmoggallāna), và mọi việc đều diễn ra theo đúng
-cách thức như kinh về Thiên chủ Thích-ca (Sakka) ở trên — cả năm vị thiên tử này
+cách thức như kinh về Thiên chủ Đế Thích (Sakka) ở trên — cả năm vị thiên tử này
 đều được Tôn giả Mahāmoggallāna khai thị đầy đủ như vậy.
 
 #strong[(Tương Ưng Mahāmoggallāna Đã Hết.)]
@@ -6706,7 +6737,7 @@ lời dạy sâu xa của Đức Phật như vậy."
 
 ==== Kinh 41.8. Ni-kiền-tử Na-tha-phù-tử (Nigaṇṭhanāṭaputtasuttaṃ)
 
-#super[1] Bấy giờ, Ni-kiền-tử Ni-kiền-tử (Nāṭaputta) vừa đến Mạc-chi-ca-san-đa (Macchikāsaṇḍa), cùng
+#super[1] Bấy giờ, Ni-kiền-tử Nāṭaputta vừa đến Mạc-chi-ca-san-đa (Macchikāsaṇḍa), cùng
 với một đại hội chúng Ni-kiền-tử. Gia chủ Citta nghe được rằng
 Ni-kiền-tử Nāṭaputta đã đến Macchikāsaṇḍa cùng đại hội chúng ấy. Rồi
 gia chủ Citta, cùng nhiều cư sĩ khác, đi đến Ni-kiền-tử Nāṭaputta;
@@ -7021,12 +7052,12 @@ người khác Thế Tôn lại không thuyết pháp kỹ càng như vậy?" "V
 thôn trưởng, Ta sẽ hỏi lại ông một câu; ông hãy trả lời theo ý mình
 thấy phù hợp. Ông nghĩ thế nào, này thôn trưởng, một người nông dân
 gia chủ có ba khoảnh ruộng — một khoảnh tốt, một khoảnh trung bình,
-một khoảnh xấu, khô cứng, mặn chua, đất xấu. Người nông dân ấy, khi
+một khoảnh xấu, khô cứng, mặn, đất xấu. Người nông dân ấy, khi
 muốn gieo hạt giống, sẽ gieo trước tiên vào khoảnh ruộng nào?" "Bạch
 Thế Tôn, người nông dân ấy sẽ gieo trước tiên vào khoảnh ruộng tốt.
 Gieo xong khoảnh ấy rồi mới gieo vào khoảnh trung bình. Gieo xong
 khoảnh ấy rồi cũng có thể gieo, cũng có thể không gieo vào khoảnh
-ruộng xấu, khô cứng, mặn chua, đất xấu — vì sao vậy? Vì cùng lắm chỉ
+ruộng xấu, khô cứng, mặn, đất xấu — vì sao vậy? Vì cùng lắm chỉ
 để làm thức ăn cho bò." "Cũng như khoảnh ruộng tốt ấy, này thôn
 trưởng, đối với Ta là các Tỷ-kheo, Tỷ-kheo-ni. Ta thuyết pháp cho
 họ, sơ thiện, trung thiện, hậu thiện, có nghĩa có văn, viên mãn thanh
@@ -7034,21 +7065,19 @@ tịnh, tuyên bố Phạm hạnh. Vì sao vậy? Vì họ sống có Ta làm h�
 có Ta làm chỗ nương, có Ta làm nơi che chở, có Ta làm chỗ quy y. Cũng
 như khoảnh ruộng trung bình ấy, đối với Ta là các nam cư sĩ, nữ cư
 sĩ. Ta thuyết pháp cho họ cũng như vậy, vì họ cũng sống có Ta làm chỗ
-quy y. Cũng như khoảnh ruộng xấu, khô cứng, mặn chua, đất xấu ấy, đối
+quy y. Cũng như khoảnh ruộng xấu, khô cứng, mặn, đất xấu ấy, đối
 với Ta là các du sĩ, Sa-môn, Bà-la-môn thuộc giáo phái khác. Ta cũng
 thuyết pháp cho họ, sơ thiện, trung thiện, hậu thiện, có nghĩa có
 văn, viên mãn thanh tịnh, tuyên bố Phạm hạnh. Vì sao vậy? Vì dù chỉ
 hiểu được một câu, điều ấy cũng sẽ đem lại lợi ích, an lạc lâu dài
 cho họ." Rồi Thế Tôn nói thêm ví dụ về ba cái bình nước — một cái
-bình không rò, không thể mang đi cũng không thể lấy lại; một cái bình
-không rò, có thể mang đi và lấy lại; một cái bình có rò, có thể mang
-đi và lấy lại — và giải thích tương tự như trên: cái bình không rò,
-không thể mang đi cũng không thể lấy lại, ví như các Tỷ-kheo, Tỷ-kheo
-ni; cái bình không rò, có thể mang đi và lấy lại, ví như các nam cư
-sĩ, nữ cư sĩ; cái bình có rò, có thể mang đi và lấy lại, ví như các
-du sĩ, Sa-môn, Bà-la-môn thuộc giáo phái khác — Thế Tôn cũng thuyết
-pháp đầy đủ cho tất cả, vì dù chỉ hiểu được một câu cũng đem lại lợi
-ích lâu dài. Nghe vậy, thôn trưởng Asibandhakaputta bạch: "Thật vi
+bình không nứt, không rò nước; một cái bình không nứt nhưng rò nước;
+một cái bình nứt và rò nước — và giải thích tương tự như trên: cái
+bình không nứt, không rò nước, ví như các Tỷ-kheo, Tỷ-kheo-ni; cái
+bình không nứt nhưng rò nước, ví như các nam cư sĩ, nữ cư sĩ; cái bình
+nứt và rò nước, ví như các du sĩ, Sa-môn, Bà-la-môn thuộc giáo phái
+khác — Thế Tôn cũng thuyết pháp đầy đủ cho tất cả, vì dù chỉ hiểu được
+một câu cũng đem lại lợi ích lâu dài. Nghe vậy, thôn trưởng Asibandhakaputta bạch: "Thật vi
 diệu, bạch Thế Tôn!… con xin quy y."
 
 ==== Kinh 42.8. Thổi Tù Và (Saṅkhadhamasuttaṃ)
@@ -7126,7 +7155,7 @@ từ nay cho đến trọn đời, con xin quy y."
 chúng Tỷ-kheo, đi đến Na-lan-đà (Nāḷandā). Tại đó, Thế Tôn trú ở Nāḷandā, trong
 rừng xoài Ba-ba-li-ca (Pāvārika). Bấy giờ, Nāḷandā đang bị đói kém, mất mùa, lúa má
 trắng như xương, phải dùng thẻ để phân phát lương thực. Bấy giờ,
-Ni-kiền-tử Ni-kiền-tử (Nāṭaputta) cũng đang trú tại Nāḷandā, cùng với đại hội
+Ni-kiền-tử Nāṭaputta cũng đang trú tại Nāḷandā, cùng với đại hội
 chúng Ni-kiền-tử. Thôn trưởng Asibandhakaputta, đệ tử của Ni-kiền-tử,
 đi đến Ni-kiền-tử Nāṭaputta; đến rồi, đảnh lễ và ngồi xuống một bên.
 Ni-kiền-tử Nāṭaputta nói với thôn trưởng Asibandhakaputta: "Này thôn
@@ -7286,7 +7315,7 @@ không xứng đáng bậc Thánh, không đem lại lợi ích. Từ bỏ cả 
 ngộ, Niết-bàn. Con đường trung đạo ấy là gì? Chính là Bát Thánh đạo
 này — chánh kiến … chánh định. Đây là con đường trung đạo mà Như Lai
 đã giác ngộ, đem đến nhãn quan, trí tuệ, đưa đến an tịnh, thắng trí,
-giác ngộ, Niết-bàn." Rồi Thế Tôn dạy thêm về ba loại người hưởng thụ
+giác ngộ, Niết-bàn." Rồi Thế Tôn dạy thêm về mười loại người hưởng thụ
 dục lạc và ba loại người tu khổ hạnh, mỗi loại được phân tích theo
 việc tìm kiếm tài sản có đúng pháp hay không, có dùng vũ lực hay
 không, có tự làm mình an vui, có chia sẻ, có làm việc phước hay
@@ -7296,14 +7325,15 @@ nhất là người tìm tài sản đúng pháp, không dùng vũ lực, biết
 mình an vui, biết chia sẻ và làm phước, mà lại không đắm say, không
 mê muội, không chấp thủ, thấy được sự tai hại, có tuệ về sự xuất ly
 khi thọ dụng tài sản ấy — người ấy đáng khen trên cả bốn phương diện.
-Tương tự, người tu khổ hạnh đáng khen trọn vẹn là người tự hành hạ
-mình, tự thiêu đốt mình, mà lại đạt được pháp lành và chứng ngộ được
-pháp thượng nhân, tri kiến thù thắng xứng đáng bậc Thánh. Cuối cùng,
-Thế Tôn dạy về ba sự đoạn trừ cấu uế ngay trong hiện tại, không có
+Tương tự, người tu khổ hạnh được khen trên hai phương diện và bị chê
+trên một phương diện là người tự hành hạ mình, tự thiêu đốt mình, mà
+lại đạt được pháp lành và chứng ngộ được pháp thượng nhân, tri kiến
+thù thắng xứng đáng bậc Thánh. Cuối cùng,
+Thế Tôn dạy về ba sự mài mòn (nijjarā) ngay trong hiện tại, không có
 thời gian trì hoãn, mời đến để thấy, có thể tự mình chứng nghiệm:
 khi một người bị tham chi phối mà nghĩ đến việc hại mình, hại người,
 hại cả hai, thì khi tham đã được đoạn tận, không còn nghĩ đến việc
-hại mình, hại người, hại cả hai nữa — đó là sự đoạn trừ cấu uế ngay
+hại mình, hại người, hại cả hai nữa — đó là sự mài mòn (nijjarā) ngay
 trong hiện tại. Cũng vậy đối với sân và đối với si. Nghe vậy, thôn
 trưởng Rāsiya bạch: "Thật vi diệu, bạch Thế Tôn!… con xin quy y Thế
 Tôn, quy y Pháp và chúng Tỷ-kheo. Mong Thế Tôn nhận con làm cư sĩ, từ
@@ -7317,12 +7347,11 @@ nói như vậy, bạch Thế Tôn, có phải là đã nói đúng như lời T
 không xuyên tạc Thế Tôn bằng điều không thật không? Chúng con không
 muốn xuyên tạc Thế Tôn." "Này thôn trưởng, những người đã nói: 'Sa-môn
 Gotama biết ảo thuật' là những người đã nói đúng như lời Ta, không
-xuyên tạc Ta bằng điều không thật. Quả thật, chúng ta có biết được
-điều mà bọn Sa-môn, Bà-la-môn kia không tin là đúng, mà cho rằng
-'Sa-môn Gotama biết ảo thuật, Sa-môn Gotama là người biết dùng ảo
-thuật.'" "Này thôn trưởng, ai nói rằng 'Ta biết ảo thuật' thì cũng
-đồng nghĩa nói 'Ta là người dùng ảo thuật.' Chính Thế Tôn cũng như
-vậy, cũng chính Thiện Thệ cũng như vậy." "Ông nghĩ thế nào, này thôn
+xuyên tạc Ta bằng điều không thật. Quả thật, chúng ta không tin những
+Sa-môn, Bà-la-môn kia khi họ nói: 'Sa-môn Gotama biết ảo thuật' — Sa-môn
+Gotama quả thật là người dùng ảo thuật!" "Này thôn trưởng, ai nói rằng
+'Ta biết ảo thuật' thì cũng đồng nghĩa nói 'Ta là người dùng ảo thuật.'
+Đúng vậy, bạch Thế Tôn! Đúng vậy, bạch Thiện Thệ!" "Ông nghĩ thế nào, này thôn
 trưởng, ông có biết những người binh sĩ tóc dài của dân chúng Cô-li-da (Koliya)
 không?" "Con biết, bạch Thế Tôn." "Những binh sĩ tóc dài của dân
 chúng Koliya ấy để làm gì?" "Bạch Thế Tôn, để ngăn chặn trộm cướp của
@@ -7358,8 +7387,8 @@ trong hiện tại. Ai lấy của không cho, tất cả đều cảm nhận kh
 nhận khổ đau, ưu sầu ngay trong hiện tại. Ai nói dối, tất cả đều cảm
 nhận khổ đau, ưu sầu ngay trong hiện tại.'" Rồi Thế Tôn dùng ví dụ về
 người đội mũ hoa, đeo vòng tai, tắm rửa sạch sẽ, xoa dầu thơm, cắt
-tóc râu gọn gàng, đang được vua đối xử như vua chúa, do đã giết kẻ
-thù của vua mà được ban thưởng — người xem thấy vậy có thể hỏi người
+tóc râu gọn gàng, đang sống vui thú với nữ sắc như một vị vua, do đã
+giết kẻ thù của vua mà được ban thưởng — người xem thấy vậy có thể hỏi người
 ấy đã làm gì mà được như vậy — để chỉ ra rằng không phải hễ làm điều
 ác thì lập tức cảm nhận khổ đau ngay trong hiện tại; và ngược lại,
 dùng ví dụ về người bị trói chặt tay sau lưng, bị cạo đầu, bị dẫn đi
@@ -7581,7 +7610,7 @@ cách thức đầy đủ như đối với pháp vô vi ở trên, với cùng 
 đường: niệm thân, chỉ và quán, các loại định, bốn niệm xứ, bốn chánh
 cần, bốn thần túc, năm căn, năm lực, bảy giác chi, và Bát Thánh đạo.)
 
-#strong[Nhóm kinh 43.14–43 — Ba Mươi Pháp Vô Lậu Và Các Pháp Khác (Anāsavādisuttaṃ)]
+#strong[Nhóm kinh 43.14–43.43 — Ba Mươi Pháp Vô Lậu Và Các Pháp Khác (Anāsavādisuttaṃ)]
 
 #super[1] "Này các thầy, Ta sẽ giảng cho các thầy về pháp vô lậu và
 con đường đưa đến pháp vô lậu. Hãy lắng nghe… Này các thầy, Ta sẽ
@@ -7740,14 +7769,14 @@ trong một cái cốc lá trong rừng. Rồi nhiều du sĩ ngoại đạo đi
 giả Anurādha; đến rồi, chào hỏi thân thiện với Tôn giả Anurādha. Sau
 khi chào hỏi thân thiện xong, ngồi xuống một bên. Ngồi một bên,
 những du sĩ ngoại đạo ấy nói với Tôn giả Anurādha: "Này hiền giả
-Anurādha, Như Lai — bậc thượng nhân tối thượng, bậc chí thượng, đã
-đạt đến chỗ đạt đến tối thượng — Như Lai ấy được mô tả trong bốn
+Anurādha, Như Lai — bậc thượng nhân, tối thượng nhân, đã đạt đến
+đích tối thượng — Như Lai ấy được mô tả trong bốn
 trường hợp này: 'Như Lai có tồn tại sau khi chết,' hay 'Như Lai
 không tồn tại sau khi chết,' hay 'Như Lai vừa tồn tại vừa không tồn
 tại sau khi chết,' hay 'Như Lai chẳng tồn tại chẳng không tồn tại sau
-khi chết.'" "Này các hiền giả, Như Lai — bậc thượng nhân tối thượng,
-bậc chí thượng, đã đạt đến chỗ đạt đến tối thượng — Như Lai ấy được
-mô tả ngoài bốn trường hợp này: 'Như Lai có tồn tại…' 'không tồn
+khi chết.'" "Này các hiền giả, Như Lai — bậc thượng nhân, tối thượng
+nhân, đã đạt đến đích tối thượng — Như Lai ấy được mô tả ngoài bốn
+trường hợp này: 'Như Lai có tồn tại…' 'không tồn
 tại…' 'vừa tồn tại vừa không…' 'chẳng tồn tại chẳng không tồn tại
 sau khi chết.'" Nghe vậy, những du sĩ ngoại đạo ấy nói với Tôn giả
 Anurādha: "Vị Tỷ-kheo này chắc là mới xuất gia chưa lâu, hoặc là vị
@@ -7800,8 +7829,8 @@ xem cái ấy — không có sắc, không có thọ, không có tưởng, khôn
 hành, không có thức — là Như Lai không?" "Bạch Thế Tôn, không." "Này
 Anurādha, khi Như Lai không thể được tìm thấy ngay trong hiện tại,
 một cách chân thật, một cách chắc chắn, thì ông nghĩ có hợp lý để nói
-về ông rằng: 'Như Lai — bậc thượng nhân tối thượng, bậc chí thượng,
-đã đạt đến chỗ đạt đến tối thượng — Như Lai ấy được mô tả ngoài bốn
+về ông rằng: 'Như Lai — bậc thượng nhân, tối thượng nhân, đã đạt đến
+đích tối thượng — Như Lai ấy được mô tả ngoài bốn
 trường hợp này: có tồn tại, không tồn tại, vừa tồn tại vừa không,
 chẳng tồn tại chẳng không tồn tại sau khi chết' không?" "Bạch Thế
 Tôn, không hợp lý." "Tốt lắm, tốt lắm, Anurādha! Trước đây và bây
@@ -7899,7 +7928,7 @@ không?" "Có, hiền giả. Đối với ai ưa thích ái, thích thú ái, ho
 trong ái, mà không biết, không thấy đúng như thật sự đoạn diệt của
 ái, thì có những ý nghĩ như vậy. Còn đối với ai không ưa thích ái, mà
 biết, thấy đúng như thật sự đoạn diệt của ái, thì không có." "Nhưng
-còn cách giải thích nào khác nữa không, này hiền giả Sāriputta?"
+còn cách giải thích nào khác nữa không, này hiền giả?"
 "Đến đây thôi, này hiền giả Sāriputta, ông còn muốn gì thêm nữa? Đối
 với vị Tỷ-kheo đã giải thoát nhờ đoạn tận ái, này hiền giả Sāriputta,
 không còn có vòng luân hồi để mô tả nữa."
@@ -7945,9 +7974,9 @@ lạ!"
 
 ==== Kinh 44.8. Ba-xa-gôt-ta (Vacchagottasuttaṃ)
 
-#super[1] Rồi du sĩ Vacchagotta đi đến chỗ Thế Tôn; hỏi cùng bốn câu
-hỏi về Như Lai sau khi chết như trên, và Thế Tôn cũng trả lời rằng
-những điều ấy không được xác định. "Nhưng vì nhân gì, vì duyên gì,
+#super[1] Rồi du sĩ Vacchagotta đi đến chỗ Thế Tôn; hỏi những câu hỏi
+như trên — về thế gian và về Như Lai sau khi chết — và Thế Tôn cũng
+trả lời rằng những điều ấy không được xác định. "Nhưng vì nhân gì, vì duyên gì,
 thưa Tôn giả Cù-đàm (Gotama), mà khi các du sĩ ngoại đạo được hỏi, họ đều có
 câu trả lời xác định, còn Tôn giả Gotama lại không?" "Này Vaccha,
 các du sĩ ngoại đạo xem sắc là tự ngã, hoặc tự ngã có sắc, hoặc sắc ở
@@ -7975,16 +8004,16 @@ Cu-đu-ha-la-sa-la (Kutūhalasālā), có câu chuyện khởi lên như vầy: 
 Ca-diếp (Kassapa), có hội chúng, có đồ đệ, có giáo đoàn, được biết đến, có danh
 tiếng, là giáo chủ, được nhiều người xem là tốt lành. Vị ấy tuyên bố
 về đệ tử đã qua đời rằng: người này sanh ở đây, người kia sanh ở kia.
-Ngay cả đệ tử nào là hạng người thượng thủ, đạt đến chỗ đạt đến tối
-thượng, vị ấy cũng tuyên bố về đệ tử đã qua đời như vậy.' Cũng vậy
-đối với Makkhali Mặc-già-lê Cù-xá-lợi (Gosāla) … Ni-kiền-tử Ni-kiền-tử (Nāṭaputta) … Xan-cha-da (Sañcaya) Bê-la-tha (Belaṭṭhaputta)
+Ngay cả đệ tử là bậc thượng nhân, tối thượng nhân, đã đạt đến đích
+tối thượng, vị ấy cũng tuyên bố về đệ tử đã qua đời như vậy.' Cũng vậy
+đối với Makkhali Mặc-già-lê Cù-xá-lợi (Gosāla) … Ni-kiền-tử Nāṭaputta … Xan-cha-da (Sañcaya) Bê-la-tha (Belaṭṭhaputta)
 … Pakudha Bà-phù-đà Ca-chiên-nê (Kaccāyana) … Ajita Kesakambala, mỗi vị đều có hội chúng như
 vậy, và mỗi vị cũng đều tuyên bố về đệ tử đã qua đời như vậy. 'Còn vị
 này là Sa-môn Gotama, cũng có hội chúng, có đồ đệ, có giáo đoàn, được
 biết đến, có danh tiếng, là giáo chủ, được nhiều người xem là tốt
 lành. Vị ấy cũng tuyên bố về đệ tử đã qua đời rằng: người này sanh ở
-đây, người kia sanh ở kia. Nhưng đối với đệ tử là hạng người thượng
-thủ, đạt đến chỗ đạt đến tối thượng, vị ấy lại không tuyên bố như
+đây, người kia sanh ở kia. Nhưng đối với đệ tử là bậc thượng nhân, tối thượng nhân, đã đạt đến
+đích tối thượng, vị ấy lại không tuyên bố như
 vậy — người này sanh ở đây, người kia sanh ở kia — mà tuyên bố như
 vầy: người ấy đã cắt đứt ái, đã chuyển hóa kiết sử, đã chân chánh thắng
 tri ngã mạn, đã chấm dứt khổ đau.' Thưa Tôn giả Gotama, vì điều ấy mà
@@ -8028,7 +8057,7 @@ nữa, nghĩ rằng: 'Trước đây có tự ngã của ta, nay không còn n�
 
 ==== Kinh 44.11. Sa-bhi-da Ca-chiên-diên (Sabhiyakaccānasuttaṃ)
 
-#super[1] Một thời, Tôn giả Sabhiya Ma- ha Ca-chiên-diên (Kaccāna) trú tại Nha-đi-ca (Ñātika), trong
+#super[1] Một thời, Tôn giả Sabhiya Ca-chiên-diên (Kaccāna) trú tại Nha-đi-ca (Ñātika), trong
 ngôi nhà bằng gạch. Rồi du sĩ Vacchagotta đi đến Tôn giả Sabhiya
 Kaccāna; đến rồi, chào hỏi thân thiện với Tôn giả Sabhiya Kaccāna.
 Sau khi chào hỏi thân thiện xong, ngồi xuống một bên. Ngồi một bên,

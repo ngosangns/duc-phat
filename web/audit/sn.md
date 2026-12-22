@@ -393,6 +393,7 @@ Nghi vấn chưa sửa: SN 12.45 bản `vn` vẫn ghi "Nàtika" (giữ tên Minh
 
 Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL sitemap, 10001 note routes); `cd web && npm test` đạt 71/71, gồm test mới cho nội dung SN 12–21 và redirect các tiêu đề đổi tên.
 
+
 ### Rà lại SN 45.63
 
 Đã đối chiếu một đơn vị SN 45.63 ở `new` và bản Việt sưu tầm với [Pāli](https://suttacentral.net/sn45.63/pli/ms), [Sujato](https://suttacentral.net/sn45.63/en/sujato), và [Minh Châu](https://kinhnikaya.org/kinhtuongung/thichminhchau/sn-45-tuong-ung-dao). Bài đã có ở đầu phẩm 7; nội dung về bạn lành, sự sanh khởi và tu tập Bát Thánh đạo phù hợp với các nguồn đối chiếu. Không phát hiện lỗi chắc chắn cần sửa; thêm kiểm thử nội dung để tránh mất bài hoặc mất ý. Các đơn vị còn lại của SN 45–56 chưa được rà toàn văn trong lượt này.
@@ -486,3 +487,33 @@ Ghi chú SN 53: các phẩm 53.1–54 là peyyāla; công thức bốn thiền, 
 Nghi vấn chưa sửa: SN 54.9 `asecanaka` giữ "món ăn không pha trộn" theo cách dịch hiện có; SN 54.14–16 giữ bản tóm tắt; SN 52.16 `ṭhānaso hetuso` giữ "theo sở nhân, theo sở duyên".
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 52.12–52.13.
+
+Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới `web/test/sn40-pronouns.test.mjs` kiểm tra đại từ SN 40.1–9.
+
+### Lô SN 35–44: đối chiếu Pāli, Sujato và Minh Châu
+
+Phạm vi: quét 344 đơn vị trang SN 35–44 trong `new`; đối chiếu thủ công các bài có nội dung riêng và các nhóm peyyāla trọng yếu với Pāli VRI/SC, Sujato và bản Minh Châu. Các sửa chắc chắn:
+
+| Vị trí | Nhánh | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|---|
+| SN 35.87 | new | `upavajjakulāni` dịch "từng gây phiền hà" | [Pāli 35.87](https://suttacentral.net/sn35.87/pli/ms), [Sujato 35.87](https://suttacentral.net/sn35.87/en/sujato) | Sửa thành "thường lui tới" (2 chỗ). |
+| SN 35.118, 35.119, 40.10, 40.11 | new | `Sakka` bị dịch "Thích-ca" (Sakya) | [Pāli 35.118](https://suttacentral.net/sn35.118/pli/ms), [Sujato 40.10](https://suttacentral.net/sn40.10/en/sujato) | Sửa thành "Thiên chủ Đế Thích (Sakka)" (4 chỗ). |
+| SN 35.243 | new | Dòng họ `Sakya` bị ghi `Sakka` | [Pāli 35.243](https://suttacentral.net/sn35.243/pli/ms), [Sujato 35.243](https://suttacentral.net/sn35.243/en/sujato) | Sửa "dòng họ Thích-ca (Sakya)" và "dòng họ Sakya" (4 chỗ). |
+| SN 35.244 | new | `dve vā tīṇi vā udakaphusitāni` bị dịch "vài giọt" | [Pāli 35.244](https://suttacentral.net/sn35.244/pli/ms), [Sujato 35.244](https://suttacentral.net/sn35.244/en/sujato) | Sửa thành "hai hay ba giọt nước". |
+| SN 35.248 | new | `byābhaṅgi` bị dịch "đòn gánh" | [Pāli 35.248](https://suttacentral.net/sn35.248/pli/ms), [Sujato 35.248](https://suttacentral.net/sn35.248/en/sujato) | Sửa thành "cây đập lúa" (4 chỗ). |
+| SN 35.132 | new | Khoảng trắng trong "Ma- ha" | [Pāli 35.132](https://suttacentral.net/sn35.132/pli/ms) | Sửa thành "Ma-ha". |
+| SN 36.15–18, 36.26 | new | Tóm tắt thiếu sự an tịnh tuần tự và sáu sự an tịnh; 36.26 bỏ câu trả lời riêng | [Pāli 36.15](https://suttacentral.net/sn36.15/pli/ms), [Pāli 36.17](https://suttacentral.net/sn36.17/pli/ms), [Pāli 36.26](https://suttacentral.net/sn36.26/pli/ms) | Bổ sung đủ ba tuần tự và sáu sự an tịnh; 36.26 trả lời đúng: xúc là tập khởi, ái là đường đến tập khởi, Bát Thánh đạo là đường đến đoạn diệt. |
+| SN 41.8, 42.8, 42.9, 44.9 | new | Lặp "Ni-kiền-tử Ni-kiền-tử (Nāṭaputta)" | [Pāli 41.8](https://suttacentral.net/sn41.8/pli/ms), [Pāli 42.8](https://suttacentral.net/sn42.8/pli/ms), [Pāli 42.9](https://suttacentral.net/sn42.9/pli/ms), [Pāli 44.9](https://suttacentral.net/sn44.9/pli/ms) | Sửa thành "Ni-kiền-tử Nāṭaputta" (4 chỗ). |
+| SN 42.7 | new | Ẩn dụ ba bình nước dịch sai `ahari aparihari`/`hari parihari`; `ūsara` bị dịch "mặn chua" | [Pāli 42.7](https://suttacentral.net/sn42.7/pli/ms), [Sujato 42.7](https://suttacentral.net/sn42.7/en/sujato) | Sửa thành "không nứt, không rò nước"; "không nứt nhưng rò nước"; "nứt và rò nước"; "mặn" (3 chỗ). |
+| SN 42.12 | new | Số loại người hưởng thụ dục lạc sai (ba thay vì mười); người tu khổ hạnh thứ ba bị nói "đáng khen trọn vẹn"; `nijjarā` bị thêm "cấu uế" | [Pāli 42.12](https://suttacentral.net/sn42.12/pli/ms), [Sujato 42.12](https://suttacentral.net/sn42.12/en/sujato) | Sửa thành "mười loại"; "được khen trên hai phương diện và bị chê trên một phương diện"; "sự mài mòn (nijjarā)" (4 chỗ). |
+| SN 42.13 | new | Lời Vacchagotta về "không tin" bị dịch đảo; câu trả lời `Tatheva...` bị dịch sai; `rājā maññe` bị dịch "vua đối xử như vua chúa" | [Pāli 42.13](https://suttacentral.net/sn42.13/pli/ms), [Sujato 42.13](https://suttacentral.net/sn42.13/en/sujato) | Sửa lại lời Vacchagotta; "Đúng vậy, bạch Thế Tôn! Đúng vậy, bạch Thiện Thệ!"; "sống vui thú với nữ sắc như một vị vua". |
+| SN 43.13 | new | Tiêu đề nhóm ghi "43.14–43" | [Pāli 43.14–43.43](https://suttacentral.net/sn43.14-43.43/pli/ms) | Sửa thành "43.14–43.43". |
+| SN 44.2, 44.9 | new | `uttamapuriso paramapuriso paramapattipatto` dịch "bậc thượng nhân tối thượng, bậc chí thượng, đã đạt đến chỗ đạt đến tối thượng" | [Pāli 44.2](https://suttacentral.net/sn44.2/pli/ms), [Pāli 44.9](https://suttacentral.net/sn44.9/pli/ms) | Sửa thành "bậc thượng nhân, tối thượng nhân, đã đạt đến đích tối thượng" (5 chỗ). |
+| SN 44.6 | new | Câu hỏi của Sāriputta bị gọi nhầm "này hiền giả Sāriputta" | [Pāli 44.6](https://suttacentral.net/sn44.6/pli/ms), [Sujato 44.6](https://suttacentral.net/sn44.6/en/sujato) | Bỏ "Sāriputta" trong câu hỏi. |
+| SN 44.8 | new | Tóm tắt câu hỏi chỉ nói "bốn câu hỏi về Như Lai" | [Pāli 44.8](https://suttacentral.net/sn44.8/pli/ms), [Sujato 44.8](https://suttacentral.net/sn44.8/en/sujato) | Sửa thành "về thế gian và về Như Lai sau khi chết". |
+| SN 44.11 | new | "Sabhiya Ma- ha Ca-chiên-diên" thêm "Mahā" không có trong Pāli | [Pāli 44.11](https://suttacentral.net/sn44.11/pli/ms), [Sujato 44.11](https://suttacentral.net/sn44.11/en/sujato) | Sửa thành "Tôn giả Sabhiya Ca-chiên-diên (Kaccāna)". |
+
+Nghi vấn chưa sửa: SN 35.248 bản `new` gộp bốn mục cuối (`iñjita`, `phandita`, `papañcita`, `mānagata`) thành một đoạn tóm tắt; giữ nguyên vì không sai nghĩa cốt lõi nhưng chưa dịch đủ từng mục. SN 42.5 bản `new` tóm tắt theo 42.3, không nêu tên địa ngục `parajito`. SN 35.17 dùng "tai hại" cho `ādīnava` thay vì "nguy hại"; giữ nguyên vì nhất quán trong bài. SN 44.8 bản `new` vẫn tóm tắt câu hỏi thay vì dịch đủ mười câu. Các bài SN 35–44 còn lại chủ yếu là peyyāla; đã kiểm công thức, chưa dịch lại từng dòng.
+
+Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL sitemap, 10001 note routes); `cd web && npm test` đạt 88/88, gồm `web/test/sn40-pronouns.test.mjs` và `web/test/sn35-44-review.test.mjs`.
+
