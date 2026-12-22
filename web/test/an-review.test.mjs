@@ -29,9 +29,35 @@ test('AN 8.62 bản tính ghi nhớ và phủ định đúng chỗ', () => {
 
 test('vn chương 8 không còn lỗi số hóa tên riêng và gạch nối', () => {
   const chapter8 = vn.split('== CHƯƠNG VIII:')[1].split('== CHƯƠNG IX:')[0];
-  for (const bad of ['Sàvavatthì', 'Jetavanna', 'Jetanava', 'Tỷ- kheo', 'Sa- môn', 'Tỷ kheo', 'Tỳ kheo', 'A- la-hán', 'Tỷ-kheo-Ni', 'Chánh Ðẳng Chánh Giác']) {
+  for (const bad of ['Sàvavatthì', 'Jetavanna', 'Jetanava', 'Tỷ- kheo', 'Sa- môn', 'Tỷ kheo', 'Tỳ kheo', 'A- la-hán', 'Tỷ-kheo-Ni', 'Chánh Ðẳng Chánh Giác', 'Anurudha', 'Thế tôn']) {
     assert.ok(!chapter8.includes(bad), bad);
   }
   assert.match(chapter8, /Sàvatthi/);
   assert.match(chapter8, /Tỷ-kheo-ni/);
+  assert.match(chapter8, /Anuruddha/);
+});
+
+test('vn chương 9-11 không còn lỗi số hóa tên riêng và gạch nối', () => {
+  const rest = vn.split('== CHƯƠNG IX:')[1];
+  for (const bad of ['Tỷ- kheo', 'Tỷ kheo', 'Tỳ kheo', 'Ty-kheo', 'Tỷ-Kheo', 'Sàvathi', 'Anàthapindikam', 'Aụnanda', 'Sariputta', 'Tôn gia', 'Savatthi', 'Jeta-vana', 'Thế tôn', 'Tôn giả Anàthapindika']) {
+    assert.ok(!rest.includes(bad), bad);
+  }
+  assert.match(rest, /Anàthapindika/);
+  assert.match(rest, /Sàriputta/);
+});
+
+const an9 = readFileSync(new URL('../../kinh/ban-dich-doc-lap-tu-pali-goc/tang-chi-bo-anguttaranikaya/navakanipata-chin-phap.typ', import.meta.url), 'utf8');
+
+test('AN 9.21 đủ ba sự của người Uttarakuru', () => {
+  const passage = an9.split('=== AN 9.21.')[1].split('\n=== AN ')[0];
+  assert.match(passage, /không chiếm hữu; thọ mạng nhất định; có phẩm chất đặc biệt/);
+  assert.doesNotMatch(passage, /Không có tâm 'của tôi', không chiếm hữu, thọ mạng nhất định/);
+});
+
+test('AN 9.72, 9.82, 9.92 sửa passasukha thành nằm nghiêng', () => {
+  for (const s of ['9.72', '9.82', '9.92']) {
+    const passage = an9.split(`=== AN ${s}`)[1].split('\n=== AN ')[0];
+    assert.match(passage, /lạc của nằm nghiêng/);
+    assert.doesNotMatch(passage, /lạc của xúc chạm/);
+  }
 });

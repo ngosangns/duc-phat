@@ -542,7 +542,7 @@ thiên thần cùng Velāma.
 
 === AN 9.21. Ba Sự (Tiṭhānasuttaṃ)
 
-#super[1] "Này các thầy, người Bắc-cu-vô châu (Uttarakuru) hơn chư thiên Tam thập tam thiên (Tāvatiṃsa) và người Diêm-phủ-đề (Jambudīpa) về ba sự. Ba sự nào? Không có tâm 'của tôi', không chiếm hữu, thọ mạng nhất định — này các thầy, người Uttarakuru hơn chư thiên Tāvatiṃsa và người Jambudīpa về ba sự ấy.
+#super[1] "Này các thầy, người Bắc-cu-vô châu (Uttarakuru) hơn chư thiên Tam thập tam thiên (Tāvatiṃsa) và người Diêm-phủ-đề (Jambudīpa) về ba sự. Ba sự nào? Không có tâm 'của tôi' và không chiếm hữu; thọ mạng nhất định; có phẩm chất đặc biệt — này các thầy, người Uttarakuru hơn chư thiên Tāvatiṃsa và người Jambudīpa về ba sự ấy.
 
 Này các thầy, chư thiên Tāvatiṃsa hơn người Uttarakuru và người Jambudīpa về ba sự. Ba sự nào? Thọ mạng chư thiên, sắc tướng chư thiên, lạc chư thiên — này các thầy, chư thiên Tāvatiṃsa hơn người Uttarakuru và người Jambudīpa về ba sự ấy.
 
@@ -1340,7 +1340,7 @@ Lại nữa, này các thầy, vị Tỷ-kheo chưa ly tham đối với thân, 
 
 Lại nữa, này các thầy, vị Tỷ-kheo chưa ly tham đối với sắc, chưa hết dục vọng, chưa hết thương mến, chưa hết khát khao, chưa hết nhiệt não, chưa hết ái. Tâm vị ấy không hướng tới nhiệt tâm, chuyên cần, kiên trì, tinh cần — đây là tâm triền phược thứ ba.
 
-Lại nữa, này các thầy, vị Tỷ-kheo ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của xúc chạm, lạc của ngủ nghỉ. Tâm vị ấy không hướng tới nhiệt tâm, chuyên cần, kiên trì, tinh cần — đây là tâm triền phược thứ tư.
+Lại nữa, này các thầy, vị Tỷ-kheo ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của nằm nghiêng, lạc của ngủ nghỉ. Tâm vị ấy không hướng tới nhiệt tâm, chuyên cần, kiên trì, tinh cần — đây là tâm triền phược thứ tư.
 
 Lại nữa, này các thầy, vị Tỷ-kheo sống Phạm hạnh với nguyện vọng sinh vào một loài trời, nghĩ rằng: 'Với giới này, hoặc với hạnh này, hoặc với khổ hạnh này, hoặc với Phạm hạnh này, ta sẽ thành chư thiên hay một vị chư thiên nào đó.' Này các thầy, vị Tỷ-kheo nào sống Phạm hạnh với nguyện vọng sinh vào một loài trời như vậy, tâm vị ấy không hướng tới nhiệt tâm, chuyên cần, kiên trì, tinh cần. Tâm không hướng tới nhiệt tâm, chuyên cần, kiên trì, tinh cần — đây là tâm triền phược thứ năm. Này các thầy, đó là năm tâm triền phược.
 
@@ -1366,7 +1366,7 @@ Này các thầy, để đoạn trừ năm sự yếu kém trong học giới n�
 
 === AN 9.82
 
-#super[1] "Này các thầy, có năm tâm triền phược này. Thế nào là năm? Ở đây, này các thầy, vị Tỷ-kheo chưa ly tham đối với các dục, chưa hết dục vọng, chưa hết thương mến, chưa hết khát khao, chưa hết nhiệt não, chưa hết ái; chưa ly tham đối với thân; chưa ly tham đối với sắc; ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của xúc chạm, lạc của ngủ nghỉ; sống Phạm hạnh với nguyện vọng sinh vào một loài trời, nghĩ rằng: 'Với giới này, hoặc với hạnh này, hoặc với khổ hạnh này, hoặc với Phạm hạnh này, ta sẽ thành chư thiên hay một vị chư thiên nào đó.' Này các thầy, đó là năm tâm triền phược.
+#super[1] "Này các thầy, có năm tâm triền phược này. Thế nào là năm? Ở đây, này các thầy, vị Tỷ-kheo chưa ly tham đối với các dục, chưa hết dục vọng, chưa hết thương mến, chưa hết khát khao, chưa hết nhiệt não, chưa hết ái; chưa ly tham đối với thân; chưa ly tham đối với sắc; ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của nằm nghiêng, lạc của ngủ nghỉ; sống Phạm hạnh với nguyện vọng sinh vào một loài trời, nghĩ rằng: 'Với giới này, hoặc với hạnh này, hoặc với khổ hạnh này, hoặc với Phạm hạnh này, ta sẽ thành chư thiên hay một vị chư thiên nào đó.' Này các thầy, đó là năm tâm triền phược.
 
 Này các thầy, để đoạn trừ năm tâm triền phược này, bốn chánh cần cần được tu tập. Thế nào là bốn? Ở đây, này các thầy, vị Tỷ-kheo đối với các pháp ác bất thiện chưa sinh, khởi lên ước muốn để chúng không sinh khởi, nỗ lực, phát tinh tấn, sách tâm, tinh cần; đối với các pháp ác bất thiện đã sinh, khởi lên ước muốn để đoạn trừ chúng, nỗ lực, phát tinh tấn, sách tâm, tinh cần; đối với các pháp thiện chưa sinh, khởi lên ước muốn để chúng sinh khởi, nỗ lực, phát tinh tấn, sách tâm, tinh cần; đối với các pháp thiện đã sinh, khởi lên ước muốn để chúng được duy trì, không quên mất, tăng trưởng, sung mãn, tu tập, viên mãn, nỗ lực, phát tinh tấn, sách tâm, tinh cần. Này các thầy, để đoạn trừ năm tâm triền phược này, bốn chánh cần này cần được tu tập."
 
@@ -1388,7 +1388,7 @@ Này các thầy, để đoạn trừ năm sự yếu kém trong học giới n�
 
 === AN 9.92
 
-#super[1] "Này các thầy, có năm tâm triền phược này. Thế nào là năm? Ở đây, này các thầy, vị Tỷ-kheo chưa ly tham đối với các dục, chưa hết dục vọng, chưa hết thương mến, chưa hết khát khao, chưa hết nhiệt não, chưa hết ái; chưa ly tham đối với thân; chưa ly tham đối với sắc; ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của xúc chạm, lạc của ngủ nghỉ; sống Phạm hạnh với nguyện vọng sinh vào một loài trời, nghĩ rằng: 'Với giới này, hoặc với hạnh này, hoặc với khổ hạnh này, hoặc với Phạm hạnh này, ta sẽ thành chư thiên hay một vị chư thiên nào đó.' Này các thầy, đó là năm tâm triền phược.
+#super[1] "Này các thầy, có năm tâm triền phược này. Thế nào là năm? Ở đây, này các thầy, vị Tỷ-kheo chưa ly tham đối với các dục, chưa hết dục vọng, chưa hết thương mến, chưa hết khát khao, chưa hết nhiệt não, chưa hết ái; chưa ly tham đối với thân; chưa ly tham đối với sắc; ăn đến no căng bụng rồi sống đắm say lạc của nằm, lạc của nằm nghiêng, lạc của ngủ nghỉ; sống Phạm hạnh với nguyện vọng sinh vào một loài trời, nghĩ rằng: 'Với giới này, hoặc với hạnh này, hoặc với khổ hạnh này, hoặc với Phạm hạnh này, ta sẽ thành chư thiên hay một vị chư thiên nào đó.' Này các thầy, đó là năm tâm triền phược.
 
 Này các thầy, để đoạn trừ năm tâm triền phược này, bốn thần túc cần được tu tập. Thế nào là bốn? Ở đây, này các thầy, vị Tỷ-kheo tu tập thần túc câu hữu với định do dục và các hành tinh cần; tu tập thần túc câu hữu với định do tinh tấn và các hành tinh cần; tu tập thần túc câu hữu với định do tâm và các hành tinh cần; tu tập thần túc câu hữu với định do tư sát và các hành tinh cần. Này các thầy, để đoạn trừ năm tâm triền phược này, bốn thần túc này cần được tu tập."
 
