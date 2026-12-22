@@ -543,3 +543,22 @@ Phần còn mở: chỉ còn lựa chọn dịch thuật "tai hại" cho `ādīn
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới bổ sung trong `web/test/sn35-44-review.test.mjs` kiểm SN 35.17, 35.56, 35.58, 35.248, 42.3, 42.5, 43.14–43.43 và 44.8.
 
+### Lô rà nội dung SN 55–56 (Dự lưu, Thánh đế)
+
+Phạm vi: đối chiếu SN 55 (74 đơn vị) và SN 56 (109 đơn vị, gồm các phẩm peyyāla) với Pāli, bản Anh Sujato và bản Minh Châu.
+
+| Vị trí | Nhánh | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|---|
+| SN 55.6 | new | Tiêu đề và thân bài dịch `thapati` là "đô đốc" (chức quan hải quân), trong khi đây là "thợ mộc"/"chamberlain"; bản Minh Châu ghi "thợ mộc" | [Pāli 55.6](https://suttacentral.net/sn55.6/pli/ms), [Sujato 55.6](https://suttacentral.net/sn55.6/en/sujato), [VN 55.6](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Đổi tiêu đề thành "Thợ Mộc (Thapatisuttaṃ)"; thay "đô đốc" bằng "thợ mộc"; thêm 301 cho route cũ và `/note/...`. |
+| SN 55.10 | new | "Chín mươi hơn" đảo trật tự; "Hơn năm trăm sáu cư sĩ" thêm số "sáu" không có trong Pāli `pañcasatāni` | [Pāli 55.10](https://suttacentral.net/sn55.10/pli/ms), [Sujato 55.10](https://suttacentral.net/sn55.10/en/sujato) | Sửa thành "Hơn chín mươi cư sĩ" và "Hơn năm trăm cư sĩ". |
+| SN 55.10 | vn | "Năm trăm lẻ sáu nam cư sĩ ở Sàkata" sai số và địa danh; tên `Kàlinga`, `Dhadda`; lỗi "này nanda" | [Pāli 55.10](https://suttacentral.net/sn55.10/pli/ms), [VN 55.10](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Sửa thành "Hơn năm trăm nam cư sĩ ở Nàtika"; sửa tên `Kalibha`, `Bhadda`, "này Ananda". |
+| SN 55.23, 55.40, 55.47–49 | new | Tiêu đề ghi "Đế Thích" (Sakka = vua trời) thay vì "Thích-ca" (Sakka = dòng họ Thích-ca) | [Pāli 55.23](https://suttacentral.net/sn55.23/pli/ms), [Pāli 55.40](https://suttacentral.net/sn55.40/pli/ms), [Pāli 55.49](https://suttacentral.net/sn55.49/pli/ms) | Đổi "Đế Thích" thành "Thích-ca" ở năm tiêu đề; thêm 301 cho các route cũ và `/note/...`. |
+| SN 55.24 | new | `mahāsālā` dịch "những nhà đại phú gia" thay vì "những cây sa-la lớn"; đại từ "họ" không còn phù hợp | [Pāli 55.24](https://suttacentral.net/sn55.24/pli/ms), [Sujato 55.24](https://suttacentral.net/sn55.24/en/sujato) | Sửa thành "những cây sa-la lớn" và "tuyên bố chúng". |
+| SN 56.95 | new | Kệ tóm tắt chỉ liệt kê 5 mục sau Hối Lộ nhưng ghi "mười một kinh"; thiếu "Cướp Giật" | [Pāli 56.96–101](https://suttacentral.net/sn56.96-101/pli/ms) | Thêm "Cướp Giật" vào kệ tóm tắt cho đủ 6 mục và 11 kinh. |
+| SN 55 `vn` | vn | Lỗi số hóa "Aananda" | [VN 55](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Sửa thành "Ananda". |
+
+Ghi chú SN 55–56: các phẩm 55.62–74 và 56.61–131 là peyyāla; đối chiếu số kinh, thứ tự phẩm và công thức bốn pháp/bốn Thánh đế khớp Pāli. SN 56.11 Chuyển Pháp Luân khớp ba tầng mười hai phương thức. Các lỗi khoảng trắng `Diệm-mâu- na`, `Ly- xa`, `Mạt- la`, `Câu- ly-nhã` đã được chuẩn hóa ở lô SN 48–51.
+
+Nghi vấn chưa sửa: SN 56.32 `āmalakapattānaṃ` giữ "lá cây me rừng" theo bản hiện có (có thể là "lá cây xuyên lục"); SN 55.30 `Nandaka` giữ "đại thần"; SN 56.61–131 giữ lối dịch gọn peyyāla.
+
+Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 55.6, 55.10, 55.23/40/47–49, 55.24, 56.95 và các redirect.

@@ -414,3 +414,49 @@ test('SN 52-54 content corrections stay in the built pages', async () => {
   assert.match(await text('Kinh 52.13.'), /thiên nhĩ thanh tịnh vượt hẳn nhĩ căn/);
   assert.doesNotMatch(await text('Kinh 52.13.'), /thiên nhãn thanh tịnh vượt hẳn nhĩ căn/);
 });
+
+test('SN 55-56 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.ok(byTitle('Kinh 55.6. Thợ Mộc'));
+  assert.match(await text('Kinh 55.6.'), /thợ mộc/);
+  assert.doesNotMatch(await text('Kinh 55.6.'), /đô đốc/);
+  assert.match(await text('Kinh 55.10.'), /Hơn chín mươi cư sĩ/);
+  assert.match(await text('Kinh 55.10.'), /Hơn năm trăm cư sĩ/);
+  assert.doesNotMatch(await text('Kinh 55.10.'), /Chín mươi hơn|Hơn năm trăm sáu/);
+  for (const title of [
+    'Kinh 55.23. Thích-ca Gô-đa',
+    'Kinh 55.40. Thích-ca Nan-đi-da',
+    'Kinh 55.47. Thích-ca Nan-đi-da',
+    'Kinh 55.48. Thích-ca Ba-đi-da',
+    'Kinh 55.49. Thích-ca Ma-ha-nam',
+  ]) {
+    const node = byTitle(title);
+    assert.ok(node, title);
+    assert.doesNotMatch(node.title, /Đế Thích/);
+  }
+  assert.match(await text('Kinh 55.24.'), /những cây sa-la lớn/);
+  assert.match(await text('Kinh 55.24.'), /tuyên bố chúng/);
+  assert.doesNotMatch(await text('Kinh 55.24.'), /nhà đại phú gia/);
+  assert.match(await text('Kinh 56.95.'), /Cướp Giật/);
+  const vn = await readFile(new URL('../public/data/texts/vn/sn/55/i.html', import.meta.url), 'utf8');
+  assert.match(vn, /Hơn năm trăm nam cư sĩ ở Nàtika/);
+  assert.doesNotMatch(vn, /Năm trăm lẻ sáu/);
+  assert.doesNotMatch(vn, /này nanda/);
+  const redirects = await readFile(new URL('../public/_redirects', import.meta.url), 'utf8');
+  assert.match(redirects, /\/kinh-55-6-vi-do-doc-thapatisuttam \/new\/sn\/.*\/kinh-55-6-tho-moc-thapatisuttam 301/);
+  assert.match(redirects, /\/kinh-55-23-de-thich-go-da-godhasakkasutt \/new\/sn\/.*\/kinh-55-23-thich-ca-go-da-godhasakkasutt 301/);
+  assert.match(redirects, /\/kinh-55-40-de-thich-nan-di-da-nandiyasak \/new\/sn\/.*\/kinh-55-40-thich-ca-nan-di-da-nandiyasak 301/);
+  assert.match(redirects, /\/kinh-55-47-de-thich-nan-di-da-nandiyasut \/new\/sn\/.*\/kinh-55-47-thich-ca-nan-di-da-nandiyasut 301/);
+  assert.match(redirects, /\/kinh-55-48-de-thich-ba-di-da-bhaddiyasut \/new\/sn\/.*\/kinh-55-48-thich-ca-ba-di-da-bhaddiyasut 301/);
+  assert.match(redirects, /\/kinh-55-49-de-thich-ma-ha-nam-mahanamasu \/new\/sn\/.*\/kinh-55-49-thich-ca-ma-ha-nam-mahanamasu 301/);
+});

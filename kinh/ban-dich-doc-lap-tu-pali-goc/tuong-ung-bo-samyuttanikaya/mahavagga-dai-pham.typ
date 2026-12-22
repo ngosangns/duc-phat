@@ -9121,38 +9121,38 @@ vậy, có họ như vậy." "Lành thay, lành thay, Sāriputta! Ai đầy đ�
 Thánh đạo này được gọi là Dự lưu — vị Tôn giả có tên như vậy, có họ
 như vậy."
 
-==== Kinh 55.6. Vị Đô Đốc (Thapatisuttaṃ)
+==== Kinh 55.6. Thợ Mộc (Thapatisuttaṃ)
 
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). Bấy giờ, nhiều Tỷ-kheo đang may y
 cho Thế Tôn, nghĩ rằng: "Khi y đã may xong, sau ba tháng, Thế Tôn sẽ
-du hành." Bấy giờ, hai đô đốc Isidatta và Phú-lan-na (Purāṇa) đang trú tại Sādhuka
-vì có công việc. Hai đô đốc Isidatta và Purāṇa nghe được rằng: "Có
+du hành." Bấy giờ, hai thợ mộc Isidatta và Phú-lan-na (Purāṇa) đang trú tại Sādhuka
+vì có công việc. Hai thợ mộc Isidatta và Purāṇa nghe được rằng: "Có
 nhiều Tỷ-kheo đang may y cho Thế Tôn, khi y đã may xong, sau ba tháng,
-Thế Tôn sẽ du hành." Hai đô đốc Isidatta và Purāṇa liền cho một người
+Thế Tôn sẽ du hành." Hai thợ mộc Isidatta và Purāṇa liền cho một người
 đứng canh trên đường: "Này anh, khi nào anh thấy Thế Tôn, vị A-la-hán,
 Chánh Đẳng Giác, đi đến, hãy báo cho chúng ta biết." Đứng canh hai ba
 ngày, người ấy thấy Thế Tôn từ xa đi đến; thấy vậy, liền đi báo cho
-hai đô đốc: "Đây, thưa các ngài, Thế Tôn, vị A-la-hán, Chánh Đẳng
-Giác, đang đi đến. Nay các ngài hãy tùy thời." Hai đô đốc Isidatta và
+hai thợ mộc: "Đây, thưa các ngài, Thế Tôn, vị A-la-hán, Chánh Đẳng
+Giác, đang đi đến. Nay các ngài hãy tùy thời." Hai thợ mộc Isidatta và
 Purāṇa liền đi đến chỗ Thế Tôn, đảnh lễ Thế Tôn, đi theo sau lưng Thế
 Tôn. Thế Tôn rời khỏi đường, đi đến một gốc cây, ngồi xuống chỗ đã
-soạn sẵn. Hai đô đốc Isidatta và Purāṇa đảnh lễ Thế Tôn rồi ngồi xuống
-một bên. Ngồi xuống một bên, hai đô đốc ấy bạch Thế Tôn: "Bạch Thế
+soạn sẵn. Hai thợ mộc Isidatta và Purāṇa đảnh lễ Thế Tôn rồi ngồi xuống
+một bên. Ngồi xuống một bên, hai thợ mộc ấy bạch Thế Tôn: "Bạch Thế
 Tôn, khi chúng con nghe rằng 'Thế Tôn sẽ du hành từ Sāvatthi đến xứ
 Câu-tát-la (Kosala),' chúng con không hoan hỷ, buồn khổ, nghĩ rằng 'Thế Tôn sẽ ở xa
 chúng con.' Khi chúng con nghe rằng 'Thế Tôn đã du hành từ Sāvatthi
 đến xứ Kosala,' chúng con cũng không hoan hỷ, buồn khổ, nghĩ rằng
-'Thế Tôn đang ở xa chúng con.'" (Rồi hai đô đốc kể tiếp lần lượt qua
+'Thế Tôn đang ở xa chúng con.'" (Rồi hai thợ mộc kể tiếp lần lượt qua
 các xứ Kosala, Mạt-la (Malla), Bạt-kỳ (Vajji), Ca-thi (Kāsi), Ma-kiệt-đà (Māgadha), mỗi khi nghe tin Thế Tôn
 du hành xa dần, họ không hoan hỷ, buồn khổ; mỗi khi nghe tin Thế Tôn
 du hành gần lại, họ hoan hỷ, vui mừng — cho đến khi nghe tin Thế Tôn
 đang trú tại Sāvatthi, trong rừng Kỳ-đà, khu vườn Cấp Cô Độc, họ vô
-cùng hoan hỷ, vui mừng.) "Vì vậy, này các đô đốc, đời sống gia đình là
+cùng hoan hỷ, vui mừng.) "Vì vậy, này các thợ mộc, đời sống gia đình là
 chật hẹp, là con đường đầy cát bụi; đời sống xuất gia là rộng mở
-thoáng đãng. Và các đô đốc hãy đủ để sống không phóng dật." "Bạch Thế
+thoáng đãng. Và các thợ mộc hãy đủ để sống không phóng dật." "Bạch Thế
 Tôn, còn có một sự chật hẹp khác đối với chúng con, chật hẹp hơn, và
 được xem là chật hẹp hơn sự chật hẹp ấy." "Nhưng sự chật hẹp nào, này
-các đô đốc, chật hẹp hơn sự chật hẹp ấy?" "Bạch Thế Tôn, khi vua
+các thợ mộc, chật hẹp hơn sự chật hẹp ấy?" "Bạch Thế Tôn, khi vua
 Ba-tư-nặc (Pasenadi) nước Kosala muốn ra công viên, sau khi đã trang bị những con
 voi được vua yêu quý, những hoàng hậu yêu quý của vua được sắp ngồi
 một người ở phía trước, một người ở phía sau. Bạch Thế Tôn, các bà chị
@@ -9164,21 +9164,21 @@ vào lúc ấy, cả con voi cũng cần được bảo vệ, các bà chị ấ
 được bảo vệ, và tự thân chúng con cũng cần được bảo vệ. Bạch Thế Tôn,
 chúng con không tự biết mình đã khởi lên tâm niệm xấu ác nào đối với
 các bà chị ấy — đó, bạch Thế Tôn, là sự chật hẹp khác, chật hẹp hơn sự
-chật hẹp kia." "Vì vậy, này các đô đốc, đời sống gia đình là chật hẹp,
+chật hẹp kia." "Vì vậy, này các thợ mộc, đời sống gia đình là chật hẹp,
 là con đường đầy cát bụi; đời sống xuất gia là rộng mở thoáng đãng. Và
-các đô đốc hãy đủ để sống không phóng dật. Này các đô đốc, vị Thánh
+các thợ mộc hãy đủ để sống không phóng dật. Này các thợ mộc, vị Thánh
 đệ tử đầy đủ bốn pháp là vị Dự lưu, không còn thối đọa, chắc chắn
-hướng đến giác ngộ. Bốn pháp nào? Này các đô đốc, ở đây vị Thánh đệ
+hướng đến giác ngộ. Bốn pháp nào? Này các thợ mộc, ở đây vị Thánh đệ
 tử có lòng tin bất động đối với Đức Phật… đối với Chánh pháp… đối với
 chúng Tăng… và với tâm đã đoạn trừ cấu uế của bỏn xẻn, sống tại gia,
 bố thí rộng rãi, tay luôn rộng mở, vui thích trong sự từ bỏ, sẵn lòng
-khi được yêu cầu, vui thích trong sự chia sẻ của bố thí. Này các đô
-đốc, vị Thánh đệ tử đầy đủ bốn pháp này là vị Dự lưu, không còn thối
-đọa, chắc chắn hướng đến giác ngộ. Này các đô đốc, các ông có lòng tin
+khi được yêu cầu, vui thích trong sự chia sẻ của bố thí. Này các thợ
+mộc, vị Thánh đệ tử đầy đủ bốn pháp này là vị Dự lưu, không còn thối
+đọa, chắc chắn hướng đến giác ngộ. Này các thợ mộc, các ông có lòng tin
 bất động đối với Đức Phật… đối với Chánh pháp… đối với chúng Tăng… và
 bất cứ vật gì có thể đem cho trong gia đình, tất cả đều được các ông
 chia sẻ không phân biệt với những người có giới hạnh, có thiện pháp.
-Này các đô đốc, các ông nghĩ thế nào, có bao nhiêu người trong dân
+Này các thợ mộc, các ông nghĩ thế nào, có bao nhiêu người trong dân
 chúng xứ Kosala được như các ông, về mặt chia sẻ của bố thí?" "Thật là
 lợi ích cho chúng con, bạch Thế Tôn, thật khéo lợi ích cho chúng con,
 khi Thế Tôn biết rõ chúng con như vậy!"
@@ -9325,10 +9325,10 @@ sẽ nhập Niết-bàn tại đó, không còn trở lại thế gian này nữ
 tám vị đều được xếp vào cùng một sanh thú.) Rồi Thế Tôn nói thêm: "Này
 Ānanda, hơn năm mươi cư sĩ ở Ñātike đã qua đời, do đoạn tận năm hạ
 phần kiết sử, đã hóa sanh, sẽ nhập Niết-bàn tại đó, không còn trở lại
-thế gian này nữa. Chín mươi hơn cư sĩ ở Ñātike đã qua đời, do đoạn
+thế gian này nữa. Hơn chín mươi cư sĩ ở Ñātike đã qua đời, do đoạn
 tận ba kiết sử, do tham sân si đã giảm nhẹ, là những vị Nhất lai; sẽ
 trở lại thế gian này một lần nữa rồi chấm dứt khổ đau. Hơn năm trăm
-sáu cư sĩ ở Ñātike đã qua đời, do đoạn tận ba kiết sử, là những vị Dự
+cư sĩ ở Ñātike đã qua đời, do đoạn tận ba kiết sử, là những vị Dự
 lưu, không còn thối đọa, chắc chắn hướng đến giác ngộ.
 
 "Này Ānanda, thật không có gì lạ khi một con người phải chết; nhưng
@@ -9348,7 +9348,7 @@ gương soi Chánh pháp ấy."
 
 Vua Chuyển Luân, Nhập Vào, Trường Sinh (Dīghāvu), \
 Hai kinh Xá-lợi-phất (Sāriputta); \
-Vị Đô Đốc, Cửa Tre, \
+Thợ Mộc, Cửa Tre, \
 Và ba kinh Nhà Gạch.
 
 === Phẩm 2 (nguồn ghi 2). Tinh Xá Của Vua (Rājakārāmavaggo)
@@ -9589,7 +9589,7 @@ nghiêng, cong, ngả." "Cũng vậy, này Mahānāma, vị Thánh đệ tử đ
 bốn pháp này thì tâm hướng về Niết-bàn, xuôi về Niết-bàn, đổ về
 Niết-bàn."
 
-==== Kinh 55.23. Đế Thích Gô-đa (Godhasakkasuttaṃ)
+==== Kinh 55.23. Thích-ca Gô-đa (Godhasakkasuttaṃ)
 
 #super[1] Nhân duyên tại Ca-tỳ-la-vệ (Kapilavatthu). Thích-ca (Sakka) Ma-ha-nam (Mahānāma) đi đến chỗ Sakka
 Godha; sau khi đến, hỏi Sakka Godha: "Này Godha, ông biết một người
@@ -9658,8 +9658,8 @@ này cũng sẽ không đi đến địa ngục, bàng sanh, ngạ quỷ giới,
 "Lại có người tương tự như vậy, nhưng chỉ có mức độ lòng tin, mức độ
 yêu mến đối với Như Lai. Người này cũng sẽ không đi đến các cõi dữ.
 
-"Này Mahānāma, nếu những nhà đại phú gia này biết được lời nói khéo,
-lời nói tồi, Ta cũng có thể tuyên bố họ là những vị Dự lưu, không
+"Này Mahānāma, nếu những cây sa-la lớn này biết được lời nói khéo,
+lời nói tồi, Ta cũng có thể tuyên bố chúng là những vị Dự lưu, không
 còn thối đọa, chắc chắn hướng đến giác ngộ — huống chi là Sakka
 Saraṇāni! Này Mahānāma, Saraṇāni đã đảm nhận việc học tập vào lúc lâm
 chung."
@@ -9957,7 +9957,7 @@ không phân biệt với những người có giới hạnh, có thiện pháp.
 lợi ích cho con, này Godhā, thật khéo lợi ích cho con! Con đã tự
 tuyên bố quả Dự lưu."
 
-==== Kinh 55.40. Đế Thích Nan-đi-da (Nandiyasakkasuttaṃ)
+==== Kinh 55.40. Thích-ca Nan-đi-da (Nandiyasakkasuttaṃ)
 
 #super[1] Một thời, Thế Tôn trú giữa dòng họ Thích-ca (Sakya), tại Ca-tỳ-la-vệ (Kapilavatthu),
 trong khu vườn Ni-câu-luật Thọ Viên (Nigrodha). Thích-ca (Sakka) Nan-đề (Nandiya) đi đến chỗ Thế Tôn, hỏi: "Bạch
@@ -10092,7 +10092,7 @@ Phật… đối với Chánh pháp… đối với chúng Tăng… và đầy �
 pháp này là vị Dự lưu, không còn thối đọa, chắc chắn hướng đến giác
 ngộ."
 
-==== Kinh 55.47. Đế Thích Nan-đi-da (Nandiyasuttaṃ)
+==== Kinh 55.47. Thích-ca Nan-đi-da (Nandiyasuttaṃ)
 
 #super[1] Nhân duyên tại Ca-tỳ-la-vệ (Kapilavatthu). Thế Tôn nói với Thích-ca (Sakka) Nan-đề (Nandiya)
 đang ngồi một bên: "Này Nandiya, vị Thánh đệ tử đầy đủ bốn pháp là vị
@@ -10100,14 +10100,14 @@ Dự lưu, không còn thối đọa, chắc chắn hướng đến giác ngộ.
 nào? … (như trên) … Này Nandiya, vị Thánh đệ tử đầy đủ bốn pháp này
 là vị Dự lưu, không còn thối đọa, chắc chắn hướng đến giác ngộ."
 
-==== Kinh 55.48. Đế Thích Ba-đi-da (Bhaddiyasuttaṃ)
+==== Kinh 55.48. Thích-ca Ba-đi-da (Bhaddiyasuttaṃ)
 
 #super[1] Nhân duyên tại Ca-tỳ-la-vệ (Kapilavatthu). Thế Tôn nói với Thích-ca (Sakka) Ba-đi-da (Bhaddiya)
 đang ngồi một bên nội dung tương tự như kinh trước, chỉ khác tên
 người được gọi: "Này Bhaddiya, vị Thánh đệ tử đầy đủ bốn pháp này là
 vị Dự lưu, không còn thối đọa, chắc chắn hướng đến giác ngộ."
 
-==== Kinh 55.49. Đế Thích Ma-ha-nam (Mahānāmasuttaṃ)
+==== Kinh 55.49. Thích-ca Ma-ha-nam (Mahānāmasuttaṃ)
 
 #super[1] Nhân duyên tại Ca-tỳ-la-vệ (Kapilavatthu). Thế Tôn nói với Thích-ca (Sakka) Ma-ha-nam (Mahānāma)
 đang ngồi một bên nội dung tương tự, chỉ khác tên người được gọi:
@@ -12037,7 +12037,7 @@ cần phải cố gắng để biết 'đây là khổ tập,' cần phải cố
 Ruộng Đất, Mua Bán, Đưa Tin, \
 Gian Lận Cân Đấu, Hối Lộ; \
 Chặt Chân Tay, Giết Hại, Trói Buộc, \
-Cướp Bóc, và Bạo Hành — như vậy là mười một kinh.
+Cướp Bóc, Cướp Giật, và Bạo Hành — như vậy là mười một kinh.
 
 === Phẩm 11 (nguồn ghi 11). Văn Trùng Tụng Về Năm Sanh Thú (Pañcagatipeyyālavaggo)
 

@@ -52912,18 +52912,18 @@ X. Ngôi Nhà Bằng Gạch (3) (S.v,358) 1-2) … ngồi xuống một bên, T�
   Ananda bạch Thế Tôn:
 
 -- Cư sĩ ở Nàtika tên Kakkata đã mệnh chung, sanh thú của vị ấy thế nào,
-sanh xứ chỗ nào? Cư sĩ ở Nàtika tên Kàlinga, bạch Thế Tôn, đã mệnh
+sanh xứ chỗ nào? Cư sĩ ở Nàtika tên Kalibha, bạch Thế Tôn, đã mệnh
 chung, sanh thú của vị ấy thế nào, sanh xứ chỗ nào? Cư sĩ ở Nàtika tên
-Nikata… Cư sĩ Katissaha… Cư sĩ Tuttha… Cư sĩ Santuttha… Cư sĩ Dhadda… Cư
+Nikata… Cư sĩ Katissaha… Cư sĩ Tuttha… Cư sĩ Santuttha… Cư sĩ Bhadda… Cư
 sĩ Subhadda ở Nàtika, bạch Thế Tôn, đã mệnh chung, sanh thú của vị ấy
 thế nào, sanh xứ chỗ nào?
 
 #super[3] -- Cư sĩ Kakkata, này Ananda, đã mệnh chung, sau khi đoạn diệt năm hạ
 
 phần kiết sử, được hóa sanh, từ đấy nhập Niết-bàn, không còn phải trở
-lui cõi đời này. Cư sĩ Kàlinga, này Ananda… Cư sĩ Nikata, này Ananda… Cư
+lui cõi đời này. Cư sĩ Kalibha, này Ananda… Cư sĩ Nikata, này Ananda… Cư
 sĩ Katissaha, này Ananda… Cư sĩ Tuttha, này Ananda… Cư sĩ Santuttha, này
-Ananda… Cư sĩ Bhadda, này nanda… Cư sĩ Subhadda, này Ananda, sau khi
+Ananda… Cư sĩ Bhadda, này Ananda… Cư sĩ Subhadda, này Ananda, sau khi
 đoạn diệt năm hạ phần kiết sử, được hóa sanh, từ đấy nhập Niết-bàn,
 không còn phải trở lui cõi đời này nữa. Tất cả đều cùng một sanh thú.
 
@@ -52934,7 +52934,7 @@ không còn phải trở lui cõi đời này nữa. Tất cả đều cùng m�
 
 đã mệnh chung, sau khi đoạn diệt ba kiết sử, sau khi làm cho muội lược
 tham, sân, là bậc Nhứt Lai, sau khi trở lui thế giới này một lần nữa, sẽ
-đoạn tận khổ đau. Năm trăm lẻ sáu nam cư sĩ ở Sàkata, này Ananda, đã
+đoạn tận khổ đau. Hơn năm trăm nam cư sĩ ở Nàtika, này Ananda, đã
 mệnh chung, sau khi đoạn diệt ba kiết sử, là bậc Dự lưu, không còn thối
 đọa, quyết chắc chứng quả giác ngộ. 5-7) Này Ananda, thật không có gì lạ
 vấn đề con người phải mệnh chung. Nhưng mỗi lần có người mệnh chung, Ông
@@ -53642,7 +53642,7 @@ Thấy rõ được Chánh pháp, Không quên lời Phật dạy.
   này, từ chỗ ngồi đứng dậy và ra đi.
 
 #super[25] Rồi Tôn giả Ananda đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi
-  ngồi xuống một bên. Thế Tôn nói với Tôn giả Aananda đang ngồi một bên:
+  ngồi xuống một bên. Thế Tôn nói với Tôn giả Ananda đang ngồi một bên:
 
 #super[26] -- Này Ananda, Ông đi đâu để nghỉ trưa?
 
