@@ -2291,7 +2291,7 @@ Tỷ-kheo có hổ thẹn ấy \
 được gọi là thiện giới. \
 Ai các pháp được khéo tu tập, \
 bảy pháp đưa đến giác ngộ, \
-Tỷ-kheo không còn dư thừa ấy \
+Tỷ-kheo không còn tham dục trào ra ấy \
 được gọi là thiện pháp. \
 Ai tuệ tri sự đoạn tận khổ \
 của chính mình ngay ở đây, \

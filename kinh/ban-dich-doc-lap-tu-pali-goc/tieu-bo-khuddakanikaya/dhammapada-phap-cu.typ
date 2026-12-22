@@ -39,7 +39,7 @@ chỉ không hận mới dập tắt được hận — \
 đó là pháp ngàn xưa.
 
 #super[6] Người khác không hiểu rằng \
-chúng ta ở đây rồi sẽ chết; \
+chúng ta ở đây hãy tự chế; \
 ai hiểu được điều ấy, \
 các cuộc tranh chấp liền lắng dịu.
 
@@ -392,7 +392,7 @@ không đông đặc ngay như sữa; \
 nó theo thiêu đốt kẻ ngu, \
 như lửa ngầm dưới tro.
 
-#super[72] Trí thức sanh cho kẻ ngu \
+#super[72] Kiến thức sanh cho kẻ ngu \
 chỉ để hại mình; \
 nó phá phần tốt của kẻ ngu, \
 làm nát đầu người ấy.
@@ -1155,8 +1155,8 @@ không buộc vào việc nên buộc; \
 bỏ điều ích, nắm điều thương, \
 lại ghen người biết chuyên cần.
 
-#super[210] Chớ gặp người thương, \
-cũng chớ gặp người không thương; \
+#super[210] Chớ thân cận người thương, \
+cũng chớ thân cận người không thương; \
 không thấy người thương là khổ, \
 thấy người không thương cũng khổ.
 
@@ -1317,7 +1317,7 @@ như thợ vàng luyện bạc.
 
 #super[240] Như cáu bẩn sanh từ sắt, \
 sanh ra rồi ăn chính sắt ấy; \
-cũng vậy, nghiệp của người sống quá độ \
+cũng vậy, nghiệp của người quá độ trong bốn vật dụng \
 dẫn người ấy đến đọa xứ.
 
 #super[241] Không tụng là cáu bẩn của chú, \
