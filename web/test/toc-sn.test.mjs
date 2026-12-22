@@ -265,3 +265,46 @@ test('SN 45.63 preserves the teaching on good friendship', async () => {
   assert.match(content, /tu tập chánh kiến y cứ vào viễn ly/);
   assert.match(content, /tu tập chánh định y cứ vào viễn ly/);
 });
+
+test('SN 45-47 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const vnVol = catalog.collections.find((c) => c.id === 'vn').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 45.41.'), /sáu mục đích còn lại của Phạm hạnh/);
+  assert.doesNotMatch(await text('Kinh 45.41.'), /năm mục đích còn lại của Phạm hạnh/);
+  for (const prefix of ['Kinh 46.2.', 'Kinh 46.51.']) {
+    assert.match(await text(prefix), /tướng khả ái/);
+    assert.doesNotMatch(await text(prefix), /tướng bất tịnh xinh đẹp/);
+  }
+  assert.match(await text('Kinh 46.3.'), /bậc nhập Niết-bàn khi vừa chạm cõi cao/);
+  assert.ok(byTitle('Kinh 46.8. Ưu-ba-ma-na'));
+  assert.match(await text('Kinh 46.8.'), /Ưu-ba-ma-na/);
+  assert.match(await text('Kinh 46.11.'), /có lúc đi, có lúc đứng, có lúc ngồi, có lúc nằm/);
+  assert.match(await text('Kinh 46.30.'), /đã giúp ích cho con biết bao/);
+  assert.match(await text('Kinh 46.30.'), /không được Pháp giúp ích nhiều, không được Tăng chúng giúp ích nhiều/);
+  assert.match(await text('Kinh 46.54.'), /nhờ bi có hư không vô biên xứ/);
+  assert.match(await text('Kinh 46.54.'), /nhờ hỷ có thức vô biên xứ/);
+  assert.match(await text('Kinh 46.54.'), /nhờ xả có vô sở hữu xứ/);
+  assert.match(await text('Kinh 47.4.'), /tâm trong sáng/);
+  assert.doesNotMatch(await text('Kinh 47.4.'), /tâm tịnh tín/);
+  assert.match(await text('Kinh 47.8.'), /vị kiềm, vị không kiềm/);
+  assert.match(await text('Kinh 47.19.'), /nghề biểu diễn sào tre/);
+  assert.ok(byTitle('Kinh 47.48. Bạn Bè'));
+  assert.doesNotMatch(byTitle('Kinh 47.48. Bạn Bè').title, /Cùng Cảm Thọ/);
+  const vn = await readFile(new URL(`../public/data/${walk(vnVol).find((n) => n.title === 'IV. Phải Thời').path}`, import.meta.url), 'utf8');
+  assert.match(vn, /bi tâm giải thoát lấy Không vô biên xứ/);
+  assert.doesNotMatch(vn, /từ tâm giải thoát lấy Không vô biên xứ/);
+  assert.doesNotMatch(vn, /Tỷ- kheo/);
+  const redirects = await readFile(new URL('../public/_redirects', import.meta.url), 'utf8');
+  assert.match(redirects, /\/kinh-46-8-u-ba-va-na-upavanasuttam \/new\/sn\/.*\/kinh-46-8-uu-ba-ma-na-upavanasuttam 301/);
+  assert.match(redirects, /\/kinh-47-48-ban-be-cung-cam-tho-mittasutt \/new\/sn\/.*\/kinh-47-48-ban-be-mittasuttam 301/);
+});

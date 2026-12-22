@@ -746,7 +746,7 @@ với mỗi mục đích, khi được hỏi tiếp có con đường, có phư�
 phương pháp, chính là Bát Thánh đạo này, tức là chánh kiến… chánh
 định.
 
-Này các thầy, đây tuần tự là năm mục đích còn lại của Phạm hạnh, theo
+Này các thầy, đây tuần tự là sáu mục đích còn lại của Phạm hạnh, theo
 cùng phương thức như kinh trước: đoạn trừ các kiết sử, nhổ tận gốc các
 tùy miên, liễu tri con đường dài (của luân hồi), đoạn tận các lậu hoặc,
 chứng ngộ quả minh và giải thoát, và tri kiến — mỗi mục đích đều được
@@ -1922,7 +1922,7 @@ không tồn tại; cũng vậy, này các thầy, năm triền cái tồn tại
 ăn, y cứ vào thức ăn mà tồn tại, không có thức ăn thì không tồn tại.
 Và này các thầy, thức ăn nào làm cho dục tham chưa sanh được sanh, hay
 dục tham đã sanh được tăng trưởng, lớn mạnh thêm? Này các thầy, có
-tướng bất tịnh xinh đẹp. Tác ý không như lý nhiều lần đối với tướng ấy
+tướng khả ái. Tác ý không như lý nhiều lần đối với tướng ấy
 — đó là thức ăn làm cho dục tham chưa sanh được sanh, hay dục tham đã
 sanh được tăng trưởng, lớn mạnh thêm. Thức ăn nào làm cho sân hận chưa
 sanh được sanh, hay sân hận đã sanh được tăng trưởng, lớn mạnh thêm?
@@ -2043,8 +2043,8 @@ còn sống, thì vào lúc lâm chung, vị ấy đạt được chánh trí. N
 trong đời này không đạt được chánh trí ngay khi còn sống, và vào lúc
 lâm chung cũng không đạt được chánh trí, thì do đoạn tận năm hạ phần
 kiết sử, vị ấy trở thành vị Trung gian Bát-niết-bàn. Nếu không được như
-vậy, thì do đoạn tận năm hạ phần kiết sử, vị ấy trở thành vị Tổn hại
-(sau khi đến, mới) Bát-niết-bàn. Nếu không được như vậy, thì do đoạn
+vậy, thì do đoạn tận năm hạ phần kiết sử, vị ấy trở thành bậc nhập
+Niết-bàn khi vừa chạm cõi cao. Nếu không được như vậy, thì do đoạn
 tận năm hạ phần kiết sử, vị ấy trở thành vị Vô hành Bát-niết-bàn. Nếu
 không được như vậy, thì do đoạn tận năm hạ phần kiết sử, vị ấy trở
 thành vị Hữu hành Bát-niết-bàn. Nếu không được như vậy, thì do đoạn
@@ -2205,7 +2205,7 @@ diệt, hướng đến buông bỏ. Như vậy, này các thầy, Tỷ-kheo tu 
 giác chi, làm cho sung mãn bảy giác chi, nghiêng về Niết-bàn, đổ dồn về
 Niết-bàn, quy tụ về Niết-bàn."
 
-==== Kinh 46.8. U-ba-va-na (Upavānasuttaṃ)
+==== Kinh 46.8. Ưu-ba-ma-na (Upavānasuttaṃ)
 
 #super[1] Một thời, Tôn giả Ưu-ba-ma-na (Upavāna) và Tôn giả Xá-lợi-phất (Sāriputta) trú tại
 Kiều-thưởng-di (Kosambī), trong khu vườn Cù-sư-la (Ghosita). Rồi Tôn giả Sāriputta, vào buổi chiều,
@@ -2263,7 +2263,7 @@ Sanh Khởi hai kinh sau — trọn mười kinh.
 ==== Kinh 46.11. Sinh Vật (Pāṇasuttaṃ)
 
 #super[1] "Này các thầy, ví như bất cứ loài sinh vật nào thực hiện bốn
-tư thế — đi đúng lúc, đứng đúng lúc, ngồi đúng lúc, nằm đúng lúc — tất
+tư thế — có lúc đi, có lúc đứng, có lúc ngồi, có lúc nằm — tất
 cả đều dựa vào đất, an trú trên đất mà thực hiện bốn tư thế ấy; cũng
 vậy, này các thầy, Tỷ-kheo dựa vào giới, an trú trong giới, tu tập bảy
 giác chi, làm cho sung mãn bảy giác chi. Và này các thầy, thế nào là
@@ -2602,10 +2602,10 @@ buộc."
 #super[1] Một thời, Thế Tôn trú giữa dân chúng Sum-ba (Sumbha), tại một thị
 trấn của người Sumbha tên là Setaka. Rồi Tôn giả Ưu đà di (Udāyī) đi đến chỗ Thế
 Tôn… Ngồi xuống một bên, Tôn giả Udāyī bạch Thế Tôn: "Thật là kỳ diệu,
-bạch Thế Tôn! Thật là kỳ lạ, bạch Thế Tôn! Con đã có được tình yêu
-thương, sự tôn kính, lòng hổ thẹn và sự sợ tội biết bao đối với Thế
-Tôn! Bạch Thế Tôn, trước đây, khi còn là người tại gia, con không tôn
-trọng Pháp, không tôn trọng Tăng chúng. Nhưng khi thấy được tình yêu
+bạch Thế Tôn! Thật là kỳ lạ, bạch Thế Tôn! Tình yêu thương, sự tôn
+kính, lòng hổ thẹn và sự sợ tội của con đối với Thế Tôn đã giúp ích cho
+con biết bao! Bạch Thế Tôn, trước đây, khi còn là người tại gia, con đã
+không được Pháp giúp ích nhiều, không được Tăng chúng giúp ích nhiều. Nhưng khi thấy được tình yêu
 thương, sự tôn kính, lòng hổ thẹn và sự sợ tội của mình đối với Thế
 Tôn, con đã xuất gia, từ bỏ gia đình, sống không nhà. Rồi Thế Tôn đã
 thuyết pháp cho con: 'Sắc là như vậy, sự tập khởi của sắc là như vậy,
@@ -2998,7 +2998,7 @@ Mặt Trời, Yếu Tố Trong Và Ngoài — trọn mười kinh.
 thầy về thức ăn và không phải thức ăn của năm triền cái và bảy giác
 chi; hãy lắng nghe. Và này các thầy, thức ăn nào làm cho dục tham chưa
 sanh được sanh, hay dục tham đã sanh được tăng trưởng, lớn mạnh thêm?
-Này các thầy, có tướng bất tịnh xinh đẹp. Tác ý không như lý nhiều lần
+Này các thầy, có tướng khả ái. Tác ý không như lý nhiều lần
 đối với tướng ấy — đó là thức ăn làm cho dục tham chưa sanh được sanh,
 hay đã sanh được tăng trưởng, lớn mạnh thêm. Thức ăn nào làm cho sân
 hận chưa sanh được sanh, hay đã sanh được tăng trưởng, lớn mạnh thêm?
@@ -3300,19 +3300,20 @@ hướng đi về đâu, có gì là tối thượng, có quả gì, có kết t
 tập xả giác chi câu hữu với bi, y cứ vào viễn ly, y cứ vào ly tham, y
 cứ vào đoạn diệt, hướng đến buông bỏ. Cũng tu tập bốn cách quán tưởng
 nhàm chán và không nhàm chán như trên… hoặc vị ấy, do vượt qua hoàn
-toàn xứ hư không vô biên, nghĩ rằng 'thức là vô biên,' đạt đến và
-an trú trong thức vô biên xứ. Này các Tỷ-kheo, Ta nói tâm giải thoát
-nhờ bi có thức vô biên xứ là tối thượng, đối với Tỷ-kheo ở đây chưa
+toàn các sắc tưởng, do diệt mất các tưởng về chống đối, do không tác ý
+đến các tưởng sai biệt, nghĩ rằng 'hư không là vô biên,' đạt đến và
+an trú trong hư không vô biên xứ. Này các Tỷ-kheo, Ta nói tâm giải thoát
+nhờ bi có hư không vô biên xứ là tối thượng, đối với Tỷ-kheo ở đây chưa
 thâm nhập được sự giải thoát cao hơn.
 
 Và này các Tỷ-kheo, tâm giải thoát nhờ hỷ được tu tập như thế nào, có
 hướng đi về đâu, có gì là tối thượng, có quả gì, có kết thúc ra sao? Ở
 đây, này các Tỷ-kheo, Tỷ-kheo tu tập niệm giác chi câu hữu với hỷ… tu
 tập xả giác chi câu hữu với hỷ, y cứ vào viễn ly, y cứ vào ly tham, y
-cứ vào đoạn diệt, hướng đến buông bỏ. cũng như trên… hoặc vị ấy,
-do vượt qua hoàn toàn thức vô biên xứ, nghĩ rằng 'không có gì cả,' đạt
-đến và an trú trong vô sở hữu xứ. Này các Tỷ-kheo, Ta nói tâm giải
-thoát nhờ hỷ có vô sở hữu xứ là tối thượng, đối với Tỷ-kheo ở đây chưa
+cứ vào đoạn diệt, hướng đến buông bỏ. Cũng như trên… hoặc vị ấy,
+do vượt qua hoàn toàn hư không vô biên xứ, nghĩ rằng 'thức là vô biên,'
+đạt đến và an trú trong thức vô biên xứ. Này các Tỷ-kheo, Ta nói tâm giải
+thoát nhờ hỷ có thức vô biên xứ là tối thượng, đối với Tỷ-kheo ở đây chưa
 thâm nhập được sự giải thoát cao hơn.
 
 Và này các Tỷ-kheo, tâm giải thoát nhờ xả được tu tập như thế nào, có
@@ -3323,9 +3324,9 @@ bỏ… tu tập xả giác chi câu hữu với xả, y cứ vào viễn ly, y 
 tham, y cứ vào đoạn diệt, hướng đến buông bỏ. Nếu vị ấy muốn: 'Ta hãy
 trú với tưởng nhàm chán đối với cái không đáng nhàm chán,' vị ấy trú
 với tưởng nhàm chán ở đó… cũng như trên… hoặc vị ấy, do vượt qua
-hoàn toàn vô sở hữu xứ, đạt đến và an trú trong phi tưởng phi phi
-tưởng xứ. Này các Tỷ-kheo, Ta nói tâm giải thoát nhờ xả có phi tưởng
-phi phi tưởng xứ là tối thượng, đối với Tỷ-kheo ở đây chưa thâm nhập
+hoàn toàn thức vô biên xứ, nghĩ rằng 'không có gì cả,' đạt đến và an
+trú trong vô sở hữu xứ. Này các Tỷ-kheo, Ta nói tâm giải thoát nhờ xả
+có vô sở hữu xứ là tối thượng, đối với Tỷ-kheo ở đây chưa thâm nhập
 được sự giải thoát cao hơn."
 
 ==== Kinh 46.55. Sang-ga-la-ba (Saṅgāravasuttaṃ)
@@ -4039,23 +4040,23 @@ Bà-la-môn Sa-la (Sālā). Tại đó, Thế Tôn gọi các Tỷ-kheo… Ngài
 thầy, những Tỷ-kheo nào còn mới, xuất gia chưa lâu, mới đến với Pháp
 và Luật này, các thầy cần khuyến khích, hướng dẫn, an lập những
 Tỷ-kheo ấy tu tập bốn niệm xứ. Thế nào là bốn? Này các hiền giả, hãy
-sống quán thân trên thân, nhiệt tâm, tỉnh giác, nhất tâm, tâm tịnh
-tín, định tĩnh, chuyên nhất, để biết như thật về thân; hãy sống quán
+sống quán thân trên thân, nhiệt tâm, tỉnh giác, nhất tâm, tâm trong
+sáng, định tĩnh, chuyên nhất, để biết như thật về thân; hãy sống quán
 thọ trên thọ… hãy sống quán tâm trên tâm… hãy sống quán pháp trên
-pháp, nhiệt tâm, tỉnh giác, nhất tâm, tâm tịnh tín, định tĩnh, chuyên
+pháp, nhiệt tâm, tỉnh giác, nhất tâm, tâm trong sáng, định tĩnh, chuyên
 nhất, để biết như thật về pháp. Này các thầy, những Tỷ-kheo nào là
 bậc Hữu học, chưa đạt được tâm nguyện, còn đang mong cầu sự an toàn
 tối thượng, các vị ấy cũng sống quán thân trên thân, nhiệt tâm, tỉnh
-giác, nhất tâm, tâm tịnh tín, định tĩnh, chuyên nhất, để liễu tri về
+giác, nhất tâm, tâm trong sáng, định tĩnh, chuyên nhất, để liễu tri về
 thân; quán thọ… quán tâm… sống quán pháp trên pháp, nhiệt tâm, tỉnh
-giác, nhất tâm, tâm tịnh tín, định tĩnh, chuyên nhất, để liễu tri về
+giác, nhất tâm, tâm trong sáng, định tĩnh, chuyên nhất, để liễu tri về
 pháp. Này các thầy, những Tỷ-kheo nào là bậc A-la-hán, đã đoạn tận
 các lậu hoặc, đã sống Phạm hạnh, đã làm xong việc cần làm, đã đặt
 gánh nặng xuống, đã đạt được mục đích của mình, đã đoạn tận kiết sử
 hữu, đã giải thoát bằng chánh trí, các vị ấy cũng sống quán thân trên
-thân, nhiệt tâm, tỉnh giác, nhất tâm, tâm tịnh tín, định tĩnh, chuyên
+thân, nhiệt tâm, tỉnh giác, nhất tâm, tâm trong sáng, định tĩnh, chuyên
 nhất, đã lìa buộc với thân; quán thọ… quán tâm… sống quán pháp trên
-pháp, nhiệt tâm, tỉnh giác, nhất tâm, tâm tịnh tín, định tĩnh, chuyên
+pháp, nhiệt tâm, tỉnh giác, nhất tâm, tâm trong sáng, định tĩnh, chuyên
 nhất, đã lìa buộc với pháp. Này các thầy, những Tỷ-kheo nào còn mới,
 xuất gia chưa lâu, mới đến với Pháp và Luật này, các thầy cần khuyến
 khích, hướng dẫn, an lập những Tỷ-kheo ấy tu tập bốn niệm xứ này."
@@ -4170,14 +4171,14 @@ thầy, là chỗ của Tỷ-kheo, là lãnh địa quen thuộc của cha ông 
 
 #super[1] "Này các thầy, ví như có người đầu bếp ngu ngốc, không thông
 minh, không khéo tay, dâng lên vua hay đại thần của vua các món canh
-với đủ loại vị khác nhau — vị chua, vị đắng, vị cay, vị ngọt, vị mặn
-nồng, vị nhạt, vị mặn, vị không mặn. Này các thầy, người đầu bếp ngu
+với đủ loại vị khác nhau — vị chua, vị đắng, vị cay, vị ngọt, vị kiềm,
+vị không kiềm, vị mặn, vị không mặn. Này các thầy, người đầu bếp ngu
 ngốc, không thông minh, không khéo tay ấy không chú ý quan sát dấu
 hiệu của chủ mình: 'Hôm nay món canh này chủ ta thích, hoặc chủ ta gắp
 món này nhiều, hoặc chủ ta lấy nhiều món này, hoặc chủ ta khen món
 này. Hôm nay chủ ta thích món canh có vị chua, hoặc gắp món có vị chua
 nhiều, hoặc lấy nhiều món có vị chua, hoặc khen món có vị chua. Hoặc
-là món có vị đắng… vị cay… vị ngọt… vị mặn nồng… vị nhạt… vị mặn… hôm
+là món có vị đắng… vị cay… vị ngọt… vị kiềm… vị không kiềm… vị mặn… hôm
 nay chủ ta thích món canh có vị không mặn, hoặc gắp món có vị không
 mặn nhiều, hoặc lấy nhiều món có vị không mặn, hoặc khen món có vị
 không mặn.' Này các thầy, người đầu bếp ngu ngốc, không thông minh,
@@ -4199,7 +4200,7 @@ tỉnh giác. Vì sao vậy? Vì rằng, này các thầy, Tỷ-kheo ngu ngốc,
 thông minh, không khéo tay ấy không chú ý quan sát dấu hiệu của tâm
 mình. Này các thầy, ví như có người đầu bếp thông minh, khéo tay, sáng
 suốt, dâng lên vua hay đại thần của vua các món canh với đủ loại vị
-khác nhau — vị chua, vị đắng, vị cay, vị ngọt, vị mặn nồng, vị nhạt,
+khác nhau — vị chua, vị đắng, vị cay, vị ngọt, vị kiềm, vị không kiềm,
 vị mặn, vị không mặn. Này các thầy, người đầu bếp thông minh, khéo
 tay, sáng suốt ấy chú ý quan sát dấu hiệu của chủ mình theo cùng cách
 thức như trên. Này các thầy, người đầu bếp thông minh, khéo tay, sáng
@@ -4634,17 +4635,17 @@ và những ai đang vượt qua dòng nước, sẽ vượt qua bằng con đư
 
 #super[1] Một thời, Thế Tôn trú giữa dân chúng Sum-ba (Sumbha), tại thị trấn
 Sê-đa-ca (Sedaka) của dân Sumbha. Tại đó, Thế Tôn gọi các Tỷ-kheo: "Này các thầy,
-thuở xưa, có người làm nghề đi dây của giai cấp hạ tiện, sau khi dựng
+thuở xưa, có người làm nghề biểu diễn sào tre của giai cấp hạ tiện, sau khi dựng
 cây sào tre, gọi người học trò tên là Medakathālikā: 'Này Medakathālikā,
 hãy leo lên cây sào tre và đứng trên vai ta.' 'Xin vâng, thưa thầy,'
 này các thầy, người học trò Medakathālikā vâng theo lời người thầy làm
-nghề đi dây, leo lên cây sào tre, đứng trên vai thầy mình. Rồi này các
-thầy, người thầy làm nghề đi dây nói với người học trò Medakathālikā:
+nghề biểu diễn sào tre, leo lên cây sào tre, đứng trên vai thầy mình. Rồi này các
+thầy, người thầy làm nghề biểu diễn sào tre nói với người học trò Medakathālikā:
 'Này Medakathālikā, con hãy giữ vững cho ta, ta sẽ giữ vững cho con.
 Như vậy, chúng ta bảo vệ nhau, giữ vững cho nhau, sẽ trình diễn được
 kỹ xảo, sẽ nhận được tiền thưởng, và sẽ leo xuống cây sào tre an toàn.'
 Được nói vậy, này các thầy, người học trò Medakathālikā nói với người
-thầy làm nghề đi dây: 'Thưa thầy, việc ấy sẽ không thể như vậy được.
+thầy làm nghề biểu diễn sào tre: 'Thưa thầy, việc ấy sẽ không thể như vậy được.
 Thưa thầy, thầy hãy tự giữ vững cho mình, con sẽ tự giữ vững cho con.
 Như vậy, mỗi người tự bảo vệ mình, tự giữ vững cho mình, chúng ta sẽ
 trình diễn được kỹ xảo, sẽ nhận được tiền thưởng, và sẽ leo xuống cây
@@ -5195,7 +5196,7 @@ Tỷ-kheo, đêm hay ngày nào đến với ông, ông chỉ có thể mong đ�
 trưởng trong các thiện pháp, không phải sự suy giảm." … Và Tỷ-kheo ấy
 đã trở thành một vị A-la-hán.
 
-==== Kinh 47.48. Bạn Bè Cùng Cảm Thọ (Mittasuttaṃ)
+==== Kinh 47.48. Bạn Bè (Mittasuttaṃ)
 
 #super[1] "Này các thầy, đối với những ai các thầy có lòng thương
 xót, và những ai nghĩ rằng nên nghe lời các thầy — bạn bè, hay đồng
@@ -5238,7 +5239,7 @@ này, cần tu tập bốn niệm xứ này."
 Bất Tử, Tập Khởi, Con Đường, \
 Chánh Niệm, và Đống Thiện; \
 Giới Bổn Ba-la-đề-mộc-xoa (Pātimokkha), Ác Hạnh, \
-Bạn Bè Cùng Cảm Thọ, và Lậu Hoặc.
+Bạn Bè, và Lậu Hoặc.
 
 === Phẩm 6 (nguồn ghi 6). Các Dòng Sông Hằng (Gaṅgāpeyyālavaggo)
 

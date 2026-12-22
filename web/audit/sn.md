@@ -396,3 +396,26 @@ Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL s
 ### Rà lại SN 45.63
 
 Đã đối chiếu một đơn vị SN 45.63 ở `new` và bản Việt sưu tầm với [Pāli](https://suttacentral.net/sn45.63/pli/ms), [Sujato](https://suttacentral.net/sn45.63/en/sujato), và [Minh Châu](https://kinhnikaya.org/kinhtuongung/thichminhchau/sn-45-tuong-ung-dao). Bài đã có ở đầu phẩm 7; nội dung về bạn lành, sự sanh khởi và tu tập Bát Thánh đạo phù hợp với các nguồn đối chiếu. Không phát hiện lỗi chắc chắn cần sửa; thêm kiểm thử nội dung để tránh mất bài hoặc mất ý. Các đơn vị còn lại của SN 45–56 chưa được rà toàn văn trong lượt này.
+
+### Lô rà nội dung SN 45–47 (Bát Thánh đạo, Bảy giác chi, Bốn niệm xứ)
+
+Phạm vi: đối chiếu SN 45 (các bài có nội dung riêng và các nhóm trùng tụng), SN 46 và SN 47 với Pāli VRI/SC, bản Anh Sujato và bản Minh Châu trên kinhhnikaya.org; đối chiếu `vn` với bản Minh Châu và chuẩn hóa lỗi số hóa. Các sửa trong `kinh/ban-dich-doc-lap-tu-pali-goc/tuong-ung-bo-samyuttanikaya/mahavagga-dai-pham.typ`:
+
+| Vị trí | Nhánh | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|---|
+| SN 45.42–47 | new | Nhóm sáu kinh nhưng câu dẫn ghi "năm mục đích còn lại" | [Pāli 45.42–47](https://suttacentral.net/sn45.42-47/pli/ms) | Sửa thành "sáu mục đích còn lại". |
+| SN 46.2, 46.51 | new | `subhanimitta` dịch "tướng bất tịnh xinh đẹp", tự mâu thuẫn; đây là tướng khả ái làm duyên cho dục tham | [Pāli 46.2](https://suttacentral.net/sn46.2/pli/ms), [Sujato 46.2](https://suttacentral.net/sn46.2/en/sujato), [Pāli 46.51](https://suttacentral.net/sn46.51/pli/ms) | Sửa thành "tướng khả ái" (2 chỗ). |
+| SN 46.3 | new | `upahaccaparinibbāyī` dịch "Tổn hại (sau khi đến, mới) Bát-niết-bàn" | [Pāli 46.3](https://suttacentral.net/sn46.3/pli/ms), [Sujato 46.3](https://suttacentral.net/sn46.3/en/sujato) | Sửa thành "bậc nhập Niết-bàn khi vừa chạm cõi cao", thống nhất với SN 48.15. |
+| SN 46.8 | new | Tiêu đề ghi `U-ba-va-na`, trong khi thân bài và bảng tên dùng "Ưu-ba-ma-na" (Upavāna) | [Pāli 46.8](https://suttacentral.net/sn46.8/pli/ms), `scripts/name-map.tsv` | Đổi tiêu đề thành "Ưu-ba-ma-na (Upavānasuttaṃ)"; thêm 301 cho route cũ và `/note/...`. |
+| SN 46.11 | new | `kālena` dịch "đúng lúc", nghĩa ở đây là "có lúc" | [Pāli 46.11](https://suttacentral.net/sn46.11/pli/ms), [Sujato 46.11](https://suttacentral.net/sn46.11/en/sujato) | Sửa thành "có lúc đi, có lúc đứng, có lúc ngồi, có lúc nằm". |
+| SN 46.30 | new | `bahukata` dịch "có được"; `abahukato dhammena abahukato saṅghena` dịch "không tôn trọng Pháp, không tôn trọng Tăng chúng" | [Pāli 46.30](https://suttacentral.net/sn46.30/pli/ms), [Sujato 46.30](https://suttacentral.net/sn46.30/en/sujato) | Sửa thành "đã giúp ích cho con biết bao" và "không được Pháp giúp ích nhiều, không được Tăng chúng giúp ích nhiều". |
+| SN 46.54 | new | Ba tầng thiền vô sắc của bi, hỷ, xả bị lệch: bi ghi thức vô biên xứ, hỷ ghi vô sở hữu xứ, xả ghi phi tưởng phi phi tưởng xứ | [Pāli 46.54](https://suttacentral.net/sn46.54/pli/ms), [Sujato 46.54](https://suttacentral.net/sn46.54/en/sujato), [VN 46.54](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Sửa bi → hư không vô biên xứ, hỷ → thức vô biên xứ, xả → vô sở hữu xứ; bổ sung công thức vượt qua tương ứng. |
+| SN 47.4 | new | `vippasannacittā` dịch "tâm tịnh tín" (tịnh tín là lòng tin), nghĩa là tâm trong sáng | [Pāli 47.4](https://suttacentral.net/sn47.4/pli/ms), [Sujato 47.4](https://suttacentral.net/sn47.4/en/sujato), [VN 47.4](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Sửa thành "tâm trong sáng" (5 chỗ). |
+| SN 47.8 | new | `khārika`/`akhārika` dịch "mặn nồng"/"nhạt", trùng với `loṇa`/`aloṇa` | [Pāli 47.8](https://suttacentral.net/sn47.8/pli/ms), [VN 47.8](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Sửa thành "vị kiềm"/"vị không kiềm" (3 cặp). |
+| SN 47.19 | new | `caṇḍālavaṃsika` dịch "nghề đi dây", trong khi văn bản nói về cây sào tre (vaṃsa) | [Pāli 47.19](https://suttacentral.net/sn47.19/pli/ms), [Sujato 47.19](https://suttacentral.net/sn47.19/en/sujato) | Sửa thành "nghề biểu diễn sào tre" (4 chỗ). |
+| SN 47.48 | new | Tiêu đề "Bạn Bè Cùng Cảm Thọ" thêm chữ không có trong `Mittasutta` | [Pāli 47.48](https://suttacentral.net/sn47.48/pli/ms), [Sujato 47.48](https://suttacentral.net/sn47.48/en/sujato), [VN 47.48](kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ) | Đổi tiêu đề thành "Bạn Bè (Mittasuttaṃ)"; thêm 301 cho route cũ và `/note/...`. |
+| SN 45–56 `vn` | vn | Khoảng trắng sau gạch nối trong tên và thuật ngữ (`Tỷ- kheo`, `Niết- bàn`, `Bà-la- môn`...), thiếu khoảng trắng sau dấu phẩy; SN 46.54 ghi "từ tâm giải thoát lấy Không vô biên xứ" thay vì "bi tâm"; "tơùi" | Pāli/Minh Châu | Chuẩn hóa khoảng trắng gạch nối và dấu phẩy; sửa "bi tâm", "tới". |
+
+Nghi vấn chưa sửa: SN 45.4 kệ "xe Phạm thiên" có cách diễn đạt khác giữa các bản dịch; SN 46.42 tên bảy báu vật lặp từ "báu" nhưng đúng nghĩa; SN 47.19 tên `Medakathālikā` giữ nguyên theo Pāli; bản `new` SN 54.14–16 tóm tắt các kinh lặp của Pāli (sẽ ghi ở lô sau).
+
+Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 45–47 và redirect hai tiêu đề đổi tên.
