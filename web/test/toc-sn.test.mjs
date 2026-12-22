@@ -250,3 +250,18 @@ test('partial overlap is not reported as a fully labelled canonical range', () =
   const canon = { samyuttas: [{ vaggas: [{ units: [{ uid: 'sn1.2-3', name: 'Group' }] }] }] };
   assert.ok(auditSn(catalog, canon).issues.some(x => x.kind === 'partially-labelled-canon-unit'));
 });
+
+test('SN 45.63 preserves the teaching on good friendship', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = n => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const volume = catalog.collections.find(c => c.id === 'new').volumes.find(v => v.id === 'sn');
+  const page = walk(volume).find(n => n.title.startsWith('Kinh 45.63.'));
+  assert.ok(page);
+  const html = await readFile(new URL(`../public/data/${page.path}`, import.meta.url), 'utf8');
+  const content = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  assert.match(content, /một pháp này giúp ích rất nhiều cho sự sanh khởi của Bát Thánh đạo/);
+  assert.match(content, /Tức là có bạn lành/);
+  assert.match(content, /tu tập chánh kiến y cứ vào viễn ly/);
+  assert.match(content, /tu tập chánh định y cứ vào viễn ly/);
+});

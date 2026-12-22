@@ -392,3 +392,7 @@ Sửa lỗi số hóa `vn` trong SN 12–21: "thức duyên sanh sắc" → "th�
 Nghi vấn chưa sửa: SN 12.45 bản `vn` vẫn ghi "Nàtika" (giữ tên Minh Châu); SN 16.7 bản `new` tóm lại phần kết trùng tụng thay vì dịch đầy đủ; SN 19.15 bản `new` dịch `kaliṅgassa rañño aggamahesī` là "hoàng hậu chánh cung" (chấp nhận); SN 12.70 các công thức `peyyāla` dài được dịch gọn theo quy ước mục 4 của hướng dẫn.
 
 Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL sitemap, 10001 note routes); `cd web && npm test` đạt 71/71, gồm test mới cho nội dung SN 12–21 và redirect các tiêu đề đổi tên.
+
+### Rà lại SN 45.63
+
+Đã đối chiếu một đơn vị SN 45.63 ở `new` và bản Việt sưu tầm với [Pāli](https://suttacentral.net/sn45.63/pli/ms), [Sujato](https://suttacentral.net/sn45.63/en/sujato), và [Minh Châu](https://kinhnikaya.org/kinhtuongung/thichminhchau/sn-45-tuong-ung-dao). Bài đã có ở đầu phẩm 7; nội dung về bạn lành, sự sanh khởi và tu tập Bát Thánh đạo phù hợp với các nguồn đối chiếu. Không phát hiện lỗi chắc chắn cần sửa; thêm kiểm thử nội dung để tránh mất bài hoặc mất ý. Các đơn vị còn lại của SN 45–56 chưa được rà toàn văn trong lượt này.
