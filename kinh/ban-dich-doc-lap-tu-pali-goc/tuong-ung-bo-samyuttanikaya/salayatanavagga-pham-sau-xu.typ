@@ -6184,141 +6184,141 @@ thì có thể thành A-la-hán?" "Không lâu, này hiền giả."
 rừng Kỳ-đà Lâm (Jetavana), khu vườn của Cấp Cô Độc (Anāthapiṇḍika). Tại đó, Tôn giả
 Mahāmoggallāna gọi các Tỷ-kheo: "Này các hiền giả!" "Vâng, hiền giả!"
 các Tỷ-kheo ấy đáp lại Tôn giả Mahāmoggallāna. Tôn giả Mahāmoggallāna
-nói như vầy: "Ở đây, này các hiền giả, khi con đang độc cư, khởi lên ý
+nói như vầy: "Ở đây, này các hiền giả, khi tôi đang độc cư, khởi lên ý
 nghĩ như vầy: 'Sơ thiền, sơ thiền' — được nói đến. Nhưng thế nào là sơ
-thiền?' Con nghĩ như vầy: 'Ở đây, Tỷ-kheo, sau khi ly dục, ly các pháp
+thiền?' Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo, sau khi ly dục, ly các pháp
 bất thiện, chứng và trú sơ thiền, có tầm có tứ, có hỷ lạc do ly dục
-sanh. Đây gọi là sơ thiền.' Rồi con, này các hiền giả, sau khi ly dục,
+sanh. Đây gọi là sơ thiền.' Rồi tôi, này các hiền giả, sau khi ly dục,
 ly các pháp bất thiện, chứng và trú sơ thiền, có tầm có tứ, có hỷ lạc
-do ly dục sanh. Khi con an trú như vậy, này các hiền giả, các tưởng
+do ly dục sanh. Khi tôi an trú như vậy, này các hiền giả, các tưởng
 và tác ý liên hệ đến dục hiện hành. Rồi Thế Tôn dùng thần thông đi
-đến con và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng
+đến tôi và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng
 dật đối với sơ thiền. Hãy an trú tâm vào sơ thiền, hãy làm cho tâm
 chuyên nhất vào sơ thiền, hãy làm cho tâm định tĩnh vào sơ thiền.' Rồi
-sau đó, này các hiền giả, con lại ly dục, ly các pháp bất thiện, chứng
-và trú sơ thiền. Này các hiền giả, nếu có ai nói đúng đắn về con rằng:
+sau đó, này các hiền giả, tôi lại ly dục, ly các pháp bất thiện, chứng
+và trú sơ thiền. Này các hiền giả, nếu có ai nói đúng đắn về tôi rằng:
 'Đệ tử được Đạo Sư nhiếp trợ nên đạt đến đại thắng trí,' người ấy nói
-đúng đắn khi nói về con như vậy: 'Đệ tử được Đạo Sư nhiếp trợ nên đạt
+đúng đắn khi nói về tôi như vậy: 'Đệ tử được Đạo Sư nhiếp trợ nên đạt
 đến đại thắng trí.'"
 
 ==== Kinh 40.2. Đệ Nhị Thiền (Dutiyajhānapañhāsuttaṃ)
 
 #super[1] "'Đệ nhị thiền, đệ nhị thiền' — được nói đến. Nhưng thế nào
-là đệ nhị thiền? Con nghĩ như vầy: 'Ở đây, Tỷ-kheo, do tầm tứ vắng
+là đệ nhị thiền? Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo, do tầm tứ vắng
 lặng, chứng và trú đệ nhị thiền, một trạng thái hỷ lạc do định sanh,
 không tầm không tứ, có nội tĩnh nhất tâm. Đây gọi là đệ nhị thiền.'
-Rồi con, do tầm tứ vắng lặng, chứng và trú đệ nhị thiền, một trạng
+Rồi tôi, do tầm tứ vắng lặng, chứng và trú đệ nhị thiền, một trạng
 thái hỷ lạc do định sanh, không tầm không tứ, có nội tĩnh nhất tâm.
-Khi con an trú như vậy, này các hiền giả, các tưởng và tác ý liên hệ
-đến tầm hiện hành. Rồi Thế Tôn dùng thần thông đi đến con và nói:
+Khi tôi an trú như vậy, này các hiền giả, các tưởng và tác ý liên hệ
+đến tầm hiện hành. Rồi Thế Tôn dùng thần thông đi đến tôi và nói:
 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng dật đối với đệ
 nhị thiền. Hãy an trú tâm vào đệ nhị thiền, hãy làm cho tâm chuyên
 nhất vào đệ nhị thiền, hãy làm cho tâm định tĩnh vào đệ nhị thiền.'
-Rồi sau đó, con lại chứng và trú đệ nhị thiền. Này các hiền giả, nếu
-có ai nói đúng đắn về con rằng: 'Đệ tử được Đạo Sư nhiếp trợ nên đạt
+Rồi sau đó, tôi lại chứng và trú đệ nhị thiền. Này các hiền giả, nếu
+có ai nói đúng đắn về tôi rằng: 'Đệ tử được Đạo Sư nhiếp trợ nên đạt
 đến đại thắng trí,' người ấy nói đúng đắn."
 
 ==== Kinh 40.3. Đệ Tam Thiền (Tatiyajhānapañhāsuttaṃ)
 
 #super[1] "'Đệ tam thiền, đệ tam thiền' — được nói đến. Nhưng thế nào
-là đệ tam thiền? Con nghĩ như vầy: 'Ở đây, Tỷ-kheo, do ly hỷ, trú vào
+là đệ tam thiền? Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo, do ly hỷ, trú vào
 xả, có niệm có tỉnh giác, cảm nhận lạc bằng thân, chứng và trú đệ tam
 thiền, mà các bậc Thánh gọi là xả niệm lạc trú. Đây gọi là đệ tam
-thiền.' Rồi con, do ly hỷ, trú vào xả, có niệm có tỉnh giác, cảm nhận
-lạc bằng thân, chứng và trú đệ tam thiền. Khi con an trú như vậy, này
+thiền.' Rồi tôi, do ly hỷ, trú vào xả, có niệm có tỉnh giác, cảm nhận
+lạc bằng thân, chứng và trú đệ tam thiền. Khi tôi an trú như vậy, này
 các hiền giả, các tưởng và tác ý liên hệ đến hỷ hiện hành. Rồi Thế Tôn
-dùng thần thông đi đến con và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này
+dùng thần thông đi đến tôi và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này
 Bà-la-môn, chớ có phóng dật đối với đệ tam thiền … hãy làm cho tâm
-định tĩnh vào đệ tam thiền.' Rồi sau đó, con lại chứng và trú đệ tam
-thiền. Này các hiền giả, nếu có ai nói đúng đắn về con … người ấy
+định tĩnh vào đệ tam thiền.' Rồi sau đó, tôi lại chứng và trú đệ tam
+thiền. Này các hiền giả, nếu có ai nói đúng đắn về tôi … người ấy
 nói đúng đắn."
 
 ==== Kinh 40.4. Đệ Tứ Thiền (Catutthajhānapañhāsuttaṃ)
 
 #super[1] "'Đệ tứ thiền, đệ tứ thiền' — được nói đến. Nhưng thế nào
-là đệ tứ thiền? Con nghĩ như vầy: 'Ở đây, Tỷ-kheo, do đoạn lạc, đoạn
+là đệ tứ thiền? Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo, do đoạn lạc, đoạn
 khổ, do diệt hỷ ưu đã có từ trước, chứng và trú đệ tứ thiền, không
 khổ không lạc, có xả niệm thanh tịnh. Đây gọi là đệ tứ thiền.' Rồi
-con, do đoạn lạc, đoạn khổ, do diệt hỷ ưu đã có từ trước, chứng và
-trú đệ tứ thiền. Khi con an trú như vậy, này các hiền giả, các tưởng
+tôi, do đoạn lạc, đoạn khổ, do diệt hỷ ưu đã có từ trước, chứng và
+trú đệ tứ thiền. Khi tôi an trú như vậy, này các hiền giả, các tưởng
 và tác ý liên hệ đến lạc hiện hành. Rồi Thế Tôn dùng thần thông đi
-đến con và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng
+đến tôi và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng
 dật đối với đệ tứ thiền … hãy làm cho tâm định tĩnh vào đệ tứ thiền.'
-Rồi sau đó, con lại chứng và trú đệ tứ thiền. Này các hiền giả, nếu có
-ai nói đúng đắn về con … người ấy nói đúng đắn."
+Rồi sau đó, tôi lại chứng và trú đệ tứ thiền. Này các hiền giả, nếu có
+ai nói đúng đắn về tôi … người ấy nói đúng đắn."
 
 ==== Kinh 40.5. Không Vô Biên Xứ (Ākāsānañcāyatanapañhāsuttaṃ)
 
 #super[1] "'Không vô biên xứ, không vô biên xứ' — được nói đến. Nhưng
-thế nào là không vô biên xứ? Con nghĩ như vầy: 'Ở đây, Tỷ-kheo, vượt
+thế nào là không vô biên xứ? Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo, vượt
 qua hoàn toàn các sắc tưởng, các tưởng về xúc chạm diệt trừ, không tác
 ý các tưởng dị biệt, với ý nghĩ hư không là vô biên, chứng và trú
-không vô biên xứ. Đây gọi là không vô biên xứ.' Rồi con chứng và trú
-không vô biên xứ như vậy. Khi con an trú như vậy, này các hiền giả,
+không vô biên xứ. Đây gọi là không vô biên xứ.' Rồi tôi chứng và trú
+không vô biên xứ như vậy. Khi tôi an trú như vậy, này các hiền giả,
 các tưởng và tác ý liên hệ đến sắc hiện hành. Rồi Thế Tôn dùng thần
-thông đi đến con và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ
+thông đi đến tôi và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ
 có phóng dật đối với không vô biên xứ … hãy làm cho tâm định tĩnh vào
-không vô biên xứ.' Rồi sau đó, con lại chứng và trú không vô biên xứ.
-Này các hiền giả, nếu có ai nói đúng đắn về con … người ấy nói đúng
+không vô biên xứ.' Rồi sau đó, tôi lại chứng và trú không vô biên xứ.
+Này các hiền giả, nếu có ai nói đúng đắn về tôi … người ấy nói đúng
 đắn."
 
 ==== Kinh 40.6. Thức Vô Biên Xứ (Viññāṇañcāyatanapañhāsuttaṃ)
 
 #super[1] "'Thức vô biên xứ, thức vô biên xứ' — được nói đến. Nhưng
-thế nào là thức vô biên xứ? Con nghĩ như vầy: 'Ở đây, Tỷ-kheo, vượt
+thế nào là thức vô biên xứ? Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo, vượt
 qua hoàn toàn không vô biên xứ, với ý nghĩ thức là vô biên, chứng và
-trú thức vô biên xứ. Đây gọi là thức vô biên xứ.' Rồi con chứng và
-trú thức vô biên xứ như vậy. Khi con an trú như vậy, này các hiền
+trú thức vô biên xứ. Đây gọi là thức vô biên xứ.' Rồi tôi chứng và
+trú thức vô biên xứ như vậy. Khi tôi an trú như vậy, này các hiền
 giả, các tưởng và tác ý liên hệ đến không vô biên xứ hiện hành. Rồi
-Thế Tôn dùng thần thông đi đến con và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna!
+Thế Tôn dùng thần thông đi đến tôi và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna!
 Này Bà-la-môn, chớ có phóng dật đối với thức vô biên xứ … hãy làm cho
-tâm định tĩnh vào thức vô biên xứ.' Rồi sau đó, con lại chứng và trú
-thức vô biên xứ. Này các hiền giả, nếu có ai nói đúng đắn về con …
+tâm định tĩnh vào thức vô biên xứ.' Rồi sau đó, tôi lại chứng và trú
+thức vô biên xứ. Này các hiền giả, nếu có ai nói đúng đắn về tôi …
 người ấy nói đúng đắn."
 
 ==== Kinh 40.7. Vô Sở Hữu Xứ (Ākiñcaññāyatanapañhāsuttaṃ)
 
 #super[1] "'Vô sở hữu xứ, vô sở hữu xứ' — được nói đến. Nhưng thế nào
-là vô sở hữu xứ? Con nghĩ như vầy: 'Ở đây, Tỷ-kheo, vượt qua hoàn
+là vô sở hữu xứ? Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo, vượt qua hoàn
 toàn thức vô biên xứ, với ý nghĩ không có gì cả, chứng và trú vô sở
-hữu xứ. Đây gọi là vô sở hữu xứ.' Rồi con chứng và trú vô sở hữu xứ
-như vậy. Khi con an trú như vậy, này các hiền giả, các tưởng và tác ý
+hữu xứ. Đây gọi là vô sở hữu xứ.' Rồi tôi chứng và trú vô sở hữu xứ
+như vậy. Khi tôi an trú như vậy, này các hiền giả, các tưởng và tác ý
 liên hệ đến thức vô biên xứ hiện hành. Rồi Thế Tôn dùng thần thông đi
-đến con và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng
+đến tôi và nói: 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng
 dật đối với vô sở hữu xứ … hãy làm cho tâm định tĩnh vào vô sở hữu
-xứ.' Rồi sau đó, con lại chứng và trú vô sở hữu xứ. Này các hiền giả,
-nếu có ai nói đúng đắn về con … người ấy nói đúng đắn."
+xứ.' Rồi sau đó, tôi lại chứng và trú vô sở hữu xứ. Này các hiền giả,
+nếu có ai nói đúng đắn về tôi … người ấy nói đúng đắn."
 
 ==== Kinh 40.8. Phi Tưởng Phi Phi Tưởng Xứ (Nevasaññānāsaññāyatanapañhāsuttaṃ)
 
 #super[1] "'Phi tưởng phi phi tưởng xứ, phi tưởng phi phi tưởng xứ' —
-được nói đến. Nhưng thế nào là phi tưởng phi phi tưởng xứ? Con nghĩ
+được nói đến. Nhưng thế nào là phi tưởng phi phi tưởng xứ? Tôi nghĩ
 như vầy: 'Ở đây, Tỷ-kheo, vượt qua hoàn toàn vô sở hữu xứ, chứng và
 trú phi tưởng phi phi tưởng xứ. Đây gọi là phi tưởng phi phi tưởng
-xứ.' Rồi con chứng và trú phi tưởng phi phi tưởng xứ như vậy. Khi con
+xứ.' Rồi tôi chứng và trú phi tưởng phi phi tưởng xứ như vậy. Khi tôi
 an trú như vậy, này các hiền giả, các tưởng và tác ý liên hệ đến vô sở
-hữu xứ hiện hành. Rồi Thế Tôn dùng thần thông đi đến con và nói:
+hữu xứ hiện hành. Rồi Thế Tôn dùng thần thông đi đến tôi và nói:
 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng dật đối với phi
 tưởng phi phi tưởng xứ … hãy làm cho tâm định tĩnh vào phi tưởng phi
-phi tưởng xứ.' Rồi sau đó, con lại chứng và trú phi tưởng phi phi
-tưởng xứ. Này các hiền giả, nếu có ai nói đúng đắn về con … người ấy
+phi tưởng xứ.' Rồi sau đó, tôi lại chứng và trú phi tưởng phi phi
+tưởng xứ. Này các hiền giả, nếu có ai nói đúng đắn về tôi … người ấy
 nói đúng đắn."
 
 ==== Kinh 40.9. Vô Tướng Tâm Định (Animittapañhāsuttaṃ)
 
 #super[1] "'Vô tướng tâm định, vô tướng tâm định' — được nói đến.
-Nhưng thế nào là vô tướng tâm định? Con nghĩ như vầy: 'Ở đây, Tỷ-kheo,
+Nhưng thế nào là vô tướng tâm định? Tôi nghĩ như vầy: 'Ở đây, Tỷ-kheo,
 không tác ý tất cả các tướng, chứng và trú vô tướng tâm định. Đây
-gọi là vô tướng tâm định.' Rồi con chứng và trú vô tướng tâm định như
-vậy. Khi con an trú như vậy, này các hiền giả, thức của con vẫn còn đi
-theo các tướng. Rồi Thế Tôn dùng thần thông đi đến con và nói:
+gọi là vô tướng tâm định.' Rồi tôi chứng và trú vô tướng tâm định như
+vậy. Khi tôi an trú như vậy, này các hiền giả, thức của tôi vẫn còn đi
+theo các tướng. Rồi Thế Tôn dùng thần thông đi đến tôi và nói:
 'Mục-kiền-liên (Moggallāna), Moggallāna! Này Bà-la-môn, chớ có phóng dật đối với vô
 tướng tâm định. Hãy an trú tâm vào vô tướng tâm định, hãy làm cho tâm
 chuyên nhất vào vô tướng tâm định, hãy làm cho tâm định tĩnh vào vô
-tướng tâm định.' Rồi sau đó, con lại chứng và trú vô tướng tâm định.
-Này các hiền giả, nếu có ai nói đúng đắn về con rằng: 'Đệ tử được Đạo
+tướng tâm định.' Rồi sau đó, tôi lại chứng và trú vô tướng tâm định.
+Này các hiền giả, nếu có ai nói đúng đắn về tôi rằng: 'Đệ tử được Đạo
 Sư nhiếp trợ nên đạt đến đại thắng trí,' người ấy nói đúng đắn khi
-nói về con như vậy."
+nói về tôi như vậy."
 
 ==== Kinh 40.10. Thiên Chủ Đế Thích (Sakkasuttaṃ)
 

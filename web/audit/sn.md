@@ -394,6 +394,7 @@ Nghi vấn chưa sửa: SN 12.45 bản `vn` vẫn ghi "Nàtika" (giữ tên Minh
 Kiểm thử sau lô: `task web` hoàn tất (prerender 10987 trang, 10979 URL sitemap, 10001 note routes); `cd web && npm test` đạt 71/71, gồm test mới cho nội dung SN 12–21 và redirect các tiêu đề đổi tên.
 
 
+
 ### Rà lại SN 45.63
 
 Đã đối chiếu một đơn vị SN 45.63 ở `new` và bản Việt sưu tầm với [Pāli](https://suttacentral.net/sn45.63/pli/ms), [Sujato](https://suttacentral.net/sn45.63/en/sujato), và [Minh Châu](https://kinhnikaya.org/kinhtuongung/thichminhchau/sn-45-tuong-ung-dao). Bài đã có ở đầu phẩm 7; nội dung về bạn lành, sự sanh khởi và tu tập Bát Thánh đạo phù hợp với các nguồn đối chiếu. Không phát hiện lỗi chắc chắn cần sửa; thêm kiểm thử nội dung để tránh mất bài hoặc mất ý. Các đơn vị còn lại của SN 45–56 chưa được rà toàn văn trong lượt này.
@@ -487,6 +488,11 @@ Ghi chú SN 53: các phẩm 53.1–54 là peyyāla; công thức bốn thiền, 
 Nghi vấn chưa sửa: SN 54.9 `asecanaka` giữ "món ăn không pha trộn" theo cách dịch hiện có; SN 54.14–16 giữ bản tóm tắt; SN 52.16 `ṭhānaso hetuso` giữ "theo sở nhân, theo sở duyên".
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 52.12–52.13.
+
+### Lô SN 40.1–9: đại từ người kể
+
+Đã đối chiếu chín bài SN 40.1–9 về người nói và đại từ: Tôn giả Mục-kiền-liên kể với các Tỷ-kheo, gọi họ là hiền giả. Sửa 58 lần xưng “con” thành “tôi” trong lời kể của ngài. Căn cứ: Pāli trong `kinh/tam-tang-pali-goc/tuong-ung-bo-samyuttanikaya/salayatanavagga-pham-sau-xu.typ`, SN 40.1–9 (đặc biệt `mayhaṃ`, `āvuso`); [Sujato SN 40.1](https://suttacentral.net/sn40.1/en/sujato) và [bản dữ liệu Sujato SN 40.1](https://github.com/suttacentral/bilara-data/blob/published/translation/en/sujato/sutta/sn/sn40/sn40.1_translation-en-sujato.json); bản Minh Châu trong `kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ`, chương 40. Lô này chỉ kiểm tra vấn đề xưng hô, chưa xác nhận đã rà đầy đủ nghĩa của chín bài hay phần còn lại SN 35–44.
+
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới `web/test/sn40-pronouns.test.mjs` kiểm tra đại từ SN 40.1–9.
 
