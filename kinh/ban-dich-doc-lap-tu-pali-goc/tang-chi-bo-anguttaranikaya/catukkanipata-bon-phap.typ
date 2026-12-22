@@ -637,20 +637,20 @@ Và trở thành đáng khen."
 
 #super[1] "Này các thầy, sư tử, vua các loài thú, vào buổi chiều ra khỏi hang. Ra khỏi hang rồi, nó vươn mình. Vươn mình rồi, nó nhìn khắp bốn phương. Nhìn khắp bốn phương rồi, nó rống tiếng rống sư tử ba lần. Rống tiếng rống sư tử ba lần rồi, nó ra đi tìm mồi. Này các thầy, những loài thú đi trên bụng nào nghe tiếng sư tử, vua các loài thú, rống lên, phần lớn chúng sợ hãi, kinh hoàng, khiếp đảm. Những loài ở hang chui vào hang, những loài ở nước chui vào nước, những loài ở rừng chui vào rừng, các loài chim bay lên hư không. Này các thầy, những voi của vua, bị trói bằng những dây da chắc ở các làng, ấp, kinh thành, chúng cũng đứt dây, phá trói, sợ hãi, bỏ cả phân tiểu, chạy trốn chỗ này chỗ kia. Này các thầy, sư tử, vua các loài thú, có đại thần lực như vậy đối với các loài thú đi trên bụng, có đại oai lực như vậy, có đại uy thế như vậy.
 
-Cũng vậy, này các thầy, khi Như Lai xuất hiện ở đời, bậc A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn, Ngài thuyết pháp: 'Đây là thân kiến, đây là tập khởi của thân kiến, đây là diệt của thân kiến, đây là con đường đưa đến diệt của thân kiến.' Này các thầy, dù những vị trời thọ mạng dài, có sắc đẹp, nhiều an lạc, ở các thiên cung cao, trụ lâu, khi nghe pháp thoại của Như Lai, phần lớn cũng sợ hãi, kinh hoàng, khiếp đảm: 'Ôi, chúng ta vốn là vô thường mà tưởng mình là thường; vốn là không bền mà tưởng mình là bền; vốn là không trường cửu mà tưởng mình là trường cửu. Ôi, chúng ta vốn vô thường, không bền, không trường cửu, vẫn bị gồm trong thân kiến.' Này các thầy, Như Lai có đại thần lực như vậy đối với thế giới cùng với chư thiên, có đại oai lực như vậy, có đại uy thế như vậy."
+Cũng vậy, này các thầy, khi Như Lai xuất hiện ở đời, bậc A-la-hán, Chánh Đẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn, Ngài thuyết pháp: 'Đây là hữu thân, đây là tập khởi của hữu thân, đây là diệt của hữu thân, đây là con đường đưa đến diệt của hữu thân.' Này các thầy, dù những vị trời thọ mạng dài, có sắc đẹp, nhiều an lạc, ở các thiên cung cao, trụ lâu, khi nghe pháp thoại của Như Lai, phần lớn cũng sợ hãi, kinh hoàng, khiếp đảm: 'Ôi, chúng ta vốn là vô thường mà tưởng mình là thường; vốn là không bền mà tưởng mình là bền; vốn là không trường cửu mà tưởng mình là trường cửu. Ôi, chúng ta vốn vô thường, không bền, không trường cửu, vẫn bị gồm trong hữu thân.' Này các thầy, Như Lai có đại thần lực như vậy đối với thế giới cùng với chư thiên, có đại oai lực như vậy, có đại uy thế như vậy."
 "Khi Phật, sau khi thắng tri, \
 Chuyển bánh xe Pháp; \
 Đạo Sư không ai sánh được, \
 Trong thế giới cùng với chư thiên. \
-Thân kiến và sự diệt, \
-Tập khởi của thân kiến, \
+Hữu thân và sự diệt, \
+Tập khởi của hữu thân, \
 Và Thánh đạo tám chi, \
 Đưa đến lắng dịu khổ. \
 Dù chư thiên thọ mạng dài, \
 Có sắc đẹp, có danh vọng, \
 Cũng sợ hãi, khiếp đảm, \
 Như thú khác sợ sư tử. \
-Chưa vượt khỏi thân kiến: \
+Chưa vượt khỏi hữu thân: \
 'Ôi, chúng ta vốn vô thường'; \
 Sau khi nghe lời bậc A-la-hán, \
 Bậc đã giải thoát, như vậy."
@@ -852,10 +852,10 @@ Người ta gọi Tỷ-kheo như vậy. \
 Khó gần, khó thắng, \
 Sâu thẳm, khó lay; \
 Lại thiện xảo cả hai: \
-Lợi ích và không lợi ích. \
-Bậc trí tránh điều không lợi ích, \
-Nắm lấy điều lợi ích; \
-Do thắng tri lợi ích, bậc trí, \
+Nghĩa và phi nghĩa. \
+Bậc trí tránh điều phi nghĩa, \
+Nắm lấy điều nghĩa; \
+Do thắng tri nghĩa, bậc trí, \
 Được gọi là bậc trí."
 
 === AN 4.43. Coi Trọng Phẫn Nộ (1) (Paṭhamakodhagarusuttaṃ)
@@ -924,10 +924,10 @@ Không mong cầu đời này hay đời khác."
 "Hư không xa, đất cũng xa, \
 Bờ kia của biển, người ta nói là xa; \
 Chỗ mặt trời mọc, \
-Bậc làm ánh sáng lặn ở đâu; \
+Nơi mặt trời lặn; \
 Xa hơn nữa, người ta nói, \
 Là pháp của người hiền và pháp của kẻ bất thiện. \
-Sự gặp gỡ của người hiền không suy giảm, \
+Sự gặp gỡ của người hiền bền vững, \
 Bao lâu còn đứng vững thì vẫn như vậy; \
 Sự gặp gỡ của kẻ bất thiện chóng tan, \
 Vì vậy pháp của người hiền cách xa kẻ bất thiện."
@@ -1239,11 +1239,11 @@ Thức ăn, pháp cư sĩ.
 
 #super[1] Rồi gia chủ Cấp Cô Độc (Anāthapiṇḍika) đi đến chỗ Thế Tôn; đến rồi đảnh lễ Thế Tôn, ngồi xuống một bên. Ngồi xuống một bên, Thế Tôn nói với gia chủ Anāthapiṇḍika: "Này gia chủ, có bốn pháp này đáng muốn, đáng ưa, đáng thích, khó được ở đời. Bốn pháp nào? 'Mong tài sản sanh đến cho ta bằng pháp' — đây là pháp thứ nhất đáng muốn, đáng ưa, đáng thích, khó được ở đời.
 
-'Được tài sản bằng pháp, mong danh vọng đến với ta cùng bà con, cùng thầy tế' — đây là pháp thứ hai đáng muốn, đáng ưa, đáng thích, khó được ở đời.
+'Được tài sản bằng pháp, mong danh vọng đến với ta cùng bà con, cùng thầy tế độ' — đây là pháp thứ hai đáng muốn, đáng ưa, đáng thích, khó được ở đời.
 
-'Được tài sản bằng pháp, được danh vọng cùng bà con, cùng thầy tế, mong ta sống lâu, giữ được thọ mạng dài' — đây là pháp thứ ba đáng muốn, đáng ưa, đáng thích, khó được ở đời.
+'Được tài sản bằng pháp, được danh vọng cùng bà con, cùng thầy tế độ, mong ta sống lâu, giữ được thọ mạng dài' — đây là pháp thứ ba đáng muốn, đáng ưa, đáng thích, khó được ở đời.
 
-'Được tài sản bằng pháp, được danh vọng cùng bà con, cùng thầy tế, sống lâu, giữ được thọ mạng dài, sau khi thân hoại mạng chung, mong ta sanh vào thiện thú, cõi trời' — đây là pháp thứ tư đáng muốn, đáng ưa, đáng thích, khó được ở đời. Này gia chủ, đó là bốn pháp đáng muốn, đáng ưa, đáng thích, khó được ở đời.
+'Được tài sản bằng pháp, được danh vọng cùng bà con, cùng thầy tế độ, sống lâu, giữ được thọ mạng dài, sau khi thân hoại mạng chung, mong ta sanh vào thiện thú, cõi trời' — đây là pháp thứ tư đáng muốn, đáng ưa, đáng thích, khó được ở đời. Này gia chủ, đó là bốn pháp đáng muốn, đáng ưa, đáng thích, khó được ở đời.
 
 Này gia chủ, có bốn pháp đưa đến chứng đắc bốn pháp đáng muốn, đáng ưa, đáng thích, khó được ở đời ấy. Bốn pháp nào? Thành tựu tín, thành tựu giới, thành tựu bố thí, thành tựu tuệ.
 
@@ -2586,9 +2586,9 @@ Này Rāhula, khi Tỷ-kheo đối với bốn đại này không còn thấy t�
 
 #super[1] Này các thầy, có bốn hạng người này hiện diện, có mặt ở đời. Thế nào là bốn?
 
-Ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt thân kiến. Khi tác ý sự diệt thân kiến, tâm không hướng đến sự diệt thân kiến, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự diệt thân kiến. Ví như, này các thầy, một người dùng tay dính nhựa nắm lấy một cành cây, tay người ấy sẽ dính, sẽ bị nắm, sẽ bị buộc. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt thân kiến. Khi tác ý sự diệt thân kiến, tâm không hướng đến sự diệt thân kiến, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự diệt thân kiến.
+Ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt hữu thân. Khi tác ý sự diệt hữu thân, tâm không hướng đến sự diệt hữu thân, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự diệt hữu thân. Ví như, này các thầy, một người dùng tay dính nhựa nắm lấy một cành cây, tay người ấy sẽ dính, sẽ bị nắm, sẽ bị buộc. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt hữu thân. Khi tác ý sự diệt hữu thân, tâm không hướng đến sự diệt hữu thân, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự diệt hữu thân.
 
-Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt thân kiến. Khi tác ý sự diệt thân kiến, tâm hướng đến sự diệt thân kiến, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự diệt thân kiến. Ví như, này các thầy, một người dùng tay sạch nắm lấy một cành cây, tay người ấy sẽ không dính, không bị nắm, không bị buộc. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt thân kiến. Khi tác ý sự diệt thân kiến, tâm hướng đến sự diệt thân kiến, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự diệt thân kiến.
+Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt hữu thân. Khi tác ý sự diệt hữu thân, tâm hướng đến sự diệt hữu thân, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự diệt hữu thân. Ví như, này các thầy, một người dùng tay sạch nắm lấy một cành cây, tay người ấy sẽ không dính, không bị nắm, không bị buộc. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự diệt hữu thân. Khi tác ý sự diệt hữu thân, tâm hướng đến sự diệt hữu thân, tịnh tín, an trú, quyết định. Này các thầy, đối với Tỷ-kheo như vậy, nên chờ đợi sự diệt hữu thân.
 
 Nhưng ở đây, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm không hướng đến sự phá vỡ vô minh, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự phá vỡ vô minh. Ví như, này các thầy, một vũng lầy đã trải nhiều năm. Có người đóng các cửa nước vào, mở các cửa nước ra, và trời không mưa đúng lúc. Như vậy, này các thầy, không nên chờ đợi vũng lầy ấy vỡ bùn. Cũng vậy, này các thầy, Tỷ-kheo chứng đạt và an trú một tâm giải thoát tịch tịnh. Vị ấy tác ý sự phá vỡ vô minh. Khi tác ý sự phá vỡ vô minh, tâm không hướng đến sự phá vỡ vô minh, không tịnh tín, không an trú, không quyết định. Này các thầy, đối với Tỷ-kheo như vậy, không nên chờ đợi sự phá vỡ vô minh.
 

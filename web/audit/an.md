@@ -204,3 +204,24 @@ Nghi vấn chưa sửa: 6.60 đã dùng bốn loại nhạc cụ, giữ nguyên;
 | 9.20 | `anāgamanadiṭṭhiko` dịch thành “cho không có kiến chấp về sự đến lại”, sai nghĩa; AN 5.147 dùng “không có tri kiến về quả sẽ đến” | Pāli `an9.20:2.5`, `3.2`, Sujato “without consideration for consequences” / “with consideration for consequences”; AN 5.147 | Sửa thành “tri kiến về quả sẽ đến” (2 chỗ) |
 
 Nghi vấn chưa sửa: 9.20 “cơm tấm với nước tương” cho `kaṇājakaṃ biḷaṅgadutiyan` (Sujato “coarse sour gruel with false black pepper”) là cách diễn đạt gần đúng, chưa đủ chắc để đổi; 10.63–10.64 và 10.87 đã sửa theo quy ước thuật ngữ hiện có. Còn lại cần đọc thủ công phần lớn chương 4–11 (các bài ngắn và nhóm viết tắt), và chưa rà Pali gốc toàn văn.
+
+## Rà soát theo lô: chương 4–11, đọc thủ công (lượt 2026-12-22, tiếp 10)
+
+Đối chiếu thêm các đơn vị chương 4–6: 4.33, 4.42, 4.47, 4.61, 4.178; 5.3, 5.7, 5.27, 5.55, 5.61, 5.115–120; 6.14–15, 6.23, 6.61, 6.73, 6.75, 6.85. Nguồn: `root/pli/ms/sutta/an`, `translation/en/sujato/sutta/an`.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.33, 4.178, 6.14–15, 6.61, 6.85 | `sakkāya` / `sakkāyanirodha` dịch thành “thân kiến / diệt thân kiến”; `sakkāya` là “hữu thân” (năm thủ uẩn), còn `sakkāyadiṭṭhi` mới là “thân kiến”; AN 5.200 đã dùng “hữu thân” | Pāli `an4.33`, `an4.178`, `an6.14`, `an6.15`, `an6.61`, `an6.85`; Sujato “substantial reality”; đối chiếu MN 44 “hữu thân” | Sửa thành “hữu thân” (34 chỗ) |
+| 4.42 | Bài thi kệ dùng `attha` / `anattha` dịch thành “lợi ích / không lợi ích”, trong khi văn cảnh là ý nghĩa của câu hỏi | Pāli `an4.42:4.3`, `5.1–5.3`, Sujato “what the meaning is / what it is not” | Sửa thành “nghĩa / phi nghĩa” |
+| 4.47 | `Pabhaṅkaro yattha ca atthameti` dịch thành “Bậc làm ánh sáng lặn ở đâu”, hiểu sai chủ ngữ; `abyāyiko` dịch “không suy giảm” | Pāli `an4.47:2.3–2.4`, `3.1`, Sujato “where that beacon sets”, “reliable” | Sửa thành “Nơi mặt trời lặn” và “bền vững” |
+| 4.61 | `saha upajjhāyehi` dịch “cùng thầy tế”, dễ hiểu thành thầy cúng; quy ước repo dùng “thầy tế độ” cho `upajjhāya` | Pāli `an4.61`, Sujato “mentors”; đối chiếu AN 4.73, 5.56 | Sửa thành “thầy tế độ” (3 chỗ) |
+| 5.3, 6.75 | `duggati pāṭikaṅkhā` dịch “chờ đợi ác thú / ác thú là điều có thể trông đợi”; `duggati` là đọa xứ, không phải loài thú; 5.3 còn dùng `saparilaha` là “bức bách” thay vì “nhiệt não” như 6.75 | Pāli `an5.3`, `an6.75`, Sujato “they can expect a bad rebirth / distress, anguish, and fever” | Sửa thành “có thể trông đợi đọa xứ” và “có tổn hại, có ưu phiền, có nhiệt não” |
+| 5.7 | `asitabyābhaṅgiṃ ohāya` dịch thành “với hành trang hết sức đơn sơ”, bỏ mất “sau khi từ bỏ liềm và đòn gánh” | Pāli `an5.7:1.2`, Sujato “abandoned the scythe and flail”; MN 100 dùng “liềm và đòn gánh” | Sửa thành “sau khi từ bỏ liềm và đòn gánh” |
+| 5.27 | `nirāmiso` dịch “không còn dục vọng”, sai nghĩa “không thuộc vật chất” | Pāli `an5.27:1.5`, Sujato “not of the flesh”; quy ước MN 137 dùng “không thuộc vật chất” | Sửa thành “không thuộc vật chất” |
+| 5.55 | `ugghātitā` dịch “trương lên” (2 chỗ), sai nghĩa “bị thương” | Pāli `an5.55:5.2`, `8.2`, Sujato “injured” | Sửa thành “bị thương” |
+| 5.61 | `ādīnavasaññā` dịch “tưởng quá hoạn”, lệch cách viết “quá họa” ở AN 7, 10 | Pāli `an5.61`, Sujato “drawbacks”; đối chiếu AN 7.500, 10.46 | Sửa thành “tưởng quá họa” |
+| 5.115–120 | `yathābhataṃ nikkhittā evaṃ niraye / sagge` dịch “như bị quăng vào, như vậy ở địa ngục” (12 chỗ), khó đọc | Pāli `an5.115–120`, Sujato “placed in hell as if delivered there”; AN 5.4 dùng “chẳng khác nào bị quăng thẳng vào địa ngục” | Sửa thành “chẳng khác nào bị quăng thẳng vào địa ngục / được đưa thẳng lên cõi trời” (24 chỗ) |
+| 6.23 | `saṅgo` dịch “móc dính” (3 chỗ), trong khi AN 8.56 dịch “trói buộc” và `saṅga` là trói buộc | Pāli `an6.23`, Sujato “chain”; AN 8.56 | Sửa thành “trói buộc” (3 chỗ) |
+| 6.73 | Nửa sau bài phủ định `kāmesu ādīnavo na yathābhūtaṃ sudiṭṭho hoti` dịch là “chưa được thấy rõ”, trái logic “đoạn trừ sáu pháp thì có thể…” | Pāli `an6.73:2.4`, Sujato “the drawbacks … have been truly seen clearly” | Sửa thành “đã được thấy rõ” (1 chỗ) |
+
+Nghi vấn chưa sửa: 6.73 bản Pāli nhiều khả năng có lỗi ghi chép (`na` ở cả hai nửa) nhưng bản Sujato và logic nội tại cho thấy nửa sau phải khẳng định; đã sửa theo Sujato. 6.85 “hướng đến thấp kém, ưa thích hữu thân” chỉnh chữ theo quy ước `sakkāya`; còn lại cần đọc thủ công các chương 4–11 và chưa rà Pali gốc toàn văn.

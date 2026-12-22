@@ -167,11 +167,11 @@ Này các thầy, đó là sáu giới xuất ly."
 
 "Này các hiền giả, vị Tỷ-kheo an trú theo cách nào thì sự chết của vị ấy không tốt lành, sự mạng chung không tốt lành? Thế nào là vị Tỷ-kheo an trú theo cách khiến sự chết không tốt lành, sự mạng chung không tốt lành?
 
-Ở đây, này các hiền giả, vị Tỷ-kheo ưa thích công việc, thích thú công việc, chuyên tâm ưa thích công việc; ưa thích nói chuyện, thích thú nói chuyện, chuyên tâm ưa thích nói chuyện; ưa thích ngủ, thích thú ngủ, chuyên tâm ưa thích ngủ; ưa thích tụ hội, thích thú tụ hội, chuyên tâm ưa thích tụ hội; ưa thích giao thiệp, thích thú giao thiệp, chuyên tâm ưa thích giao thiệp; ưa thích hý luận, thích thú hý luận, chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự chết không tốt lành, sự mạng chung không tốt lành. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích thân kiến, không từ bỏ thân kiến để chấm dứt khổ đau chân chánh.'
+Ở đây, này các hiền giả, vị Tỷ-kheo ưa thích công việc, thích thú công việc, chuyên tâm ưa thích công việc; ưa thích nói chuyện, thích thú nói chuyện, chuyên tâm ưa thích nói chuyện; ưa thích ngủ, thích thú ngủ, chuyên tâm ưa thích ngủ; ưa thích tụ hội, thích thú tụ hội, chuyên tâm ưa thích tụ hội; ưa thích giao thiệp, thích thú giao thiệp, chuyên tâm ưa thích giao thiệp; ưa thích hý luận, thích thú hý luận, chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự chết không tốt lành, sự mạng chung không tốt lành. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích hữu thân, không từ bỏ hữu thân để chấm dứt khổ đau chân chánh.'
 
 Này các hiền giả, vị Tỷ-kheo an trú theo cách nào thì sự chết của vị ấy tốt lành, sự mạng chung tốt lành? Thế nào là vị Tỷ-kheo an trú theo cách khiến sự chết tốt lành, sự mạng chung tốt lành?
 
-Ở đây, này các hiền giả, vị Tỷ-kheo không ưa thích công việc, không thích thú công việc, không chuyên tâm ưa thích công việc; không ưa thích nói chuyện, không thích thú nói chuyện, không chuyên tâm ưa thích nói chuyện; không ưa thích ngủ, không thích thú ngủ, không chuyên tâm ưa thích ngủ; không ưa thích tụ hội, không thích thú tụ hội, không chuyên tâm ưa thích tụ hội; không ưa thích giao thiệp, không thích thú giao thiệp, không chuyên tâm ưa thích giao thiệp; không ưa thích hý luận, không thích thú hý luận, không chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự chết tốt lành, sự mạng chung tốt lành. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích Niết-bàn, từ bỏ thân kiến để chấm dứt khổ đau chân chánh.'
+Ở đây, này các hiền giả, vị Tỷ-kheo không ưa thích công việc, không thích thú công việc, không chuyên tâm ưa thích công việc; không ưa thích nói chuyện, không thích thú nói chuyện, không chuyên tâm ưa thích nói chuyện; không ưa thích ngủ, không thích thú ngủ, không chuyên tâm ưa thích ngủ; không ưa thích tụ hội, không thích thú tụ hội, không chuyên tâm ưa thích tụ hội; không ưa thích giao thiệp, không thích thú giao thiệp, không chuyên tâm ưa thích giao thiệp; không ưa thích hý luận, không thích thú hý luận, không chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự chết tốt lành, sự mạng chung tốt lành. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích Niết-bàn, từ bỏ hữu thân để chấm dứt khổ đau chân chánh.'
 
 Kẻ thú vui hý luận, \
 ưa thích hý luận, là con thú; \
@@ -186,11 +186,11 @@ an ổn ly hệ vô thượng."
 
 #super[1] Tại đó, Tôn giả Xá-lợi-phất (Sāriputta) gọi các Tỷ-kheo: "Này các hiền giả, vị Tỷ-kheo an trú theo cách nào thì sự mạng chung của vị ấy đáng hối hận? Thế nào là vị Tỷ-kheo an trú theo cách khiến sự mạng chung đáng hối hận?
 
-Ở đây, này các hiền giả, vị Tỷ-kheo ưa thích công việc, thích thú công việc, chuyên tâm ưa thích công việc; ưa thích nói chuyện; ưa thích ngủ; ưa thích tụ hội; ưa thích giao thiệp; ưa thích hý luận, thích thú hý luận, chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự mạng chung đáng hối hận. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích thân kiến, không từ bỏ thân kiến để chấm dứt khổ đau chân chánh.'
+Ở đây, này các hiền giả, vị Tỷ-kheo ưa thích công việc, thích thú công việc, chuyên tâm ưa thích công việc; ưa thích nói chuyện; ưa thích ngủ; ưa thích tụ hội; ưa thích giao thiệp; ưa thích hý luận, thích thú hý luận, chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự mạng chung đáng hối hận. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích hữu thân, không từ bỏ hữu thân để chấm dứt khổ đau chân chánh.'
 
 Này các hiền giả, vị Tỷ-kheo an trú theo cách nào thì sự mạng chung của vị ấy không đáng hối hận? Thế nào là vị Tỷ-kheo an trú theo cách khiến sự mạng chung không đáng hối hận?
 
-Ở đây, này các hiền giả, vị Tỷ-kheo không ưa thích công việc, không thích thú công việc, không chuyên tâm ưa thích công việc; không ưa thích nói chuyện; không ưa thích ngủ; không ưa thích tụ hội; không ưa thích giao thiệp; không ưa thích hý luận, không thích thú hý luận, không chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự mạng chung không đáng hối hận. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích Niết-bàn, từ bỏ thân kiến để chấm dứt khổ đau chân chánh.'
+Ở đây, này các hiền giả, vị Tỷ-kheo không ưa thích công việc, không thích thú công việc, không chuyên tâm ưa thích công việc; không ưa thích nói chuyện; không ưa thích ngủ; không ưa thích tụ hội; không ưa thích giao thiệp; không ưa thích hý luận, không thích thú hý luận, không chuyên tâm ưa thích hý luận. Như vậy, này các hiền giả, vị Tỷ-kheo an trú theo cách khiến sự mạng chung không đáng hối hận. Này các hiền giả, vị ấy được gọi là: 'Tỷ-kheo ưa thích Niết-bàn, từ bỏ hữu thân để chấm dứt khổ đau chân chánh.'
 
 Kẻ thú vui hý luận, \
 ưa thích hý luận, là con thú; \
@@ -362,7 +362,7 @@ Này các thầy, những ai trong quá khứ đã không thối đọa khỏi c
 
 === AN 6.23. Sợ Hãi (Bhayasuttaṃ)
 
-#super[1] "Này các thầy, 'sợ hãi' là tên gọi của các dục; 'khổ' là tên gọi của các dục; 'bệnh' là tên gọi của các dục; 'ung nhọt' là tên gọi của các dục; 'móc dính' là tên gọi của các dục; 'bùn lầy' là tên gọi của các dục.
+#super[1] "Này các thầy, 'sợ hãi' là tên gọi của các dục; 'khổ' là tên gọi của các dục; 'bệnh' là tên gọi của các dục; 'ung nhọt' là tên gọi của các dục; 'trói buộc' là tên gọi của các dục; 'bùn lầy' là tên gọi của các dục.
 
 Này các thầy, vì sao 'sợ hãi' là tên gọi của các dục? Này các thầy, người bị dục tham nhuốm, bị trói buộc bởi dục vọng, không thoát khỏi sợ hãi ngay trong đời này, cũng không thoát khỏi sợ hãi đời sau; vì vậy 'sợ hãi' là tên gọi của các dục.
 
@@ -372,12 +372,12 @@ Này các thầy, vì sao 'bệnh' là tên gọi của các dục? Này các th
 
 Này các thầy, vì sao 'ung nhọt' là tên gọi của các dục? Này các thầy, người bị dục tham nhuốm, bị trói buộc bởi dục vọng, không thoát khỏi ung nhọt ngay trong đời này, cũng không thoát khỏi ung nhọt đời sau; vì vậy 'ung nhọt' là tên gọi của các dục.
 
-Này các thầy, vì sao 'móc dính' là tên gọi của các dục? Này các thầy, người bị dục tham nhuốm, bị trói buộc bởi dục vọng, không thoát khỏi móc dính ngay trong đời này, cũng không thoát khỏi móc dính đời sau; vì vậy 'móc dính' là tên gọi của các dục.
+Này các thầy, vì sao 'trói buộc' là tên gọi của các dục? Này các thầy, người bị dục tham nhuốm, bị trói buộc bởi dục vọng, không thoát khỏi trói buộc ngay trong đời này, cũng không thoát khỏi trói buộc đời sau; vì vậy 'trói buộc' là tên gọi của các dục.
 
 Này các thầy, vì sao 'bùn lầy' là tên gọi của các dục? Này các thầy, người bị dục tham nhuốm, bị trói buộc bởi dục vọng, không thoát khỏi bùn lầy ngay trong đời này, cũng không thoát khỏi bùn lầy đời sau; vì vậy 'bùn lầy' là tên gọi của các dục.
 
 Sợ hãi, khổ, bệnh, ung nhọt, \
-móc dính và bùn lầy cả hai; \
+trói buộc và bùn lầy cả hai; \
 các dục ấy được gọi như vậy, \
 nơi phàm phu bị dính. \
 Thấy sợ hãi trong thủ, \
@@ -1518,7 +1518,7 @@ Này các hiền giả, thế nào là một đầu, thế nào là đầu thứ
 
 Được nói vậy, một Tỷ-kheo khác nói: "Này các hiền giả, sáu nội xứ là một đầu, sáu ngoại xứ là đầu thứ hai, thức là ở giữa, ái là người khâu; vì ái khâu người ấy vào sự sinh ra đời này đời kia. Đến mức ấy, Tỷ-kheo thắng tri điều cần thắng tri, liễu tri điều cần liễu tri, ngay trong hiện tại vị ấy làm chấm dứt khổ."
 
-Được nói vậy, một Tỷ-kheo khác nói: "Này các hiền giả, thân kiến là một đầu, tập khởi của thân kiến là đầu thứ hai, diệt của thân kiến là ở giữa, ái là người khâu; vì ái khâu người ấy vào sự sinh ra đời này đời kia. Đến mức ấy, Tỷ-kheo thắng tri điều cần thắng tri, liễu tri điều cần liễu tri, ngay trong hiện tại vị ấy làm chấm dứt khổ."
+Được nói vậy, một Tỷ-kheo khác nói: "Này các hiền giả, hữu thân là một đầu, tập khởi của hữu thân là đầu thứ hai, diệt của hữu thân là ở giữa, ái là người khâu; vì ái khâu người ấy vào sự sinh ra đời này đời kia. Đến mức ấy, Tỷ-kheo thắng tri điều cần thắng tri, liễu tri điều cần liễu tri, ngay trong hiện tại vị ấy làm chấm dứt khổ."
 
 Được nói vậy, một Tỷ-kheo nói với các trưởng lão: "Này các hiền giả, tất cả chúng ta đã trả lời, mỗi người theo biện tài của mình. Này các hiền giả, chúng ta hãy đến gặp Thế Tôn, trình bày nghĩa ấy. Thế Tôn trả lời thế nào, chúng ta sẽ thọ trì như vậy."
 
@@ -1808,7 +1808,7 @@ Này các thầy, Tỷ-kheo thành tựu sáu pháp thì có thể đạt đư�
 
 #super[1] "Này các thầy, không đoạn trừ sáu pháp thì không thể chứng đạt và an trú sơ thiền. Sáu pháp nào? Tham dục, sân, hôn trầm thụy miên, trạo cử hối quá, nghi; và đối với các dục, sự nguy hại chưa được thấy rõ như thật bằng chánh tuệ. Này các thầy, không đoạn trừ sáu pháp ấy thì không thể chứng đạt và an trú sơ thiền.
 
-Này các thầy, đoạn trừ sáu pháp thì có thể chứng đạt và an trú sơ thiền. Sáu pháp nào? Tham dục, sân, hôn trầm thụy miên, trạo cử hối quá, nghi; và đối với các dục, sự nguy hại chưa được thấy rõ như thật bằng chánh tuệ. Này các thầy, đoạn trừ sáu pháp ấy thì có thể chứng đạt và an trú sơ thiền."
+Này các thầy, đoạn trừ sáu pháp thì có thể chứng đạt và an trú sơ thiền. Sáu pháp nào? Tham dục, sân, hôn trầm thụy miên, trạo cử hối quá, nghi; và đối với các dục, sự nguy hại đã được thấy rõ như thật bằng chánh tuệ. Này các thầy, đoạn trừ sáu pháp ấy thì có thể chứng đạt và an trú sơ thiền."
 
 === AN 6.74. Thiền (2) (Dutiyatajjhānasuttaṃ)
 
@@ -1829,7 +1829,7 @@ Hai kinh thiền nữa.
 
 === AN 6.75. Khổ (Dukkhasuttaṃ)
 
-#super[1] "Này các thầy, Tỷ-kheo thành tựu sáu pháp thì ngay trong hiện tại sống khổ, có tổn hại, có ưu phiền, có nhiệt não; sau khi thân hoại mạng chung, ác thú là điều có thể trông đợi. Sáu pháp nào? Dục tầm, sân tầm, hại tầm, dục tưởng, sân tưởng, hại tưởng — này các thầy, Tỷ-kheo thành tựu sáu pháp ấy thì ngay trong hiện tại sống khổ, có tổn hại, có ưu phiền, có nhiệt não; sau khi thân hoại mạng chung, ác thú là điều có thể trông đợi.
+#super[1] "Này các thầy, Tỷ-kheo thành tựu sáu pháp thì ngay trong hiện tại sống khổ, có tổn hại, có ưu phiền, có nhiệt não; sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi. Sáu pháp nào? Dục tầm, sân tầm, hại tầm, dục tưởng, sân tưởng, hại tưởng — này các thầy, Tỷ-kheo thành tựu sáu pháp ấy thì ngay trong hiện tại sống khổ, có tổn hại, có ưu phiền, có nhiệt não; sau khi thân hoại mạng chung, đọa xứ là điều có thể trông đợi.
 
 Này các thầy, Tỷ-kheo thành tựu sáu pháp thì ngay trong hiện tại sống lạc, không tổn hại, không ưu phiền, không nhiệt não; sau khi thân hoại mạng chung, thiện thú là điều có thể trông đợi. Sáu pháp nào? Xuất ly tầm, không sân tầm, không hại tầm, xuất ly tưởng, không sân tưởng, không hại tưởng — này các thầy, Tỷ-kheo thành tựu sáu pháp ấy thì ngay trong hiện tại sống lạc, không tổn hại, không ưu phiền, không nhiệt não; sau khi thân hoại mạng chung, thiện thú là điều có thể trông đợi."
 
@@ -1896,7 +1896,7 @@ Pháp tối thượng, đêm ngày.
 
 === AN 6.85. Thanh Lương (Sītibhāvasuttaṃ)
 
-#super[1] "Này các thầy, Tỷ-kheo thành tựu sáu pháp thì không thể chứng ngộ sự thanh lương vô thượng. Sáu pháp nào? Ở đây, này các thầy, Tỷ-kheo khi tâm cần được nhiếp thì không nhiếp tâm, khi tâm cần được phấn chấn thì không phấn chấn tâm, khi tâm cần được làm hoan hỷ thì không làm hoan hỷ tâm, khi tâm cần được xả thì không xả tâm; lại hướng đến thấp kém, ưa thích thân kiến. Này các thầy, Tỷ-kheo thành tựu sáu pháp ấy thì không thể chứng ngộ sự thanh lương vô thượng.
+#super[1] "Này các thầy, Tỷ-kheo thành tựu sáu pháp thì không thể chứng ngộ sự thanh lương vô thượng. Sáu pháp nào? Ở đây, này các thầy, Tỷ-kheo khi tâm cần được nhiếp thì không nhiếp tâm, khi tâm cần được phấn chấn thì không phấn chấn tâm, khi tâm cần được làm hoan hỷ thì không làm hoan hỷ tâm, khi tâm cần được xả thì không xả tâm; lại hướng đến thấp kém, ưa thích hữu thân. Này các thầy, Tỷ-kheo thành tựu sáu pháp ấy thì không thể chứng ngộ sự thanh lương vô thượng.
 
 Này các thầy, Tỷ-kheo thành tựu sáu pháp thì có thể chứng ngộ sự thanh lương vô thượng. Sáu pháp nào? Ở đây, này các thầy, Tỷ-kheo khi tâm cần được nhiếp thì nhiếp tâm, khi tâm cần được phấn chấn thì phấn chấn tâm, khi tâm cần được làm hoan hỷ thì làm hoan hỷ tâm, khi tâm cần được xả thì xả tâm; lại hướng đến vi diệu, ưa thích Niết-bàn. Này các thầy, Tỷ-kheo thành tựu sáu pháp ấy thì có thể chứng ngộ sự thanh lương vô thượng."
 
