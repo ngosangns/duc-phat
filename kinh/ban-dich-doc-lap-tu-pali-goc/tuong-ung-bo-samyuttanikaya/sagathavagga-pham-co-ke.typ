@@ -1821,7 +1821,7 @@ vì các bậc Thánh vốn bình thản giữa chỗ gập ghềnh."
 #super[1] Nhân duyên tại Xá-vệ (Sāvatthi). Đứng một bên, thiên tử Banh-xa-la-xan-đa (Pañcālacaṇḍa) nói
 lên bài kệ này trước Thế Tôn: \
 "Thật vậy, giữa chỗ chật hẹp, \
-đấng có trí tuệ như đất đã tìm được chỗ thông thoáng; \
+đấng có trí tuệ rộng lớn đã tìm được chỗ thông thoáng; \
 Đức Phật, người đã giác ngộ qua thiền định, \
 vị ẩn sĩ kiên định, an tịnh, tối thắng." \
 "Này Pañcālacaṇḍa — Thế Tôn gọi tên — dù giữa chỗ chật hẹp, họ vẫn tìm
@@ -1967,8 +1967,8 @@ Xan-đi-ma (Candimā) và Sūriya — đó là mười kinh.
 đã khuya, với dung sắc thù thắng, chiếu sáng khắp cả rừng Kỳ-đà Lâm (Jetavana), đi
 đến chỗ Thế Tôn; đến rồi, đảnh lễ Thế Tôn và đứng qua một bên. Đứng một
 bên, thiên tử Candimasa nói lên bài kệ này trước Thế Tôn: \
-"Những con nai gầy yếu ở bên bờ hồ \
-sẽ đi đến chỗ an toàn; \
+"Chúng sẽ đi đến chỗ an toàn, \
+như con nai giữa đầm lầy không có muỗi; \
 Sau khi thành tựu các thiền, \
 chuyên nhất, khôn ngoan, chánh niệm." \
 "Chúng sẽ đi đến bờ kia, \
@@ -2005,7 +2005,7 @@ tâm khéo hướng thiện, không chấp trước — đó là phước lợi 
 
 #super[1] Đứng một bên, thiên tử Hoan Lạc Viên (Nandana) nói lên bài kệ này trước Thế
 Tôn: \
-"Con xin hỏi Ngài, Cù-đàm (Gotama), đấng có tuệ như đất, \
+"Con xin hỏi Ngài, Cù-đàm (Gotama), đấng có tuệ rộng lớn, \
 tri kiến của Thế Tôn không gì ngăn che; \
 Người có giới hạnh được gọi là như thế nào, \
 người có trí tuệ được gọi là như thế nào? \
@@ -2060,7 +2060,7 @@ Tôn: \
 cũng như những việc đã xảy ra; \
 Nếu có điều gì không kinh hãi, \
 xin Ngài hãy nói cho con, con đang hỏi." \
-"Không có gì khác ngoài giác chi và khổ hạnh, \
+"Không có gì khác ngoài sự giác ngộ và khổ hạnh, \
 không có gì khác ngoài sự chế ngự các căn; \
 Không có gì khác ngoài sự từ bỏ tất cả, \
 Ta thấy đó là sự an toàn cho chúng sanh." \
@@ -2088,8 +2088,8 @@ sự bất mãn cũng không quấy nhiễu ta." \
 làm sao Ngài không còn hoan hỷ; \
 Làm sao khi Ngài ngồi một mình, \
 sự bất mãn không quấy nhiễu Ngài?" \
-"Kẻ còn khổ não thì còn hoan hỷ, \
-kẻ còn hoan hỷ thì còn khổ não; \
+"Từ khổ não mà sanh hoan hỷ, \
+từ hoan hỷ mà sanh khổ não; \
 Vị Tỷ-kheo không hoan hỷ, không khổ não — \
 này hiền giả, hãy biết như vậy." \
 "Đã từ lâu ta mới thấy \
@@ -2250,7 +2250,7 @@ Những ai vì lòng tin, với tâm tịnh tín, bố thí cho người ấy �
 Chính vật thực ấy theo họ ở đời này và ở đời sau. \
 Bởi vậy, hãy trừ bỏ xan tham, bậc thắng phục cấu uế, hãy bố thí; \
 Công đức ở đời sau là chỗ nương tựa của chúng sanh." \
-Bạch Thế Tôn, thuở xưa con từng là vua tên Si-li (Sirī), là người bố thí, là chủ
+Bạch Thế Tôn, thuở xưa con từng là vua tên Sê-li (Serī), là người bố thí, là chủ
 bố thí, là người tán thán việc bố thí. Bạch Thế Tôn, tại bốn cổng thành của
 con, người ta bố thí cho các Sa-môn, Bà-la-môn, kẻ nghèo khó, kẻ lang
 thang, kẻ lữ hành và người ăn xin. \
@@ -2569,8 +2569,8 @@ trước Thế Tôn: \
 Hộ trì hạnh viễn ly; \
 Những vị an trú trong sắc, \
 Hoan hỷ với cõi trời — \
-Họ khéo giáo huấn thế gian, \
-Như người mẹ vì đời sau." \
+Những người phàm ấy giáo huấn chơn chánh \
+về cõi đời sau." \
 Rồi Thế Tôn, sau khi biết "đây là Ác ma", đáp lại Ác ma bằng kệ: \
 "Những sắc nào ở đây hay ở kia, \
 Những sắc nào trên hư không với hào quang rực rỡ; \
@@ -2615,8 +2615,8 @@ ngộ Vô thượng Chánh Đẳng Giác' — người nói như vậy là nói 
 Đại vương, Ta đã chứng ngộ Vô thượng Chánh Đẳng Giác." "Thưa Ngài Gotama,
 những Sa-môn, Bà-la-môn ấy có giáo đoàn, có hội chúng, là bậc thầy của hội
 chúng, nổi tiếng, có danh vọng, là những vị lập ra tông phái, được đông đảo
-người đời xem là thiện — như Phú-lan-na (Pūraṇa) Ca-diếp (Kassapa), Makkhali Mặc-già-lê Cù-xá-lợi (Gosāla), Ni kiền tử (Nigaṇṭha)
-Ni-kiền-tử (Nātaputta), Xan-cha-da (Sañcaya) Bê-la-tha (Belaṭṭhaputta), Pakudha Bà-phù-đà Ca-chiên-nê (Kaccāyana), Ajita Kesakambala. Khi
+người đời xem là thiện — như Phú-lan-na (Pūraṇa) Ca-diếp (Kassapa), Makkhali Mặc-già-lê Cù-xá-lợi (Gosāla), Ni-kiền-tử (Nigaṇṭha Nātaputta),
+Xan-cha-da (Sañcaya) Bê-la-tha (Belaṭṭhaputta), Pakudha Bà-phù-đà Ca-chiên-nê (Kaccāyana), Ajita Kesakambala. Khi
 tôi hỏi họ: 'Quý vị có tự nhận đã chứng ngộ Vô thượng Chánh Đẳng Giác chăng?'
 thì được hỏi như vậy, họ không tự nhận đã chứng ngộ Vô thượng Chánh Đẳng
 Giác. Nhưng thưa Ngài Gotama, Ngài vừa còn trẻ về tuổi đời, lại vừa mới xuất
@@ -2686,7 +2686,7 @@ sống an lạc."
 Thế Tôn đã nói như vậy… rồi nói kệ: \
 "Tham, sân và si \
 sanh khởi từ chính mình, hại kẻ có tâm ác, \
-như quả chín làm hại chính thân cây sậy."
+như quả làm hại chính thân cây tre."
 
 ==== Kinh 3.3. Già Chết (Jarāmaraṇasuttaṃ)
 
@@ -3300,7 +3300,7 @@ giữa ban ngày đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn 
 một bên. Thế Tôn nói với vua Pasenadi nước Kosala đang ngồi một bên: "Đại
 vương, ngài từ đâu đến vào giữa ban ngày?" "Bạch Thế Tôn, ở Sāvatthi có
 một trưởng giả gia chủ vừa qua đời. Con đã đem tài sản không người thừa kế
-ấy vào hoàng cung rồi trở về. Bạch Thế Tôn, chỉ vàng đã có tám mươi triệu,
+ấy vào hoàng cung rồi trở về. Bạch Thế Tôn, chỉ vàng đã có tám triệu,
 nói gì đến bạc! Bạch Thế Tôn, trưởng giả gia chủ ấy lại ăn uống như thế
 này: ăn cơm gạo vụn với nước canh chua; mặc y phục như thế này: mặc vải
 gai thô gồm ba mảnh; đi lại như thế này: đi xe cũ nát, che bằng lá."
@@ -3373,7 +3373,7 @@ Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. T
 vua Pasenadi nước Kosala đang ngồi một bên: "Đại vương, ngài từ đâu đến
 vào giữa ban ngày?" "Bạch Thế Tôn, ở Xá-vệ (Sāvatthi) có một trưởng giả gia chủ
 vừa qua đời. Con đã đem tài sản không người thừa kế ấy vào hoàng cung rồi
-trở về. Bạch Thế Tôn, chỉ vàng đã có một trăm triệu, nói gì đến bạc! Bạch
+trở về. Bạch Thế Tôn, chỉ vàng đã có mười triệu, nói gì đến bạc! Bạch
 Thế Tôn, trưởng giả gia chủ ấy lại ăn uống như thế này: ăn cơm gạo vụn với
 nước canh chua; mặc y phục như thế này: mặc vải gai thô gồm ba mảnh; đi
 lại như thế này: đi xe cũ nát, che bằng lá."
@@ -3620,7 +3620,7 @@ vậy… \
 "Tham, sân và si, \
 khi tự chúng sanh khởi, \
 làm hại kẻ tâm ác, \
-như quả làm hại lõi cây."
+như quả làm hại chính thân cây tre."
 
 ==== Kinh 3.24. Cung Thuật (Issattasuttaṃ)
 
@@ -3836,7 +3836,7 @@ bờ sông Ni-liên-thiền (Nerañjarā), dưới gốc cây bàng A-xà-bạt-
 đêm tối đen, và trời mưa từng hạt một. Rồi Ác ma, kẻ ác, muốn làm
 cho Thế Tôn sợ hãi, khiếp đảm, dựng lông, bèn hóa hiện hình tượng
 một con voi chúa to lớn rồi đi đến chỗ Thế Tôn. Đầu của nó giống
-như một viên ngọc ma-ni lớn, ngà của nó giống như bạc trắng, vòi
+như một khối đá xà phòng lớn, ngà của nó giống như bạc trắng, vòi
 của nó giống như một cây ách cày lớn. Rồi Thế Tôn biết rõ "đây là
 Ác ma, kẻ ác", liền nói với Ác ma, kẻ ác, bằng bài kệ: \
 "Trải qua vòng luân hồi dài lâu, \
@@ -3900,7 +3900,7 @@ nhiều người, vì hạnh phúc cho nhiều người, vì lòng thương xót
 hai người cùng đi một đường. Này các thầy, hãy thuyết pháp thiện
 ở đầu, thiện ở giữa, thiện ở cuối, có nghĩa lý, có văn cú, hãy
 tuyên bố Phạm hạnh hoàn toàn viên mãn, thanh tịnh. Có những chúng
-sanh ít bụi trong mắt, nếu không được nghe pháp sẽ bị thối thất;
+sanh ít bụi trong mắt, nếu không được nghe pháp sẽ bị thoái thất;
 sẽ có những người hiểu rõ pháp. Còn Ta, này các thầy, Ta sẽ đi
 đến làng Sê-na-ni (Senāni) tại Ưu lâu tần loa (Uruvelā) để thuyết pháp." Rồi Ác ma, kẻ ác, đi
 đến chỗ Thế Tôn; đến rồi, nói với Thế Tôn bằng bài kệ: \
@@ -3934,7 +3934,7 @@ vị ẩn sĩ ấy khéo tự hộ trì mình là hơn; \
 hãy buông bỏ mọi sự mà sống ở đó, \
 vì điều ấy thích hợp với bậc như vậy. \
 Có nhiều loài bò sát, nhiều loài đáng sợ, \
-cùng lắm loài muỗi và rắn rết; \
+cùng nhiều loài muỗi mòng và rắn rết; \
 bậc đại ẩn sĩ đã vào ngôi nhà trống \
 không hề động đến một sợi lông. \
 Dẫu trời có nứt ra, đất có rung chuyển, \
@@ -4079,7 +4079,7 @@ chân chồng lên nhau, chánh niệm tỉnh giác. Rồi Ác ma, kẻ ác, đi
 đến chỗ Thế Tôn; đến rồi, nói với Thế Tôn bằng bài kệ: \
 "Hay ngươi nằm vì lười biếng, \
 hay vì mê sảng làm thơ? \
-Phải chăng công việc của ngươi không còn nhiều? \
+Phải chăng mục đích của ngươi chưa được trọn vẹn? \
 Ngươi ở một mình nơi chỗ nằm ngồi vắng vẻ, \
 sao lại nằm ngủ với bộ mặt buồn ngủ thế kia? \
 Ta không nằm vì lười biếng, cũng không vì mê sảng làm thơ; \
@@ -4089,7 +4089,7 @@ vì lòng thương xót hết thảy chúng sanh. \
 Những ai đã bị mũi tên ghim vào ngực, \
 tâm cứ run rẩy từng lúc từng lúc, \
 những kẻ còn mũi tên ấy ở đây mới tìm được giấc ngủ; \
-còn Ta đã rút mũi tên, nên không ngủ. \
+còn Ta đã rút mũi tên, nên sao lại không ngủ? \
 Khi thức, Ta không lo sợ, cũng không khiếp đảm khi ngủ; \
 ngày đêm không thiêu đốt Ta; \
 Ta không thấy sự tổn thất nào ở đời; \
@@ -4208,7 +4208,7 @@ Tôn nhận được đồ ăn khất thực." \
 "Ác ma đã gieo bất thiện \
 khi xúc phạm đến Như Lai; \
 này kẻ ác, ngươi nghĩ sao — \
-ác nghiệp ấy có chín muồi nơi Ta chăng? \
+ác nghiệp của ngươi không chín muồi chăng? \
 Ta sống thật an lạc, \
 những người không có gì cả; \
 Ta sẽ lấy niềm vui làm thức ăn, \
@@ -4262,12 +4262,12 @@ ngươi, các pháp là của ngươi, thức giới do ý xúc chạm là của
 ngươi. Nhưng này kẻ ác, ở đâu không có ý, không có các pháp,
 không có thức giới do ý xúc chạm, thì ở đó ngươi không thể đi
 tới, này kẻ ác." \
-"Cái mà người ta nói là của ta, \
-và những người nói là của ta — \
-nếu ở đó tâm ngươi còn hiện diện, \
+"Những gì người ta nói là ‘của ta’, \
+và những kẻ nói ‘của ta’ — \
+nếu tâm ngươi còn ở đó, \
 thì này Sa-môn, ngươi không thoát khỏi ta. \
-Cái người ta nói, không phải của Ta; \
-những người nói ấy, Ta không phải là họ; \
+Những gì người ta nói, không phải của Ta; \
+những kẻ nói như vậy, Ta không phải là họ; \
 này kẻ ác, hãy biết như vậy — \
 ngươi còn không thấy được đường đi của Ta." \
 Rồi Ác ma … biến mất ngay tại chỗ ấy.
@@ -4298,7 +4298,7 @@ Himalaya thành vàng, và nó sẽ trở thành vàng." \
 "Cả một núi vàng ròng, \
 toàn là vàng thật, \
 dẫu có gấp đôi cũng không đủ cho một người; \
-biết vậy, bậc trí sống an nhiên. \
+biết vậy, bậc trí hãy sống chánh hạnh. \
 Ai đã thấy khổ và nguồn gốc của nó, \
 người ấy sao còn hướng về các dục? \
 Biết được chấp thủ là dính mắc ở đời, \
@@ -4405,23 +4405,23 @@ biến mất ngay tại chỗ ấy.
 (Rājagaha), trong Trúc Lâm (Veḷuvana), tại chỗ nuôi dưỡng sóc
 (Kalandakanivāpa). Lúc bấy giờ, Tôn giả Godhika trú trên sườn núi
 Thôn tiên (Isigili), tại Hắc Nham (Kāḷasilā). Rồi Tôn giả Godhika, sống không phóng dật, nhiệt
-tâm, quyết chí, chứng đắc thiền giải thoát tạm thời. Rồi Tôn giả
-Godhika thối thất khỏi thiền giải thoát tạm thời ấy. Lần thứ hai, Tôn
-giả Godhika, sống không phóng dật, nhiệt tâm, quyết chí, chứng đắc thiền
-giải thoát tạm thời. Lần thứ hai, Tôn giả Godhika thối thất khỏi thiền
+tâm, quyết chí, chứng đắc tâm giải thoát tạm thời. Rồi Tôn giả
+Godhika thoái thất khỏi tâm giải thoát tạm thời ấy. Lần thứ hai, Tôn
+giả Godhika, sống không phóng dật, nhiệt tâm, quyết chí, chứng đắc tâm
+giải thoát tạm thời. Lần thứ hai, Tôn giả Godhika thoái thất khỏi tâm
 giải thoát tạm thời ấy. Lần thứ ba, Tôn giả Godhika, sống không phóng
-dật, nhiệt tâm, quyết chí, chứng đắc thiền giải thoát tạm thời. Lần thứ
-ba, Tôn giả Godhika thối thất khỏi thiền giải thoát tạm thời ấy …
-Lần thứ tư, Tôn giả Godhika, sống không phóng dật … chứng đắc thiền
-giải thoát. Lần thứ tư, Tôn giả Godhika thối thất khỏi thiền giải thoát
-ấy … Lần thứ năm, Tôn giả Godhika … chứng đắc thiền giải thoát tạm
-thời. Lần thứ năm, Tôn giả Godhika … thối thất khỏi thiền giải thoát
+dật, nhiệt tâm, quyết chí, chứng đắc tâm giải thoát tạm thời. Lần thứ
+ba, Tôn giả Godhika thoái thất khỏi tâm giải thoát tạm thời ấy …
+Lần thứ tư, Tôn giả Godhika, sống không phóng dật … chứng đắc tâm
+giải thoát. Lần thứ tư, Tôn giả Godhika thoái thất khỏi tâm giải thoát
+ấy … Lần thứ năm, Tôn giả Godhika … chứng đắc tâm giải thoát tạm
+thời. Lần thứ năm, Tôn giả Godhika … thoái thất khỏi tâm giải thoát
 ấy. Lần thứ sáu, Tôn giả Godhika, sống không phóng dật, nhiệt tâm,
-quyết chí, chứng đắc thiền giải thoát tạm thời. Lần thứ sáu, Tôn giả
-Godhika thối thất khỏi thiền giải thoát tạm thời ấy. Lần thứ bảy, Tôn
-giả Godhika, sống không phóng dật, nhiệt tâm, quyết chí, chứng đắc thiền
-giải thoát tạm thời. Rồi Tôn giả Godhika suy nghĩ như vầy: "Ta đã thối
-thất khỏi thiền giải thoát tạm thời đến lần thứ sáu. Vậy ta hãy đem dao
+quyết chí, chứng đắc tâm giải thoát tạm thời. Lần thứ sáu, Tôn giả
+Godhika thoái thất khỏi tâm giải thoát tạm thời ấy. Lần thứ bảy, Tôn
+giả Godhika, sống không phóng dật, nhiệt tâm, quyết chí, chứng đắc tâm
+giải thoát tạm thời. Rồi Tôn giả Godhika suy nghĩ như vầy: "Ta đã thoái
+thất khỏi tâm giải thoát tạm thời đến lần thứ sáu. Vậy ta hãy đem dao
 lên." Rồi Ác ma, với tâm biết được tâm của Tôn giả Godhika, đi đến chỗ
 Thế Tôn. Đến rồi, nó nói với Thế Tôn bằng những bài kệ: \
 "Bậc Đại hùng, bậc đại tuệ, chói sáng với thần thông và danh vọng; \
@@ -4450,11 +4450,11 @@ dưới, đi về các hướng phụ không?" "Bạch Thế Tôn, vâng, có." 
 Tỷ-kheo, đó là Ác ma đang tìm kiếm thức của thiện gia nam tử Godhika:
 "Thức của thiện gia nam tử Godhika đã an trú ở đâu?" Nhưng, này các
 Tỷ-kheo, thiện gia nam tử Godhika đã nhập Niết-bàn với thức không còn
-an trú." Rồi Ác ma, cầm cây đàn bằng gỗ beluva vàng, đi đến chỗ Thế
+an trú." Rồi Ác ma, cầm cây đàn làm bằng gỗ cây beluva màu vàng nhạt, đi đến chỗ Thế
 Tôn. Đến rồi, nó nói với Thế Tôn bằng bài kệ: \
 "Ta đã tìm khắp trên, dưới, ngang, các hướng và hướng phụ, \
 nhưng không thấy; Godhika ấy đã đi đâu?" \
-"Vị trí giả đầy nghị lực, bậc thiền định, luôn vui thích với thiền, \
+"Bậc trí giả đầy nghị lực, bậc thiền định, luôn vui thích với thiền, \
 ngày đêm tinh tấn, không ham muốn mạng sống. \
 Sau khi đánh bại đạo quân của Tử thần, không còn trở lại tái sanh; \
 sau khi nhổ sạch ái tận gốc, Godhika đã nhập Niết-bàn." \
@@ -4476,11 +4476,10 @@ Chẳng lẽ Ngài không thành bạn với một người nào?" \
 tội, không sầu muộn; \
 sau khi cắt đứt mọi tham đắm và hý luận về hữu, ta là bậc vô lậu, \
 thiền định, này kẻ bạn của phóng dật." \
-"Cái mà người ta nói "cái này là của ta", kẻ mà người ta nói "đây là \
-ta" — \
+"Những gì người ta nói là ‘của ta’, và những kẻ nói ‘của ta’ — \
 nếu tâm Ngài còn đặt ở đó, này Sa-môn, Ngài không thoát khỏi ta." \
-"Cái mà người ta nói, không phải là của ta; kẻ mà người ta nói, \
-không phải là ta. \
+"Những gì người ta nói, không phải là của Ta; những kẻ nói như vậy, \
+Ta không phải là họ. \
 Này Ác ma, hãy biết như vậy: Ngươi cũng không thấy được đường đi \
 của ta." \
 "Nếu Ngài đã chứng ngộ con đường an ổn, dẫn đến bất tử, \
@@ -4510,7 +4509,7 @@ như con quạ đâm vào tảng đá, chúng ta đành rời bỏ Cù-đàm (Go
 #super[1] Rồi Ác ma, sau khi trước mặt Thế Tôn nói lên những bài kệ tỏ
 ý chán nản ấy, từ chỗ ấy bỏ đi, ngồi kiết-già trên đất không xa Thế Tôn,
 im lặng, hổ thẹn, vai sụp xuống, mặt cúi gầm, ngồi ủ rũ, không nói được
-lời nào, lấy gậy vạch đất. Rồi Hay Tưởng (Taṇhā), Arati và Ragā, các con gái Ác ma,
+lời nào, lấy gậy vạch đất. Rồi Khát ái (Taṇhā), Bất lạc (Arati) và Tham dục (Ragā), các con gái Ác ma,
 đi đến chỗ Ác ma. Đến rồi, họ nói với Ác ma bằng bài kệ: \
 "Thưa cha, sao cha sầu muộn? Cha thương tiếc người nào? \
 Chúng con sẽ lấy dây ái dục trói người ấy, như trói con voi trong rừng, \
@@ -4688,8 +4687,8 @@ nói lên bài kệ này?" Rồi Tỷ-kheo-ni Kisāgotamī suy nghĩ: "Đây ch�
 Ác ma, kẻ xấu ác, muốn làm ta sợ hãi, run rẩy, dựng tóc gáy, muốn kéo ta
 ra khỏi định, nên đã nói lên bài kệ này." Rồi Tỷ-kheo-ni Kisāgotamī biết
 rõ "đây là Ác ma", liền đáp lại Ác ma bằng những bài kệ: \
-"Ta đã vượt hẳn chuyện con chết, \
-Với ta, chuyện ấy đã chấm dứt; \
+"Ta đã vượt qua chuyện con chết, \
+và đã dứt hẳn chuyện đàn ông; \
 Ta không sầu, không khóc, \
 Ta chẳng sợ ngươi đâu, này bạn. \
 Mọi nơi, hỷ đã bị diệt, \

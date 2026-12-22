@@ -1472,14 +1472,14 @@ Candima, tưởng niệm đến Thế Tôn, trong lúc ấy nói lên bài kệ 
 Ðảnh lễ đấng Giác Ngộ, Bậc Anh Hùng muôn thuở, Ngài là bậc Giải Thoát,
 Thoát ly thật viên mãn, Còn con bị trói buộc, Hãy cho con quy ngưỡng.
 
-#super[3] Rồi Thế Tôn, vì Thiên tử Candima, nói lên bài lệ này cho Ràhu, vua
-  A-tu- la: Canda đã quy y, Như Lai, bậc La-hán, Ràhu, hãy thả nó, Vì
+#super[3] Rồi Thế Tôn, vì Thiên tử Candima, nói lên bài kệ này cho Ràhu, vua
+  A-tu-la: Canda đã quy y, Như Lai, bậc La-hán, Ràhu, hãy thả nó, Vì
   chư Phật thương đời.
 
 #super[4] Rồi Ràhu, vua A-tu-la, giải thoát cho Thiên tử Candima. Như bị hốt
-  hoảng, Ràhu đi đến Vepacitti, vua A- tu-la, run sợ, lông tóc dựng
-  ngược và đứng một bên. Và Vepacitti, vua A-tu- la, nói lên bài kệ cho
-  Ràhu, vua A-tu- la, đang đứng một bên: 5) Vì sao, như hốt hoảng, Ràhu
+  hoảng, Ràhu đi đến Vepacitti, vua A-tu-la, run sợ, lông tóc dựng
+  ngược và đứng một bên. Và Vepacitti, vua A-tu-la, nói lên bài kệ cho
+  Ràhu, vua A-tu-la, đang đứng một bên: 5) Vì sao, như hốt hoảng, Ràhu
   thả Canda, Ông đến, lòng run sợ, Ông đứng, tâm kinh hoàng? 6)
 
 -- Ðầu con bể thành bảy, Ðời con không hạnh phúc,
@@ -1593,7 +1593,7 @@ phược,
 
 === VIII. Kakudha (S.i,54)
 #super[1] Như vầy tôi nghe. Một thời Thế Tôn ở Sàketa, rừng Anjana, tại vườn
-  Nai. Rồi Thiên tử Kokudha, sau khi đêm đã gần mãn, với nhan sắc thù
+  Nai. Rồi Thiên tử Kakudha, sau khi đêm đã gần mãn, với nhan sắc thù
   thắng chói sáng toàn khu rừng Anjana, đi đến Thế Tôn, sau khi đến,
   đảnh lễ Thế Tôn rồi đứng một bên.
 
@@ -1661,7 +1661,7 @@ Tuệ, giới và tịch tịnh, Tỷ-kheo đến bờ giác, Ở đây là tố
 #super[4] -- Này các Tỷ-kheo, đêm nay có Thiên tử, sau khi đêm đã gần mãn, với
   dung sắc thù thắng, chói sáng toàn vùng Jetavana, đi đến Ta, sau khi
   đến, đảnh lễ Ta rồi đứng một bên. Ðứng một bên, này các Tỷ-kheo, vị
-  Thiên tử ấy nói lên bài lệ này trước mặt Ta:
+  Thiên tử ấy nói lên bài kệ này trước mặt Ta:
 
 #super[5] “Ðây là rừng Kỳ Viên, Chỗ trú xứ Thánh chúng, Chỗ ở đấng Pháp Vương,
   Khiến tâm con hoan hỷ. Nghiệp, minh và tâm pháp, Giới và tối thắng
@@ -1689,7 +1689,7 @@ Anàthapindika hết dạ tín thành đối với Tôn giả Sàriputta?
 
 === III. Phẩm Các Ngoại Ðạo (S.i,56)
 === I. Siva
-#super[1] Như vậy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá- vệ), Jetavana
+#super[1] Như vậy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá-vệ), Jetavana
   (Thắng Lâm), tại vườn ông Anàthapindika (Cấp Cô Ðộc). Rồi Thiên tử
   Siva, sau khi đêm đã gần mãn, với dung sắc thù thắng chói sáng toàn
   vùng Jetavana đi đến Thế Tôn, sau khi đến, đảnh lễ Thế Tôn rồi đứng
@@ -1725,7 +1725,7 @@ Leo lên đường lồi lõm, Ưu tư nạn gãy trục. Cũng vậy bỏ Chán
 ngu theo phi pháp, Rơi vào miệng tử thần, Ưu tư như gãy trục.
 
 === III. Serì (S.i,57)
-#super[1] Ðứng một bên, Thiên tử Serii nói lên bài kệ với Thế Tôn: Cả hai loại
+#super[1] Ðứng một bên, Thiên tử Serì nói lên bài kệ với Thế Tôn: Cả hai loại
   Trời, Người, Ðều ưa thích ăn uống, Có Dạ-xoa tên nào, Lại không thích
   ăn uống!
 
@@ -1765,7 +1765,7 @@ Chúng sanh vẫn hưởng thọ, Công đức trong đời sau.”
   thí, là thí chủ tán
 
 thán bố thí. Nay ta phải trả lời như thế nào khi họ đến và thưa: "Chúng
-ta hãy bố thí"?“. Bạch Thế Tôn, con cho các chư hầu Khattiya cửa thành
+ta hãy bố thí"?. Bạch Thế Tôn, con cho các chư hầu Khattiya cửa thành
 thứ hai. Ở đây các chư hầu Khattiya được bố thí, và bố thí của con được
 trở lui lại cho con.
 
@@ -1775,7 +1775,7 @@ trở lui lại cho con.
   làm các công đức". Bạch Thế Tôn, con suy nghĩ như sau: “Ta là người ưa
   bố thí, là thí chủ tán thán bố thí. Nay ta phải trả lời như thế
 
-nào khi họ đến và thưa: "Chúng ta hãy bố thí"?“. Bạch Thế Tôn, con cho
+nào khi họ đến và thưa: "Chúng ta hãy bố thí"?. Bạch Thế Tôn, con cho
 quân đội cửa thành thứ ba. Ở đây quân đội được bố thí và bố thí của con
 được trở lui lại cho con.
 
@@ -1784,9 +1784,9 @@ quân đội cửa thành thứ ba. Ở đây quân đội được bố thí v�
   đội đã bố thí. Chúng con chưa bố thí. Tốt lành thay nếu chúng con được
   nương tựa Ðại vương để bố thí và làm các công đức!". Bạch Thế Tôn, con
   suy nghĩ như sau: "Ta là người ưa bố thí, là thí chủ tán thán bố thí.
-  Nay ta phải trả lời như thế nào khi họ đến và thưa:"Chúng ta hãy
+  Nay ta phải trả lời như thế nào khi họ đến và thưa: "Chúng ta hãy
 
-bố thí”?“. Bạch Thế Tôn, con cho các Bà-la-môn gia chủ cửa thành thứ tư.
+bố thí"?. Bạch Thế Tôn, con cho các Bà-la-môn gia chủ cửa thành thứ tư.
 Ở đây các Bà-la-môn gia chủ được bố thí và bố thí của con được trở lui
 lại cho con.
 
@@ -1975,7 +1975,7 @@ Thế Tôn, biện tài là Tôn giả Sàriputta. Bạch Thế Tôn, nghe lời
 ngôn là Tôn giả Sàriputta. Bạch Thế Tôn, cáo tội trung thực là Tôn giả
 Sàriputta. Bạch Thế Tôn, chỉ trích ác pháp là Tôn giả Sàriputta. Bạch
 Thế Tôn, ai là người không ngu si, không ác tâm, không si ám, không loạn
-tâm lại có thể không hoan hỷ đối với Tôn giả Sàriputta!
+tâm lại có thể không hoan hỷ đối với Tôn giả Sàriputta?
 
 #super[4] -- Như vậy là phải, này Ananda. Như vậy là phải, này Ananda. Này
   Ananda, ai là người không ngu si, không ác tâm, không si ám, không
@@ -1988,7 +1988,7 @@ tâm lại có thể không hoan hỷ đối với Tôn giả Sàriputta!
   bất cọng trú là Sàriputta. Này Ananda, biện tài là Sàriputta. Này
   Ananda, nghe lời trung
 
-ngôn là Sariputta. Này Ananda, cáo tội trung thực là Sàriputta. Này
+ngôn là Sàriputta. Này Ananda, cáo tội trung thực là Sàriputta. Này
 Ananda, chỉ trích ác pháp là Sàriputta. Này Ananda, ai là người không
 ngu si, không ác tâm, không si ám, không loạn tâm, lại có thể không hoan
 hỷ đối với Sàriputta?
@@ -2003,7 +2003,7 @@ hỷ đối với Sàriputta?
 Thế Tôn, ai là người không ngu si, không
 
 ác tâm, không si ám, không loạn tâm lại có thể không hoan hỷ đối với Tôn
-giả Sàriputta?. Bạch Thế Tôn, hiền trí là Tôn giả Sàriputta. Bạch Thế
+giả Sàriputta? Bạch Thế Tôn, hiền trí là Tôn giả Sàriputta. Bạch Thế
 Tôn, đại tuệ là Tôn giả Sàriputta…… Bạch Thế Tôn, chỉ trích ác pháp là
 Tôn giả Sàriputta. Bạch Thế Tôn, ai là người không ngu si, không ác tâm,
 không si ám, không loạn tâm lại có thể không hoan hỷ đối với Tôn giả
@@ -2116,7 +2116,7 @@ chỉ là bẫy mồi, Quăng ra để diệt cá.
 
 == \[03\] Chương III - Tương Ưng Kosala
 === I. Tuổi Trẻ (S.i,68)
-#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá- vệ), Jetavana
+#super[1] Như vầy tôi nghe. Một thời Thế Tôn trú ở Sàvatthi (Xá-vệ), Jetavana
   (Thắng Lâm), tại vườn ông Anàthapindika (Cấp Cô Ðộc).
 
 #super[2] Rồi vua Pasenadi (Ba-tư-nặc) nước Kosala (Kiều-tát-la) đi đến Thế Tôn,
@@ -2244,7 +2244,7 @@ cốc. Các vị ấy có sanh cũng không thoát khỏi già và chết.
   tiền của, ngũ cốc, các vị ấy có sanh cũng không thoát khỏi già và
   chết.
 
-#super[6] Thưa Ðại vương, cho đến các vị Tỷ- kheo, những bậc A-la-hán, đã đoạn
+#super[6] Thưa Ðại vương, cho đến các vị Tỷ-kheo, những bậc A-la-hán, đã đoạn
   tận các lậu hoặc, Phạm hạnh đã thành, những việc nên làm đã làm, đã
   đặt gánh nặng xuống, đã đạt được mục
 
@@ -2694,7 +2694,7 @@ chiến nhau. Trong cuộc chiến trận ấy, vua Ajàtasattu, con bà Videhi 
 Magadha chiến thắng vua Pasenadi nước Kosala. Bạch Thế Tôn, bị chiến
 bại, vua Pasenadi nước Kosala rút lui về kinh đô của mình là Sàvatthi.
 
-#super[7] -- Này các Tỷ-kheo, vua Ajàtasattu, con bà Videbi nước Magadha là ác
+#super[7] -- Này các Tỷ-kheo, vua Ajàtasattu, con bà Videhi nước Magadha là ác
 
 hữu, là ác bạn lữ, là ác giao du. Và này các Tỷ-kheo, vua Pasenadi nước
 Kosala là thiện hữu, là thiện bạn lữ, là thiện giao du. Và này Tỷ-kheo,
@@ -2951,7 +2951,7 @@ là như vậy, thưa Ðại vương, các tài sản nếu không thọ dụng 
 #super[6] Và bậc Chân nhân, thưa Ðại vương, có được tài sản lớn, đem lại an lạc
   cho mình, đem lại an lạc cho cha mẹ, đem lại an lạc cho vợ con, đem
   lại an lạc cho người phục vụ, cho người làm công, đem lại an lạc cho
-  bạn bè thân hữu; đối với các vị Sa-môn, Bà-la- môn, thiết trí các sự
+  bạn bè thân hữu; đối với các vị Sa-môn, Bà-la-môn, thiết trí các sự
   cúng dường hướng thượng, có khả năng thăng lên thượng giới, đưa đến
   lạc quả, hướng đến Thiên giới. Các tài sản của người ấy được thọ dụng
   chơn chánh, thời vua chúa không cướp đoạt, hay trộm cắp không cướp
@@ -3248,7 +3248,7 @@ Tích lũy cho đời sau, Công đức cho đời sau, Làm hậu cứ cho ngư
 #super[6] Thưa Ðại vương, Ðại vương nghĩ thế nào? Ở đây, Ðại vương đang lâm
 
 chiến, và cuộc giao tranh đang tiếp diễn dữ dội. Rồi một thanh niên
-Sát-đế- lỵ đến, không có học tập, không có huấn luyện, không có thực
+Sát-đế-lỵ đến, không có học tập, không có huấn luyện, không có thực
 tập, không có phục vụ, rụt rè, sợ hãi, run sợ. Ðại vương có chấp nhận
 người ấy không? Ðại vương có ủng hộ người ấy không, và một người như vậy
 có lợi ích gì cho Ðại vương không?
@@ -3264,7 +3264,7 @@ người như vậy không có lợi ích gì cho con cả.
 
 #super[9] -- Thưa Ðại vương, Ðại vương nghĩ thế nào? Ở đây, Ðại vương đang lâm
   chiến, và cuộc giao tranh đang tiếp diễn dữ dội. Rồi một thanh niên
-  Sát-đế- lỵ đến, có học tập, có huấn luyện, có thực tập, có phục vụ,
+  Sát-đế-lỵ đến, có học tập, có huấn luyện, có thực tập, có phục vụ,
   không rụt rè, không sợ hãi, không run sợ. Ðại vương có chấp nhận người
   ấy không? Ðại vương có ủng hộ người ấy không, và một người như vậy có
   lợi ích gì cho Ðại vương không?
@@ -3484,7 +3484,7 @@ Thôi vừa rồi, Ác ma, Ông đã bị bại trận.
 #super[6] Rồi Ác ma biết được… liền biến mất tại chỗ.
 
 === IV. Bẫy Sập (S.i,105)
-#super[1] Như vầy tôi nghe. Một thời Thế Tôn ở tại Barànasi (Ba- la-nại),
+#super[1] Như vầy tôi nghe. Một thời Thế Tôn ở tại Barànasi (Ba-la-nại),
   Isipatana (chư Tiên đọa xứ), vườn Lộc Uyển. Rồi Thế Tôn gọi các
   Tỷ-kheo: -- "Này các Tỷ-kheo." -- "Thưa vâng, bạch Thế Tôn". Các vị
   Tỷ-kheo ấy vâng đáp Thế Tôn.
@@ -3769,7 +3769,7 @@ tai nghe pháp.
 
 #super[4] Rồi Ác ma biến hình thành con bò đực và đi đến các bình bát ấy.
 
-#super[5] Rồi một Tỷ-kheo nói với một Tỷ- kheo khác:
+#super[5] Rồi một Tỷ-kheo nói với một Tỷ-kheo khác:
 
 -- Này Tỷ-kheo, Tỷ-kheo, con bò đực này sẽ làm bể các bình bát.
 
@@ -3787,7 +3787,7 @@ Mọi kiết sử siêu thoát, Dầu tìm mọi xứ sở, Ma quân không gặ
 #super[8] Ác ma biết được: ” Thế Tôn đã biết ta…“, liền biến mất tại chỗ ấy.
 
 === VII. Xứ (S.i,112)
-#super[1] Một thời Thế Tôn trú ở Vesàli (Tỳ- xá-ly), Ðại Lâm, chỗ Trùng Các
+#super[1] Một thời Thế Tôn trú ở Vesàli (Tỳ-xá-ly), Ðại Lâm, chỗ Trùng Các
   giảng đường.
 
 #super[2] Lúc bấy giờ, Thế Tôn đang thuyết pháp cho các Tỷ-kheo về sáu xúc xứ,
@@ -3798,13 +3798,13 @@ Mọi kiết sử siêu thoát, Dầu tìm mọi xứ sở, Ma quân không gặ
 #super[3] Rồi Ác ma suy nghĩ: "Sa-môn Gotama này đang thuyết pháp cho các Tỷ-
   kheo về sáu xúc xứ, khích lệ, làm cho phấn khởi, làm cho hoan hỷ. Và
   các Tỷ-kheo ấy hết sức chú tâm, hết sức chú ý, tập trung mọi tâm tư,
-  lắng tai nghe pháp. Vậy ta hãy đi đến Sa- môn Gotama và làm mờ mắt
-  (các Tỷ- kheo ấy)".
+  lắng tai nghe pháp. Vậy ta hãy đi đến Sa-môn Gotama và làm mờ mắt
+  (các Tỷ-kheo ấy)".
 
 #super[4] Rồi Ác ma đi đến Thế Tôn; sau khi đến, Ác ma hét lên một tiếng to lớn,
   khủng khiếp, dễ sợ, như đất bị nứt vỡ.
 
-#super[5] Rồi một Tỷ-kheo nói với một Tỷ- kheo khác:
+#super[5] Rồi một Tỷ-kheo nói với một Tỷ-kheo khác:
 
 -- Này Tỷ-kheo, Tỷ-kheo, hình như quả đất này bị nứt vỡ.
 
@@ -3826,7 +3826,7 @@ các Ông.
 #super[2] Lúc bấy giờ, tại làng Bà-la-môn tên là Pancasàlà, lễ trao đổi tặng vật
   giữa nam nữ thanh niên đang được xảy ra.
 
-#super[3] Rồi Thế Tôn đắp y, vào buổi sáng, cầm y bát đi vào làng Bà-la- môn
+#super[3] Rồi Thế Tôn đắp y, vào buổi sáng, cầm y bát đi vào làng Bà-la-môn
   Pancasàlà để khất thực.
 
 #super[4] Lúc bấy giờ, các Bà-la-môn gia chủ ở Pancasàlà bị Ác ma xâm nhập và
@@ -3855,7 +3855,7 @@ Quang Âm, Có hào quang sáng chói, Lấy hỷ làm đồ ăn.
 
 === IX. Người Nông Phu (S.i,114)
 #super[1] Nhân duyên ở Sàvatthi. Lúc bấy giờ Thế Tôn đang thuyết pháp cho các
-  Tỷ- kheo về vấn đề liên hệ đến Niết-bàn, khích lệ, làm cho phấn khởi,
+  Tỷ-kheo về vấn đề liên hệ đến Niết-bàn, khích lệ, làm cho phấn khởi,
   làm cho hoan hỷ. Và các Tỷ-kheo ấy hết sức chú tâm, hết sức chú ý, tập
   trung mọi tâm tư, lóng tai nghe pháp.
 
@@ -3971,11 +3971,11 @@ vậy nên học, Giải trừ mọi buộc ràng.
 #super[2] Lúc bấy giờ, nhiều Tỷ-kheo sống không xa Thế Tôn, không phóng dật,
   nhiệt tâm, tinh cần.
 
-#super[3] Rồi Ác ma biến hình thành một Bà- la-môn, với búi tóc lớn, mặc áo bằng
+#super[3] Rồi Ác ma biến hình thành một Bà-la-môn, với búi tóc lớn, mặc áo bằng
   da con linh dương, già yếu, lưng còm như xà nhà, hơi thở hổn hển, tay
   cầm gậy bằng gỗ udumbara, đi đến các Tỷ-
 
-kheo ấy; sau khi đến, nói với các Tỷ- kheo:
+kheo ấy; sau khi đến, nói với các Tỷ-kheo:
 
 -- Chư Ðại đức xuất gia quá trẻ, niên thiếu, tóc còn đen nhánh, trong
 tuổi thanh xuân, trong thời trẻ thơ của tuổi đời, không thọ hưởng các
@@ -3984,7 +3984,7 @@ tại và chạy theo những gì bị thời gian chi phối.
 
 #super[4] -- Này Bà-la-môn, chúng tôi không bỏ hiện tại và chạy theo những gì bị
   thời gian chi phối. Và này Bà-la-môn, chúng tôi bỏ những gì bị thời
-  gian chi phối và chạy theo hiện tại. Này Bà-la- môn, Thế Tôn đã nói
+  gian chi phối và chạy theo hiện tại. Này Bà-la-môn, Thế Tôn đã nói
   các dục bị thời gian chi phối, nhiều khổ đau, nhiều phiền não, tai họa
   ở đấy càng nhiều
 
@@ -4020,7 +4020,7 @@ phiền não, tai họa ở đây càng nhiều hơn. Còn pháp này thuộc v�
 không bị thời gian chi phối, đến để mà thấy, có khả năng hướng thượng và
 chỉ người trí mới tự mình giác hiểu”.
 
-#super[9] Khi được nghe nói vậy, người Bà-la- môn ấy cúi đầu, le lưỡi, trên trán
+#super[9] Khi được nghe nói vậy, người Bà-la-môn ấy cúi đầu, le lưỡi, trên trán
   hiện ra ba đường nhăn, chống gậy rồi ra đi.
 
 #super[10] -- Này các Tỷ-kheo, người ấy không phải là Bà-la-môn, chính là Ác ma
@@ -4235,7 +4235,7 @@ với hy vọng tìm cho được lỗi lầm, con không thể đến gần Th�
 #super[11] Rồi Ác ma, sau khi nói lên những bài kệ ấy trước mặt Thế Tôn, từ chỗ
   ấy
 
-bỏ đi, rồi ngồi kiết-già trên đất, không xa Thế Tôn, im lặng, hổ ngươi,
+bỏ đi, rồi ngồi kiết-già trên đất, không xa Thế Tôn, im lặng, hổ thẹn,
 thụt vai, cúi đầu, sững sờ, câm miệng, lấy chiếc gậy cào trên đất.
 
 === V. Những Người Con Gái (S.i,124)
@@ -4552,7 +4552,7 @@ giới, Họ vọng vô sắc giới, Nếu không biết đoạn diệt, Họ �
 #super[1] Ở tại Sàvatthi.
 
 #super[2] Rồi Tỷ-kheo-ni Upacàlà, vào buổi sáng, đắp y… và ngồi xuống một gốc
-  cây để nghỉ ban ngày… nói với Tỷ- kheo-ni Upacàlà:
+  cây để nghỉ ban ngày… nói với Tỷ-kheo-ni Upacàlà:
 
 -- Này Tỷ-kheo-ni, Nàng muốn tái sanh tại chỗ nào?.
 
@@ -4633,7 +4633,7 @@ diệt.
 
 #super[2] Rồi Ác ma muốn làm Tỷ-kheo-ni Vajirà run sợ, hoảng sợ, lông tóc dựng
   ngược, muốn khiến nàng từ bỏ Thiền định, liền đi đến, nói lên bài kệ
-  với Tỷ- kheo-ni Vajirà: 3) Do ai, hữu tình này, Ðược sanh, được tạo
+  với Tỷ-kheo-ni Vajirà: 3) Do ai, hữu tình này, Ðược sanh, được tạo
   tác? Người tạo hữu tình này, Hiện nay ở tại đâu? Từ đâu hữu tình sanh?
   Ði đâu hữu tình diệt?
 
@@ -4801,7 +4801,7 @@ Cung Kính.
   đến Thế Tôn và bạch Thế Tôn:
 
 #super[11] -- Như vậy là phải, bạch Thế Tôn! Như vậy là phải, bạch Thiện Thệ!
-  Bạch Thế Tôn, trong thời quá khứ, các vị A- la-hán, Chánh Ðẳng Chánh
+  Bạch Thế Tôn, trong thời quá khứ, các vị A-la-hán, Chánh Ðẳng Chánh
   Giác, chư
 
 Thế Tôn ấy cung kính, tôn trọng và sống y chỉ vào (Chánh) pháp. Bạch Thế

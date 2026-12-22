@@ -134,6 +134,32 @@ test('SN 1 content corrections stay in the built pages', async () => {
   assert.match(redirects, /\/kinh-1-73-tam-vittasuttam \/new\/sn\/.*\/kinh-1-73-tai-san-vittasuttam 301/);
 });
 
+test('SN 2-5 content corrections stay in the built pages', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const catalog = JSON.parse(await readFile(new URL('../public/data/catalog.json', import.meta.url)));
+  const walk = (n) => [...(n.path ? [n] : []), ...(n.children ?? []).flatMap(walk)];
+  const vol = catalog.collections.find((c) => c.id === 'new').volumes.find((v) => v.id === 'sn');
+  const byTitle = (prefix) => walk(vol).find((n) => n.title.startsWith(prefix));
+  const text = async (prefix) => {
+    const node = byTitle(prefix);
+    assert.ok(node, prefix);
+    const html = await readFile(new URL(`../public/data/${node.path}`, import.meta.url), 'utf8');
+    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  };
+  assert.match(await text('Kinh 2.7.'), /trí tuệ rộng lớn đã tìm được/);
+  assert.match(await text('Kinh 2.11.'), /giữa đầm lầy không có muỗi/);
+  assert.match(await text('Kinh 2.17.'), /sự giác ngộ và khổ hạnh/);
+  assert.match(await text('Kinh 2.18.'), /Từ khổ não mà sanh hoan hỷ/);
+  assert.match(await text('Kinh 2.30.'), /Những người phàm ấy giáo huấn/);
+  assert.doesNotMatch(await text('Kinh 2.30.'), /Như người mẹ vì đời sau/);
+  assert.match(await text('Kinh 3.19.'), /tám triệu/);
+  assert.match(await text('Kinh 3.20.'), /mười triệu/);
+  assert.match(await text('Kinh 4.13.'), /nên sao lại không ngủ/);
+  assert.match(await text('Kinh 4.18.'), /ác nghiệp của ngươi không chín muồi chăng/);
+  assert.match(await text('Kinh 4.23.'), /tâm giải thoát tạm thời/);
+  assert.match(await text('Kinh 5.3.'), /dứt hẳn chuyện đàn ông/);
+});
+
 test('partial overlap is not reported as a fully labelled canonical range', () => {
   const catalog = { collections: [{ id: 'new', volumes: [{ id: 'sn', children: [
     { title: 'Kinh 1.2. Hai', route: 'new/sn/a', path: 'a' },
