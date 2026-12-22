@@ -379,3 +379,16 @@ Nghi vấn chưa sửa: 6.80 `vedabahulo` dịch “nhiều hiểu biết” có
 | 4.150 | `sāra` chỉ điều cốt yếu trong danh sách giới, định, tuệ, giải thoát; “lõi cây” thêm hình ảnh cây vào danh sách này | Pāli `an4.150:1.1–1.5`; Sujato “essentials” | Sửa thành “điều tinh túy” và “tinh túy của giới / định / tuệ / giải thoát”. |
 
 Các đơn vị khác của chương 4 chưa được xác nhận đã rà từng câu trong lượt này vẫn cần tiếp tục rà; không kết luận toàn bộ chương đã hoàn tất.
+
+## Rà soát chương 4, các đơn vị ngắn còn lại (lượt 2026-12-22)
+
+Đọc thủ công 174 đơn vị chương 4: 7–9, 13, 15–16, 18–19, 25–27, 34, 36, 38–39, 41, 45–46, 49, 51, 55–56, 60, 62, 65–72, 74–84, 86, 88–94, 98, 101–105, 108–109, 112, 115–120, 128–130, 132–140, 151–158, 161–162, 164–169, 172, 176–177, 179, 182–183, 188–189, 201–219, 221–232, 235–243, 245–276. Đối chiếu `root/pli/ms/sutta/an/an4`, `translation/en/sujato/sutta/an/an4` và bản Việt. Thay đổi chưa commit của AN 4.145 được giữ nguyên.
+
+| Vị trí | Vấn đề | Nguồn | Xử lý |
+|---|---|---|---|
+| 4.246 | `petaseyyā` / `petā` trong ngữ cảnh thế nằm là xác chết, không phải ngạ quỷ; bản Việt ghi “ngạ quỷ” làm sai hình ảnh và đối tượng trong bốn thế nằm | Pāli `an4.246:1.3`, `2.1` `petaseyyā`, `petā uttānā senti`; Sujato “the way a corpse lies down”, “Corpses usually lie flat on their backs” | Sửa thành “xác chết” (4 chỗ) |
+| 4.79 | “điều mình đã thỉnh” hiểu sai chủ thể: người Sa-môn hay Bà-la-môn mới là người thỉnh cầu, người cho chỉ mời họ nói nhu cầu; câu dịch đọc thành người cho tự thỉnh | Pāli `an4.79:5.1`, `6.1`, `7.1`, `8.1` `So yena pavāreti taṁ na deti … taṁ yathādhippāyaṁ deti`; Sujato “give what’s requested” / “meeting expectations” | Sửa thành “điều đã được thỉnh cầu” (4 chỗ) |
+| 4.245 | `akammāsakārī` bị dịch “không lẫn lộn”; nghĩa là không có vết, không tỳ vết, không lẫn với lỗi khác; lệch công thức đã dùng ở AN 7.83 “không đốm, không vết” | Pāli `an4.245:1.4`, `2.4` `akhaṇḍakārī … asabalakārī akammāsakārī`; Sujato “intact, impeccable, spotless, and unmarred” | Sửa thành “không bể, không thủng, không đốm, không vết” (2 chỗ) |
+| 4.26 | `dhīrā` là tính từ “bậc trí, sáng suốt, kiên định”; bản Việt đặt danh từ “trí tuệ” vào chuỗi tính từ ở cả đoạn văn và câu kệ | Pāli `an4.26:3.1`, kệ `nikkuhā nillapā dhīrā atthaddhā susamāhitā`; Sujato “genuine, not flatterers, attentive, amenable, and serene” | Sửa thành “có trí tuệ” (2 chỗ) |
+
+Còn lại của chương 4: 1–6, 10–12, 14, 17, 20–24, 28–33, 35, 37, 40, 42–44, 47–48, 50, 52–54, 57–59, 61, 63–64, 73, 85, 87, 95–97, 99–100, 107, 110–111, 113–114, 121–127, 131, 141–150, 159–160, 163, 170–171, 173–175, 178, 180–181, 184–187, 190–200, 220, 233–234, 244. Trong đó các đơn vị ngắn (≤2000 ký tự) còn lại: 1–3, 5, 17, 20, 29, 31–32, 40, 42–44, 47–48, 57–59, 63–64, 95, 110, 131, 141–150, 170, 175, 220. Chưa rà Pali gốc toàn văn.

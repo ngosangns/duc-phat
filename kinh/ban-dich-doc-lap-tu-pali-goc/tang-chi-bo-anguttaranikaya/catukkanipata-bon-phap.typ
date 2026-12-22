@@ -521,12 +521,12 @@ Những người làm theo lời Đạo Sư."
 
 === AN 4.26. Lừa Dối (Kuhasuttaṃ)
 
-#super[1] "Này các thầy, những Tỷ-kheo lừa dối, cứng cỏi, tâng bốc, kiêu căng, ngạo mạn, không định tĩnh — những Tỷ-kheo ấy không phải là người của Ta. Này các thầy, những Tỷ-kheo ấy đã rời khỏi Pháp và Luật này, và họ không đạt được tăng trưởng, tăng thịnh, quảng đại trong Pháp và Luật này. Còn những Tỷ-kheo không lừa dối, không tâng bốc, trí tuệ, không cứng cỏi, khéo định tĩnh — những Tỷ-kheo ấy mới là người của Ta. Này các thầy, những Tỷ-kheo ấy không rời khỏi Pháp và Luật này, và họ đạt được tăng trưởng, tăng thịnh, quảng đại trong Pháp và Luật này."
+#super[1] "Này các thầy, những Tỷ-kheo lừa dối, cứng cỏi, tâng bốc, kiêu căng, ngạo mạn, không định tĩnh — những Tỷ-kheo ấy không phải là người của Ta. Này các thầy, những Tỷ-kheo ấy đã rời khỏi Pháp và Luật này, và họ không đạt được tăng trưởng, tăng thịnh, quảng đại trong Pháp và Luật này. Còn những Tỷ-kheo không lừa dối, không tâng bốc, có trí tuệ, không cứng cỏi, khéo định tĩnh — những Tỷ-kheo ấy mới là người của Ta. Này các thầy, những Tỷ-kheo ấy không rời khỏi Pháp và Luật này, và họ đạt được tăng trưởng, tăng thịnh, quảng đại trong Pháp và Luật này."
 "Lừa dối, cứng cỏi, tâng bốc, kiêu căng, \
 Ngạo mạn, không định tĩnh; \
 Họ không tăng trưởng trong pháp, \
 Do bậc Chánh Đẳng Giác thuyết. \
-Không lừa dối, không tâng bốc, trí tuệ, \
+Không lừa dối, không tâng bốc, có trí tuệ, \
 Không cứng cỏi, khéo định tĩnh; \
 Họ tăng trưởng trong pháp, \
 Do bậc Chánh Đẳng Giác thuyết."
@@ -1526,13 +1526,13 @@ Này các thầy, thế nào là lễ cúng dường được thanh tịnh từ 
 
 #super[1] Bấy giờ Tôn giả Xá-lợi-phất (Sāriputta) đi đến chỗ Thế Tôn; đến nơi, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi một bên, Tôn giả Sāriputta bạch Thế Tôn: "Bạch Thế Tôn, do nhân gì, do duyên gì, ở đây có người buôn bán như vậy mà đưa đến hao tổn? Bạch Thế Tôn, do nhân gì, do duyên gì, ở đây có người buôn bán như vậy mà không như ý muốn? Bạch Thế Tôn, do nhân gì, do duyên gì, ở đây có người buôn bán như vậy mà như ý muốn? Bạch Thế Tôn, do nhân gì, do duyên gì, ở đây có người buôn bán như vậy mà vượt quá ý muốn?"
 
-"Này Sāriputta, ở đây có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy không cho điều mình đã thỉnh. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều đưa đến hao tổn.
+"Này Sāriputta, ở đây có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy không cho điều đã được thỉnh cầu. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều đưa đến hao tổn.
 
-Này Sāriputta, lại có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy cho điều mình đã thỉnh nhưng không như ý muốn của vị ấy. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều không như ý muốn.
+Này Sāriputta, lại có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy cho điều đã được thỉnh cầu nhưng không như ý muốn của vị ấy. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều không như ý muốn.
 
-Này Sāriputta, lại có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy cho điều mình đã thỉnh đúng như ý muốn của vị ấy. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều như ý muốn.
+Này Sāriputta, lại có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy cho điều đã được thỉnh cầu đúng như ý muốn của vị ấy. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều như ý muốn.
 
-Này Sāriputta, lại có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy cho điều mình đã thỉnh vượt quá ý muốn của vị ấy. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều vượt quá ý muốn.
+Này Sāriputta, lại có người đi đến Sa-môn hay Bà-la-môn, thỉnh mời: ‘Bạch Tôn giả, xin hãy nói những gì Tôn giả cần.’ Người ấy cho điều đã được thỉnh cầu vượt quá ý muốn của vị ấy. Nếu từ chỗ ấy mệnh chung, trở lại đời này, thì bất cứ việc buôn bán nào người ấy làm, việc ấy đều vượt quá ý muốn.
 
 Này Sāriputta, đó là nhân, đó là duyên, khiến ở đây có người buôn bán như vậy mà đưa đến hao tổn. Đó là nhân, đó là duyên, khiến ở đây có người buôn bán như vậy mà không như ý muốn. Đó là nhân, đó là duyên, khiến ở đây có người buôn bán như vậy mà như ý muốn. Đó là nhân, đó là duyên, khiến ở đây có người buôn bán như vậy mà vượt quá ý muốn."
 
@@ -3638,9 +3638,9 @@ Này các thầy, đó là bốn sự sợ tội."
 
 === AN 4.245. Lợi Ích Của Học Pháp (Sikkhānisaṃsasuttaṃ)
 
-#super[1] "Này các thầy, Phạm hạnh này được sống với lợi ích của học pháp, lấy tuệ làm tối thượng, lấy giải thoát làm lõi, lấy niệm làm chủ. Này các thầy, thế nào là có lợi ích của học pháp? Ở đây, này các thầy, Ta đã chế định cho các đệ tử học pháp về oai nghi chánh hạnh, để những người chưa tịnh tín được tịnh tín, để những người đã tịnh tín được tăng trưởng. Này các thầy, tùy theo học pháp về oai nghi chánh hạnh mà Ta đã chế định như vậy, vị ấy thực hành học pháp ấy không bể, không thủng, không đốm, không lẫn lộn, thọ trì và học tập trong các học xứ.
+#super[1] "Này các thầy, Phạm hạnh này được sống với lợi ích của học pháp, lấy tuệ làm tối thượng, lấy giải thoát làm lõi, lấy niệm làm chủ. Này các thầy, thế nào là có lợi ích của học pháp? Ở đây, này các thầy, Ta đã chế định cho các đệ tử học pháp về oai nghi chánh hạnh, để những người chưa tịnh tín được tịnh tín, để những người đã tịnh tín được tăng trưởng. Này các thầy, tùy theo học pháp về oai nghi chánh hạnh mà Ta đã chế định như vậy, vị ấy thực hành học pháp ấy không bể, không thủng, không đốm, không vết, thọ trì và học tập trong các học xứ.
 
-Lại nữa, này các thầy, Ta đã chế định cho các đệ tử học pháp căn bản của Phạm hạnh, nhằm đoạn khổ một cách chân chánh, hoàn toàn. Này các thầy, tùy theo học pháp căn bản của Phạm hạnh mà Ta đã chế định như vậy, vị ấy thực hành học pháp ấy không bể, không thủng, không đốm, không lẫn lộn, thọ trì và học tập trong các học xứ. Này các thầy, như vậy là có lợi ích của học pháp.
+Lại nữa, này các thầy, Ta đã chế định cho các đệ tử học pháp căn bản của Phạm hạnh, nhằm đoạn khổ một cách chân chánh, hoàn toàn. Này các thầy, tùy theo học pháp căn bản của Phạm hạnh mà Ta đã chế định như vậy, vị ấy thực hành học pháp ấy không bể, không thủng, không đốm, không vết, thọ trì và học tập trong các học xứ. Này các thầy, như vậy là có lợi ích của học pháp.
 
 Này các thầy, thế nào là lấy tuệ làm tối thượng? Ở đây, này các thầy, Ta đã thuyết các pháp cho các đệ tử nhằm đoạn khổ một cách chân chánh, hoàn toàn. Này các thầy, tùy theo các pháp mà Ta đã thuyết như vậy, vị ấy dùng tuệ quán sát các pháp ấy. Này các thầy, như vậy là lấy tuệ làm tối thượng.
 
@@ -3650,9 +3650,9 @@ Này các thầy, thế nào là lấy niệm làm chủ? 'Học pháp về oai 
 
 === AN 4.246. Nằm (Seyyāsuttaṃ)
 
-#super[1] "Này các thầy, có bốn thế nằm này. Bốn thế nào? Thế nằm của ngạ quỷ, thế nằm của người hưởng dục, thế nằm của sư tử, thế nằm của Như Lai.
+#super[1] "Này các thầy, có bốn thế nằm này. Bốn thế nào? Thế nằm của xác chết, thế nằm của người hưởng dục, thế nằm của sư tử, thế nằm của Như Lai.
 
-Này các thầy, thế nào là thế nằm của ngạ quỷ? Này các thầy, phần nhiều ngạ quỷ nằm ngửa; này các thầy, đây được gọi là thế nằm của ngạ quỷ.
+Này các thầy, thế nào là thế nằm của xác chết? Này các thầy, phần nhiều xác chết nằm ngửa; này các thầy, đây được gọi là thế nằm của xác chết.
 
 Này các thầy, thế nào là thế nằm của người hưởng dục? Này các thầy, phần nhiều người hưởng dục nằm nghiêng bên trái; này các thầy, đây được gọi là thế nằm của người hưởng dục.
 
