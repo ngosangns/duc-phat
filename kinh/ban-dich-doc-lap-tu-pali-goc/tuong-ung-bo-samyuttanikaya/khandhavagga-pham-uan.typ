@@ -249,21 +249,21 @@ Sao lại phải cãi vã, tranh luận với người?'
 Bạch Tôn giả, lời Thế Tôn nói vắn tắt như vậy, làm sao có thể hiểu được ý
 nghĩa một cách rộng rãi?"
 
-"Này gia chủ, giới sắc là nơi trú ẩn của thức. Thức bị trói buộc bởi tham
-đối với giới sắc, gọi là 'kẻ sống nương nơi trú ẩn'. Giới thọ là nơi trú
-ẩn của thức. Thức bị trói buộc bởi tham đối với giới thọ, gọi là 'kẻ
-sống nương nơi trú ẩn'. Giới tưởng là nơi trú ẩn của thức… giới hành là
-nơi trú ẩn của thức. Thức bị trói buộc bởi tham đối với giới hành, gọi
+"Này gia chủ, sắc giới là nơi trú ẩn của thức. Thức bị trói buộc bởi tham
+đối với sắc giới, gọi là 'kẻ sống nương nơi trú ẩn'. Thọ giới là nơi trú
+ẩn của thức. Thức bị trói buộc bởi tham đối với thọ giới, gọi là 'kẻ
+sống nương nơi trú ẩn'. Tưởng giới là nơi trú ẩn của thức… hành giới là
+nơi trú ẩn của thức. Thức bị trói buộc bởi tham đối với hành giới, gọi
 là 'kẻ sống nương nơi trú ẩn'. Như vậy, này gia chủ, là kẻ sống nương
 nơi trú ẩn.
 
 Và thế nào, này gia chủ, là kẻ sống không nương nơi trú ẩn? Này gia chủ,
-đối với giới sắc, phàm có ước muốn nào, tham nào, hân hoan nào, ái nào,
+đối với sắc giới, phàm có ước muốn nào, tham nào, hân hoan nào, ái nào,
 có những chấp thủ, thủ trước, tùy miên nào của tâm — tất cả những điều
 ấy đã được Như Lai đoạn tận, cắt đứt tận gốc, làm cho như cây tāla bị
 chặt ngọn, không còn khả năng tái sanh trong tương lai. Vì vậy, Như Lai
-được gọi là 'kẻ sống không nương nơi trú ẩn'. Đối với giới thọ, này gia
-chủ… đối với giới tưởng… đối với giới hành… đối với giới thức, phàm có
+được gọi là 'kẻ sống không nương nơi trú ẩn'. Đối với thọ giới, này gia
+chủ… đối với tưởng giới… đối với hành giới… đối với thức giới, phàm có
 ước muốn nào, tham nào, hân hoan nào, ái nào, có những chấp thủ, thủ
 trước, tùy miên nào của tâm — tất cả những điều ấy đã được Như Lai đoạn
 tận, cắt đứt tận gốc, làm cho như cây tāla bị chặt ngọn, không còn khả
@@ -360,11 +360,11 @@ sống đời Phạm hạnh tuyệt đối, đã đạt đến sự hoàn tất 
 thượng giữa chư thiên và loài người.' Bạch Tôn giả, lời Thế Tôn nói vắn
 tắt như vậy, làm sao có thể hiểu được ý nghĩa một cách rộng rãi?"
 
-"Này gia chủ, đối với giới sắc, phàm có ước muốn nào, tham nào, hân hoan
+"Này gia chủ, đối với sắc giới, phàm có ước muốn nào, tham nào, hân hoan
 nào, ái nào, có những chấp thủ, thủ trước, tùy miên nào của tâm — do sự
 đoạn tận, ly tham, đoạn diệt, từ bỏ, buông xả những điều ấy, tâm được
-gọi là khéo giải thoát. Đối với giới thọ, này gia chủ… đối với giới
-tưởng… đối với giới hành… đối với giới thức, phàm có ước muốn nào, tham
+gọi là khéo giải thoát. Đối với thọ giới, này gia chủ… đối với tưởng
+giới… đối với hành giới… đối với thức giới, phàm có ước muốn nào, tham
 nào, hân hoan nào, ái nào, có những chấp thủ, thủ trước, tùy miên nào
 của tâm — do sự đoạn tận, ly tham, đoạn diệt, từ bỏ, buông xả những điều
 ấy, tâm được gọi là khéo giải thoát.
@@ -1301,8 +1301,8 @@ tôi.' Thấy đúng như thật bằng chánh trí tuệ như vậy, tâm ly th
 thoát, không còn chấp thủ đối với các lậu hoặc.
 
 Này các thầy, nếu tâm của vị Tỷ-kheo đã ly tham, đã giải thoát, không
-còn chấp thủ đối với các lậu hoặc, đối với giới sắc, đối với giới thọ…
-đối với giới tưởng… đối với giới hành… đối với giới thức, thì do đã giải
+còn chấp thủ đối với các lậu hoặc, đối với sắc giới, đối với thọ giới…
+đối với tưởng giới… đối với hành giới… đối với thức giới, thì do đã giải
 thoát, tâm được an trú; do được an trú, tâm được tự tại; do được tự
 tại, tâm không còn lo sợ; không lo sợ, vị ấy tự mình hoàn toàn tịch
 diệt (parinibbāna). Vị ấy biết rõ: 'Sanh đã tận, Phạm hạnh đã thành,
@@ -1542,10 +1542,10 @@ Này các thầy, ai nói rằng: 'Ngoài sắc, ngoài thọ, ngoài tưởng, 
 ta sẽ chỉ rõ sự đến hay đi, sự diệt hay sanh, sự tăng trưởng, lớn mạnh,
 sung mãn của thức' — điều ấy không thể có được.
 
-Này các thầy, nếu Tỷ-kheo đã đoạn tận tham đối với giới sắc, thì do đoạn
+Này các thầy, nếu Tỷ-kheo đã đoạn tận tham đối với sắc giới, thì do đoạn
 tận tham, đối tượng bị cắt đứt, thức không còn chỗ đứng. Nếu đã đoạn tận
-tham đối với giới thọ… giới tưởng… giới hành… nếu đã đoạn tận tham đối
-với giới thức, thì do đoạn tận tham, đối tượng bị cắt đứt, thức không
+tham đối với thọ giới… tưởng giới… hành giới… nếu đã đoạn tận tham đối
+với thức giới, thì do đoạn tận tham, đối tượng bị cắt đứt, thức không
 còn chỗ đứng. Thức ấy không còn chỗ đứng thì không tăng trưởng, không
 tạo tác mà được giải thoát. Do giải thoát nên an trú; do an trú nên biết
 đủ; do biết đủ nên không còn lo sợ; không còn lo sợ, vị ấy tự mình đạt
@@ -1578,8 +1578,8 @@ Này các thầy, ai nói rằng: 'Ngoài sắc, ngoài thọ, ngoài tưởng, 
 hành, ta sẽ chỉ rõ sự đến hay đi, sự diệt hay sanh, sự tăng trưởng, lớn
 mạnh, sung mãn của thức' — điều ấy không thể có được.
 
-Này các thầy, nếu Tỷ-kheo đã đoạn tận tham đối với giới sắc… giới thọ…
-giới tưởng… giới hành… nếu đã đoạn tận tham đối với giới thức, thì do
+Này các thầy, nếu Tỷ-kheo đã đoạn tận tham đối với sắc giới… thọ giới…
+tưởng giới… hành giới… nếu đã đoạn tận tham đối với thức giới, thì do
 đoạn tận tham, đối tượng bị cắt đứt, thức không còn chỗ đứng. Thức ấy
 không còn chỗ đứng thì không tăng trưởng, không tạo tác mà được giải
 thoát. Do giải thoát nên an trú; do an trú nên biết đủ; do biết đủ nên
@@ -1656,8 +1656,8 @@ trưởng, lớn mạnh, sung mãn.
 Này Tỷ-kheo, ai nói rằng: 'Ngoài sắc, ngoài thọ, ngoài tưởng, ngoài hành,
 ta sẽ chỉ rõ sự đến hay đi… của thức' — điều ấy không thể có được.
 
-Này Tỷ-kheo, nếu Tỷ-kheo đã đoạn tận tham đối với giới sắc… giới thọ…
-giới tưởng… giới hành… giới thức, thì do đoạn tận tham, đối tượng bị cắt
+Này Tỷ-kheo, nếu Tỷ-kheo đã đoạn tận tham đối với sắc giới… thọ giới…
+tưởng giới… hành giới… thức giới, thì do đoạn tận tham, đối tượng bị cắt
 đứt, thức không còn chỗ đứng. Thức ấy không còn chỗ đứng thì không tăng
 trưởng, không tạo tác mà được giải thoát. Do giải thoát nên an trú; do
 an trú nên biết đủ; do biết đủ nên không còn lo sợ; không còn lo sợ, vị
@@ -6560,8 +6560,8 @@ loại đủ mười bài kinh thay đổi vật cho; người mong cầu, sau k
 hoại mạng chung, sanh vào cõi đồng loại của chư thiên trú trong mùi
 hương của hương. Này Tỷ-kheo, đó là nhân, đó là duyên mà có người, sau
 khi thân hoại mạng chung, sanh vào cõi đồng loại của chư thiên trú
-trong mùi hương của hương. (Như vậy, tính chung theo phương thức
-peyyāla này, có một trăm mười hai bài kinh.)
+trong mùi hương của hương. (Như vậy, tính chung cả tương ưng này,
+có một trăm mười hai bài kinh.)
 
 #strong[(Tương Ưng Càn-thát-bà đã hết.)]
 

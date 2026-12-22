@@ -6942,9 +6942,10 @@ thú, bằng những điều đúng lẫn điều giả dối, thì sau khi thâ
 mạng chung, vị ấy sanh làm bạn với chư thiên Hỷ tiếu.' Ở đây, Thế Tôn
 nói gì?" "Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi. Đừng hỏi
 Ta điều ấy." Vũ sư Tālapuṭa lại hỏi lần thứ hai, rồi lần thứ ba, cùng
-một câu hỏi ấy. "Quả thật, thôn trưởng, Ta không thể có được câu trả
-lời: 'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi, đừng hỏi Ta
-điều ấy' nữa. Vậy Ta sẽ trả lời cho ông. Này thôn trưởng, thuở xưa,
+một câu hỏi ấy. "Quả thật, thôn trưởng, Ta không thể khiến thôn trưởng
+thôi hỏi khi Ta nói: 'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua
+đi; đừng hỏi Ta điều ấy.' Tuy vậy, Ta sẽ trả lời cho ông. Này thôn
+trưởng, thuở xưa,
 các chúng sanh chưa lìa tham, còn bị trói buộc bởi trói buộc của
 tham. Đối với những chúng sanh ấy, người vũ công ở giữa sân khấu,
 giữa buổi trình diễn, lại càng đưa đến nhiều hơn những pháp gợi lên
@@ -6962,8 +6963,9 @@ khi thân hoại mạng chung, vị ấy sanh làm bạn với chư thiên Hỷ 
 đó là tà kiến của vị ấy. Này thôn trưởng, Ta nói rằng người có tà
 kiến sẽ đi đến một trong hai cảnh giới: địa ngục hay bàng sanh." Nghe
 vậy, vũ sư Tālapuṭa khóc, rơi lệ. "Chính vì điều ấy, thôn trưởng, mà
-Ta không thể có được câu trả lời: 'Thôi đủ rồi, thôn trưởng, hãy để
-chuyện ấy qua đi.'" "Bạch Thế Tôn, con không khóc vì điều Thế Tôn đã
+Ta đã nói: 'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi; đừng hỏi
+Ta điều ấy' nhưng không được." "Bạch Thế Tôn, con không khóc vì điều
+Thế Tôn đã
 nói với con; nhưng vì con đã bị các vị thầy cũ, các vị thầy của thầy
 cũ trong nghề vũ công, từ lâu lừa dối, gạt gẫm, khiến mê muội bằng
 lời rằng: 'Người vũ công nào… sanh làm bạn với chư thiên Hỷ tiếu.'"
@@ -6982,7 +6984,9 @@ khác giết chết, đánh gục, thì sau khi thân hoại mạng chung, vị 
 sanh làm bạn với chư thiên Bại trận.' Ở đây, Thế Tôn nói gì?" "Thôi
 đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi. Đừng hỏi Ta điều ấy."
 Hỏi lần thứ hai, thứ ba cũng vậy. "Quả thật, thôn trưởng, Ta không
-thể có được câu trả lời ấy nữa. Vậy Ta sẽ trả lời. Này thôn trưởng,
+thể khiến thôn trưởng thôi hỏi khi Ta nói: 'Thôi đủ rồi, thôn trưởng,
+hãy để chuyện ấy qua đi; đừng hỏi Ta điều ấy.' Tuy vậy, Ta sẽ trả lời.
+Này thôn trưởng,
 người chiến binh nào ở nơi trận mạc, cố gắng dốc sức, thì tâm của
 người ấy từ trước đã bị chiếm giữ, đã bị đặt sai lầm, xấu ác rằng:
 'Mong những chúng sanh này bị giết, hay bị trói, hay bị đoạn diệt, hay
@@ -6993,8 +6997,8 @@ Nếu người ấy có tà kiến như vầy: 'Người chiến binh nào… sa
 với chư thiên Bại trận' — đó là tà kiến của người ấy. Này thôn trưởng,
 Ta nói rằng người có tà kiến sẽ đi đến một trong hai cảnh giới: địa
 ngục hay bàng sanh." Nghe vậy, thôn trưởng Yodhājīva khóc, rơi lệ.
-"Chính vì điều ấy, thôn trưởng, mà Ta không thể có được câu trả lời:
-'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi.'" "Bạch Thế Tôn,
+"Chính vì điều ấy, thôn trưởng, mà Ta đã nói: 'Thôi đủ rồi, thôn trưởng,
+hãy để chuyện ấy qua đi; đừng hỏi Ta điều ấy' nhưng không được." "Bạch Thế Tôn,
 con không khóc vì điều Thế Tôn đã nói với con; nhưng vì con đã bị các
 vị thầy cũ, các vị thầy của thầy cũ trong nghề chiến binh, từ lâu lừa
 dối, gạt gẫm, khiến mê muội bằng lời rằng: 'Người chiến binh nào… sanh
@@ -7018,8 +7022,10 @@ dốc sức, bị người khác giết chết, đánh gục, thì sau khi thân
 chung, vị ấy sanh làm bạn với chư thiên Bại trận.' Ở đây, Thế Tôn nói
 gì?" "Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi. Đừng hỏi Ta
 điều ấy." Hỏi lần thứ hai, thứ ba cũng vậy. "Quả thật, thôn trưởng,
-Ta không thể có được câu trả lời ấy nữa. Vậy Ta sẽ trả lời. Này thôn
-trưởng, người điều ngựa nào ở nơi trận mạc, cố gắng dốc sức, thì tâm
+Ta không thể khiến thôn trưởng thôi hỏi khi Ta nói: 'Thôi đủ rồi, thôn
+trưởng, hãy để chuyện ấy qua đi; đừng hỏi Ta điều ấy.' Tuy vậy, Ta sẽ
+trả lời. Này thôn trưởng, người điều ngựa nào ở nơi trận mạc, cố gắng
+dốc sức, thì tâm
 của người ấy từ trước đã bị chiếm giữ, đã bị đặt sai lầm, xấu ác rằng:
 'Mong những chúng sanh này bị giết, hay bị trói, hay bị đoạn diệt, hay
 bị hủy hoại, hay mong chúng đừng có mặt.' Khi người ấy cố gắng dốc
@@ -7029,8 +7035,8 @@ Nếu người ấy có tà kiến như vầy: 'Người điều ngựa nào… 
 với chư thiên Bại trận' — đó là tà kiến của người ấy. Này thôn trưởng,
 Ta nói rằng người có tà kiến sẽ đi đến một trong hai cảnh giới: địa
 ngục hay bàng sanh." Nghe vậy, thôn trưởng Assāroha khóc, rơi lệ.
-"Chính vì điều ấy, thôn trưởng, mà Ta không thể có được câu trả lời:
-'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi.'" "Bạch Thế Tôn,
+"Chính vì điều ấy, thôn trưởng, mà Ta đã nói: 'Thôi đủ rồi, thôn trưởng,
+hãy để chuyện ấy qua đi; đừng hỏi Ta điều ấy' nhưng không được." "Bạch Thế Tôn,
 con không khóc vì điều Thế Tôn đã nói với con; nhưng vì con đã bị các
 vị thầy cũ, các vị thầy của thầy cũ trong nghề điều ngựa, từ lâu lừa
 dối, gạt gẫm, khiến mê muội bằng lời rằng: 'Người điều ngựa nào… sanh

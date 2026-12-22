@@ -94,6 +94,19 @@ test('SN 42.5: dịch đủ câu trả lời và nêu địa ngục parajito', (
   assert.doesNotMatch(s, /theo đúng cách thức như trên đối với thôn trưởng Yodhājīva/u);
 });
 
+test('SN 42.2, 42.3, 42.5: na labhāmi là không khiến thôn trưởng thôi hỏi', () => {
+  for (const [start, next] of [
+    ['==== Kinh 42.2.', '==== Kinh 42.3.'],
+    ['==== Kinh 42.3.', '==== Kinh 42.4.'],
+    ['==== Kinh 42.5.', '==== Kinh 42.6.'],
+  ]) {
+    const flat = section(start, next).replace(/\s+/g, ' ');
+    assert.match(flat, /Ta không thể khiến thôn trưởng thôi hỏi khi Ta nói: 'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi; đừng hỏi Ta điều ấy\.'/u);
+    assert.match(flat, /Ta đã nói: 'Thôi đủ rồi, thôn trưởng, hãy để chuyện ấy qua đi; đừng hỏi Ta điều ấy' nhưng không được\./u);
+    assert.doesNotMatch(flat, /không thể có được câu trả lời/u);
+  }
+});
+
 test('SN 42.7: ẩn dụ ba bình nước', () => {
   const s = section('==== Kinh 42.7.', '==== Kinh 42.8.');
   assert.match(s, /không nứt, không rò nước/u);

@@ -569,7 +569,7 @@ Mục này xử lý từng ghi chú còn mở ở các lô trên và rà thủ c
 
 | Mục | Quyết định |
 |---|---|
-| SN 45.4 | Giữ "xe Phạm thiên" cho `brahmayāna`. Pāli dùng `brahmayāna`/`dhammayāna`; Sujato "divine vehicle/vehicle of truth"; bản Minh Châu cũng dùng "xe Phạm thiên". Không phải lỗi chắc chắn; giữ nhất quán với cả bài. |
+| SN 45.4 | Giữ "xe Phạm thiên" cho `brahmayāna`. Pāli dùng `brahmayāna`/`dhammayāna`; Sujato "divine vehicle/vehicle of truth"; bản Minh Châu dịch "cỗ xe thù thắng". Không phải lỗi chắc chắn; giữ nhất quán với cả bài. |
 | SN 46.42 | Sửa lỗi lặp "báu vật xe báu, báu vật voi báu..." thành "bánh xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, gia chủ báu, quan chủ binh báu" theo các hợp từ `cakkaratana`... và bản Minh Châu. |
 | SN 47.19 | Giữ tên `Medakathālikā` (Pāli `medakathālikā`; vocative `medakathālika`). Bản Minh Châu ghi `Medakathàlikà`; không có căn cứ đổi tên. |
 | SN 48.57 | Giữ "Tỷ-kheo Sahaka" cho `sahako bhikkhu`; Sujato "the mendicant Sahaka"; bản Minh Châu cũng ghi "Tỷ-kheo Sahaka". |
@@ -583,3 +583,36 @@ Mục này xử lý từng ghi chú còn mở ở các lô trên và rà thủ c
 | SN 52.16 (ngoài danh sách yêu cầu) | Giữ "theo sở nhân, theo sở duyên" cho `ṭhānaso hetuso`; có thể dịch "theo trường hợp, theo nhân" nhưng không có lỗi chắc chắn. |
 
 Kiểm thử sau lô: `task web` và `cd web && npm test` chạy sau khi sửa; test mới kiểm nội dung SN 46.42, SN 56.32, lỗi `vn` SN 48.68 và các trang đại diện SN 56.61–131.
+
+### Lô xử lý dứt điểm nghi vấn treo (sau b8dfecb)
+
+Đối chiếu lại từng mục còn treo với Pāli Mahāsaṅgīti/Bilara, bản Anh Sujato, bản Minh Châu trong repo, từ điển Pali (CPED/PTS) và chú giải (Atthakathā/Sujato note khi có). Các sửa trong lô này:
+
+| Mục | Nhánh | Hành động | Nguồn |
+|---|---|---|---|
+| SN 42.2, 42.3, 42.5 | new | Sửa công thức `Addhā kho tyāhaṃ ... na labhāmi` và `Etaṃ kho tyāhaṃ ... nālatthaṃ` (6 chỗ): bản cũ dịch "Ta không thể có được câu trả lời" sai nghĩa; sửa thành "Ta không thể khiến thôn trưởng thôi hỏi khi Ta nói: 'Thôi đủ rồi...'" và "Ta đã nói: '...' nhưng không được". | [Pāli 42.2](https://suttacentral.net/sn42.2/pli/ms), [Pāli 42.3](https://suttacentral.net/sn42.3/pli/ms), [Pāli 42.5](https://suttacentral.net/sn42.5/pli/ms); Sujato "I'm not getting through to you when I say..."; Minh Châu "Ta đã không chấp nhận và nói rằng...". |
+| SN 22.3, 22.4, 22.45, 22.53–55 | new | Chuẩn hóa `rūpadhātu`, `vedanādhātu`, `saññādhātu`, `saṅkhāradhātu`, `viññāṇadhātu` từ "giới sắc/giới thọ/giới tưởng/giới hành/giới thức" thành "sắc giới/thọ giới/tưởng giới/hành giới/thức giới" (20 chỗ), thống nhất với SN 12, SN 35, MN 140 và bản Minh Châu. | [Pāli 22.3](https://suttacentral.net/sn22.3/pli/ms), [Pāli 22.4](https://suttacentral.net/sn22.4/pli/ms); CPED/PTS `dhātu` = element; Sujato "form element..."; bản Minh Châu trong `kinh/kinh-tieng-viet-suu-tam/kinh-tuong-ung-bo-tron-bo-56-nhom.typ`. |
+| SN 31.23–112 | new | Làm rõ câu kết `Evaṁ piṇḍakena ekasatañca dvādasa ca suttantā honti`: "tính chung cả tương ưng này, có một trăm mười hai bài kinh" (nhóm 31.23–112 có 90 kinh; cả tương ưng 112 kinh). Giữ lối tóm tắt peyyāla cho 9 loại hương × 10 bài. | [Pāli 31.23–112](https://suttacentral.net/sn31.23-112/pli/ms), câu 2.1; quy ước mục 4 của hướng dẫn. |
+
+Các mục giữ nguyên sau khi đối chiếu lại:
+
+| Mục | Quyết định và căn cứ |
+|---|---|
+| SN 45.4 | Giữ "xe Phạm thiên" cho `brahmayāna`. Pāli `brahmayāna`/`dhammayāna`; CPED/PTS `brahmayāna` "best vehicle, way of the highest good"; Sujato "divine vehicle"; bản Minh Châu dịch "cỗ xe thù thắng" (không phải "xe Phạm thiên" như ghi cũ). `brahma` ở đây mang nghĩa tối thắng/thiêng liêng; không phải lỗi chắc chắn. |
+| SN 47.19 | Giữ tên `Medakathālikā` (Pāli `medakathālikā`; vocative `medakathālike`). CPED/PTS: "saucepan for frying fat"; Sujato note: tên giống cái; bản Minh Châu ghi `Medakathàlikà`. Không có căn cứ đổi tên. |
+| SN 48.57 | Giữ "Tỷ-kheo Sahaka" cho `sahako bhikkhu`; Sujato "the mendicant Sahaka"; bản Minh Châu cũng ghi "Tỷ-kheo Sahaka". |
+| SN 48.68 | Giữ "cây san hô" cho `pāricchattaka`. CPED/PTS: "the coral tree (Erythrina indica)"; Sujato "Orchid Tree" (note: `pārichattaka` còn gọi `koviḷāra`); bản Minh Châu ghi "cây Pàricchattaka". Lỗi lặp "cây cây" đã sửa ở b932dfe. |
+| SN 51.10 | Giữ kệ `tulamatulaṃ` theo cách dịch hiện có. Pāli `tulamatulañca sambhavaṃ, bhavasaṅkhāramavassaji muni`; Sujato "Comparing the incomparable with the creation of prolonged life..." (note theo Bhikkhu Bodhi); bản Minh Châu "Mạng sống có hạn hay vô hạn..."; không có căn cứ để chọn một cách hiểu khác. |
+| SN 54.9 | Giữ "món ăn không pha trộn" cho `asecanaka`. CPED/PTS: "unmixed, unadulterated, full and delicious in itself"; Sujato "delectable"; bản Minh Châu "thuần nhất". Lựa chọn dịch thuật, không sửa. |
+| SN 54.14–16 | Giữ bản tóm tắt. Pāli 54.14–16 lặp nội dung 54.13 bằng `…pe…`, chỉ đổi người hỏi/người trả lời; bản tóm tắt không bỏ sót giáo lý. |
+| SN 55.30 | Giữ "đại thần" cho `mahāmatta`; CPED "chief minister"; Sujato "chief minister"; bản Minh Châu "đại thần". |
+| SN 52.16 | Giữ "theo sở nhân, theo sở duyên" cho `ṭhānaso hetuso`. PTS: `ṭhānaso` + `hetuso` "with reason & cause, causally conditioned"; CPED: `ṭhānaso` "with reason and cause", `hetuso` "according to the causes"; Sujato "in terms of grounds and causes". Không có lỗi chắc chắn. |
+| SN 35.17 | Giữ "tai hại" cho `ādīnava`. CPED/PTS: "disadvantage, danger"; Sujato "drawback"; bản Minh Châu "nguy hiểm". Nhất quán với SN 35.18–24 và các kinh khác trong SN 35. |
+| SN 35.248 | Đã dịch đủ năm mục `maññita`, `iñjita`, `phandita`, `papañcita`, `mānagata` ở 9bb871d; đối chiếu lại Pāli/Sujato khớp. `byābhaṅgi` = "cây đập lúa" phù hợp ngữ cảnh và bản Minh Châu "cái đập". Không sửa thêm. |
+| SN 42.5, 42.3 | Đã dịch đủ câu hỏi, lời từ chối, câu trả lời, địa ngục `parajito`, lời thôn trưởng và quy y ở 9bb871d; lô này chỉ sửa công thức `na labhāmi` nêu trên. |
+| SN 44.8 | Đã dịch đủ mười câu hỏi và phần kết tương hợp Đạo sư–đệ tử ở 9bb871d; đối chiếu lại Pāli/Sujato khớp. Không sửa thêm. |
+| SN 24.8 | Giữ lối nói số lượng theo Pāli ("mười bốn trăm ngàn", "sáu mươi trăm", "bốn mươi chín trăm"...). Đối chiếu `cuddasa ... satasahassāni`, `saṭṭhi ca satāni`, `ekūnapaññāsa ... sate`, `cullāsīti ... satasahassāni`: đúng số; cùng lối dịch với DN 2 và MN 76 bản `new`; bản Minh Châu dùng chữ số. Không phải lỗi nghĩa. |
+| SN 56.61–131 | Đã rà 71 số kinh/nhóm; số kinh, thứ tự phẩm, công thức "ít có... nhiều hơn hẳn..." và danh mục giới khớp Pāli/Sujato/Minh Châu. Không phát hiện lỗi mới; 56.95 đã sửa ở 2641e11. |
+| SN 46.42, 56.32 | Đã sửa ở b932dfe; đối chiếu lại Pāli/Sujato/Minh Châu khớp. Không còn mở. |
+
+Không còn nghi vấn treo trong bảng cuối. Kiểm thử sau lô: `task web` và `cd web && npm test`; test mới kiểm SN 42.2/42.3/42.5, SN 22.3–4/22.45/22.53–55 và SN 31.23–112.
