@@ -26,11 +26,12 @@ import { ReaderToc } from "../components/toc";
 import { TopBar } from "../components/top-bar";
 import { Comments } from "../components/comments";
 
-const NOTE_HTML =
-  "<h1>Giải nghĩa</h1><p>Thư viện chưa có bản giải nghĩa riêng cho bài này.</p>";
-
 function escapeHtml(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
+function noteHtml(title: string): string {
+  return `<h1>Giải nghĩa</h1><p><strong>${escapeHtml(title)}</strong></p><p>Thư viện chưa có bản giải nghĩa riêng cho bài này.</p>`;
 }
 
 /** Reader fragments usually carry their own h1; the few front-matter pages do not. */
@@ -200,7 +201,7 @@ export function Reader(props: { view: ReaderView }) {
     setSession({ route: view.node.route, title: displayTitle(view.node), root, ready: false });
     const first = !el.dataset.live;
     if (first && !view.commentary) el.innerHTML = `<p class="p-8 text-center text-muted">Đang mở sách…</p>`;
-    const htmlPromise = view.commentary ? Promise.resolve(NOTE_HTML) : loadSutta(view.node.route, view.node.path ?? "");
+    const htmlPromise = view.commentary ? Promise.resolve(noteHtml(displayTitle(view.node))) : loadSutta(view.node.route, view.node.path ?? "");
     if (!first && motionOk()) {
       anim = el.animate(outFrames(dir), { duration: 150, easing: "ease", fill: "forwards" });
       await anim.finished.catch(() => undefined);
@@ -286,6 +287,14 @@ export function Reader(props: { view: ReaderView }) {
             ref={article}
             onClick={onArticleClick}
           >
+            {/* Not a <p>: saved places and bookmarks count paragraphs and list items. */}
+            <Show when={frame().shared > 1 ? frame().currentLeaf : null}>
+              {(leaf) => (
+                <div class="shared-page alert mb-4 block font-sans text-sm" role="status">
+                  Trang này gộp {frame().shared} mục của mục lục. Đang chọn: <strong>{leaf().title}</strong>
+                </div>
+              )}
+            </Show>
             <div class="sutta-body" ref={body} />
           </article>
         </div>

@@ -69,5 +69,5 @@ export function readingFrame(
     prev = hop(idx > 0 ? all[idx - 1] : undefined);
     next = hop(idx >= 0 && idx < all.length - 1 ? all[idx + 1] : undefined);
   }
-  return { edition, outline, here, pos, prev, next, hrefOf, current, currentLeaf };
+  return { edition, outline, here, pos, prev, next, hrefOf, current, currentLeaf, shared: linked.length };
 }

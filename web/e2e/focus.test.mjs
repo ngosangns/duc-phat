@@ -738,3 +738,71 @@ test("leaving the reader with the drawer open releases scroll lock, pointer bloc
     await page.close();
   }
 });
+
+// Owner report: after switching translation, picking another sidebar row left
+// the reading column unchanged.
+const banner = (page) => page.locator(".shared-page strong").textContent();
+const heading = (page) => page.locator(".sutta-body h1").first().textContent();
+
+async function clickRail(page, route) {
+  // Rows live in collapsed groups; open the path to the one wanted.
+  await page.evaluate((want) => {
+    const link = [...document.querySelectorAll("#reader-toc .rtoc a")].find((a) => a.getAttribute("href") === want.href && a.textContent.includes(want.text));
+    for (let el = link.parentElement; el; el = el.parentElement) if (el.tagName === "DETAILS") el.open = true;
+    link.click();
+  }, route);
+}
+
+function railRows(page) {
+  return page.evaluate(() =>
+    [...document.querySelectorAll("#reader-toc .rtoc a")].map((a) => ({ href: a.getAttribute("href"), text: a.textContent.trim() })),
+  );
+}
+
+for (const [name, viewport] of [["desktop", { width: 1280, height: 900 }], ["mobile", { width: 390, height: 800 }]]) {
+  test(`${name}: after switching to the collected edition, another row on the same page still changes the view`, async () => {
+    const page = await open(DN1_NEW, viewport);
+    try {
+      await page.goto(`${base}/vn/kn/tap-01-ht-thich-minh-chau-dich/chuong-mot-mot-phap`, { waitUntil: "domcontentloaded" });
+      await page.waitForSelector(".shared-page");
+      const rows = (await railRows(page)).filter((row) => row.href === "/vn/kn/tap-01-ht-thich-minh-chau-dich/chuong-mot-mot-phap");
+      assert.ok(rows.length > 2, "rows sharing the page");
+      const before = await banner(page);
+      await page.evaluate(() => window.scrollTo(0, 600));
+      if (name === "mobile") await openDrawer(page);
+      await clickRail(page, rows[2]);
+      await page.waitForFunction((was) => document.querySelector(".shared-page strong").textContent !== was, before);
+      assert.equal(await page.evaluate(() => window.scrollY), 0);
+      if (name === "mobile") await page.waitForFunction(() => !document.querySelector(".reader").classList.contains("toc-open"));
+    } finally {
+      await page.close();
+    }
+  });
+}
+
+test("Pali: rows sharing a Pali name load their own text, and back/forward and reload follow the URL", async () => {
+  const page = await open("/pali/sn/khandhavagga/2/1");
+  try {
+    const rows = await railRows(page);
+    const seen = [];
+    for (const [href, title] of [["/pali/sn/khandhavagga/5/3", "3. Aniccasuttaṃ"], ["/pali/sn/khandhavagga/7/4", "4. Aniccasuttaṃ"]]) {
+      const row = rows.find((item) => item.href === href);
+      assert.ok(row, `a sidebar row links to ${href}`);
+      await clickRail(page, row);
+      await waitPath(page, href);
+      await page.waitForFunction((want) => document.querySelector(".sutta-body h1")?.textContent === want, title);
+      seen.push(await page.locator(".sutta-body").textContent());
+    }
+    assert.notEqual(seen[0], seen[1]);
+    await page.goBack();
+    await waitPath(page, "/pali/sn/khandhavagga/5/3");
+    await page.waitForFunction((want) => document.querySelector(".sutta-body").textContent === want, seen[0]);
+    await page.goForward();
+    await waitPath(page, "/pali/sn/khandhavagga/7/4");
+    await page.reload();
+    await page.waitForFunction((want) => document.querySelector(".sutta-body")?.textContent === want, seen[1]);
+    assert.equal(await heading(page), "4. Aniccasuttaṃ");
+  } finally {
+    await page.close();
+  }
+});

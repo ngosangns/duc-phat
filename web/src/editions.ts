@@ -76,10 +76,10 @@ const SN_FIXED: Record<string, Partial<Record<Edition, string | null>>> = {
   "24.44": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/26", vn: null },
   "24.45": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo", vn: null },
   "24.70": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo", vn: null },
-  "24.71": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo", vn: null },
-  "24.96": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo", vn: null },
-  "39.1-15": { pali: P_SN + "salayatanavagga/5-samandakasamyuttam/1", vn: V_SN + "39" },
-  "39.16": { pali: P_SN + "salayatanavagga/5-samandakasamyuttam/2", vn: null },
+  "24.71": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo/1", vn: null },
+  "24.96": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo/1", vn: null },
+  "39.1-15": { pali: P_SN + "salayatanavagga/3-balavaggo/1-samandakasuttam", vn: V_SN + "39" },
+  "39.16": { pali: P_SN + "salayatanavagga/3-balavaggo/2-dukkarasuttam", vn: null },
   "45.56": { pali: P_SN + "mahavagga/6/7" },
   "45.57-61": { pali: P_SN + "mahavagga/6/7" },
   "45.62": { pali: P_SN + "mahavagga/6/7" },
@@ -119,9 +119,9 @@ const SN_FIXED: Record<string, Partial<Record<Edition, string | null>>> = {
   "47.50": { pali: P_SN + "mahavagga/5-amatavaggo/10" },
   "35.43-51": { pali: P_SN + "salayatanavagga/5" },
   "35.52": { pali: P_SN + "salayatanavagga/5" },
-  "sam/49": { pali: P_SN + "mahavagga/5-sammappadhanasamyuttam", vn: V_SN + "49" },
-  "sam/50": { pali: P_SN + "mahavagga/6-balasamyuttam", vn: V_SN + "50" },
-  "sam/53": { pali: P_SN + "mahavagga/9-jhanasamyuttam", vn: V_SN + "53" },
+  "sam/49": { pali: P_SN + "mahavagga/2-appamadavaggo", vn: V_SN + "49" },
+  "sam/50": { pali: P_SN + "mahavagga/58", vn: V_SN + "50" },
+  "sam/53": { pali: P_SN + "mahavagga/2-dutiyavaggo/14", vn: V_SN + "53" },
   "46/pham/9": { pali: P_SN + "mahavagga/9", vn: V_SN + "46/ix" },
   "46/pham/10": { pali: P_SN + "mahavagga/10", vn: V_SN + "46/x" },
   "46/pham/11": { pali: P_SN + "mahavagga/11", vn: V_SN + "46/xi" },
@@ -151,8 +151,42 @@ const SN_FIXED: Record<string, Partial<Record<Edition, string | null>>> = {
   "51/pham/5": { pali: P_SN + "mahavagga/4-gangapeyyalavaggo", vn: null },
   "51/pham/6": { pali: P_SN + "mahavagga/4-gangapeyyalavaggo", vn: null },
   "51/pham/7": { pali: P_SN + "mahavagga/4-gangapeyyalavaggo", vn: null },
-  "51/pham/8": { pali: P_SN + "mahavagga/72", vn: V_SN + "51/viii" },
+  "51/pham/8": { pali: P_SN + "mahavagga/66", vn: V_SN + "51/viii" },
 };
+
+const span = (from: number, to: number) => Array.from({ length: to - from + 1 }, (_, i) => from + i);
+const PALI_SEKHIYA = ["parimandala", "ujjagghika", "khambhakata", "sakkacca", "kabala", "surusuru", "paduka"];
+const PALI_NUNS = ["lasuna", "andhakara", "nagga", "tuvatta", "cittagara", "arama", "gabbhini", "kumaribhuta", "chattupahana"];
+
+/**
+ * Verified Pali pages for vinaya rows whose section has no page of the same
+ * name (read off the closing lines in the Pali text). Keys are the independent
+ * route after `new/vinaya/`, with "pj-N" standing for a rule's slug.
+ */
+const VIN_PALI: Record<string, string> = Object.fromEntries([
+  ["parajika/1", "parajika/mo-dau/1"],
+  ...span(2, 4).map((n) => [`parajika/2/pj-${n}`, "parajika/mo-dau/1"]),
+  ["parajika/2/pj-5", "parajika/mo-dau/2"],
+  ...span(6, 13).map((n) => [`parajika/3/pj-${n}`, "parajika/mo-dau/2"]),
+  ...span(14, 18).map((n) => [`parajika/3/pj-${n}`, "parajika/mo-dau/3"]),
+  ["parajika/4", "parajika/mo-dau/3"],
+  ...span(1, 3).map((n) => [`parajika/5/${n}`, `parajika/${n}`]),
+  ...span(1, 9).map((n) => [`pacittiya/1/${n}`, `pacittiya/${n}`]),
+  ["pacittiya/2", "pacittiya/9"],
+  ...PALI_SEKHIYA.map((name, i) => [`pacittiya/3/${i + 1}`, `pacittiya/${i + 1}-${name}vaggo`]),
+  ["pacittiya/5", "pacittiya/7-padukavaggo"],
+  ["pacittiya/6", "pacittiya/7-padukavaggo"],
+  ["pacittiya/7", "pacittiya/1-pattavaggo"],
+  ...PALI_NUNS.map((name, i) => [`pacittiya/8/${i + 1}`, `pacittiya/${i + 1}-${name}vaggo`]),
+  ["pacittiya/9", "pacittiya/9-chattupahanavaggo"],
+  ["pacittiya/10/1", "pacittiya/27"],
+  ["pacittiya/10/7", "pacittiya/28"],
+  ["mahavagga/8", "mahavagga/133/95"],
+  ["mahavagga/9", "mahavagga/133/121"],
+  ["mahavagga/10", "mahavagga/133/145"],
+  ["mahavagga/5", "mahavagga/133/70"],
+  ["mahavagga/6", "mahavagga/133/73"],
+]);
 
 /** Verified VN page ranges for SN chapters whose leaves are chapter pages, not suttas. */
 const VN_SN_RANGES: Record<number, [number, number, string][]> = {
@@ -329,6 +363,10 @@ type Index = {
   keysOf: Map<string, string[]>;
   /** Every independent sutta covered by a grouped key, in reading order. */
   covered: Map<string, string[]>;
+  /** new ↔ pali pages paired by reading order; wins over any name or number key. */
+  aligned: Map<string, Partial<Record<Edition, string>>>;
+  /** Pali page → the independent rows aligned to it. */
+  alignedRows: Map<string, string[]>;
 };
 
 const cache = new WeakMap<Catalog, Index>();
@@ -429,6 +467,56 @@ function bareTitle(title: string): string {
   return fold(title.replace(/^\s*(kinh\s+)?\d+(\.\d+)*\.?\s*/i, "").replace(/\s*\([^)]*\)\s*/g, " "));
 }
 
+/**
+ * Pali names repeat across vaggas and saṃyuttas ("Aniccasuttaṃ"), so a name
+ * lookup sends many rows to the first page of that name. The independent outline
+ * and the Pali files run in the same order: pair them in sequence, book by book.
+ */
+function alignPali(cat: Catalog, index: Index): void {
+  const pali = cat.collections.find((col) => col.id === "pali");
+  const paired = new Map<string, string>();
+  for (const nik of ["sn", "an", "vinaya"]) {
+    const outline = canonVolume(cat, nik);
+    const vol = pali?.volumes.find((item) => item.id === nik);
+    if (!outline || !vol) continue;
+    const rows = leaves(outline);
+    const pages = leaves(vol).filter((n) => !isFrontMatter(n));
+    for (const book of CANON_GROUPS[nik]) {
+      const r = rows.filter((n) => parts(n)[2] === book);
+      const p = pages.filter((n) => parts(n)[2] === book);
+      const pairs = alignStems(
+        r.map((n) => parens(n.title).pop() ?? ""),
+        p.map((n) => discourseStem(n.title)),
+      );
+      const match = new Map<number, number>(pairs);
+      // Between two matches, equal runs pair one to one (spelling variants).
+      // A saṃyutta or vinaya section without a same-named page is on the pages
+      // there, or continues the page before. AN pages hold a whole vagga, so an
+      // uneven AN gap is left to the vagga key.
+      for (let k = 0; k + 1 < pairs.length; k++) {
+        const [i0, j0] = pairs[k];
+        const [i1, j1] = pairs[k + 1];
+        const nr = i1 - i0 - 1;
+        const np = j1 - j0 - 1;
+        if (nr !== np && nik === "an") continue;
+        for (let n = 0; n < nr; n++) match.set(i0 + 1 + n, np ? j0 + 1 + Math.min(n, np - 1) : j0);
+      }
+      for (const [i, j] of match) paired.set(r[i].route, p[j].route);
+    }
+    for (const row of rows) {
+      if (nik === "vinaya") {
+        const key = row.route.slice("new/vinaya/".length).replace(/(\/pj-\d+)-[^/]*$/, "$1");
+        if (VIN_PALI[key]) paired.set(row.route, `pali/vinaya/${VIN_PALI[key]}`);
+      }
+      const to = paired.get(row.route);
+      if (!to) continue;
+      index.aligned.set(row.route, { pali: to });
+      if (!index.aligned.has(to)) index.aligned.set(to, { new: row.route });
+      index.alignedRows.set(to, [...(index.alignedRows.get(to) ?? []), row.route]);
+    }
+  }
+}
+
 export function buildBridges(cat: Catalog): Bridge {
   return buildIndex(cat).bridge;
 }
@@ -436,7 +524,13 @@ export function buildBridges(cat: Catalog): Bridge {
 export function buildIndex(cat: Catalog): Index {
   const hit = cache.get(cat);
   if (hit) return hit;
-  const index: Index = { bridge: new Map(), keysOf: new Map(), covered: new Map() };
+  const index: Index = {
+    bridge: new Map(),
+    keysOf: new Map(),
+    covered: new Map(),
+    aligned: new Map(),
+    alignedRows: new Map(),
+  };
   const anNew = new Map<string, { num: number; stem: string; route: string }[]>();
   const anPali = new Map<string, CatNode[]>();
   for (const col of cat.collections) {
@@ -637,7 +731,8 @@ export function buildIndex(cat: Catalog): Index {
         } else if (nik === "mn") {
           if (num) put(index, `mn/${num}`, ed, n.route);
         } else if (nik === "sn") {
-          const m = n.title.match(/(\d+)\.(\d+)/);
+          // Collected titles cite Tạp A-hàm numbers ("Tạp 36.9"), not SN ones.
+          const m = ed === "vn" ? null : n.title.match(/(\d+)\.(\d+)/);
           if (m) put(index, `sn/${Number(m[1])}.${Number(m[2])}`, ed, n.route);
           const names = parens(n.title);
           const bare = bareTitle(n.title);
@@ -736,6 +831,7 @@ export function buildIndex(cat: Catalog): Index {
     );
     for (const [i, j] of pairs) put(index, `an/${nip}.${news[i].num}`, "pali", group[j].route);
   }
+  alignPali(cat, index);
   cache.set(cat, index);
   return index;
 }
@@ -748,7 +844,7 @@ function lookupKeys(node: CatNode, nik: string): string[] {
   if (nik === "dn" && num) keys.push(`dn/${num}`);
   if (nik === "mn" && num) keys.push(`mn/${num}`);
   if (nik === "sn") {
-    const m = node.title.match(/(\d+)\.(\d+)/);
+    const m = node.route.startsWith("vn/") ? null : node.title.match(/(\d+)\.(\d+)/);
     if (m) {
       keys.push(`sn/${Number(m[1])}.${Number(m[2])}`);
       keys.push(`sn-sam/${Number(m[1])}`);
@@ -814,6 +910,8 @@ export function parallelEdition(
       }
     }
   }
+  const paired = index.aligned.get(node.route)?.[target];
+  if (paired) return paired;
   // Keys this route actually owns in the bridge carry the right offsets for
   // editions that number locally (pali DN/MN vagga numbering, aligned pali AN).
   const owned = (index.keysOf.get(node.route) ?? [])
@@ -854,6 +952,8 @@ function keyRank(key: string): number {
 /** Independent routes that this page covers. A collected phẩm covers every sutta inside it. */
 export function canonRoutesFor(cat: Catalog, route: string): string[] {
   const index = buildIndex(cat);
+  const rows = index.alignedRows.get(route);
+  if (rows) return rows;
   const keys = [...(index.keysOf.get(route) ?? [])].sort((a, b) => keyRank(a) - keyRank(b));
   const specific = keys.filter((key) => keyRank(key) === 0);
   const out: string[] = [];

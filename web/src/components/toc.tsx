@@ -1,5 +1,6 @@
 import SearchX from "lucide-solid/icons/search-x";
 import { createEffect, createMemo, For, Show } from "solid-js";
+import { useLocation } from "@solidjs/router";
 import { countLeaves, displayNum, displayTitle } from "../catalog";
 import { parallelEdition } from "../editions";
 import { bookmarksFor, placeFor, placeLabel } from "../store";
@@ -259,6 +260,8 @@ function ReaderNode(props: {
 }
 
 function ReaderLeaf(props: { node: CatNode; href: string | null; current: () => string | null }) {
+  const app = useApp();
+  const location = useLocation();
   const num = () => tocNum(props.node.id);
   const inner = () => (
     <>
@@ -285,6 +288,12 @@ function ReaderLeaf(props: { node: CatNode; href: string | null; current: () => 
             aria-current={active() ? "page" : undefined}
             ref={(el) => el.setAttribute("noscroll", "")}
             onClick={() => {
+              // A row sharing the open page changes no URL, so the route effects
+              // never run: close the drawer and show the top of the page here.
+              if (location.pathname === pathOf(href())) {
+                app.setTocOpen(false);
+                if (!active()) window.scrollTo(0, 0);
+              }
               setPinned(props.node.route);
               arm("fade");
             }}
