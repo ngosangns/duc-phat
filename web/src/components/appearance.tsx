@@ -33,7 +33,7 @@ export function Appearance(props: { reader?: boolean }) {
         >
           <div class="card-body gap-3 p-3">
             <Show when={props.reader}>
-              <p {...api().getTitleProps()} class="text-xs font-semibold uppercase tracking-[0.12em] text-muted">
+              <p {...api().getTitleProps()} class="text-xs font-semibold uppercase tracking-[0.12em] text-base-content/70">
                 Cỡ chữ
               </p>
               <div class="join w-full">
@@ -57,7 +57,7 @@ export function Appearance(props: { reader?: boolean }) {
                 </button>
               </div>
             </Show>
-            <p class="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Nền giấy</p>
+            <p class="text-xs font-semibold uppercase tracking-[0.12em] text-base-content/70">Nền giấy</p>
             <div class="join w-full" role="group" aria-label="Nền giấy">
               <For each={THEMES}>
                 {(theme) => (

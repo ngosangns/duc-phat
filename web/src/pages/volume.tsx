@@ -25,7 +25,7 @@ function Crumbs(props: { view: VolumeView }) {
     return map;
   };
   return (
-    <nav class="crumb breadcrumbs text-sm text-muted" aria-label="Vị trí">
+    <nav class="crumb breadcrumbs text-sm text-base-content/70" aria-label="Vị trí">
       <ul>
         <li>
           <AppLink class="inline-flex min-h-11 items-center hover:text-primary" href="/">
@@ -47,7 +47,7 @@ function Crumbs(props: { view: VolumeView }) {
                     </AppLink>
                   }
                 >
-                  <span class="here inline-flex min-h-11 items-center font-medium text-ink" aria-current="page">
+                  <span class="here inline-flex min-h-11 items-center font-medium text-base-content" aria-current="page">
                     {label}
                   </span>
                 </Show>
@@ -89,14 +89,14 @@ export function Volume(props: { view: VolumeView }) {
             {props.view.shown.title || props.view.vol.title}
           </h1>
           <Show when={props.view.shown.pali}>
-            <p class="pali mt-1 font-serif italic text-muted">{props.view.shown.pali}</p>
+            <p class="pali mt-1 font-serif italic text-base-content/70">{props.view.shown.pali}</p>
           </Show>
-          <p class="toc-meta mt-2 text-xs font-semibold uppercase tracking-[0.08em] text-muted">
+          <p class="toc-meta mt-2 text-xs font-semibold uppercase tracking-[0.08em] text-base-content/70">
             {countLeaves(props.view.shown)} mục
           </p>
         </header>
         <label class="input toc-filter my-4 h-12 w-full gap-2 rounded-full text-base">
-          <Search class="size-4 shrink-0 text-muted" aria-hidden="true" />
+          <Search class="size-4 shrink-0 text-base-content/70" aria-hidden="true" />
           <input
             type="search"
             class="h-full"

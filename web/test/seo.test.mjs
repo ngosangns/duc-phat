@@ -41,7 +41,7 @@ test("each sample reader page has its own title, description, self canonical and
 
 test("pali pages mark their text as Pali and link the translation with hreflang", () => {
   const html = page("pali/kn/dhammapada/5");
-  assert.match(html, /<article class="paper sutta" id="sutta" lang="pi">/);
+  assert.match(html, /<article class="paper sutta[^"]*" id="sutta" lang="pi">/);
   assert.match(html, /<link rel="alternate" hreflang="pi" href="https:\/\/phat\.gnas\.dev\/pali\/kn\/dhammapada\/5"/);
   assert.match(html, /<link rel="alternate" hreflang="vi" href="https:\/\/phat\.gnas\.dev\/new\/kn\/dhammapada\/5"/);
 });
@@ -193,7 +193,7 @@ test("reader pages have unique title and description, and state which edition th
         // descriptions may repeat only between a page and itself
         assert.ok(!descriptions.has(d), `duplicate description ${d}: ${p} / ${descriptions.get(d)}`);
         descriptions.set(d, p);
-        assert.match(html, /<p class="edition-note"><strong>(Bản dịch AI|Bản dịch sưu tầm|Pāli gốc)\./, p);
+        assert.match(html, /<p class="edition-note[^"]*"><strong>(Bản dịch AI|Bản dịch sưu tầm|Pāli gốc)\./, p);
         const text = html.slice(html.indexOf("<!--sutta-->"), html.indexOf("<!--/sutta-->")).replace(/<[^>]+>/g, "").trim();
         assert.ok(text.length > 10, `${p} has sutta text`);
       }

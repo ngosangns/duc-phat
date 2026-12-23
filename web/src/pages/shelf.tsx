@@ -74,7 +74,7 @@ function Continue(props: { place: Place }) {
             Đọc tiếp · <em class="not-italic text-primary">{props.place.title}</em>
           </span>
           <Show when={extra()}>
-            <small class="break-words text-sm text-muted">{extra()}</small>
+            <small class="break-words text-sm text-base-content/70">{extra()}</small>
           </Show>
         </span>
       </AppLink>
@@ -113,7 +113,7 @@ export function Shelf() {
                     onClick={() => armPlace(mark)}
                   >
                     <strong class="block break-words font-semibold">{mark.title}</strong>
-                    <span class="mt-0.5 block break-words text-sm text-muted">
+                    <span class="mt-0.5 block break-words text-sm text-base-content/70">
                       {placeLabel(mark)}
                       {mark.snippet ? ` · ${mark.snippet}` : ""}
                     </span>

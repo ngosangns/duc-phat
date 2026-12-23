@@ -50,15 +50,15 @@ export function ReaderShell(props: { sidebar: JSX.Element; children: JSX.Element
         class="drawer-side top-[var(--top-h,3.5rem)] z-30 h-[calc(100dvh-var(--top-h,3.5rem))] delay-0 lg:z-auto"
         classList={{ "[transition-property:opacity]": open() }}
       >
-        <div class="drawer-overlay toc-scrim bg-ink/30" aria-hidden="true" onClick={() => app.setTocOpen(false)} />
+        <div class="drawer-overlay toc-scrim bg-base-content/30" aria-hidden="true" onClick={() => app.setTocOpen(false)} />
         <aside
           {...dialogProps()}
-          class="reader-toc flex h-full w-[min(22rem,86vw)] flex-col overflow-hidden border-l border-rule bg-paper shadow-2xl lg:w-full lg:border-l-0 lg:border-r lg:bg-base-200/40 lg:shadow-none"
+          class="reader-toc flex h-full w-[min(22rem,86vw)] flex-col overflow-hidden border-l border-base-300 bg-base-100 shadow-2xl lg:w-full lg:border-l-0 lg:border-r lg:bg-base-200/40 lg:shadow-none"
           classList={{ open: open() }}
           id="reader-toc"
         >
           <div class="flex items-center justify-between gap-2 px-4 pb-1 pt-4 max-lg:pt-1">
-            <p class="rtoc-kicker text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-muted">Mục lục</p>
+            <p class="rtoc-kicker text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-base-content/70">Mục lục</p>
             <button
               {...api().getCloseTriggerProps()}
               class="toc-close btn btn-circle btn-ghost -mr-2 size-11 lg:hidden"

@@ -45,7 +45,7 @@ function TocMarks(props: { href: string | null }) {
           class="mark inline-block size-2 rounded-full bg-primary opacity-85"
           classList={{
             "is-pin": marked(),
-            "ring-2 ring-paper outline outline-1 outline-primary": marked(),
+            "ring-2 ring-base-100 outline outline-1 outline-primary": marked(),
           }}
           title={hint()}
         />
@@ -69,7 +69,7 @@ function TocLeaf(props: { node: CatNode; href: string | null; query: string; for
           {displayTitle(props.node)}
         </span>
         <Show when={props.node.pali}>
-          <span class="toc-en mt-0.5 block font-serif text-sm italic leading-snug text-muted">
+          <span class="toc-en mt-0.5 block font-serif text-sm italic leading-snug text-base-content/70">
             {props.node.pali}
           </span>
         </Show>
@@ -135,12 +135,12 @@ function TocGroup(props: {
               {displayTitle(props.node)}
             </span>
             <Show when={props.node.pali}>
-              <span class="toc-en mt-0.5 block font-serif text-sm italic leading-snug text-muted">
+              <span class="toc-en mt-0.5 block font-serif text-sm italic leading-snug text-base-content/70">
                 {props.node.pali}
               </span>
             </Show>
           </span>
-          <span class="toc-count badge badge-outline badge-sm font-sans font-semibold tabular-nums text-muted">
+          <span class="toc-count badge badge-outline badge-sm font-sans font-semibold tabular-nums text-base-content/70">
             {countLeaves(props.node)}
           </span>
         </summary>
@@ -187,7 +187,7 @@ export function VolumeToc(props: { view: VolumeView; query: string }) {
   return (
     <>
       <Show when={props.query && empty()}>
-        <p class="alert justify-center text-muted" role="status">
+        <p class="alert justify-center text-base-content/70" role="status">
           <SearchX class="size-5" aria-hidden="true" />
           Không có kinh nào khớp “{props.query}”.
         </p>
@@ -228,7 +228,7 @@ function ReaderGroup(props: {
             <span class="rtoc-title min-w-0 font-serif text-sm font-semibold leading-snug [overflow-wrap:anywhere]">
               {displayTitle(props.node)}
             </span>
-            <span class="rtoc-count ml-auto font-sans text-xs font-medium tabular-nums text-muted">
+            <span class="rtoc-count ml-auto font-sans text-xs font-medium tabular-nums text-base-content/70">
               {countLeaves(props.node)}
             </span>
           </span>
@@ -285,7 +285,7 @@ function ReaderLeaf(props: { node: CatNode; href: string | null; current: () => 
       >
         {(href) => (
           <a
-            class="rtoc-link grid min-h-11 grid-cols-[1.5rem_minmax(0,1fr)] items-center gap-1.5 rounded-md px-2 py-2 aria-[current=page]:rounded-r-md aria-[current=page]:shadow-[inset_3px_0_0_var(--color-saffron)]"
+            class="rtoc-link grid min-h-11 grid-cols-[1.5rem_minmax(0,1fr)] items-center gap-1.5 rounded-md px-2 py-2 aria-[current=page]:rounded-r-md aria-[current=page]:shadow-[inset_3px_0_0_var(--color-primary)]"
             classList={{ active: active() }}
             href={pathOf(href())}
             aria-current={active() ? "page" : undefined}
@@ -317,7 +317,7 @@ export function ReaderToc(props: {
 }) {
   return (
     <nav
-      class="rtoc menu menu-sm w-full min-h-0 flex-1 overflow-y-auto p-2 [--menu-active-bg:color-mix(in_oklab,var(--color-primary)_14%,transparent)] [--menu-active-fg:var(--color-ink)]"
+      class="rtoc menu menu-sm w-full min-h-0 flex-1 overflow-y-auto p-2 [--menu-active-bg:color-mix(in_oklab,var(--color-primary)_14%,transparent)] [--menu-active-fg:var(--color-base-content)]"
       aria-label="Mục lục"
     >
       <ul class="w-full whitespace-normal">

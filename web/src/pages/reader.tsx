@@ -200,7 +200,7 @@ export function Reader(props: { view: ReaderView }) {
     setReady(false);
     setSession({ route: view.node.route, title: displayTitle(view.node), root, ready: false });
     const first = !el.dataset.live;
-    if (first && !view.commentary) el.innerHTML = `<p class="p-8 text-center text-muted">Đang mở sách…</p>`;
+    if (first && !view.commentary) el.innerHTML = `<p class="p-8 text-center text-base-content/70">Đang mở sách…</p>`;
     const htmlPromise = view.commentary ? Promise.resolve(noteHtml(displayTitle(view.node))) : loadSutta(view.node.route, view.node.path ?? "");
     if (!first && motionOk()) {
       anim = el.animate(outFrames(dir), { duration: 150, easing: "ease", fill: "forwards" });
@@ -213,7 +213,7 @@ export function Reader(props: { view: ReaderView }) {
     } catch (err) {
       if (job !== token) return;
       const title = displayTitle(view.node) || view.node.title;
-      el.innerHTML = `<h1 class="sr-only">${escapeHtml(title)}</h1><p class="mx-auto max-w-xl p-12 text-center text-muted">${escapeHtml((err as Error).message)}</p>`;
+      el.innerHTML = `<h1 class="sr-only">${escapeHtml(title)}</h1><p class="mx-auto max-w-xl p-12 text-center text-base-content/70">${escapeHtml((err as Error).message)}</p>`;
       setSession(null);
       return;
     }
@@ -278,7 +278,7 @@ export function Reader(props: { view: ReaderView }) {
         <div class="reading-row lg:mx-auto lg:mt-5 lg:grid lg:w-[min(52rem,calc(100%-1.5rem))] lg:grid-cols-[8.6rem_minmax(0,1fr)] lg:items-start lg:gap-4">
           <EditionTabs view={props.view} here={frame().currentLeaf} />
           <article
-            class="paper sutta mb-20 mt-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            class="paper sutta card card-border mx-auto w-[min(42rem,calc(100%-1rem))] bg-base-100 px-4 py-6 shadow-xl sm:w-[min(42rem,calc(100%-2rem))] sm:px-9 sm:py-10 mb-20 mt-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
             id="sutta"
             role="tabpanel"
@@ -298,7 +298,7 @@ export function Reader(props: { view: ReaderView }) {
             <div class="sutta-body" ref={body} />
           </article>
         </div>
-        <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t border-rule bg-paper/90 px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur-md">
+        <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t border-base-300 bg-base-100/90 px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur-md">
           <Show when={frame().prev} fallback={<span />}>
             {(hop) => (
               <AppLink
@@ -315,7 +315,7 @@ export function Reader(props: { view: ReaderView }) {
               </AppLink>
             )}
           </Show>
-          <span class="pos hidden shrink-0 text-xs text-muted md:block">{frame().pos}</span>
+          <span class="pos hidden shrink-0 text-xs text-base-content/70 md:block">{frame().pos}</span>
           <Show when={frame().next} fallback={<span />}>
             {(hop) => (
               <AppLink

@@ -27,7 +27,7 @@ export function TopBar(props: {
   });
   return (
     <header
-      class="top navbar sticky top-0 z-40 gap-1 border-b border-rule bg-paper/90 py-2 pt-[calc(0.5rem+env(safe-area-inset-top))] backdrop-blur-md"
+      class="top navbar sticky top-0 z-40 gap-1 border-b border-base-300 bg-base-100/90 py-2 pt-[calc(0.5rem+env(safe-area-inset-top))] backdrop-blur-md"
       style={{ "padding-left": "max(0.75rem, env(safe-area-inset-left))", "padding-right": "max(0.75rem, env(safe-area-inset-right))" }}
       ref={bar}
     >
@@ -37,7 +37,7 @@ export function TopBar(props: {
       >
         <span class="truncate">{props.brand}</span>
         <Show when={props.sub}>
-          <small class="block truncate font-sans text-[0.72rem] font-normal uppercase tracking-[0.08em] text-muted">
+          <small class="block truncate font-sans text-[0.72rem] font-normal uppercase tracking-[0.08em] text-base-content/70">
             {props.sub}
           </small>
         </Show>
