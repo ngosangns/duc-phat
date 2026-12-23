@@ -111,6 +111,7 @@ export function Reader(props: { view: ReaderView }) {
   };
 
   const toggleMark = () => {
+    if (props.view.commentary) return;
     const place = placeNow();
     if (!place || !article || !ready()) return;
     toggleBookmark(place);
@@ -198,7 +199,12 @@ export function Reader(props: { view: ReaderView }) {
     if (!root || !el || job !== token) return;
     anim?.cancel();
     setReady(false);
-    setSession({ route: view.node.route, title: displayTitle(view.node), root, ready: false });
+    // Until its text is replaced, the page being left keeps the session, so
+    // scrolling it while the next one loads is still saved.
+    const leave = () => {
+      flushSession();
+      setSession(null);
+    };
     const first = !el.dataset.live;
     if (first && !view.commentary) el.innerHTML = `<p class="p-8 text-center text-base-content/70">Đang mở sách…</p>`;
     const htmlPromise = view.commentary ? Promise.resolve(noteHtml(displayTitle(view.node))) : loadSutta(view.node.route, view.node.path ?? "");
@@ -213,23 +219,28 @@ export function Reader(props: { view: ReaderView }) {
     } catch (err) {
       if (job !== token) return;
       const title = displayTitle(view.node) || view.node.title;
+      leave();
       el.innerHTML = `<h1 class="sr-only">${escapeHtml(title)}</h1><p class="mx-auto max-w-xl p-12 text-center text-base-content/70">${escapeHtml((err as Error).message)}</p>`;
-      setSession(null);
       return;
     }
     if (job !== token) return;
+    leave();
     el.innerHTML = withHeading(html, displayTitle(view.node) || view.node.title);
     el.dataset.live = "1";
+    // Which page the text on screen belongs to.
+    el.dataset.page = view.commentary ? `note/${view.node.route}` : view.node.route;
     indexNodes(root);
-    const saved = takePlace(view.node.route) ?? placeFor(view.node.route);
+    const saved = view.commentary ? undefined : takePlace(view.node.route) ?? placeFor(view.node.route);
     window.scrollTo(0, 0);
     await framesLater();
     if (job !== token || !root.isConnected) return;
     if (saved) restorePlace(saved, root);
-    paintMarks(view.node.route, root);
-    setSession({ route: view.node.route, title: displayTitle(view.node), root, ready: true });
-    setReady(true);
-    refreshMark();
+    if (!view.commentary) {
+      paintMarks(view.node.route, root);
+      setSession({ route: view.node.route, title: displayTitle(view.node), root, ready: true });
+      setReady(true);
+      refreshMark();
+    }
     const settling = root.getAnimations().some((item) => (item as CSSAnimation).animationName === "paper-settle");
     if (motionOk() && !(first && settling)) {
       anim = el.animate(inFrames(first ? "open" : dir), {
@@ -262,8 +273,8 @@ export function Reader(props: { view: ReaderView }) {
         brand={app.catalog.title}
         sub={displayTitle(props.view.node)}
         reader
-        marked={marked()}
-        onMark={toggleMark}
+        marked={!props.view.commentary && marked()}
+        onMark={props.view.commentary ? undefined : toggleMark}
       />
       <ReaderShell
         sidebar={

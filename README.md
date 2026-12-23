@@ -88,6 +88,29 @@ cd web && npm run test:e2e     # focus/tab/sidebar bằng Chrome thật; cần G
 
 `task web:deploy` chạy `task web` rồi `wrangler pages deploy web/dist --project-name gn-duc-phat --branch main --commit-dirty=true`; cần Wrangler và quyền deploy project `gn-duc-phat` (ví dụ token qua `CLOUDFLARE_API_TOKEN`).
 
+## Kiểm tra, UAT và bot
+
+```bash
+task gate        # toàn bộ: build, test, e2e, property test, TLA+, UAT local có ghi hình
+task formal      # property test + mô hình TLA+
+task uat         # UAT trên bản build local
+task uat:prod    # UAT trên https://phat.gnas.dev
+task bot -- --role prod-watch   # một vai bot; thêm --dry-run để xem lệnh
+task bot -- --report            # bảng tổng hợp các lần chạy
+```
+
+Bot nằm ngay trong repo (`bots/run-bot.mjs`), chạy tay, không có lịch tự động. Các vai:
+
+| Vai | Bước |
+| --- | --- |
+| `content` | dựng data, build, kiểm toàn vẹn file nội dung |
+| `formal` | dựng data, property test, TLA+ |
+| `uat` | dựng data, build, UAT local |
+| `prod-watch` | UAT trên production |
+| `gate` | tất cả, trừ production |
+
+Kết quả ghi ngoài repo ở `~/ns-buddha-uat/results/` (đổi bằng `UAT_RESULTS_DIR`): `meta.json`, `summary.json`, `summary.md`, `run.log`. Chi tiết: [`web/uat/README.md`](web/uat/README.md), [`formal/README.md`](formal/README.md).
+
 ## Bản dịch độc lập
 
 Quy ước văn phong, số đoạn, cách xử lý peyyāla và lỗi Typst nằm ở [`docs/independent-translation-guide.md`](docs/independent-translation-guide.md). Số đoạn `#super[N]` bám theo bản Pāli nguồn, đếm lại từ đầu trong từng kinh. Hướng dẫn riêng cho agent: [`docs/an-agent-instructions.md`](docs/an-agent-instructions.md), [`docs/kn-agent-instructions.md`](docs/kn-agent-instructions.md), [`docs/vinaya-agent-instructions.md`](docs/vinaya-agent-instructions.md); ghi chú bàn giao Trường Bộ: [`docs/handoff-dn-translation.md`](docs/handoff-dn-translation.md).

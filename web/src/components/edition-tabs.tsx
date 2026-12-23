@@ -2,10 +2,11 @@ import * as tabs from "@zag-js/tabs";
 import { mergeProps, normalizeProps, useMachine } from "@zag-js/solid";
 import { createMemo, For, Show } from "solid-js";
 import { useApp } from "../app-state";
-import { parallelEdition, type Edition } from "../editions";
+import type { Edition } from "../editions";
 import { createMediaQuery, NARROW } from "../media";
 import { arm } from "../nav";
 import { pathOf } from "../paths";
+import { editionHref, type TabId } from "../reading";
 import { NOT_IN_EDITION } from "./toc";
 import { setPinned } from "../pin";
 import { asEdition, type ReaderView } from "../resolve";
@@ -17,8 +18,6 @@ const EDITIONS = [
   ["pali", "Tiếng Pali gốc"],
   ["note", "Giải nghĩa"],
 ] as const;
-
-type TabId = Edition | "note";
 
 export const tabId = (id: TabId): string => `edition-tab-${id}`;
 export const selectedTab = (view: ReaderView): TabId => (view.commentary ? "note" : asEdition(view.col.id));
@@ -45,21 +44,7 @@ export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
       ? (api().focusedValue ?? api().value)
       : api().value;
 
-  const hrefFor = (id: TabId): string | null => {
-    const view = props.view;
-    if (id === "note") return `note/${view.node.route}`;
-    // The commentary is hosted on whichever edition was open. That edition's
-    // own route is the text; looking up a parallel would discard it.
-    if (id === view.col.id) return view.node.route;
-    // Follow the sidebar row being read, so switching edition keeps the place
-    // even when several rows share one page of this edition.
-    const row = props.here;
-    const byRow = row ? (id === "new" ? row.route : parallelEdition(app.catalog, row, view.vol.id, id)) : null;
-    // A saṃyutta page holds many suttas: if the chosen one is missing, another
-    // one from the same page must not stand in for it.
-    if (row && (view.vol.id === "sn" || view.vol.id === "vinaya")) return byRow;
-    return byRow ?? parallelEdition(app.catalog, view.node, view.vol.id, id);
-  };
+  const hrefFor = (id: TabId): string | null => editionHref(app.catalog, props.view, props.here, id);
 
   const triggerProps = (id: TabId) => {
     const { type: _type, disabled: _disabled, ...rest } = api().getTriggerProps({ value: id }) as Record<string, unknown>;

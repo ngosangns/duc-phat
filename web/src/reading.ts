@@ -64,3 +64,28 @@ export function readingFrame(
       : `${lo + 1}–${hi + 1} / ${reading.length}`;
   return { edition, outline, here, pos, prev, next, hrefOf, current, currentLeaf, shared: linked.length };
 }
+
+export type TabId = Edition | "note";
+
+/**
+ * Destination of an edition tab, or null when the text is not in that edition.
+ * `row` is the sidebar row being read.
+ */
+export function editionHref(
+  cat: Catalog,
+  view: { col: Collection; vol: CatNode; node: CatNode },
+  row: CatNode | null,
+  id: TabId,
+): string | null {
+  if (id === "note") return `note/${view.node.route}`;
+  // The commentary is hosted on whichever edition was open. That edition's own
+  // route is the text; looking up a parallel would discard it.
+  if (id === view.col.id) return view.node.route;
+  // Follow the sidebar row being read, so switching edition keeps the place
+  // even when several rows share one page of this edition.
+  const byRow = row ? (id === "new" ? row.route : parallelEdition(cat, row, view.vol.id, id)) : null;
+  // A saṃyutta page holds many suttas: if the chosen one is missing, another
+  // one from the same page must not stand in for it.
+  if (row && (view.vol.id === "sn" || view.vol.id === "vinaya")) return byRow;
+  return byRow ?? parallelEdition(cat, view.node, view.vol.id, id);
+}

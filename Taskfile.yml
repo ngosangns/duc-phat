@@ -86,6 +86,36 @@ tasks:
       - task: web
       - wrangler pages deploy web/dist --project-name gn-duc-phat --branch main --commit-dirty=true
 
+  gate:
+    desc: Every check (build, tests, e2e, formal, recorded local UAT)
+    deps: [web:install]
+    cmds:
+      - node bots/run-bot.mjs --role gate
+
+  formal:
+    desc: Navigation property tests and TLA+ models
+    deps: [web:install, web:data]
+    cmds:
+      - bash formal/run-tests.sh
+      - bash formal/run-specs.sh
+
+  uat:
+    desc: UAT on the local build (run task web first)
+    deps: [web:install]
+    cmds:
+      - cd web && node uat/run.mjs --target local {{.CLI_ARGS}}
+
+  uat:prod:
+    desc: UAT on https://phat.gnas.dev
+    deps: [web:install]
+    cmds:
+      - cd web && node uat/run.mjs --target prod {{.CLI_ARGS}}
+
+  bot:
+    desc: Run an in-repo check bot, e.g. task bot -- --role prod-watch
+    cmds:
+      - node bots/run-bot.mjs {{.CLI_ARGS}}
+
   web:clean:
     desc: Remove web/dist and generated HTML data
     cmds:

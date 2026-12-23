@@ -147,7 +147,7 @@ function TocGroup(props: {
         <ul class="toc-list whitespace-normal">
           <For each={props.node.children ?? []}>
             {(child) => (
-              <TocNode node={child} hrefOf={props.hrefOf} query={props.query} force={openKids()} />
+              <TocNode node={child} hrefOf={props.hrefOf} query={props.query} force={props.force || openKids()} />
             )}
           </For>
         </ul>

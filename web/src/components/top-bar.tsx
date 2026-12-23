@@ -56,17 +56,19 @@ export function TopBar(props: {
           >
             <List class="size-5" aria-hidden="true" />
           </button>
-          <button
-            class="mark-toggle btn btn-circle btn-ghost size-11"
-            classList={{ "bg-primary/15 text-primary": Boolean(props.marked) }}
-            type="button"
-            title={label()}
-            aria-label={label()}
-            aria-pressed={props.marked ? "true" : "false"}
-            onClick={() => props.onMark?.()}
-          >
-            <Bookmark class="size-5" classList={{ "fill-current": Boolean(props.marked) }} aria-hidden="true" />
-          </button>
+          <Show when={props.onMark}>
+            <button
+              class="mark-toggle btn btn-circle btn-ghost size-11"
+              classList={{ "bg-primary/15 text-primary": Boolean(props.marked) }}
+              type="button"
+              title={label()}
+              aria-label={label()}
+              aria-pressed={props.marked ? "true" : "false"}
+              onClick={() => props.onMark?.()}
+            >
+              <Bookmark class="size-5" classList={{ "fill-current": Boolean(props.marked) }} aria-hidden="true" />
+            </button>
+          </Show>
         </Show>
         <Appearance reader={props.reader} />
       </div>
