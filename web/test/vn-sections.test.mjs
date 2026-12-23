@@ -20,7 +20,22 @@ const roman = (s) => [...s].reduce((sum, c, i, all) => {
   return sum + (v[c] < v[all[i + 1]] ? -v[c] : v[c]);
 }, 0);
 
-test('every AN row opens the collected phẩm with its own number', () => {
+// Where the two editions do not count alike (read off both texts): the
+// collected volumes fold the late peyyāla blocks into their last phẩm, and the
+// AN 1 vaggas group differently.
+const PHAM = {
+  ekakanipata: { 15: 14, 16: 14, 17: 14, 18: 14, 19: 14, 20: 14, 21: 15, 22: 15, 23: 15, 24: 16, 25: 17, 26: 18, 27: 19, 28: 20, 29: 20, 30: 21, 31: 21 },
+  dukanipata: { 17: 16, 18: 17, 19: 17 },
+  tikanipata: { 17: 16, 18: 16 },
+  pancakanipata: { 27: 26, 28: 26, 29: 26 },
+  chakkanipata: { 13: 12 },
+  sattakanipata: { 10: 9, 11: 9 },
+  atthakanipata: { 10: 9, 11: 10 },
+  dasakanipata: { 23: 22 },
+  ekadasakanipata: { 4: 3 },
+};
+
+test('every AN row opens the collected phẩm that holds its vagga', () => {
   const byRoute = pages('an');
   let linked = 0;
   for (const row of walk(canonVolume(catalog, 'an'))) {
@@ -29,11 +44,48 @@ test('every AN row opens the collected phẩm with its own number', () => {
     linked += 1;
     const [, , nipata, vagga] = row.route.split('/');
     const number = byRoute.get(dest).title.match(/^([IVXL]+)\s*[.(]/)?.[1];
-    // The collected AN7 folds vagga 10 into vagga IX.
-    const want = nipata === 'sattakanipata' && vagga === '10' ? 9 : Number(vagga);
+    const want = PHAM[nipata]?.[Number(vagga)] ?? Number(vagga);
     assert.equal(number && roman(number), want, `${row.route} -> ${dest}`);
   }
-  assert.ok(linked > 1700, `${linked} AN rows linked`);
+  assert.ok(linked >= 1874, `${linked} AN rows linked`);
+});
+
+test('AN vaggas that count differently open the page with their text', async () => {
+  const cases = [
+    ['ekakanipata', 15, 'Người Tối Thắng'], ['ekakanipata', 21, 'Sự kiện này không xảy ra'], ['ekakanipata', 24, 'Niệm Phật'],
+    ['ekakanipata', 30, 'thân hành niệm'], ['dukanipata', 18, 'chế lập học giới'], ['atthakanipata', 10, 'nữ cư sĩ'], ['atthakanipata', 11, 'thắng tri tham'],
+  ];
+  for (const [nipata, vagga, text] of cases) {
+    const row = walk(canonVolume(catalog, 'an')).find((n) => n.route.startsWith(`new/an/${nipata}/${vagga}/`));
+    const dest = parallelEdition(catalog, row, 'an', 'vn');
+    assert.ok((await pageText(dest)).toLowerCase().includes(text.toLowerCase()), `${nipata}/${vagga}: ${dest} lacks "${text}"`);
+  }
+});
+
+// AN 1, vagga by vagga, against the heading printed on the collected page.
+const AN1 = {
+  1: 'Phẩm Sắc', 2: 'Đoạn Triền Cái', 3: 'Khó Sử Dụng', 4: 'Không Điều Phục', 5: 'Đặt Hướng', 6: 'Búng Ngón Tay', 7: 'Tinh Tấn',
+  8: 'Bạn Với Thiện', 9: 'Phóng Dật', 10: 'Phi Pháp (1)', 11: 'Thứ Mười Một', 12: 'Vô Phạm', 13: 'Một Người',
+  ...Object.fromEntries([14, 15, 16, 17, 18, 19, 20].map((v) => [v, 'Người Tối Thắng'])),
+  21: 'Không Thể Có Được', 22: 'Không Thể Có Được', 23: 'Không Thể Có Được',
+  24: 'Một Pháp', 25: 'Chủng Tử', 26: 'Makkhali', 27: 'Không Phóng Dật', 28: 'Thiền Định', 29: 'Thiền Định',
+  30: 'Thiền Định (2)', 31: 'Thiền Định (2)',
+};
+
+test('every AN 1 vagga opens the phẩm whose heading matches', async () => {
+  // The source types Đ as the Icelandic Ð.
+  const plain = (s) => s.normalize('NFC').replaceAll('Ð', 'Đ').toLowerCase();
+  const seen = new Set();
+  for (const row of walk(canonVolume(catalog, 'an'))) {
+    const [, , nipata, vagga] = row.route.split('/');
+    if (nipata !== 'ekakanipata') continue;
+    const dest = parallelEdition(catalog, row, 'an', 'vn');
+    assert.ok(dest, `${row.route} has no collected page`);
+    const heading = plain(await pageText(dest)).slice(0, 80);
+    assert.ok(heading.includes(plain(AN1[vagga])), `${row.route} -> ${dest}: "${heading}"`);
+    seen.add(Number(vagga));
+  }
+  assert.equal(seen.size, 31);
 });
 
 const T1 = 'vn/vinaya/tap-01-phan-tich-gioi-ty-khuu-i-parajika/';

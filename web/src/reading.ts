@@ -1,5 +1,5 @@
 import { displayTitle, leaves } from "./catalog";
-import { canonRoutesFor, isFrontMatter, parallelEdition, type Edition } from "./editions";
+import { canonOrder, canonRoutesFor, isFrontMatter, parallelEdition, type Edition } from "./editions";
 import { sharedVolume } from "./resolve";
 import type { Catalog, CatNode, Collection } from "./types";
 
@@ -28,7 +28,6 @@ export function readingFrame(
   const outline = sharedVolume(cat, vol.id) ?? vol;
   const reading = leaves(outline).filter((leaf) => leaf.path && !isFrontMatter(leaf));
   const here = new Set(canonRoutesFor(cat, node.route));
-  const matched = reading.flatMap((leaf, i) => (here.has(leaf.route) ? [i] : []));
   const textOf = (leaf: CatNode): string | null =>
     edition === "new" ? leaf.route : parallelEdition(cat, leaf, vol.id, edition);
   const hrefOf = (leaf: CatNode): string | null => {
@@ -36,38 +35,32 @@ export function readingFrame(
     if (!dest) return null;
     return commentary ? `note/${dest}` : dest;
   };
-  let prev: Hop | undefined;
-  let next: Hop | undefined;
-  let pos: string;
   // Several outline rows can share one collected/Pali page: exactly one is current.
   const currentHref = commentary ? `note/${node.route}` : node.route;
   const linked = reading.filter((leaf) => hrefOf(leaf) === currentHref);
   const currentLeaf =
     linked.find((leaf) => leaf.route === pinned) ?? linked.find((leaf) => here.has(leaf.route)) ?? linked[0] ?? null;
   const current = currentLeaf?.route ?? null;
-  if (matched.length) {
-    const lo = matched[0];
-    const hi = matched[matched.length - 1];
-    pos = lo === hi ? `${lo + 1} / ${reading.length}` : `${lo + 1}–${hi + 1} / ${reading.length}`;
-    const step = (dir: number): Hop | undefined => {
-      const start = dir < 0 ? lo : hi;
-      for (let i = start + dir; i >= 0 && i < reading.length; i += dir) {
-        const dest = textOf(reading[i]);
-        if (!dest || dest === node.route) continue;
-        return { href: commentary ? `note/${dest}` : dest, title: shortTitle(reading[i]) };
-      }
-      return undefined;
-    };
-    prev = step(-1);
-    next = step(1);
-  } else {
-    const all = leaves(vol).filter((leaf) => leaf.path);
-    const idx = all.findIndex((leaf) => leaf.route === node.route);
-    pos = `${Math.max(idx, 0) + 1} / ${Math.max(all.length, 1)}`;
-    const hop = (leaf?: CatNode): Hop | undefined =>
-      leaf ? { href: commentary ? `note/${leaf.route}` : leaf.route, title: shortTitle(leaf) } : undefined;
-    prev = hop(idx > 0 ? all[idx - 1] : undefined);
-    next = hop(idx >= 0 && idx < all.length - 1 ? all[idx + 1] : undefined);
-  }
+  const matched = reading.flatMap((leaf, i) => (linked.includes(leaf) || (!linked.length && here.has(leaf.route)) ? [i] : []));
+  // Previous and next walk the pages of the edition being read, in canon order.
+  // Stepping through outline rows loops or skips where rows share pages.
+  const pages = leaves({ ...vol, children: canonOrder(vol.id, vol.children ?? []) }).filter((leaf) => leaf.path);
+  const texts = pages.filter((leaf) => !isFrontMatter(leaf));
+  const list = texts.some((leaf) => leaf.route === node.route) ? texts : pages;
+  const idx = list.findIndex((leaf) => leaf.route === node.route);
+  const hop = (page?: CatNode): Hop | undefined => {
+    if (!page) return undefined;
+    const row = reading.find((leaf) => textOf(leaf) === page.route) ?? page;
+    return { href: commentary ? `note/${page.route}` : page.route, title: shortTitle(row) };
+  };
+  const prev = hop(idx > 0 ? list[idx - 1] : undefined);
+  const next = hop(idx >= 0 ? list[idx + 1] : undefined);
+  const lo = matched[0];
+  const hi = matched[matched.length - 1];
+  const pos = !matched.length
+    ? `${Math.max(idx, 0) + 1} / ${Math.max(list.length, 1)}`
+    : lo === hi
+      ? `${lo + 1} / ${reading.length}`
+      : `${lo + 1}–${hi + 1} / ${reading.length}`;
   return { edition, outline, here, pos, prev, next, hrefOf, current, currentLeaf, shared: linked.length };
 }

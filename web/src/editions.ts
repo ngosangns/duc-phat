@@ -32,6 +32,51 @@ const VN_AN: Record<string, number> = {
   "chuong-xi-chuong-muoi-mot-phap": 11,
 };
 
+/**
+ * Canon AN vagga → collected phẩm, only where the two do not count alike
+ * (read off both texts). The collected chapters fold the late peyyāla blocks
+ * into their last phẩm and group the AN 1 vaggas differently.
+ */
+const VN_AN_PHAM: Record<number, Record<number, number>> = {
+  1: { 14: 14, 15: 14, 16: 14, 17: 14, 18: 14, 19: 14, 20: 14, 21: 15, 22: 15, 23: 15, 24: 16, 25: 17, 26: 18, 27: 19, 28: 20, 29: 20, 30: 21, 31: 21 },
+  2: { 17: 16, 18: 17, 19: 17 },
+  3: { 17: 16, 18: 16 },
+  5: { 27: 26, 28: 26, 29: 26 },
+  6: { 13: 12 },
+  7: { 10: 9, 11: 9 },
+  8: { 10: 9, 11: 10 },
+  10: { 23: 22 },
+  11: { 4: 3 },
+};
+
+/**
+ * Pali pages of AN rows whose peyyāla block shares a page under another name,
+ * keyed by nipāta and first sutta number (or nipāta/vagga for a whole vagga),
+ * read off the range markers in the Pali text.
+ */
+const AN_PALI: Record<string, string> = {
+  "2/16": "dukanipata/kodhapeyyalam",
+  "2/17": "dukanipata/2-akusalapeyyalam-191-200-dveme-bhikkhav",
+  "2/18": "dukanipata/2-akusalapeyyalam-191-200-dveme-bhikkhav",
+  "2/19": "dukanipata/2-akusalapeyyalam-191-200-dveme-bhikkhav",
+  "3.47": "tikanipata/5/7",
+  "3/16": "tikanipata/15/10",
+  "3/17": "tikanipata/15/10",
+  "3/18": "tikanipata/15/10",
+  "4.277": "catukkanipata/27/3-iddhipadasuttam",
+  "4.304": "catukkanipata/27/3-iddhipadasuttam",
+  "5.257": "pancakanipata/26/6",
+  "5.265": "pancakanipata/26/14",
+  "5/27": "pancakanipata/sammutipeyyalam",
+  "5.287": "pancakanipata/2-sikkhapadapeyyalam/1",
+  "5.294": "pancakanipata/2-sikkhapadapeyyalam/8",
+  "5/29": "pancakanipata/3-ragapeyyalam",
+  "6.120": "chakkanipata/12/3",
+  "8/10": "atthakanipata/9/10",
+  "8/11": "atthakanipata/9/10",
+  "9/10": "navakanipata/9",
+};
+
 const ROMAN: Record<string, number> = {
   i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10,
   xi: 11, xii: 12, xiii: 13, xiv: 14, xv: 15, xvi: 16, xvii: 17, xviii: 18,
@@ -389,7 +434,8 @@ function alignStems(a: string[], b: string[]): [number, number][] {
   const m = b.length;
   if (!n || !m) return [];
   const dp: number[][] = Array.from({ length: n + 1 }, () => new Array<number>(m + 1).fill(0));
-  const usable = (s: string) => s.length >= 5;
+  // Four letters still name a sutta ("Amba", "Ogha", "Yoga").
+  const usable = (s: string) => s.length >= 4;
   for (let i = 1; i <= n; i++) {
     for (let j = 1; j <= m; j++) {
       dp[i][j] =
@@ -457,6 +503,11 @@ function alignPali(cat: Catalog, index: Index): void {
       if (nik === "vinaya") {
         const key = row.route.slice("new/vinaya/".length).replace(/(\/pj-\d+)-[^/]*$/, "$1");
         if (VIN_PALI[key]) paired.set(row.route, `pali/vinaya/${VIN_PALI[key]}`);
+      }
+      if (nik === "an") {
+        const m = row.title.match(/AN\s*(\d+)\.(\d+)/i);
+        const page = m && (AN_PALI[`${m[1]}.${m[2]}`] ?? AN_PALI[`${m[1]}/${Number(parts(row)[3])}`]);
+        if (page) paired.set(row.route, `pali/an/${page}`);
       }
       const to = paired.get(row.route);
       if (!to) continue;
@@ -695,23 +746,18 @@ export function buildIndex(cat: Catalog): Index {
         for (const ch of vol.children ?? []) {
           const nip = VN_AN[ch.id];
           if (!nip) continue;
-          // Number each phẩm by the roman numeral in its title, never by position:
-          // AN5 has stray folders ("II (92) ...") between its phẩm.
-          let pham = 0;
-          for (const ph of ch.children ?? []) {
+          // The number is in the id ("xiv", "x-pham-asura"), not the position:
+          // AN 5 has two extra continuation files ("ii-92-ay-du-2"). The plain
+          // id goes first so it claims the phẩm.
+          const phams = (ch.children ?? []).slice().sort((a, b) => a.id.indexOf("-") - b.id.indexOf("-"));
+          const moved = VN_AN_PHAM[nip] ?? {};
+          const last = Math.max(phams.length, ...Object.keys(moved).map(Number));
+          for (const ph of phams) {
+            const number = ROMAN[ph.id.split("-")[0]];
             const first = leaves(ph)[0];
-            if (!first) continue;
-            const roman = ph.title.match(/^([IVXL]+)\s*\./)?.[1];
-            if (roman) pham = ROMAN[roman.toLowerCase()] ?? pham;
-            if (pham) put(index, `an-vagga/${nip}/${pham}`, ed, first.route);
-          }
-          // vn AN7 merges the Āhuneyya peyyāla (canon vagga 10) into vagga IX
-          // "Các Kinh Không Nhiếp" — expose that page under vagga 10 too.
-          if (nip === 7 && ch.children?.[8]) {
-            const first = leaves(ch.children[8])[0];
-            if (first) {
-              put(index, "an-vagga/7/10", ed, first.route);
-              cover(index, "an-vagga/7/10", first.route);
+            if (!number || !first) continue;
+            for (let vagga = 1; vagga <= last; vagga++) {
+              if ((moved[vagga] ?? vagga) === number) put(index, `an-vagga/${nip}/${vagga}`, ed, first.route);
             }
           }
         }
@@ -947,6 +993,9 @@ function keyRank(key: string): number {
 
 /** Independent routes that this page covers. A collected phẩm covers every sutta inside it. */
 export function canonRoutesFor(cat: Catalog, route: string): string[] {
+  // An independent page is its own sidebar row. Name or vagga keys must not
+  // pull in other rows: reading position and the current row follow this.
+  if (route.startsWith("new/")) return [route];
   const index = buildIndex(cat);
   const rows = index.alignedRows.get(route);
   if (rows) return rows;
@@ -969,7 +1018,6 @@ export function canonRoutesFor(cat: Catalog, route: string): string[] {
     }
     if (out.length) break;
   }
-  if (!out.length && route.startsWith("new/")) out.push(route);
   return out;
 }
 
