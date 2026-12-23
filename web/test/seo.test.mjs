@@ -216,3 +216,19 @@ test("Pali, AI and collected editions of one text are separate pages with distin
   assert.match(page("new/kn/dhammapada/5"), /<strong>Bản dịch AI\./);
   assert.match(page("new/kn/dhammapada/5"), /<link rel="canonical" href="https:\/\/phat\.gnas\.dev\/new\/kn\/dhammapada\/5"/);
 });
+
+test("every page carries the icons and a social preview, and the files exist", () => {
+  for (const route of ["", ...SAMPLES, "vn/dn"]) {
+    const html = page(route);
+    for (const href of ["/favicon.svg", "/favicon.ico", "/apple-touch-icon.png", "/site.webmanifest"]) {
+      assert.ok(html.includes(`href="${href}"`), `${route || "home"} links ${href}`);
+    }
+    assert.ok(html.includes(`<meta property="og:image" content="${SITE}/og-image.png" />`), `${route || "home"} og:image`);
+  }
+  assert.ok(readFileSync(join(dist, "404.html"), "utf8").includes('href="/favicon.svg"'), "404 has the icon");
+  const manifest = JSON.parse(readFileSync(join(dist, "site.webmanifest"), "utf8"));
+  assert.deepEqual(manifest.icons.map((icon) => icon.purpose ?? "any"), ["any", "any", "maskable"]);
+  for (const file of ["favicon.svg", "favicon.ico", "apple-touch-icon.png", "og-image.png", ...manifest.icons.map((icon) => icon.src)]) {
+    assert.ok(existsSync(join(dist, file)), `dist has ${file}`);
+  }
+});

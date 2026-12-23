@@ -9,6 +9,8 @@ task uat:prod            # https://phat.gnas.dev
 cd web && node uat/run.mjs --target prod --record --only UAT-02,UAT-08
 ```
 
+Nếu Chrome trên máy không khởi chạy được, đặt `CHROME_PATH` trỏ tới một bản Chromium khác (e2e cũng đọc biến này).
+
 Tùy chọn: `--target local|prod|<url>`, `--record` (video + trace), `--headed`, `--only <id,…>`, `--out <thư mục>`.
 Mã thoát: `0` đạt, `1` có bước FAIL, `2` sai tham số, `4` chưa build.
 

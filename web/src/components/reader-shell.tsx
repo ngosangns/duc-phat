@@ -4,6 +4,7 @@ import X from "lucide-solid/icons/x";
 import { createEffect, createMemo, type JSX } from "solid-js";
 import { useApp } from "../app-state";
 import { createMediaQuery, NARROW } from "../media";
+import { Logo } from "./logo";
 
 /**
  * Sidebar + reading column. Layout is daisyUI's `drawer`; below `lg` the open
@@ -58,7 +59,10 @@ export function ReaderShell(props: { sidebar: JSX.Element; children: JSX.Element
           id="reader-toc"
         >
           <div class="flex items-center justify-between gap-2 px-4 pb-1 pt-4 max-lg:pt-1">
-            <p class="rtoc-kicker text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-base-content/70">Mục lục</p>
+            <p class="rtoc-kicker flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-base-content/70">
+              <Logo class="size-4" />
+              Mục lục
+            </p>
             <button
               {...api().getCloseTriggerProps()}
               class="toc-close btn btn-circle btn-ghost -mr-2 size-11 lg:hidden"

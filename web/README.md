@@ -31,6 +31,10 @@ Mỗi URL trong sitemap có `<lastmod>` thật: `web/lastmod.json` (commit cùng
 
 Cũng sinh `robots.txt`, `sitemap.xml` (tự tách index khi quá 45.000 URL), `404.html` (Pages trả mã 404 khi không có rewrite `/*`) và `_worker.js` chỉ chạy cho `/note/*` (đường dẫn hợp lệ trả 200 kèm `noindex`, còn lại 404). `/vn`, `/pali`, `/new`, `/note` chuyển 301 về `/` trong `public/_redirects`. Khi dev (`npm run dev`) client vẫn đọc `public/data/texts`.
 
+## Logo và biểu tượng
+
+Dấu hiệu là bánh xe Pháp `dharmachakra` (tám nan, Bát Chánh Đạo) của [Font Awesome Free](https://fontawesome.com) 7.3.1, © Fonticons, Inc., giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([chi tiết](https://fontawesome.com/license/free)). Đường nét giữ nguyên; màu và nền theo theme của app. Nguồn path ở `src/logo.ts`; `node scripts/gen-icons.mjs` sinh lại `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192/512/maskable-512.png`, `og-image.png` và `site.webmanifest` trong `public/` (cần Chrome, hoặc đặt `CHROME_PATH`). Các file sinh ra được commit.
+
 ## Cấu trúc
 
 - `scripts/build-web.py` — Typst HTML export, cắt theo heading, ghi `public/data/`

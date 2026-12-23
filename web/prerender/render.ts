@@ -1,5 +1,6 @@
 import { crumbParts, countLeaves, displayTitle, findByRoute, findCollection, findVolume } from "../src/catalog";
 import { parallelEdition, type Edition } from "../src/editions";
+import { LOGO_PATH, LOGO_VIEWBOX } from "../src/logo";
 import { SUTTA_CLOSE, SUTTA_OPEN } from "../src/paths";
 import { readingFrame } from "../src/reading";
 import { EDITION_LABEL, resolve, viewTitle, type ReaderView, type VolumeView } from "../src/resolve";
@@ -93,7 +94,11 @@ function headTags(head: Head): string {
     `<meta property="og:title" content="${esc(head.title)}" />`,
     `<meta property="og:description" content="${esc(head.description)}" />`,
     `<meta property="og:url" content="${esc(head.canonical)}" />`,
-    `<meta name="twitter:card" content="summary" />`,
+    `<meta property="og:image" content="${SITE}/og-image.png" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta property="og:image:alt" content="Bánh xe Pháp và tên Thư viện Kinh điển Nam Tông" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
   ];
   if (head.robots) lines.push(`<meta name="robots" content="${head.robots}" />`);
   for (const [lang, href] of head.alternates ?? []) {
@@ -164,7 +169,7 @@ function tree(node: CatNode, root = false): string {
 }
 
 function chrome(): string {
-  return `<header class="navbar sticky top-0 z-30 border-b border-base-300 bg-base-100/90 px-4 backdrop-blur-md"><a class="font-serif text-[1.05rem]" href="/">Thư viện Kinh điển</a></header>`;
+  return `<header class="navbar sticky top-0 z-30 border-b border-base-300 bg-base-100/90 px-4 backdrop-blur-md"><a class="flex min-h-11 items-center gap-2 font-serif text-[1.05rem]" href="/"><svg class="size-7 shrink-0 fill-current text-primary" viewBox="${LOGO_VIEWBOX}" aria-hidden="true"><path d="${LOGO_PATH}"/></svg>Thư viện Kinh điển</a></header>`;
 }
 
 function readerBody(cat: Catalog, view: ReaderView, fragment: string): string {
@@ -226,6 +231,7 @@ function homeBody(cat: Catalog): string {
 
 /** Pages serves this without the app script, so it only needs the built stylesheet. */
 function notFoundHtml(shell: string): string {
+  const icons = (shell.match(/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*>/g) ?? []).join("\n    ");
   const styles = (shell.match(/<link rel="stylesheet"[^>]*>/g) ?? []).join("\n    ");
   return `<!DOCTYPE html>
 <html lang="vi">
@@ -234,6 +240,7 @@ function notFoundHtml(shell: string): string {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>Không tìm thấy — Thư viện Kinh điển</title>
+    ${icons}
     ${styles}
   </head>
   <body>

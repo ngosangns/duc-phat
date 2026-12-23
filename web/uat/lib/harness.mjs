@@ -173,7 +173,7 @@ async function runStory(browser, base, story, viewportName, outDir, options) {
 
 export async function runUat({ base, stories, outDir, record, headed, meta }) {
   for (const dir of ["videos", "traces", "screenshots"]) mkdirSync(join(outDir, dir), { recursive: true });
-  const browser = await chromium.launch({ channel: "chrome", headless: !headed });
+  const browser = await chromium.launch({ ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: "chrome" }), headless: !headed });
   const results = [];
   const started = new Date();
   try {

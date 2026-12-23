@@ -4,6 +4,7 @@ import List from "lucide-solid/icons/list";
 import { useApp } from "../app-state";
 import { AppLink } from "./link";
 import { Appearance } from "./appearance";
+import { Logo } from "./logo";
 
 export function TopBar(props: {
   brand: string;
@@ -32,15 +33,19 @@ export function TopBar(props: {
       ref={bar}
     >
       <AppLink
-        class="brand flex min-h-11 min-w-0 flex-1 flex-col justify-center font-serif text-[0.92rem] leading-tight min-[430px]:text-base tracking-[0.02em] md:text-[1.05rem]"
+        class="brand flex min-h-11 min-w-0 flex-1 items-center gap-2 min-[430px]:gap-2.5 font-serif text-[0.92rem] leading-tight min-[430px]:text-base tracking-[0.02em] md:text-[1.05rem]"
+        classList={{ "max-[429px]:gap-1.5 max-[429px]:text-[0.8rem] max-[429px]:tracking-normal": props.reader }}
         href="/"
       >
-        <span class="truncate">{props.brand}</span>
-        <Show when={props.sub}>
-          <small class="block truncate font-sans text-[0.72rem] font-normal uppercase tracking-[0.08em] text-base-content/70">
-            {props.sub}
-          </small>
-        </Show>
+        <Logo class={props.reader ? "size-6 min-[430px]:size-7 md:size-8" : "size-7 md:size-8"} />
+        <span class="min-w-0">
+          <span class="block truncate">{props.brand}</span>
+          <Show when={props.sub}>
+            <small class="block truncate font-sans text-[0.72rem] font-normal uppercase tracking-[0.08em] text-base-content/70">
+              {props.sub}
+            </small>
+          </Show>
+        </span>
       </AppLink>
       <div class="flex shrink-0 items-center gap-1">
         <Show when={props.reader}>
