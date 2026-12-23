@@ -6,6 +6,7 @@ import { parallelEdition, type Edition } from "../editions";
 import { createMediaQuery, NARROW } from "../media";
 import { arm } from "../nav";
 import { pathOf } from "../paths";
+import { NOT_IN_EDITION } from "./toc";
 import { setPinned } from "../pin";
 import { asEdition, type ReaderView } from "../resolve";
 import type { CatNode } from "../types";
@@ -54,6 +55,9 @@ export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
     // even when several rows share one page of this edition.
     const row = props.here;
     const byRow = row ? (id === "new" ? row.route : parallelEdition(app.catalog, row, view.vol.id, id)) : null;
+    // A saṃyutta page holds many suttas: if the chosen one is missing, another
+    // one from the same page must not stand in for it.
+    if (row && (view.vol.id === "sn" || view.vol.id === "vinaya")) return byRow;
     return byRow ?? parallelEdition(app.catalog, view.node, view.vol.id, id);
   };
 
@@ -107,8 +111,12 @@ export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
                   aria-selected="false"
                   aria-disabled="true"
                   tabindex={-1}
+                  title={NOT_IN_EDITION}
                 >
-                  {label}
+                  <span class="flex flex-col">
+                    {label}
+                    <small class="text-[0.65rem] leading-tight">{NOT_IN_EDITION}</small>
+                  </span>
                 </span>
               }
             >

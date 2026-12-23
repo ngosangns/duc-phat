@@ -54,6 +54,8 @@ function TocMarks(props: { href: string | null }) {
   );
 }
 
+export const NOT_IN_EDITION = "Không có trong bản này";
+
 function TocLeaf(props: { node: CatNode; href: string | null; query: string; force: boolean }) {
   const show = () => props.force || visible(props.node, props.query);
   const num = () => tocNum(props.node.id);
@@ -80,8 +82,9 @@ function TocLeaf(props: { node: CatNode; href: string | null; query: string; for
       <Show
         when={props.href}
         fallback={
-          <span class="is-missing grid min-h-11 grid-cols-[2.25rem_minmax(0,1fr)_1.25rem] items-start gap-x-2 px-3 py-3 opacity-40">
+          <span class="is-missing grid min-h-11 grid-cols-[2.25rem_minmax(0,1fr)_1.25rem] items-start gap-x-2 px-3 py-3 opacity-40" title={NOT_IN_EDITION} aria-disabled="true">
             {body()}
+            <span class="sr-only"> ({NOT_IN_EDITION})</span>
           </span>
         }
       >
@@ -278,7 +281,7 @@ function ReaderLeaf(props: { node: CatNode; href: string | null; current: () => 
     <li>
       <Show
         when={props.href}
-        fallback={<span class="rtoc-link is-missing grid min-h-11 grid-cols-[1.5rem_minmax(0,1fr)] items-center gap-1.5 px-2 py-2 opacity-40">{inner()}</span>}
+        fallback={<span class="rtoc-link is-missing grid min-h-11 grid-cols-[1.5rem_minmax(0,1fr)] items-center gap-1.5 px-2 py-2 opacity-40" title={NOT_IN_EDITION} aria-disabled="true">{inner()}<span class="sr-only"> ({NOT_IN_EDITION})</span></span>}
       >
         {(href) => (
           <a

@@ -1,5 +1,6 @@
 import type { Catalog, CatNode } from "./types";
 import { leaves } from "./catalog";
+import VN_SN_PAGES from "./vn-sn.json";
 
 export type Edition = "new" | "vn" | "pali";
 
@@ -55,31 +56,31 @@ const VIN: Record<string, string> = {
 const P_SN = "pali/sn/";
 const V_SN = "vn/sn/";
 const SN_FIXED: Record<string, Partial<Record<Edition, string | null>>> = {
-  "23.23-33": { pali: P_SN + "khandhavagga/3-ayacanavaggo", vn: V_SN + "23/i-ve-mara-tap-quyen-6-ai-2-40c-s-iii-198" },
-  "23.34": { pali: P_SN + "khandhavagga/3-ayacanavaggo", vn: V_SN + "23/ii-oan-diet-tanh-s-iii-199-1-2" },
-  "23.35-45": { pali: P_SN + "khandhavagga/4-upanisinnavaggo", vn: null },
-  "23.46": { pali: P_SN + "khandhavagga/4-upanisinnavaggo", vn: null },
-  "24.8": { pali: P_SN + "khandhavagga/1-sotapattivaggo/8", vn: null },
-  "24.9": { pali: P_SN + "khandhavagga/1-sotapattivaggo/9", vn: V_SN + "24/ix" },
-  "24.10": { pali: P_SN + "khandhavagga/1-sotapattivaggo/10", vn: V_SN + "24/x" },
-  "24.17": { pali: P_SN + "khandhavagga/1-sotapattivaggo/17", vn: V_SN + "24/xvii" },
-  "24.18": { pali: P_SN + "khandhavagga/1-sotapattivaggo/18", vn: V_SN + "24/xviii" },
-  "24.19": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/1", vn: V_SN + "24/i-gio-nhung-kinh-i-ii-trong-pham-nay-la-" },
-  "24.36": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/18", vn: null },
-  "24.37": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/19", vn: V_SN + "24/i-tu-nga-co-sac-nhung-kinh-nay-giong-nhu" },
-  "24.38": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/20", vn: V_SN + "24/i-tu-nga-co-sac-nhung-kinh-nay-giong-nhu" },
-  "24.39": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/21", vn: V_SN + "24/i-tu-nga-co-sac-nhung-kinh-nay-giong-nhu" },
-  "24.40": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/22", vn: null },
-  "24.41": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/23", vn: V_SN + "24/v-thuan-lac" },
-  "24.42": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/24", vn: null },
-  "24.43": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/25", vn: null },
-  "24.44": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/26", vn: null },
-  "24.45": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo", vn: null },
-  "24.70": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo", vn: null },
-  "24.71": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo/1", vn: null },
-  "24.96": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo/1", vn: null },
-  "39.1-15": { pali: P_SN + "salayatanavagga/3-balavaggo/1-samandakasuttam", vn: V_SN + "39" },
-  "39.16": { pali: P_SN + "salayatanavagga/3-balavaggo/2-dukkarasuttam", vn: null },
+  "23.23-33": { pali: P_SN + "khandhavagga/3-ayacanavaggo" },
+  "23.34": { pali: P_SN + "khandhavagga/3-ayacanavaggo" },
+  "23.35-45": { pali: P_SN + "khandhavagga/4-upanisinnavaggo" },
+  "23.46": { pali: P_SN + "khandhavagga/4-upanisinnavaggo" },
+  "24.8": { pali: P_SN + "khandhavagga/1-sotapattivaggo/8" },
+  "24.9": { pali: P_SN + "khandhavagga/1-sotapattivaggo/9" },
+  "24.10": { pali: P_SN + "khandhavagga/1-sotapattivaggo/10" },
+  "24.17": { pali: P_SN + "khandhavagga/1-sotapattivaggo/17" },
+  "24.18": { pali: P_SN + "khandhavagga/1-sotapattivaggo/18" },
+  "24.19": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/1" },
+  "24.36": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/18" },
+  "24.37": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/19" },
+  "24.38": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/20" },
+  "24.39": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/21" },
+  "24.40": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/22" },
+  "24.41": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/23" },
+  "24.42": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/24" },
+  "24.43": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/25" },
+  "24.44": { pali: P_SN + "khandhavagga/2-dutiyagamanavaggo/26" },
+  "24.45": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo" },
+  "24.70": { pali: P_SN + "khandhavagga/3-tatiyagamanavaggo" },
+  "24.71": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo/1" },
+  "24.96": { pali: P_SN + "khandhavagga/4-catutthagamanavaggo/1" },
+  "39.1-15": { pali: P_SN + "salayatanavagga/3-balavaggo/1-samandakasuttam" },
+  "39.16": { pali: P_SN + "salayatanavagga/3-balavaggo/2-dukkarasuttam" },
   "45.56": { pali: P_SN + "mahavagga/6/7" },
   "45.57-61": { pali: P_SN + "mahavagga/6/7" },
   "45.62": { pali: P_SN + "mahavagga/6/7" },
@@ -113,8 +114,8 @@ const SN_FIXED: Record<string, Partial<Record<Edition, string | null>>> = {
   "45.180": { pali: P_SN + "mahavagga/8-oghavaggo/10" },
   "46.35": { pali: P_SN + "mahavagga/4-nivaranavaggo/5" },
   "46.38": { pali: P_SN + "mahavagga/4-nivaranavaggo/8" },
-  "46.121-129": { pali: P_SN + "mahavagga/13", vn: V_SN + "46/xiii" },
-  "46.130": { pali: P_SN + "mahavagga/13", vn: V_SN + "46/xiii" },
+  "46.121-129": { pali: P_SN + "mahavagga/13" },
+  "46.130": { pali: P_SN + "mahavagga/13" },
   "47.49": { pali: P_SN + "mahavagga/5-amatavaggo/8" },
   "47.50": { pali: P_SN + "mahavagga/5-amatavaggo/10" },
   "35.43-51": { pali: P_SN + "salayatanavagga/5" },
@@ -188,95 +189,62 @@ const VIN_PALI: Record<string, string> = Object.fromEntries([
   ["mahavagga/6", "mahavagga/133/73"],
 ]);
 
-/** Verified VN page ranges for SN chapters whose leaves are chapter pages, not suttas. */
-const VN_SN_RANGES: Record<number, [number, number, string][]> = {
-  24: [
-    [1, 1, "24/i-gio-tap-7-ai-2-45a-s-iii-202-1-2"],
-    [2, 2, "24/ii"],
-    [3, 3, "24/iii"],
-    [4, 4, "24/iv"],
-    [5, 5, "24/v"],
-    [6, 6, "24/vi"],
-    [7, 7, "24/vii"],
-    [9, 9, "24/ix"],
-    [10, 10, "24/x"],
-    [17, 17, "24/xvii"],
-    [18, 18, "24/xviii"],
-  ],
-  35: [[43, 52, "phan-mot-nam-muoi-kinh-thu-nhat/v"]],
-  45: [
-    [1, 10, "45/mo-dau"],
-    [11, 20, "45/ii"],
-    [21, 30, "45/iii"],
-    [31, 62, "45/iv"],
-    [63, 69, "45/i"],
-    [70, 76, "45/ii-nhiep-phuc-tham"],
-    [77, 83, "45/i-lien-he-en-vien-ly"],
-    [84, 90, "45/7"],
-    [91, 102, "45/8"],
-    [103, 114, "45/ii-nhiep-phuc-tham-103-108-i-vi-huong-on"],
-    [115, 126, "45/iii-nhap-vao-bat-tu-amatogadha-115-120-i"],
-    [127, 138, "45/iv-thien-ve-niet-ban-127-132-i-vi-huong-"],
-    [139, 139, "45/iv-thien-ve-niet-ban-127-132-i-vi-huong-"],
-    [140, 148, "45/iv-niet-ban-1-2-3"],
-    [149, 160, "45/vi"],
-    [161, 161, "45/i-thang-tri"],
-    [162, 180, "45/iv-oan-tan-pahana-26-33"],
-  ],
-  46: [
-    [1, 10, "46/i"],
-    [11, 20, "46/ii"],
-    [21, 30, "46/iii"],
-    [31, 40, "46/iv"],
-    [41, 50, "46/v"],
-    [51, 56, "46/vi"],
-    [57, 66, "46/vii"],
-    [67, 76, "46/viii"],
-    [77, 88, "46/ix"],
-    [89, 98, "46/x"],
-    [99, 110, "46/xi"],
-    [111, 120, "46/xii"],
-    [121, 130, "46/xiii"],
-    [131, 142, "46/xv"],
-    [143, 154, "46/xvi"],
-    [155, 164, "46/xvii"],
-    [165, 174, "46/xviii"],
-  ],
-  47: [
-    [1, 10, "47/i"],
-    [11, 20, "47/ii"],
-    [21, 30, "47/iii"],
-    [31, 40, "47/iv"],
-    [41, 50, "47/v"],
-    [51, 62, "47/vi"],
-    [63, 72, "47/vii"],
-    [73, 84, "47/viii"],
-    [85, 94, "47/ix"],
-    [95, 104, "47/x"],
-  ],
-  48: [
-    [1, 10, "48/i"],
-    [11, 20, "48/ii"],
-    [21, 30, "48/iii"],
-    [31, 40, "48/iv"],
-    [41, 50, "48/v"],
-    [51, 60, "48/vi"],
-    [61, 70, "48/vii"],
-    [71, 82, "48/viii"],
-    [83, 92, "48/ix"],
-    [93, 104, "48/x"],
-    [105, 114, "48/xi"],
-    [115, 124, "48/xii"],
-    [125, 136, "48/xiii"],
-    [169, 178, "48/xvii"],
-  ],
-  51: [
-    [1, 10, "51/i"],
-    [11, 32, "51/ii"],
-    [33, 44, "51/iv"],
-    [77, 86, "51/viii"],
-  ],
-};
+const V_VIN = "vn/vinaya/";
+const V_PJ = V_VIN + "tap-01-phan-tich-gioi-ty-khuu-i-parajika/";
+const V_PC = V_VIN + "tap-02-phan-tich-gioi-ty-khuu-ii-pacitti/mo-dau/";
+
+/**
+ * Collected page holding the heading of each monks' rule or rule group, keyed
+ * like VIN_PALI. Volumes 1 and 2 fold many rules into one page. The nuns' rules
+ * (volume 3) are not collected, so they have no entry.
+ */
+const VIN_VN: Record<string, string> = Object.fromEntries([
+  ["parajika/1", V_PJ + "mo-dau/1"],
+  ...span(2, 4).map((n) => [`parajika/2/pj-${n}`, V_PJ + "mo-dau/1"]),
+  ["parajika/2/pj-5", V_PJ + "mo-dau/2"],
+  ...span(6, 7).map((n) => [`parajika/3/pj-${n}`, V_PJ + "mo-dau/2"]),
+  ...span(8, 10).map((n) => [`parajika/3/pj-${n}`, V_PJ + "mo-dau/3"]),
+  ...span(11, 18).map((n) => [`parajika/3/pj-${n}`, V_PJ + "phan-muoi-nhan-to/1"]),
+  ["parajika/4", V_PJ + "phan-muoi-nhan-to/1"],
+  ["parajika/5/1", V_PJ + "phan-muoi-nhan-to/1"],
+  ["parajika/5/2", V_PJ + "phan-muoi-nhan-to/2"],
+  ["parajika/5/3", V_PJ + "phan-muoi-nhan-to/2"],
+  ...span(1, 3).map((n) => [`pacittiya/1/${n}`, V_PC + "1"]),
+  ...span(4, 8).map((n) => [`pacittiya/1/${n}`, V_PC + "2"]),
+  ["pacittiya/1/9", V_PC + "3"],
+  ["pacittiya/2", V_PC + "3"],
+  ...span(1, 7).map((n) => [`pacittiya/3/${n}`, V_PC + "3"]),
+]);
+
+/**
+ * Collected Tương Ưng page of every independent SN sutta, keyed like SN_FIXED
+ * and matched by number and heading (the collected source folds many suttas
+ * into one page, so a page's position says nothing). A null value means the
+ * collected edition does not hold that sutta.
+ */
+const VN_SN: Record<string, string | null> = VN_SN_PAGES;
+
+/**
+ * Pages that only continue the sutta whose heading closes the previous page.
+ * They have no row of their own, so reading one keeps that sutta current.
+ */
+const VN_SN_CONTINUED: Record<string, string> = Object.fromEntries(
+  [
+    ["46/vi", ["46/i-mon-an-cua-cac-trien-cai-1-2", "46/ii-mon-an-cho-cac-giac-chi", "46/iii-khong-phai-mon-an-cho-cac-trien-cai", "46/iv-khong-phai-la-mon-an-cho-cac-giac-chi"]],
+    ["46/i-nam-tro-thanh-muoi", ["46/ii-bay-tro-thanh-muoi-bon"]],
+    ["46/i-phi-thoi", ["46/ii-phai-thoi", "46/iii-khong-phai-thoi"]],
+    ["46/i-qua-lon-loi-ich-lon", ["46/vii", "46/ii-tri-va-bat-hoan-annasativa", "46/iii-nghia-loi-lon", "46/iv-an-on-lon-khoi-kho-ach", "46/v-hung-khoi-lon-samvega-s-v-130-nhu-tren"]],
+    ["46/viii", ["46/i-qua-lon-loi-ich-lon-s-v-133", "46/ii-tri-va-bat-hoan", "46/iii-iv-v-vi-nghia-loi-lon-an-on-lon-khoi"]],
+    ["12/viii-sa-mon-ba-la-mon-pham-thu-tam", ["12/xi-s-ii-130"]],
+    ["12/i-ao-su-s-ii-130", ["12/ii-hoc-tap-tap-15-4-tu-tap-ai-2-101b-s-i", "12/iii-tu-tap-yoga-tap-15-5-tam-ma-de-ai-2-", "12/iv-duc-s-ii-132", "12/v-no-luc-s-ii-132", "12/vi-bat-thoi-chuyen-s-ii-132", "12/vii-nhiet-tam-s-ii-132", "12/viii-tinh-tan-s-ii-132", "12/ix-kien-tri-s-ii-132", "12/x-chanh-niem-s-ii-132", "12/xi-chanh-tri-s-ii-132", "12/xii"]],
+    ["18/i", ["18/ii-sac-s-ii-250", "18/iii-thuc-s-ii-251-3-20", "18/iv-xuc-s-ii-251-3-20", "18/v-tho-s-ii-251-3-20", "18/vi-tuong-s-ii-251-3-20", "18/vii-tu-s-ii-251-3-20", "18/viii-ai-s-ii-251-3-20", "18/ix-gioi-s-ii-251-3-20", "18/x-uan-s-ii-252-3-17"]],
+    ["phan-hai-pham-hai/i-chi-s-iv-362", ["iii", "iv", "v", "vi", "vii", "viii", "ix", "x-xii-bon-niem-xu-2-4-1-2", "xiii", "xiv-xvi-bon-chanh-can-2-4", "xvii", "xxi"].map((id) => `phan-hai-pham-hai/${id}`)],
+    ["46/xv", ["46/xv-pham-khong-phong-dat-nhiep-phuc-tham-"]],
+    ["46/xvi", ["46/xvi-pham-can-dung-suc-manh-nhiep-phuc-th"]],
+    ["46/xvii", ["46/xvii-pham-tam-cau-nhiep-phuc-tham-155-16"]],
+    ["46/xviii", ["46/xviii-pham-boc-luu-165-174-i-ix-s-v-139"]],
+  ].flatMap(([owner, pages]) => (pages as string[]).map((page) => [V_SN + page, V_SN + (owner as string)])),
+);
 
 function snSpan(node: CatNode): [number, number, number] | null {
   const m = node.title.match(/^(?:Kinh|Nhóm kinh)\s+(\d+)\.(\d+)(?:\s*[–-]\s*(\d+))?/);
@@ -299,24 +267,6 @@ function snFixedKey(node: CatNode): string | null {
   }
   return null;
 }
-
-/** vn SN "Phần ..." groups that stand in for saṃyuttas not numbered in the source. */
-const VN_SN_PHAN: Record<string, number> = {
-  "phan-mot-noi-gioi-nam-kinh": 14,
-  "phan-hai-ngoai-gioi-nam-kinh": 14,
-  "phan-mot-nam-muoi-kinh-thu-nhat": 35,
-  "phan-hai-nam-muoi-kinh-thu-hai": 35,
-  "phan-ba-nam-muoi-kinh-thu-ba": 35,
-  "phan-bon-nam-muoi-kinh-thu-tu": 35,
-  "phan-mot-pham-co-ke": 36,
-  "phan-hai-pham-song-mot-minh": 36,
-  "phan-ba-pham-mot-tram-le-tam-phap-mon": 36,
-  "phan-mot-pham-trung-luoc": 37,
-  "phan-hai-pham-trung-luoc-anuruddha-ii-ph": 37,
-  "phan-ba-pham-cac-suc-manh": 37,
-  "phan-mot-pham-mot": 43,
-  "phan-hai-pham-hai": 43,
-};
 
 /** vn KN "Chương ..." titles count in Vietnamese words, not digits. */
 const VN_NUM: Record<string, number> = {
@@ -517,6 +467,76 @@ function alignPali(cat: Catalog, index: Index): void {
   }
 }
 
+/** Collected page of an independent SN row, or null when the edition lacks it. */
+function vnSnPage(node: CatNode): string | null {
+  const key = snFixedKey(node);
+  if (!key) return null;
+  if (Object.prototype.hasOwnProperty.call(VN_SN, key)) return VN_SN[key] && V_SN + VN_SN[key];
+  return SN_FIXED[key]?.vn ?? null;
+}
+
+/** Both directions between the independent rows and the collected SN pages. */
+function linkVnVinaya(cat: Catalog, index: Index): void {
+  const outline = canonVolume(cat, "vinaya");
+  if (!outline) return;
+  for (const row of leaves(outline)) {
+    const key = row.route.slice("new/vinaya/".length).replace(/(\/pj-\d+)-[^/]*$/, "$1");
+    const page = VIN_VN[key];
+    if (!page) continue;
+    const here = index.aligned.get(row.route) ?? {};
+    index.aligned.set(row.route, { ...here, vn: page });
+    index.alignedRows.set(page, [...(index.alignedRows.get(page) ?? []), row.route]);
+    const back = index.aligned.get(page) ?? { new: row.route };
+    index.aligned.set(page, back);
+    if (!here.pali) continue;
+    back.pali ??= here.pali;
+    const pali = index.aligned.get(here.pali) ?? { new: row.route };
+    pali.vn ??= page;
+    index.aligned.set(here.pali, pali);
+  }
+}
+
+function linkVnSn(cat: Catalog, index: Index): void {
+  const outline = canonVolume(cat, "sn");
+  if (!outline) return;
+  const linked: { row: string; page: string; fixed: string | null | undefined }[] = [];
+  for (const row of leaves(outline)) {
+    const page = vnSnPage(row);
+    if (!page) continue;
+    const key = snFixedKey(row);
+    linked.push({ row: row.route, page, fixed: key ? SN_FIXED[key]?.pali : undefined });
+    index.alignedRows.set(page, [...(index.alignedRows.get(page) ?? []), row.route]);
+  }
+  const join = (row: string, page: string, pali: string | null | undefined) => {
+    const here = index.aligned.get(page) ?? { new: row };
+    index.aligned.set(page, here);
+    if (!pali) return;
+    here.pali ??= pali;
+    const back = index.aligned.get(pali) ?? { new: row };
+    back.vn ??= page;
+    index.aligned.set(pali, back);
+  };
+  // A Pali page's own rows claim it before rows that only borrow it.
+  for (const { row, page, fixed } of linked) {
+    join(row, page, fixed === undefined ? index.aligned.get(row)?.pali : null);
+  }
+  for (const { row, page, fixed } of linked) join(row, page, fixed);
+  const inherit = (page: string, owner: string) => {
+    const rows = index.alignedRows.get(owner);
+    if (!rows) return;
+    const last = rows[rows.length - 1];
+    index.alignedRows.set(page, [last]);
+    index.aligned.set(page, { new: last, pali: index.aligned.get(owner)?.pali });
+  };
+  for (const [page, owner] of Object.entries(VN_SN_CONTINUED)) inherit(page, owner);
+  // SN 49, 50 and 53 are one chapter list each; every page inside belongs to it.
+  const vn = cat.collections.find((col) => col.id === "vn")?.volumes.find((item) => item.id === "sn");
+  for (const leaf of vn ? leaves(vn) : []) {
+    const owner = leaf.route.match(/^vn\/sn\/(49|50|53)(?=\/)/)?.[0];
+    if (owner) inherit(leaf.route, owner);
+  }
+}
+
 export function buildBridges(cat: Catalog): Bridge {
   return buildIndex(cat).bridge;
 }
@@ -539,35 +559,6 @@ export function buildIndex(cat: Catalog): Index {
     for (const vol of col.volumes) {
       const nik = vol.id;
       const ls = leaves(vol).filter((n) => !isFrontMatter(n));
-      if (ed === "vn" && nik === "sn") {
-        const pos: Record<number, number> = {};
-        const phanOrd: Record<number, number> = {};
-        for (const ch of vol.children ?? []) {
-          let sam = /^\d+$/.test(ch.id) ? Number(ch.id) : VN_SN_PHAN[ch.id];
-          if (!sam) continue;
-          if (VN_SN_PHAN[ch.id] != null) phanOrd[sam] = (phanOrd[sam] ?? 0) + 1;
-          for (const n of leaves(ch)) {
-            if (isFrontMatter(n)) continue;
-            put(index, `sn-sam/${sam}`, ed, n.route);
-            if (sam === 14) {
-              pos[sam] = (pos[sam] ?? 0) + 1;
-              put(index, `sn/${sam}.${pos[sam]}`, ed, n.route);
-            } else if (sam === 35) {
-              pos[sam] = (pos[sam] ?? 0) + 1;
-              put(index, `sn-pham/${sam}/${pos[sam]}`, ed, n.route);
-            } else if (VN_SN_PHAN[ch.id] != null) {
-              // "Phần" groups of SN 36/37/43 hold sub-chapters; the group
-              // itself corresponds to one canon vagga.
-              put(index, `sn-pham/${sam}/${phanOrd[sam]}`, ed, n.route);
-            }
-          }
-          if (/^\d+$/.test(ch.id)) {
-            leaves(ch).forEach((n, i) => {
-              if (!isFrontMatter(n)) put(index, `sn/${sam}.${i + 1}`, ed, n.route);
-            });
-          }
-        }
-      }
       if (nik === "sn" && ed === "new") {
         // Canon saṃyutta → vagga position so collected editions that keep
         // chapter-level pages (vn "Phần ..." groups) still resolve.
@@ -657,7 +648,7 @@ export function buildIndex(cat: Catalog): Index {
       if (nik === "vinaya") {
         if (ed === "vn") {
           // Collected volumes: tap-NN-...-<book>; "N. CHƯƠNG ..." leaves map
-          // to khandhaka ordinals, everything else lands on the book's first page.
+          // to khandhaka ordinals. The rule volumes are linked by VIN_VN.
           for (const ch of vol.children ?? []) {
             const fam = Object.entries(VIN).find(([token]) => ch.id.includes(token))?.[1];
             if (!fam) continue;
@@ -666,7 +657,6 @@ export function buildIndex(cat: Catalog): Index {
               const rm = n.title.match(/^([ivxlcdm]+)[.\s]/i);
               const roman = rm ? ROMAN[rm[1].toLowerCase()] : undefined;
               if (roman) put(index, `vin-kh/${fam}/${roman}`, ed, n.route);
-              put(index, `vin-kh/${fam}/0`, ed, n.route);
             }
           }
         } else {
@@ -705,13 +695,16 @@ export function buildIndex(cat: Catalog): Index {
         for (const ch of vol.children ?? []) {
           const nip = VN_AN[ch.id];
           if (!nip) continue;
-          (ch.children ?? []).forEach((ph, i) => {
+          // Number each phẩm by the roman numeral in its title, never by position:
+          // AN5 has stray folders ("II (92) ...") between its phẩm.
+          let pham = 0;
+          for (const ph of ch.children ?? []) {
             const first = leaves(ph)[0];
-            if (!first) return;
-            put(index, `an-vagga/${nip}/${i + 1}`, ed, first.route);
-            const roman = ROMAN[ph.id.toLowerCase()];
-            if (roman) put(index, `an-vagga/${nip}/${roman}`, ed, first.route);
-          });
+            if (!first) continue;
+            const roman = ph.title.match(/^([IVXL]+)\s*\./)?.[1];
+            if (roman) pham = ROMAN[roman.toLowerCase()] ?? pham;
+            if (pham) put(index, `an-vagga/${nip}/${pham}`, ed, first.route);
+          }
           // vn AN7 merges the Āhuneyya peyyāla (canon vagga 10) into vagga IX
           // "Các Kinh Không Nhiếp" — expose that page under vagga 10 too.
           if (nip === 7 && ch.children?.[8]) {
@@ -731,8 +724,9 @@ export function buildIndex(cat: Catalog): Index {
         } else if (nik === "mn") {
           if (num) put(index, `mn/${num}`, ed, n.route);
         } else if (nik === "sn") {
-          // Collected titles cite Tạp A-hàm numbers ("Tạp 36.9"), not SN ones.
-          const m = ed === "vn" ? null : n.title.match(/(\d+)\.(\d+)/);
+          // Collected pages are linked by the VN_SN table, never by their titles.
+          if (ed === "vn") continue;
+          const m = n.title.match(/(\d+)\.(\d+)/);
           if (m) put(index, `sn/${Number(m[1])}.${Number(m[2])}`, ed, n.route);
           const names = parens(n.title);
           const bare = bareTitle(n.title);
@@ -832,6 +826,8 @@ export function buildIndex(cat: Catalog): Index {
     for (const [i, j] of pairs) put(index, `an/${nip}.${news[i].num}`, "pali", group[j].route);
   }
   alignPali(cat, index);
+  linkVnSn(cat, index);
+  linkVnVinaya(cat, index);
   cache.set(cat, index);
   return index;
 }
@@ -881,7 +877,8 @@ function lookupKeys(node: CatNode, nik: string): string[] {
       for (const p of parens(node.title).concat(bare && bare.length >= 3 ? [bare] : [])) {
         keys.push(`vin-name/${fam}/${p}`);
       }
-      keys.push(`vin-kh/${fam}/0`);
+      // A collected page without its own link must not open a book's first page.
+      if (!node.route.startsWith("vn/")) keys.push(`vin-kh/${fam}/0`);
     }
   }
   return keys;
@@ -896,18 +893,17 @@ export function parallelEdition(
 ): string | null {
   const index = buildIndex(cat);
   if (nikaya === "sn") {
+    // Never guess by position or name between SN and the collected edition: an
+    // unknown page has no parallel rather than a neighbouring sutta.
+    if (node.route.startsWith("vn/")) return index.aligned.get(node.route)?.[target] ?? null;
+    if (target === "vn") {
+      if (node.route.startsWith("new/")) return vnSnPage(node);
+      return index.aligned.get(node.route)?.vn ?? null;
+    }
     const key = snFixedKey(node);
     const fixed = key ? SN_FIXED[key] : undefined;
     if (fixed && Object.prototype.hasOwnProperty.call(fixed, target)) {
       return fixed[target] ?? null;
-    }
-    if (target === "vn") {
-      const span = snSpan(node);
-      const ranges = span ? VN_SN_RANGES[span[0]] : undefined;
-      if (span && ranges) {
-        const hit = ranges.find(([a, b]) => span[1] <= b && span[2] >= a);
-        return hit ? `${V_SN}${hit[2]}` : null;
-      }
     }
   }
   const paired = index.aligned.get(node.route)?.[target];
@@ -954,6 +950,8 @@ export function canonRoutesFor(cat: Catalog, route: string): string[] {
   const index = buildIndex(cat);
   const rows = index.alignedRows.get(route);
   if (rows) return rows;
+  // Unlinked collected pages (SN extras, the colophon of vinaya volume 1) have no row.
+  if (route.startsWith(V_SN) || route.startsWith(V_PJ)) return [];
   const keys = [...(index.keysOf.get(route) ?? [])].sort((a, b) => keyRank(a) - keyRank(b));
   const specific = keys.filter((key) => keyRank(key) === 0);
   const out: string[] = [];
