@@ -19,6 +19,7 @@ Người duy trì kho **không chịu trách nhiệm** nếu bản dịch sai, l
 | `scripts/` | Trích/gộp bản dịch, bảng tên, xuất dữ liệu web, kiểm tra và audit |
 | `web/` | Site đọc SolidJS/Vite, prerender SEO, kiểm thử và báo cáo audit |
 | `Taskfile.yml` | Các task build, dev, web và deploy |
+| `bots/`, `formal/` | Bot kiểm tra chạy tay; property test và mô hình TLA+ |
 | `wrangler.toml` | Cấu hình Cloudflare Pages cho project `gn-duc-phat` (tên project Cloudflare giữ nguyên sau khi repo đổi tên thành `ns-buddha`) |
 | `.agents/skills/` | Skill biên tập tiếng Việt và phiên âm Pāli cho agent |
 
@@ -113,7 +114,7 @@ Kết quả ghi ngoài repo ở `~/ns-buddha-uat/results/` (đổi bằng `UAT_R
 
 ## Bản dịch độc lập
 
-Quy ước văn phong, số đoạn, cách xử lý peyyāla và lỗi Typst nằm ở [`docs/independent-translation-guide.md`](docs/independent-translation-guide.md). Số đoạn `#super[N]` bám theo bản Pāli nguồn, đếm lại từ đầu trong từng kinh. Hướng dẫn riêng cho agent: [`docs/an-agent-instructions.md`](docs/an-agent-instructions.md), [`docs/kn-agent-instructions.md`](docs/kn-agent-instructions.md), [`docs/vinaya-agent-instructions.md`](docs/vinaya-agent-instructions.md); ghi chú bàn giao Trường Bộ: [`docs/handoff-dn-translation.md`](docs/handoff-dn-translation.md).
+Quy ước văn phong, số đoạn, cách xử lý peyyāla và lỗi Typst nằm ở [`docs/independent-translation-guide.md`](docs/independent-translation-guide.md). Số đoạn `#super[N]` bám theo bản Pāli nguồn, đếm lại từ đầu trong từng kinh. Hướng dẫn riêng cho agent: [`docs/an-agent-instructions.md`](docs/an-agent-instructions.md), [`docs/kn-agent-instructions.md`](docs/kn-agent-instructions.md), [`docs/vinaya-agent-instructions.md`](docs/vinaya-agent-instructions.md).
 
 Pipeline dùng `.parts` trong thư mục đích và gói nguồn `.build/` (gitignored):
 
