@@ -663,9 +663,9 @@ test("reading shortcuts keep working after the display popover closes", async ()
     await page.getByRole("button", { name: "Đêm" }).click();
     await page.keyboard.press("Escape");
     await page.waitForFunction(() => document.activeElement?.classList.contains("appearance-toggle"));
-    assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), "night");
+    assert.equal(await page.evaluate(() => document.documentElement.dataset.paper), "night");
     await page.keyboard.press("1");
-    await page.waitForFunction(() => document.documentElement.dataset.theme === "paper");
+    await page.waitForFunction(() => document.documentElement.dataset.paper === "paper");
     await page.keyboard.press("b");
     await page.waitForFunction(() => document.querySelector(".mark-toggle").getAttribute("aria-pressed") === "true");
   } finally {

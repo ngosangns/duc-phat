@@ -6,6 +6,8 @@ import { AppLink } from "./link";
 import { Appearance } from "./appearance";
 import { Logo } from "./logo";
 
+/** The header of AppShell `layout="top"` (gnasdev/infra ui-shared/src/heroui/AppShell.tsx),
+    shown on phones too because this app has no bottom bar. */
 export function TopBar(props: {
   brand: string;
   sub: string;
@@ -28,54 +30,60 @@ export function TopBar(props: {
   });
   return (
     <header
-      class="top navbar sticky top-0 z-40 gap-1 border-b border-base-300 bg-base-100/90 py-2 pt-[calc(0.5rem+env(safe-area-inset-top))] backdrop-blur-md"
-      style={{ "padding-left": "max(0.75rem, env(safe-area-inset-left))", "padding-right": "max(0.75rem, env(safe-area-inset-right))" }}
+      class="top sticky top-0 z-40 border-b bg-surface pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)]"
       ref={bar}
     >
-      <AppLink
-        class="brand flex min-h-11 min-w-0 flex-1 items-center gap-2 min-[430px]:gap-2.5 font-serif text-[0.92rem] leading-tight min-[430px]:text-base tracking-[0.02em] md:text-[1.05rem]"
-        classList={{ "max-[429px]:gap-1.5 max-[429px]:text-[0.8rem] max-[429px]:tracking-normal": props.reader }}
-        href="/"
+      <div
+        class="flex w-full items-center gap-2 px-3 py-2 md:gap-4 md:px-8"
+        classList={{ "mx-auto max-w-6xl": !props.reader, "md:px-4": props.reader }}
       >
-        <Logo class={props.reader ? "size-6 min-[430px]:size-7 md:size-8" : "size-7 md:size-8"} />
-        <span class="min-w-0">
-          <span class="block truncate">{props.brand}</span>
-          <Show when={props.sub}>
-            <small class="block truncate font-sans text-[0.72rem] font-normal uppercase tracking-[0.08em] text-base-content/70">
-              {props.sub}
-            </small>
-          </Show>
-        </span>
-      </AppLink>
-      <div class="flex shrink-0 items-center gap-1">
-        <Show when={props.reader}>
-          <button
-            class="toc-drawer btn btn-circle btn-ghost size-11 lg:hidden"
-            type="button"
-            title="Mục lục (T)"
-            aria-label="Mục lục"
-            aria-haspopup="dialog"
-            aria-controls="reader-toc"
-            aria-expanded={app.tocOpen() ? "true" : "false"}
-            onClick={() => app.toggleToc()}
-          >
-            <List class="size-5" aria-hidden="true" />
-          </button>
-          <Show when={props.onMark}>
-            <button
-              class="mark-toggle btn btn-circle btn-ghost size-11"
-              classList={{ "bg-primary/15 text-primary": Boolean(props.marked) }}
-              type="button"
-              title={label()}
-              aria-label={label()}
-              aria-pressed={props.marked ? "true" : "false"}
-              onClick={() => props.onMark?.()}
+        <AppLink class="brand flex min-h-11 min-w-0 flex-1 items-center gap-2 md:gap-3 rounded-2xl focus-visible:focus-ring" href="/">
+          <Logo class={props.reader ? "size-7 min-[430px]:size-8" : "size-8"} />
+          <span class="min-w-0 leading-tight">
+            <span
+              class="block truncate font-semibold md:text-lg"
+              classList={{ "text-base": !props.reader, "text-[0.8rem] min-[430px]:text-base": props.reader }}
             >
-              <Bookmark class="size-5" classList={{ "fill-current": Boolean(props.marked) }} aria-hidden="true" />
+              {props.brand}
+            </span>
+            <Show when={props.sub}>
+              <span class="block truncate text-xs text-muted">{props.sub}</span>
+            </Show>
+          </span>
+        </AppLink>
+        <div class="flex shrink-0 items-center gap-1">
+          <Show when={props.reader}>
+            <button
+              class="toc-drawer button button--ghost button--icon-only lg:hidden"
+              type="button"
+              title="Mục lục (T)"
+              aria-label="Mục lục"
+              aria-haspopup="dialog"
+              aria-controls="reader-toc"
+              aria-expanded={app.tocOpen() ? "true" : "false"}
+              onClick={() => app.toggleToc()}
+            >
+              <List aria-hidden="true" />
             </button>
+            <Show when={props.onMark}>
+              <button
+                class="mark-toggle button button--icon-only"
+                classList={{
+                  "button--secondary": Boolean(props.marked),
+                  "button--ghost": !props.marked,
+                }}
+                type="button"
+                title={label()}
+                aria-label={label()}
+                aria-pressed={props.marked ? "true" : "false"}
+                onClick={() => props.onMark?.()}
+              >
+                <Bookmark classList={{ "fill-current": Boolean(props.marked) }} aria-hidden="true" />
+              </button>
+            </Show>
           </Show>
-        </Show>
-        <Appearance reader={props.reader} />
+          <Appearance reader={props.reader} />
+        </div>
       </div>
     </header>
   );

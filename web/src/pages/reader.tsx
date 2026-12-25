@@ -2,6 +2,8 @@ import { createEffect, createMemo, createSignal, on, onCleanup, onMount, Show } 
 import { useNavigate } from "@solidjs/router";
 import ArrowLeft from "lucide-solid/icons/arrow-left";
 import ArrowRight from "lucide-solid/icons/arrow-right";
+import LoaderCircle from "lucide-solid/icons/loader-circle";
+import TriangleAlert from "lucide-solid/icons/triangle-exclamation-point";
 import { displayTitle } from "../catalog";
 import { useApp } from "../app-state";
 import { arm, inFrames, motionOk, navDir, outFrames, type Dir } from "../nav";
@@ -93,6 +95,8 @@ export function Reader(props: { view: ReaderView }) {
   const key = () => `${props.view.commentary ? "note" : "read"}:${props.view.col.id}:${props.view.node.route}`;
   const [marked, setMarked] = createSignal(false);
   const [ready, setReady] = createSignal(false);
+  const [loading, setLoading] = createSignal(false);
+  const [failure, setFailure] = createSignal<{ title: string; message: string } | null>(null);
   let article: HTMLElement | undefined;
   let body: HTMLDivElement | undefined;
   let token = 0;
@@ -206,7 +210,8 @@ export function Reader(props: { view: ReaderView }) {
       setSession(null);
     };
     const first = !el.dataset.live;
-    if (first && !view.commentary) el.innerHTML = `<p class="p-8 text-center text-base-content/70">Đang mở sách…</p>`;
+    setFailure(null);
+    if (first && !view.commentary) setLoading(true);
     const htmlPromise = view.commentary ? Promise.resolve(noteHtml(displayTitle(view.node))) : loadSutta(view.node.route, view.node.path ?? "");
     if (!first && motionOk()) {
       anim = el.animate(outFrames(dir), { duration: 150, easing: "ease", fill: "forwards" });
@@ -220,11 +225,14 @@ export function Reader(props: { view: ReaderView }) {
       if (job !== token) return;
       const title = displayTitle(view.node) || view.node.title;
       leave();
-      el.innerHTML = `<h1 class="sr-only">${escapeHtml(title)}</h1><p class="mx-auto max-w-xl p-12 text-center text-base-content/70">${escapeHtml((err as Error).message)}</p>`;
+      el.innerHTML = "";
+      setLoading(false);
+      setFailure({ title, message: (err as Error).message });
       return;
     }
     if (job !== token) return;
     leave();
+    setLoading(false);
     el.innerHTML = withHeading(html, displayTitle(view.node) || view.node.title);
     el.dataset.live = "1";
     // Which page the text on screen belongs to.
@@ -241,8 +249,7 @@ export function Reader(props: { view: ReaderView }) {
       setReady(true);
       refreshMark();
     }
-    const settling = root.getAnimations().some((item) => (item as CSSAnimation).animationName === "paper-settle");
-    if (motionOk() && !(first && settling)) {
+    if (motionOk()) {
       anim = el.animate(inFrames(first ? "open" : dir), {
         duration: 230,
         easing: "cubic-bezier(0.2, 0.72, 0.18, 1)",
@@ -286,10 +293,10 @@ export function Reader(props: { view: ReaderView }) {
           />
         }
       >
-        <div class="reading-row lg:mx-auto lg:mt-5 lg:grid lg:w-[min(52rem,calc(100%-1.5rem))] lg:grid-cols-[8.6rem_minmax(0,1fr)] lg:items-start lg:gap-4">
+        <main class="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-2 px-2 pb-6 sm:px-4 md:pb-8">
           <EditionTabs view={props.view} here={frame().currentLeaf} />
           <article
-            class="paper sutta card card-border mx-auto w-[min(42rem,calc(100%-1rem))] bg-base-100 px-4 py-6 shadow-xl sm:w-[min(42rem,calc(100%-2rem))] sm:px-9 sm:py-10 mb-20 mt-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            class="paper sutta card card--default w-full px-4 py-6 focus-visible:focus-ring sm:px-10 sm:py-10"
             classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
             id="sutta"
             role="tabpanel"
@@ -301,19 +308,42 @@ export function Reader(props: { view: ReaderView }) {
             {/* Not a <p>: saved places and bookmarks count paragraphs and list items. */}
             <Show when={frame().shared > 1 ? frame().currentLeaf : null}>
               {(leaf) => (
-                <div class="shared-page alert mb-4 block font-sans text-sm" role="status">
-                  Trang này gộp {frame().shared} mục của mục lục. Đang chọn: <strong>{leaf().title}</strong>
+                <div class="shared-page alert alert--default bg-default text-sm shadow-none" role="status">
+                  <div class="alert__content">
+                    <div class="alert__description">
+                      Trang này gộp {frame().shared} mục của mục lục. Đang chọn: <strong>{leaf().title}</strong>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </Show>
+            <Show when={loading()}>
+              <div class="flex flex-col items-center gap-3 py-8" role="status">
+                <LoaderCircle class="spinner spinner--accent" aria-hidden="true" />
+                <div class="text-sm text-muted">Đang mở sách…</div>
+              </div>
+            </Show>
+            <Show when={failure()}>
+              {(error) => (
+                <div class="alert alert--danger" role="alert">
+                  <h1 class="sr-only">{error().title}</h1>
+                  <span class="alert__indicator">
+                    <TriangleAlert class="size-5" aria-hidden="true" />
+                  </span>
+                  <div class="alert__content">
+                    <div class="alert__title">{error().message}</div>
+                  </div>
                 </div>
               )}
             </Show>
             <div class="sutta-body" ref={body} />
           </article>
-        </div>
-        <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t border-base-300 bg-base-100/90 px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] backdrop-blur-md">
+        </main>
+        <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t bg-surface px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
           <Show when={frame().prev} fallback={<span />}>
             {(hop) => (
               <AppLink
-                class="btn btn-ghost h-auto min-h-11 min-w-0 flex-1 flex-nowrap justify-start text-left gap-2 px-2 py-2 text-sm font-normal leading-snug [overflow-wrap:anywhere]"
+                class="button button--ghost h-auto min-w-0 flex-1 justify-start px-3 py-2 text-left leading-snug whitespace-normal wrap-anywhere"
                 href={pathOf(hop().href)}
                 rel="prev"
                 onClick={() => {
@@ -321,16 +351,16 @@ export function Reader(props: { view: ReaderView }) {
                   arm("back");
                 }}
               >
-                <ArrowLeft class="size-4 shrink-0" aria-hidden="true" />
+                <ArrowLeft aria-hidden="true" />
                 <span class="min-w-0">{hop().title}</span>
               </AppLink>
             )}
           </Show>
-          <span class="pos hidden shrink-0 text-xs text-base-content/70 md:block">{frame().pos}</span>
+          <span class="pos hidden shrink-0 text-xs text-muted md:block">{frame().pos}</span>
           <Show when={frame().next} fallback={<span />}>
             {(hop) => (
               <AppLink
-                class="btn btn-ghost h-auto min-h-11 min-w-0 flex-1 flex-nowrap justify-end text-right gap-2 px-2 py-2 text-sm font-normal leading-snug [overflow-wrap:anywhere]"
+                class="button button--ghost h-auto min-w-0 flex-1 justify-end px-3 py-2 text-right leading-snug whitespace-normal wrap-anywhere"
                 href={pathOf(hop().href)}
                 rel="next"
                 onClick={() => {
@@ -339,7 +369,7 @@ export function Reader(props: { view: ReaderView }) {
                 }}
               >
                 <span class="min-w-0">{hop().title}</span>
-                <ArrowRight class="size-4 shrink-0" aria-hidden="true" />
+                <ArrowRight aria-hidden="true" />
               </AppLink>
             )}
           </Show>

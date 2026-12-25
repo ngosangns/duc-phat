@@ -41,14 +41,13 @@ function Root(props: { children?: JSX.Element }) {
     const from = previous;
     previous = next;
     document.title = pageTitle(app.catalog, next);
-    document.body.classList.toggle("has-editions", resolve(app.catalog, next).kind === "reader");
     app.setTocOpen(false);
     const stayed =
       resolve(app.catalog, from).kind === "reader" && resolve(app.catalog, next).kind === "reader";
     if (!stayed) window.scrollTo(0, 0);
   });
 
-  return <div class="stage min-h-dvh">{props.children}</div>;
+  return <div class="flex min-h-dvh flex-col bg-background text-foreground">{props.children}</div>;
 }
 
 export function App() {

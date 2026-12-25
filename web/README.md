@@ -33,13 +33,15 @@ Cũng sinh `robots.txt`, `sitemap.xml` (tự tách index khi quá 45.000 URL), `
 
 ## Logo và biểu tượng
 
-Dấu hiệu là bánh xe Pháp `dharmachakra` (tám nan, Bát Chánh Đạo) của [Font Awesome Free](https://fontawesome.com) 7.3.1, © Fonticons, Inc., giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([chi tiết](https://fontawesome.com/license/free)). Đường nét giữ nguyên; màu và nền theo theme của app. Nguồn path ở `src/logo.ts`; `node scripts/gen-icons.mjs` sinh lại `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192/512/maskable-512.png`, `og-image.png` và `site.webmanifest` trong `public/` (cần Chrome, hoặc đặt `CHROME_PATH`). Các file sinh ra được commit.
+Dấu hiệu là bánh xe Pháp `dharmachakra` (tám nan, Bát Chánh Đạo) của [Font Awesome Free](https://fontawesome.com) 7.3.1, © Fonticons, Inc., giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([chi tiết](https://fontawesome.com/license/free)). Đường nét giữ nguyên; màu và nền là màu riêng của dấu hiệu (nâu vàng), không theo theme. Nguồn path ở `src/logo.ts`; `node scripts/gen-icons.mjs` sinh lại `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192/512/maskable-512.png`, `og-image.png` và `site.webmanifest` trong `public/` (cần Chrome, hoặc đặt `CHROME_PATH`). Các file sinh ra được commit.
 
 ## Cấu trúc
 
 - `scripts/build-web.py` — Typst HTML export, cắt theo heading, ghi `public/data/`
 - `src/` — kệ sách, mục lục tập, mặt đọc (SolidJS, Vite)
-- Thư viện giao diện: Tailwind CSS + daisyUI (bố cục và kiểu: `navbar`, `drawer`, `menu`, `breadcrumbs`, `list`, `tabs`, `input`, `join`, `card`, `hero`, `btn`), [Zag.js](https://zagjs.com) (`@zag-js/solid`) cho hành vi: ngăn mục lục trên màn hẹp là `dialog` (giữ focus, Esc, khóa cuộn), tab bản đọc là `tabs` kích hoạt thủ công, bảng cỡ chữ và nền giấy là `popover`. Icon [Lucide](https://lucide.dev) (`lucide-solid`), font tự host qua Fontsource, thanh cuộn của trình duyệt.
+- Thư viện giao diện: [HeroUI](https://heroui.com) (`@heroui/styles`, chỉ CSS, Apache-2.0) trên Tailwind CSS 4, theo cách dùng của các web app trong `gnasdev/infra`; [Zag.js](https://zagjs.com) (`@zag-js/solid`) cho hành vi (ngăn mục lục trên màn hẹp là `dialog`: giữ focus, Esc, khóa cuộn; tab bản đọc là `tabs` kích hoạt thủ công; bảng cỡ chữ và nền giấy là `popover`); icon [Lucide](https://lucide.dev) (`lucide-solid`); font [Google Sans Flex](https://fonts.google.com/specimen/Google+Sans+Flex) (OFL, tự host qua Fontsource), ký tự nó không có (ví dụ Devanagari) rơi về font hệ thống.
+- Bố cục: header của `AppShell` kiểu `top`; trang đọc là danh sách (mục lục) + chi tiết (cột đọc), dưới 1025px mục lục thành HeroUI `drawer`. `src/style.css` nạp từng thành phần HeroUI; CSS tự viết chỉ còn cho văn bản kinh (HTML do Typst xuất, không có class), vùng chạm 44px và vài trạng thái hover/focus của thẻ liên kết.
+- Màu (`src/theme/`): `palette.css` và `heroui-theme.css` chép nguyên từ `gnasdev/infra` (`ui-shared/tokens`, giá trị [Radix Colors](https://www.radix-ui.com/colors), MIT), accent xanh dương; `paper.css` là nền "Sẹpia" bằng thang `brown` của Radix. "Giấy" là sáng, "Đêm" là tối. Repo build được mà không cần `infra`.
 - `public/data/` — artifact (gitignore)
 
 Đường dẫn đọc: `/new/dn/silakkhandhavagga/gioi-uan-silakkhandhavaggo/1` (Trường Bộ, kinh Phạm võng). Địa chỉ hash cũ (`#/…`) được mở thành đường dẫn này.

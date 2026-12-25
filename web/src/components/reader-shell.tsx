@@ -1,14 +1,14 @@
 import * as dialog from "@zag-js/dialog";
 import { normalizeProps, useMachine } from "@zag-js/solid";
 import X from "lucide-solid/icons/x";
-import { createEffect, createMemo, type JSX } from "solid-js";
+import { createEffect, createMemo, Show, type JSX } from "solid-js";
 import { useApp } from "../app-state";
 import { createMediaQuery, NARROW } from "../media";
-import { Logo } from "./logo";
 
 /**
- * Sidebar + reading column. Layout is daisyUI's `drawer`; below `lg` the open
- * sidebar is a Zag modal dialog (focus trap, Escape, scroll lock, focus return).
+ * List + detail: the list column of gnasdev/infra's AppShell beside the reading column.
+ * Below `lg` the list is HeroUI's `drawer`, driven by a Zag modal dialog
+ * (focus trap, Escape, scroll lock, focus return).
  */
 export function ReaderShell(props: { sidebar: JSX.Element; children: JSX.Element }) {
   const app = useApp();
@@ -34,42 +34,55 @@ export function ReaderShell(props: { sidebar: JSX.Element; children: JSX.Element
   // Only the open drawer is a dialog; on desktop the same element is a plain sidebar.
   const dialogProps = () => {
     if (!open()) return {};
-    // daisyUI's drawer drives visibility, so the sidebar keeps its slide-out transition.
+    // The classes drive visibility, so the sidebar keeps its slide-out transition.
     const { hidden: _hidden, id: _id, style: _style, ...rest } = api().getContentProps() as Record<string, unknown>;
     return rest;
   };
 
+  const closed = () => narrow() && !app.tocOpen();
+  const under = "top-[var(--top-h,3.75rem)]! h-[calc(100dvh-var(--top-h,3.75rem))]!";
+
   return (
-    <div
-      class="reader drawer min-h-[calc(100dvh-var(--top-h,3.5rem))] max-lg:drawer-end max-lg:grid-cols-[minmax(0,1fr)] lg:drawer-open lg:grid-cols-[22rem_minmax(0,1fr)]"
-      classList={{ "toc-open": open() }}
-    >
-      <input class="drawer-toggle" type="checkbox" checked={open()} tabindex={-1} aria-hidden="true" />
-      <div class="drawer-content reader-main">{props.children}</div>
+    <div class="reader flex flex-1 items-start" classList={{ "toc-open": open() }}>
+      <div class="reader-main flex min-w-0 flex-1 flex-col self-stretch">{props.children}</div>
+      <Show when={narrow()}>
+        <div
+          class={`toc-scrim drawer__backdrop drawer__backdrop--opaque z-30! ${under}`}
+          classList={{
+            "pointer-events-auto": !closed(),
+            "invisible opacity-0 transition-[opacity,visibility]": closed(),
+          }}
+          aria-hidden="true"
+          onClick={() => app.setTocOpen(false)}
+        />
+      </Show>
       {/* Visibility only transitions on the way out: opening must be visible at once to take focus. */}
+      {/* HeroUI's drawer classes take no breakpoint variant, so the width is read from the media query. */}
       <div
-        class="drawer-side top-[var(--top-h,3.5rem)] z-30 h-[calc(100dvh-var(--top-h,3.5rem))] delay-0 lg:z-auto"
-        classList={{ "[transition-property:opacity]": open() }}
+        class={
+          narrow()
+            ? `drawer__content drawer__content--right z-30! ${under}`
+            : "sticky top-[var(--top-h,3.75rem)] order-first h-[calc(100dvh-var(--top-h,3.75rem))] w-80 shrink-0"
+        }
+        classList={{ "invisible transition-[visibility] duration-200": closed() }}
+        data-exiting={closed() ? "true" : undefined}
       >
-        <div class="drawer-overlay toc-scrim bg-base-content/30" aria-hidden="true" onClick={() => app.setTocOpen(false)} />
         <aside
           {...dialogProps()}
-          class="reader-toc flex h-full w-[min(22rem,86vw)] flex-col overflow-hidden border-l border-base-300 bg-base-100 shadow-2xl lg:w-full lg:border-l-0 lg:border-r lg:bg-base-200/40 lg:shadow-none"
+          class={`reader-toc flex min-h-0 flex-col overflow-hidden bg-surface ${narrow() ? "drawer__dialog p-0!" : "h-full w-full border-r"}`}
           classList={{ open: open() }}
+          data-placement="right"
           id="reader-toc"
         >
-          <div class="flex items-center justify-between gap-2 px-4 pb-1 pt-4 max-lg:pt-1">
-            <p class="rtoc-kicker flex items-center gap-2 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-base-content/70">
-              <Logo class="size-4" />
-              Mục lục
-            </p>
+          <div class="flex min-h-14 items-center justify-between gap-2 px-4">
+            <p class="text-sm font-semibold text-muted">Mục lục</p>
             <button
               {...api().getCloseTriggerProps()}
-              class="toc-close btn btn-circle btn-ghost -mr-2 size-11 lg:hidden"
+              class="toc-close button button--ghost button--icon-only -mr-2 lg:hidden"
               aria-label="Đóng mục lục"
               title="Đóng mục lục (Esc)"
             >
-              <X class="size-5" aria-hidden="true" />
+              <X aria-hidden="true" />
             </button>
           </div>
           {props.sidebar}

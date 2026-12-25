@@ -3,7 +3,6 @@ import { mergeProps, normalizeProps, useMachine } from "@zag-js/solid";
 import { createMemo, For, Show } from "solid-js";
 import { useApp } from "../app-state";
 import type { Edition } from "../editions";
-import { createMediaQuery, NARROW } from "../media";
 import { arm } from "../nav";
 import { pathOf } from "../paths";
 import { editionHref, type TabId } from "../reading";
@@ -28,13 +27,12 @@ export const selectedTab = (view: ReaderView): TabId => (view.commentary ? "note
  */
 export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
   const app = useApp();
-  const narrow = createMediaQuery(NARROW);
   const service = useMachine(tabs.machine, () => ({
     id: "edition",
     ids: { trigger: (value: string) => tabId(value as TabId) },
     value: selectedTab(props.view),
     activationMode: "manual" as const,
-    orientation: narrow() ? ("horizontal" as const) : ("vertical" as const),
+    orientation: "horizontal" as const,
   }));
   const api = createMemo(() => tabs.connect(service, normalizeProps));
 
@@ -67,60 +65,63 @@ export function EditionTabs(props: { view: ReaderView; here: CatNode | null }) {
         }
         // Zag handles the arrows along the list's orientation; the tabs have
         // always answered to the other pair too.
-        const vertical = !narrow();
-        const next = vertical ? "ArrowRight" : "ArrowDown";
-        const prev = vertical ? "ArrowLeft" : "ArrowUp";
-        if (event.key !== next && event.key !== prev) return;
+        if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
         event.preventDefault();
-        if (event.key === next) api().selectNext(id);
+        if (event.key === "ArrowDown") api().selectNext(id);
         else api().selectPrev(id);
       },
     });
 
+  const selected = (id: TabId) => (api().value === id ? "true" : "false");
+
   return (
-    <nav
-      {...api().getListProps()}
-      class="edition-tabs tabs tabs-box sticky top-[var(--top-h,4rem)] z-20 grid grid-cols-4 gap-1 rounded-none bg-base-100/90 p-2 shadow-none backdrop-blur-md lg:top-[calc(var(--top-h,4rem)+1.2rem)] lg:z-auto lg:flex lg:flex-col lg:flex-nowrap lg:rounded-box lg:bg-base-200/60 lg:p-1.5 lg:backdrop-blur-none"
-      aria-label="Phiên bản"
-    >
-      <For each={EDITIONS}>
-        {([id, label]) => {
-          const href = () => hrefFor(id);
-          return (
-            <Show
-              when={href()}
-              fallback={
-                <span
-                  class="is-missing tab h-auto min-h-11 whitespace-normal px-1 py-1 text-center text-[0.78rem] leading-tight text-base-content/70 opacity-40 lg:w-full lg:justify-start lg:px-3 lg:text-left"
-                  role="tab"
-                  aria-selected="false"
-                  aria-disabled="true"
-                  tabindex={-1}
-                  title={NOT_IN_EDITION}
+    <div class="tabs sticky top-[var(--top-h,3.75rem)] z-20 bg-background py-2">
+      <div class="tabs__list-container w-full">
+        <nav {...api().getListProps()} class="edition-tabs tabs__list grid w-full grid-cols-4" aria-label="Phiên bản">
+          <For each={EDITIONS}>
+            {([id, label]) => {
+              const href = () => hrefFor(id);
+              return (
+                <Show
+                  when={href()}
+                  fallback={
+                    <span
+                      class="is-missing tabs__tab h-auto min-w-0 self-stretch px-1 text-xs sm:text-sm"
+                      role="tab"
+                      aria-selected="false"
+                      aria-disabled="true"
+                      tabindex={-1}
+                      title={NOT_IN_EDITION}
+                    >
+                      <span class="flex flex-col py-1 leading-tight">
+                        {label}
+                        <small class="text-xs">{NOT_IN_EDITION}</small>
+                      </span>
+                    </span>
+                  }
                 >
-                  <span class="flex flex-col">
-                    {label}
-                    <small class="text-[0.65rem] leading-tight">{NOT_IN_EDITION}</small>
-                  </span>
-                </span>
-              }
-            >
-              {(dest) => (
-                <a
-                  {...linkProps(id)}
-                  class="tab h-auto min-h-11 whitespace-normal px-1 py-1 text-center text-[0.78rem] leading-tight text-base-content/70 hover:text-base-content aria-selected:bg-primary/15 aria-selected:font-semibold aria-selected:text-base-content lg:w-full lg:justify-start lg:px-3 lg:text-left"
-                  href={pathOf(dest())}
-                  aria-controls="sutta"
-                  tabindex={tabStop() === id ? 0 : -1}
-                  ref={(el) => el.setAttribute("noscroll", "")}
-                >
-                  {label}
-                </a>
-              )}
-            </Show>
-          );
-        }}
-      </For>
-    </nav>
+                  {(dest) => (
+                    <a
+                      {...linkProps(id)}
+                      class="tabs__tab h-auto min-w-0 self-stretch px-1 text-xs sm:text-sm"
+                      data-selected={selected(id)}
+                      href={pathOf(dest())}
+                      aria-controls="sutta"
+                      tabindex={tabStop() === id ? 0 : -1}
+                      ref={(el) => el.setAttribute("noscroll", "")}
+                    >
+                      <Show when={api().value === id}>
+                        <span class="tabs__indicator" />
+                      </Show>
+                      <span class="min-w-0 py-1 leading-tight">{label}</span>
+                    </a>
+                  )}
+                </Show>
+              );
+            }}
+          </For>
+        </nav>
+      </div>
+    </div>
   );
 }

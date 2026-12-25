@@ -8,12 +8,16 @@ export function Missing() {
   return (
     <>
       <TopBar brand={app.catalog.title} sub="" />
-      <main class="wrap hero min-h-[60dvh] px-4">
-        <div class="hero-content flex-col gap-4 text-center">
-          <SearchX class="size-12 text-base-content/70" aria-hidden="true" />
-          <h1 class="font-serif text-2xl font-semibold">Không tìm thấy mục này</h1>
-          <p class="text-base-content/70">Đường dẫn không khớp bài nào trong thư viện.</p>
-          <AppLink class="btn btn-primary min-h-11" href="/">
+      <main class="mx-auto flex w-full max-w-2xl flex-col p-4 md:p-8">
+        <div class="card card--default min-h-48 items-center justify-center text-center">
+          <span class="text-muted">
+            <SearchX class="size-8" aria-hidden="true" />
+          </span>
+          <div class="card__header items-center">
+            <h1 class="card__title text-xl">Không tìm thấy mục này</h1>
+            <p class="card__description">Đường dẫn không khớp bài nào trong thư viện.</p>
+          </div>
+          <AppLink class="button button--primary" href="/">
             Về kệ sách
           </AppLink>
         </div>

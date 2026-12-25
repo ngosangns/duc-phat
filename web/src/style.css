@@ -1,166 +1,85 @@
+/* HeroUI's CSS on Tailwind, loaded the way ui-heroui.md of gnasdev/infra describes for a project
+   without its shared package: one @import per part used, then the palette and theme mapping.
+   Everything below the imports exists because HeroUI offers no part for it. */
 @import "tailwindcss";
-@source "../src";
+@import "@fontsource-variable/google-sans-flex";
+/* Google Sans Flex has no underdot letters (ṭ ḍ ṇ ḷ ṃ) or Devanagari: Noto Sans draws those.
+   The browser downloads only the subsets whose characters a page shows. */
+@import "@fontsource-variable/noto-sans/wght.css";
+@import "@fontsource-variable/noto-sans/wght-italic.css";
+@import "@heroui/styles/base" layer(base);
+@import "@heroui/styles/themes/default" layer(theme);
+@import "@heroui/styles/utilities";
+@import "@heroui/styles/variants";
+@import "@heroui/styles/components/accordion.css" layer(components);
+@import "@heroui/styles/components/alert.css" layer(components);
+@import "@heroui/styles/components/breadcrumbs.css" layer(components);
+@import "@heroui/styles/components/button.css" layer(components);
+@import "@heroui/styles/components/button-group.css" layer(components);
+@import "@heroui/styles/components/card.css" layer(components);
+@import "@heroui/styles/components/chip.css" layer(components);
+@import "@heroui/styles/components/drawer.css" layer(components);
+@import "@heroui/styles/components/link.css" layer(components);
+@import "@heroui/styles/components/list-box-item.css" layer(components);
+@import "@heroui/styles/components/popover.css" layer(components);
+@import "@heroui/styles/components/search-field.css" layer(components);
+@import "@heroui/styles/components/spinner.css" layer(components);
+@import "@heroui/styles/components/tabs.css" layer(components);
+@import "@heroui/styles/components/toggle-button.css" layer(components);
+@import "@heroui/styles/components/toggle-button-group.css" layer(components);
+@import "./theme/palette.css";
+@import "./theme/heroui-theme.css";
+@import "./theme/paper.css";
 @source "../prerender";
 @source "../index.html";
 
-@plugin "daisyui" {
-  themes: false;
-  logs: false;
-}
-
-/* Traditional reading palettes: warm paper, ink brown, earth saffron accent. */
-@plugin "daisyui/theme" {
-  name: "paper";
-  default: true;
-  prefersdark: false;
-  color-scheme: light;
-  --color-base-100: #f5ecd8;
-  --color-base-200: #eadcc2;
-  --color-base-300: #d6c4a4;
-  --color-base-content: #2a2018;
-  --color-primary: #9a4a0a;
-  --color-primary-content: #fff8ec;
-  --color-secondary: #6b4424;
-  --color-secondary-content: #fff8ec;
-  --color-accent: #8f3d2a;
-  --color-accent-content: #fff8ec;
-  --color-neutral: #5b4636;
-  --color-neutral-content: #fff8ec;
-  --color-info: #2f5d75;
-  --color-info-content: #f5f8fa;
-  --color-success: #3d6648;
-  --color-success-content: #f3f8f3;
-  --color-warning: #8a5a12;
-  --color-warning-content: #fff8ec;
-  --color-error: #9a2f22;
-  --color-error-content: #fff8ec;
-  --radius-selector: 9999px;
-  --radius-field: 0.5rem;
-  --radius-box: 0.875rem;
-  --size-selector: 0.25rem;
-  --size-field: 0.25rem;
-  --border: 1px;
-  --depth: 0;
-  --noise: 0;
-}
-
-@plugin "daisyui/theme" {
-  name: "sepia";
-  default: false;
-  prefersdark: false;
-  color-scheme: light;
-  --color-base-100: #ecd9b4;
-  --color-base-200: #e0c99c;
-  --color-base-300: #c4a97a;
-  --color-base-content: #33251a;
-  --color-primary: #8a4108;
-  --color-primary-content: #fff8ec;
-  --color-secondary: #5f3a1c;
-  --color-secondary-content: #fff8ec;
-  --color-accent: #7d3322;
-  --color-accent-content: #fff8ec;
-  --color-neutral: #4a3626;
-  --color-neutral-content: #fff8ec;
-  --color-info: #2a5368;
-  --color-info-content: #f5f8fa;
-  --color-success: #365b3f;
-  --color-success-content: #f3f8f3;
-  --color-warning: #7a4f0e;
-  --color-warning-content: #fff8ec;
-  --color-error: #8a2a1e;
-  --color-error-content: #fff8ec;
-  --radius-selector: 9999px;
-  --radius-field: 0.5rem;
-  --radius-box: 0.875rem;
-  --size-selector: 0.25rem;
-  --size-field: 0.25rem;
-  --border: 1px;
-  --depth: 0;
-  --noise: 0;
-}
-
-@plugin "daisyui/theme" {
-  name: "night";
-  default: false;
-  prefersdark: false;
-  color-scheme: dark;
-  --color-base-100: #1b1814;
-  --color-base-200: #14110e;
-  --color-base-300: #3a3329;
-  --color-base-content: #ece1cd;
-  --color-primary: #e59a4f;
-  --color-primary-content: #1b1814;
-  --color-secondary: #8a6a4a;
-  --color-secondary-content: #1b1814;
-  --color-accent: #d98b7a;
-  --color-accent-content: #1b1814;
-  --color-neutral: #2e2822;
-  --color-neutral-content: #ece1cd;
-  --color-info: #8fb8cc;
-  --color-info-content: #101619;
-  --color-success: #8fbd9c;
-  --color-success-content: #101610;
-  --color-warning: #d8b06a;
-  --color-warning-content: #1b1610;
-  --color-error: #e08b7d;
-  --color-error-content: #1b1110;
-  --radius-selector: 9999px;
-  --radius-field: 0.5rem;
-  --radius-box: 0.875rem;
-  --size-selector: 0.25rem;
-  --size-field: 0.25rem;
-  --border: 1px;
-  --depth: 0;
-  --noise: 0;
-}
-
 @theme {
-  --breakpoint-sm: 640px;
-  --breakpoint-md: 641px;
+  --font-sans: "Google Sans Flex Variable", "Noto Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  /* The sidebar becomes a drawer below 1025px (see media.ts). */
   --breakpoint-lg: 1025px;
-
-  --color-cover-new: #2c3d5a;
-
-  --font-sans: "Be Vietnam Pro", "Noto Sans", system-ui, sans-serif;
-  --font-serif: "Source Serif 4 Variable", "Gentium Book Plus", "Noto Serif", "Times New Roman", serif;
-  --font-pali: "Gentium Book Plus", "Source Serif 4 Variable", serif;
 }
 
 @layer base {
   html,
   body {
-    margin: 0;
     min-height: 100%;
-    font-family: var(--font-sans);
-    font-synthesis: none;
-    text-rendering: optimizeLegibility;
     overflow-x: clip;
+    touch-action: manipulation;
   }
 
   body {
     overscroll-behavior-y: contain;
   }
-
-  a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  button,
-  input {
-    font: inherit;
-    color: inherit;
-  }
-
 }
 
 @layer components {
-  /* Canonical Pali and Vietnamese reading typography for Typst-exported HTML. */
+  /* 44px touch targets and no dimmed tab, as in gnasdev/infra's heroui.css. */
+  :where(.button, .toggle-button, .tabs__tab, .list-box-item, .accordion__trigger, .breadcrumbs__link) {
+    min-height: 2.75rem;
+  }
+
+  :where(.button--icon-only) {
+    min-width: 2.75rem;
+  }
+
+  .tabs__tab:hover {
+    @apply text-foreground opacity-100!;
+  }
+
+  /* A link styled as a whole card. */
+  a.card:hover {
+    background-color: var(--surface-secondary);
+  }
+
+  a.card:focus-visible,
+  .accordion__trigger:focus-visible,
+  .list-box-item:focus-visible {
+    @apply focus-ring;
+  }
+
+  /* The reading text: HTML exported by Typst, which carries no classes of its own. */
   .sutta {
-    font-family: var(--font-serif);
     font-size: var(--font-size, 1.15rem);
-    font-optical-sizing: auto;
-    font-weight: 450;
     line-height: 1.85;
     hyphens: auto;
     overflow-wrap: anywhere;
@@ -168,10 +87,8 @@
   }
 
   .sutta.is-pali {
-    font-family: var(--font-pali);
-    font-size: calc(var(--font-size, 1.15rem) * 1.1);
-    line-height: 1.7;
-    font-optical-sizing: none;
+    font-size: calc(var(--font-size, 1.15rem) * 1.05);
+    line-height: 1.75;
   }
 
   .sutta.is-pali ol {
@@ -197,7 +114,6 @@
     line-height: 1.3;
     text-align: center;
     margin: 1.6em 0 0.8em;
-    letter-spacing: 0.01em;
     max-width: 100%;
     overflow-wrap: anywhere;
   }
@@ -215,7 +131,7 @@
   .sutta h3,
   .sutta h4 {
     font-size: 1.05em;
-    color: color-mix(in oklab, currentColor 70%, transparent);
+    color: var(--muted);
   }
 
   .sutta p {
@@ -232,9 +148,8 @@
   }
 
   .sutta .pn {
-    color: var(--color-primary);
+    color: var(--accent-text);
     font-size: 0.72em;
-    font-family: var(--font-sans);
     font-weight: 600;
     margin-right: 0.35em;
     vertical-align: super;
@@ -242,19 +157,19 @@
   }
 
   .sutta .is-marked {
-    box-shadow: inset 4px 0 0 var(--color-primary);
+    box-shadow: inset 4px 0 0 var(--accent);
     padding-left: 0.7em;
   }
 
   .sutta hr {
     border: 0;
-    border-top: 1px solid var(--color-base-300);
+    border-top: 1px solid var(--border);
     width: 40%;
     margin: 1.8em auto;
   }
 
-  .sutta ol,
   .sutta ul {
+    list-style: disc;
     padding-left: 1.8em;
   }
 
@@ -263,12 +178,12 @@
   }
 
   .sutta ol {
+    list-style: decimal;
     padding-left: 2.4em;
   }
 
   .sutta ol > li::marker {
-    color: var(--color-primary);
-    font-family: var(--font-sans);
+    color: var(--accent-text);
     font-size: 0.85em;
     font-weight: 600;
   }
@@ -280,12 +195,6 @@
   .sutta em {
     font-style: italic;
   }
-}
-
-/* daisyUI animates <details> open. The sidebar opens the group being read on load and then
-   scrolls to the current row, which needs that row laid out in the same frame. */
-.rtoc details::details-content {
-  transition: none;
 }
 
 @media (max-width: 640px) {
@@ -303,6 +212,12 @@
   .sutta h4 {
     font-size: 1.02em;
   }
+}
+
+/* The sidebar opens the group being read on load and then scrolls to the current row,
+   which needs that row laid out in the same frame. */
+.rtoc details::details-content {
+  transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

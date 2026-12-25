@@ -359,7 +359,7 @@ export const STORIES = [
         const size = await page.evaluate(() => document.documentElement.style.getPropertyValue("--font-size"));
         await page.reload();
         await ready(page);
-        assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), "night");
+        assert.equal(await page.evaluate(() => document.documentElement.dataset.paper), "night");
         assert.equal(await page.evaluate(() => document.documentElement.style.getPropertyValue("--font-size")), size);
       });
     },

@@ -17,11 +17,17 @@ type AppState = {
 
 const AppContext = createContext<AppState>();
 
+/** `data-theme` picks HeroUI's light or dark palette; `data-paper` keeps the reader's choice. */
 export function applySettings(settings: Settings): void {
-  document.documentElement.dataset.theme = settings.theme;
-  document.documentElement.style.setProperty("--font-size", `${settings.fontSize}rem`);
-  const themeColor = settings.theme === "night" ? "#1b1814" : settings.theme === "sepia" ? "#ecd9b4" : "#f5ecd8";
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", themeColor);
+  const root = document.documentElement;
+  const mode = settings.theme === "night" ? "dark" : "light";
+  root.dataset.paper = settings.theme;
+  root.dataset.theme = mode;
+  root.classList.toggle("dark", mode === "dark");
+  root.classList.toggle("light", mode === "light");
+  root.style.setProperty("--font-size", `${settings.fontSize}rem`);
+  const background = getComputedStyle(root).getPropertyValue("--background").trim();
+  if (background) document.querySelector('meta[name="theme-color"]')?.setAttribute("content", background);
 }
 
 export function themeLabel(theme: Theme): string {

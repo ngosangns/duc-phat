@@ -1,4 +1,3 @@
-import "./fonts.css";
 import "./style.css";
 import { render } from "solid-js/web";
 import { AppProvider, applySettings } from "./app-state";
@@ -31,5 +30,5 @@ loadCatalog()
     );
   })
   .catch((err: Error) => {
-    root.innerHTML = `<p class="mx-auto max-w-xl p-12 text-center text-base-content/70">${escapeHtml(err.message)} Hãy chạy <code>python3 scripts/build-web.py</code>.</p>`;
+    root.innerHTML = `<div class="alert alert--default mx-auto mt-12 max-w-xl" role="alert"><div class="alert__content"><p class="alert__description">${escapeHtml(err.message)} Hãy chạy <code>python3 scripts/build-web.py</code>.</p></div></div>`;
   });

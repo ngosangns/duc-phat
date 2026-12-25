@@ -65,17 +65,6 @@ type ViewTransitionDoc = Document & {
   startViewTransition?: (update: () => void | Promise<void>) => { finished: Promise<void> };
 };
 
-function flashNav(dir: Dir): void {
-  const root = document.documentElement;
-  delete root.dataset.nav;
-  requestAnimationFrame(() => {
-    root.dataset.nav = dir;
-    window.setTimeout(() => {
-      if (root.dataset.nav === dir) delete root.dataset.nav;
-    }, 380);
-  });
-}
-
 /**
  * Solid applies the next route in a microtask. The view-transition snapshot
  * has to wait for that microtask, and must not wait on animation frames —
@@ -94,27 +83,16 @@ export function installTransitions(cat: Catalog): (event: BeforeLeaveEventArgs) 
     const dir = takeIntent() ?? inferDir(from, to, event.to);
     setNavDir(dir);
     const readingMove = isReading(cat, from) && isReading(cat, to);
-    if (typeof event.to === "number" || readingMove) {
-      if (!readingMove && motionOk()) flashNav(dir);
-      return;
-    }
+    if (typeof event.to === "number" || readingMove) return;
     const start = (document as ViewTransitionDoc).startViewTransition?.bind(document);
-    if (!motionOk() || !start || event.defaultPrevented) {
-      if (motionOk()) flashNav(dir);
-      return;
-    }
+    if (!motionOk() || !start || event.defaultPrevented) return;
     event.preventDefault();
-    document.documentElement.dataset.vt = dir;
     try {
-      const transition = start(() => {
+      start(() => {
         event.retry(true);
         return afterRoutePaint();
       });
-      void transition.finished.finally(() => {
-        delete document.documentElement.dataset.vt;
-      });
     } catch {
-      delete document.documentElement.dataset.vt;
       event.retry(true);
     }
   };

@@ -1,3 +1,4 @@
+import ChevronRight from "lucide-solid/icons/chevron-right";
 import Search from "lucide-solid/icons/search";
 import { createEffect, createSignal, For, Show } from "solid-js";
 import { countLeaves, crumbParts } from "../catalog";
@@ -25,10 +26,10 @@ function Crumbs(props: { view: VolumeView }) {
     return map;
   };
   return (
-    <nav class="crumb breadcrumbs text-sm text-base-content/70" aria-label="Vị trí">
-      <ul>
-        <li>
-          <AppLink class="inline-flex min-h-11 items-center hover:text-primary" href="/">
+    <nav class="crumb" aria-label="Vị trí">
+      <ol class="breadcrumbs flex-wrap">
+        <li class="breadcrumbs__item">
+          <AppLink class="breadcrumbs__link inline-flex items-center" href="/">
             Kệ sách
           </AppLink>
         </li>
@@ -38,16 +39,21 @@ function Crumbs(props: { view: VolumeView }) {
             const label = labels()[id] ?? id;
             const here = () => part === node().route;
             return (
-              <li>
+              <li class="breadcrumbs__item min-w-0 shrink">
+                <ChevronRight class="breadcrumbs__separator" aria-hidden="true" />
                 <Show
                   when={here()}
                   fallback={
-                    <AppLink class="inline-flex min-h-11 items-center hover:text-primary" href={pathOf(part)}>
+                    <AppLink class="breadcrumbs__link inline-flex items-center" href={pathOf(part)}>
                       {label}
                     </AppLink>
                   }
                 >
-                  <span class="here inline-flex min-h-11 items-center font-medium text-base-content" aria-current="page">
+                  <span
+                    class="here breadcrumbs__link inline-flex items-center text-foreground"
+                    data-current="true"
+                    aria-current="page"
+                  >
                     {label}
                   </span>
                 </Show>
@@ -55,7 +61,7 @@ function Crumbs(props: { view: VolumeView }) {
             );
           }}
         </For>
-      </ul>
+      </ol>
     </nav>
   );
 }
@@ -82,30 +88,30 @@ export function Volume(props: { view: VolumeView }) {
   return (
     <>
       <TopBar brand={app.catalog.title} sub={props.view.col.title} />
-      <main class="wrap toc-page mx-auto w-full max-w-3xl px-4 pb-20 pt-6 md:px-6" ref={pane}>
+      <main class="mx-auto flex w-full max-w-3xl flex-col gap-4 p-4 pb-16 md:p-8" ref={pane}>
         <Crumbs view={props.view} />
-        <header class="toc-head mt-4">
-          <h1 class="font-serif text-3xl font-semibold tracking-tight md:text-4xl">
+        <header>
+          <h1 class="text-2xl font-semibold tracking-tight wrap-anywhere md:text-3xl">
             {props.view.shown.title || props.view.vol.title}
           </h1>
           <Show when={props.view.shown.pali}>
-            <p class="pali mt-1 font-serif italic text-base-content/70">{props.view.shown.pali}</p>
+            <p class="pali text-sm text-muted italic">{props.view.shown.pali}</p>
           </Show>
-          <p class="toc-meta mt-2 text-xs font-semibold uppercase tracking-[0.08em] text-base-content/70">
-            {countLeaves(props.view.shown)} mục
-          </p>
+          <p class="toc-meta text-sm text-muted">{countLeaves(props.view.shown)} mục</p>
         </header>
-        <label class="input toc-filter my-4 h-12 w-full gap-2 rounded-full text-base">
-          <Search class="size-4 shrink-0 text-base-content/70" aria-hidden="true" />
-          <input
-            type="search"
-            class="h-full"
-            placeholder="Lọc tên kinh trong tập này…"
-            aria-label="Lọc mục lục"
-            value={query()}
-            onInput={(event) => setQuery(event.currentTarget.value)}
-          />
-        </label>
+        <div class="search-field search-field--full-width">
+          <div class="search-field__group toc-filter h-12">
+            <Search class="search-field__search-icon ms-3 size-4 shrink-0 text-muted" data-slot="search-field-search-icon" aria-hidden="true" />
+            <input
+              type="search"
+              class="search-field__input h-full min-w-0"
+              placeholder="Lọc tên kinh trong tập này…"
+              aria-label="Lọc mục lục"
+              value={query()}
+              onInput={(event) => setQuery(event.currentTarget.value)}
+            />
+          </div>
+        </div>
         <VolumeToc view={props.view} query={query().trim().toLowerCase()} />
       </main>
     </>

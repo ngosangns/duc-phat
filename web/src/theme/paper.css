@@ -1,0 +1,12 @@
+/* "Sẹpia" paper: the light palette with its neutrals swapped for Radix Colors 3.0.0 `brown`
+   (https://www.radix-ui.com/colors, MIT). Accent and status colours stay those of palette.css. */
+:root[data-paper="sepia"] {
+  --background: #f0e4d9; /* brown 4 */
+  --surface: #f6eee7; /* brown 3 */
+  --overlay: #fcf9f6; /* brown 2 */
+  --foreground: #3e332e; /* brown 12 */
+  --muted: #6b4e3b; /* brown 11 mixed 80:20 with brown 12, for 4.5:1 on the soft fills */
+  --border: #e4cdb7; /* brown 6 */
+  --control-border: #815e46; /* brown 11 */
+  --accent-text: color-mix(in oklab, var(--accent) 80%, var(--foreground)); /* 4.5:1 on brown */
+}
