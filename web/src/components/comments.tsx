@@ -155,6 +155,7 @@ export function Comments() {
     <section
       id="comments"
       class="comments mx-auto mb-16 flex w-full max-w-3xl flex-col gap-3 px-4 pt-8"
+      classList={{ "card card--default mt-6": app.settings().theme !== "night" }}
       aria-labelledby="comments-heading"
     >
       <h2 id="comments-heading" class="text-lg font-semibold">
