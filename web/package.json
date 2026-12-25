@@ -30,5 +30,10 @@
     "@zag-js/tabs": "^1.49.5",
     "lucide-solid": "^1.95.0",
     "solid-js": "^1.9.15"
+  },
+  "overrides": {
+    "babel-plugin-jsx-dom-expressions": {
+      "parse5": "^8.1.1"
+    }
   }
 }
