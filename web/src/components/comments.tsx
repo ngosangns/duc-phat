@@ -42,9 +42,7 @@ type CommentsModule = {
 };
 
 function giscusTheme(theme: string): string {
-  if (theme === "night") return "dark";
-  if (theme === "sepia") return "gruvbox_light";
-  return "light";
+  return theme === "night" ? "dark" : "light";
 }
 
 /** Same pathname mapping the iframe used, so existing discussion threads stay attached. */
