@@ -76,8 +76,8 @@ after(async () => {
 
 async function newPage(viewport) {
   const page = await browser.newPage({ viewport: { width: viewport.width, height: viewport.height } });
-  // The comments widget is a third-party module; whether it loads in time must not decide our layout checks.
-  await page.route("https://comments.sang.id.vn/**", (route) => route.abort());
+  // The comments widget comes from another host; whether it loads in time must not decide our layout checks.
+  await page.route("https://comments.gnas.dev/**", (route) => route.abort());
   return page;
 }
 

@@ -13,7 +13,7 @@ export function pathOf(route: string): string {
 
 /**
  * `#/new/dn/…` from the previous reader, or null when the hash is not a route.
- * Only `#/…` counts — never `#gw-auth=…` (giscusflare OAuth return) or `#comments`.
+ * Only `#/…` counts — never `#comments` or a comment permalink.
  */
 export function legacyPath(): string | null {
   const hash = window.location.hash;

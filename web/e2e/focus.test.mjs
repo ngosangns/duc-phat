@@ -383,39 +383,55 @@ test("reader pages without a fragment h1 keep exactly one h1 after hydration", a
   }
 });
 
-test("comments mount the native giscusflare module instead of an iframe", async () => {
+const WIDGET_STUB = `(() => {
+  const slot = document.getElementById("garrul");
+  window.__mounts = [...(window.__mounts || []), { ...slot.dataset }];
+  slot.textContent = "bình luận";
+})();`;
+
+test("comments load only when reached and follow the page", async () => {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
   try {
-    await page.route("https://comments.sang.id.vn/native.css", (route) =>
-      route.fulfill({ status: 200, contentType: "text/css", body: "" }),
-    );
-    await page.route("https://comments.sang.id.vn/native.js", (route) =>
-      route.fulfill({
-        status: 200,
-        contentType: "text/javascript",
-        body: `export function mountComments(target, options) {
-          window.__comments = { service: options.service, page: options.page, appearance: options.appearance };
-          target.textContent = "native comments";
-          return { updateAppearance(next) { window.__comments.appearance = { ...window.__comments.appearance, ...next }; }, replacePage(next) { window.__comments.page = next; }, dispose() {} };
-        }`,
-      }),
-    );
+    let requests = 0;
+    await page.route("https://comments.gnas.dev/embed.js", (route) => {
+      requests += 1;
+      return route.fulfill({ status: 200, contentType: "text/javascript", body: WIDGET_STUB });
+    });
+    await page.goto(base + DN1_PALI, { waitUntil: "domcontentloaded" });
+    await page.waitForSelector("#comments #garrul", { state: "attached" });
+    await page.waitForFunction(() => document.querySelector(".sutta-body")?.dataset.live === "1");
+    assert.equal(requests, 0, "nothing is fetched before the reader reaches the comments");
+    await page.locator("#comments").scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => window.__mounts?.length === 1);
+    const [first] = await page.evaluate(() => window.__mounts);
+    assert.equal(first.slug, `phat${DN1_PALI}`);
+    assert.equal(first.lang, "vi");
+    assert.equal(first.api, "https://comments.gnas.dev");
+    assert.equal(first.url, `${base}${DN1_PALI}`);
+    await page.locator('#comments a[href="/quyen-rieng-tu"]').waitFor();
+    await page.locator('a[rel="next"]').last().click();
+    await page.waitForFunction((from) => location.pathname !== from, DN1_PALI);
+    await page.waitForFunction(() => `/${document.querySelector(".sutta-body")?.dataset.page}` === location.pathname);
+    assert.equal(requests, 1, "the next sutta does not load comments before they are reached");
+    await page.locator("#comments").scrollIntoViewIfNeeded();
+    await page.waitForFunction(() => window.__mounts?.length === 2);
+    const second = await page.evaluate(() => ({ slug: window.__mounts[1].slug, path: location.pathname }));
+    assert.equal(second.slug, `phat${second.path}`);
+    assert.equal(await page.locator("#garrul").count(), 1);
+  } finally {
+    await page.close();
+  }
+});
+
+test("the page works and says so when the comment service is down", async () => {
+  const page = await browser.newPage({ viewport: { width: 360, height: 800 } });
+  try {
+    await page.route("https://comments.gnas.dev/**", (route) => route.abort());
     await page.goto(base + DN1_NOTE_PALI, { waitUntil: "domcontentloaded" });
-    await page.waitForFunction(() => window.__comments && window.__comments.page);
-    const state = await page.evaluate(() => ({
-      comments: window.__comments,
-      slot: document.getElementById("phat-comments")?.textContent,
-      iframe: Boolean(document.querySelector("iframe.giscus-frame")),
-      loader: Boolean(document.querySelector('script[data-repo]')),
-    }));
-    assert.equal(state.comments.service, "https://comments.sang.id.vn");
-    assert.equal(state.comments.page.repo, "ngosangns/phat.gnas.dev-comments");
-    assert.equal(state.comments.page.term, "note/pali/dn/silakkhandhavagga/1");
-    assert.equal(state.comments.page.strict, true);
-    assert.equal(state.comments.page.origin, `${base}${DN1_NOTE_PALI}`);
-    assert.equal(state.slot, "native comments");
-    assert.equal(state.iframe, false);
-    assert.equal(state.loader, false);
+    await page.waitForFunction(() => document.querySelector(".sutta-body")?.dataset.live === "1");
+    await page.locator("#comments").scrollIntoViewIfNeeded();
+    await page.getByText("Không tải được phần bình luận.").waitFor();
+    await page.getByRole("button", { name: "Thử lại" }).waitFor();
   } finally {
     await page.close();
   }

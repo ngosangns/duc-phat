@@ -228,3 +228,25 @@
     transition: none !important;
   }
 }
+
+#garrul {
+  --garrul-font: var(--font-sans);
+  --garrul-fg: var(--foreground);
+  --garrul-bg: transparent;
+  --garrul-muted: var(--muted);
+  --garrul-border: var(--control-border);
+  --garrul-input-bg: var(--field-background);
+  --garrul-accent: var(--accent);
+  --garrul-accent-fg: var(--accent-foreground);
+  --garrul-accent-hover: var(--accent-hover);
+  --garrul-link: var(--accent-text);
+  --garrul-error: var(--danger);
+  --garrul-notice: var(--accent-text);
+  --garrul-surface: var(--surface-secondary);
+  --garrul-hover: var(--surface-tertiary);
+  --garrul-badge-bg: var(--surface-tertiary);
+  --garrul-badge-fg: var(--foreground);
+  --garrul-skel: var(--surface-tertiary);
+  --garrul-radius: 0.75rem;
+  --garrul-shadow: none;
+}

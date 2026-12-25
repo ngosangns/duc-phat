@@ -61,6 +61,10 @@ Kệ sách chỉ hiển thị nhánh `new`. Trang đọc có tab chuyển bản 
 
 Build sinh HTML prerender cho từng route (title, description, canonical, hreflang `pi`↔`vi` cho `pali`/`new`), sitemap có `lastmod`, `robots.txt`, `404.html` và worker cho `/note/*`. Chi tiết site: [`web/README.md`](web/README.md).
 
+### Bình luận
+
+Mỗi trang kinh có phần bình luận, chỉ tải khi người đọc cuộn tới. Bình luận hiện sau khi được duyệt và được lưu trên dịch vụ chung `comments.gnas.dev` (mã cấu hình, duyệt và triển khai nằm ở repo `infra`, thư mục `comments/`). Trang quyền riêng tư: `web/public/quyen-rieng-tu.html`. Muốn trỏ bản build vào server local thì đặt `VITE_COMMENTS_ORIGIN`.
+
 ## Đọc trên máy
 
 Cần [Typst](https://typst.app/) ≥ 0.15, [Task](https://taskfile.dev/), Node 20+ và npm (cho site), Python 3 (cho `task web:data`). `task dev` cần `fswatch`; deploy cần Wrangler trên PATH.

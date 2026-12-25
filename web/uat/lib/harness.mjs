@@ -85,14 +85,9 @@ async function runStory(browser, base, story, viewportName, outDir, options) {
     ...(options.record ? { recordVideo: { dir: join(outDir, "videos", ".raw"), size: shape.viewport } } : {}),
   });
   context.setDefaultTimeout(15_000);
-  // Comments are a third-party module; stories check the library, not that host.
-  await context.route("https://comments.sang.id.vn/**", (route) =>
-    route.fulfill({
-      status: 200,
-      headers: { "access-control-allow-origin": "*" },
-      contentType: route.request().url().endsWith(".css") ? "text/css" : "text/javascript",
-      body: route.request().url().endsWith(".css") ? "" : "export function mountComments(){return{updateAppearance(){},replacePage(){},dispose(){}}}",
-    }),
+  // Comments come from their own service; stories check the library, not that host.
+  await context.route("https://comments.gnas.dev/**", (route) =>
+    route.fulfill({ status: 200, contentType: "text/javascript", body: "" }),
   );
   await context.tracing.start({ screenshots: true, snapshots: true });
   const page = await context.newPage();

@@ -95,6 +95,7 @@ export function Reader(props: { view: ReaderView }) {
   const key = () => `${props.view.commentary ? "note" : "read"}:${props.view.col.id}:${props.view.node.route}`;
   const [marked, setMarked] = createSignal(false);
   const [ready, setReady] = createSignal(false);
+  const [shown, setShown] = createSignal("");
   const [loading, setLoading] = createSignal(false);
   const [failure, setFailure] = createSignal<{ title: string; message: string } | null>(null);
   let article: HTMLElement | undefined;
@@ -237,6 +238,7 @@ export function Reader(props: { view: ReaderView }) {
     el.dataset.live = "1";
     // Which page the text on screen belongs to.
     el.dataset.page = view.commentary ? `note/${view.node.route}` : view.node.route;
+    setShown(key());
     indexNodes(root);
     const saved = view.commentary ? undefined : takePlace(view.node.route) ?? placeFor(view.node.route);
     window.scrollTo(0, 0);
@@ -374,7 +376,7 @@ export function Reader(props: { view: ReaderView }) {
             )}
           </Show>
         </nav>
-        <Comments />
+        <Comments ready={shown() === key()} />
       </ReaderShell>
     </>
   );

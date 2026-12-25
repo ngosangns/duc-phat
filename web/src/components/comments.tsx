@@ -1,159 +1,87 @@
-import { createEffect, createSignal, onCleanup, onMount } from "solid-js";
+import { createEffect, createSignal, onCleanup, Show } from "solid-js";
 import { useLocation } from "@solidjs/router";
 import { useApp } from "../app-state";
 
-const COMMENTS_ORIGIN = "https://comments.sang.id.vn";
-const SLOT_ID = "phat-comments";
-const REPO = "ngosangns/phat.gnas.dev-comments";
-const REPO_ID = "R_kgDOU5D_UA";
-const CATEGORY = "Announcements";
-const CATEGORY_ID = "DIC_kwDOU5D_UM4DG5Et";
+const COMMENTS_ORIGIN: string = import.meta.env.VITE_COMMENTS_ORIGIN || "https://comments.gnas.dev";
+const SCRIPT_MARK = "data-comment-widget";
 
-type CommentPage = {
-  repo: string;
-  repoId: string;
-  category: string;
-  categoryId: string;
-  origin: string;
-  backLink: string;
-  term: string;
-  strict: boolean;
-  description: string;
-};
-
-type CommentAppearance = {
-  theme: string;
-  lang: string;
-  reactionsEnabled: boolean;
-  inputPosition: "top" | "bottom";
-};
-
-type MountedComments = {
-  updateAppearance(appearance: Partial<CommentAppearance>): void;
-  replacePage(page: CommentPage): void;
-  dispose(): void;
-};
-
-type CommentsModule = {
-  mountComments(
-    target: HTMLElement,
-    options: { service: string; page: CommentPage; appearance: CommentAppearance },
-  ): MountedComments;
-};
-
-function giscusTheme(theme: string): string {
-  return theme === "night" ? "dark" : "light";
+function slugFor(pathname: string): string {
+  const path = decodeURI(pathname).replace(/\/+$/, "").replace(/[^a-zA-Z0-9_\-./]+/g, "-");
+  return `phat${path}`.slice(0, 200);
 }
 
-/** Same pathname mapping the iframe used, so existing discussion threads stay attached. */
-function termOf(pathname: string): string {
-  return pathname.length < 2 ? "index" : pathname.slice(1).replace(/\.\w+$/, "");
-}
-
-function pageUrl(): string {
-  const url = new URL(window.location.href);
-  url.searchParams.delete("giscus");
-  url.hash = "";
-  return url.toString();
-}
-
-function pageDescription(): string {
-  return (document.querySelector<HTMLMetaElement>('meta[name="description"]')?.content ?? "")
-    .replace(/\s+/g, " ")
-    .slice(0, 2000);
-}
-
-function pageFor(pathname: string): CommentPage {
-  const url = pageUrl();
-  return {
-    repo: REPO,
-    repoId: REPO_ID,
-    category: CATEGORY,
-    categoryId: CATEGORY_ID,
-    origin: url,
-    backLink: url,
-    term: termOf(pathname),
-    strict: true,
-    description: pageDescription(),
-  };
-}
-
-let modulePromise: Promise<CommentsModule> | undefined;
-
-function loadComments(): Promise<CommentsModule> {
-  if (!modulePromise) {
-    modulePromise = import(/* @vite-ignore */ `${COMMENTS_ORIGIN}/native.js`) as Promise<CommentsModule>;
-    modulePromise.catch(() => {
-      modulePromise = undefined;
-    });
-  }
-  return modulePromise;
-}
-
-function ensureStyles(): void {
-  if (document.querySelector(`link[data-comments-style="${COMMENTS_ORIGIN}"]`)) return;
-  const link = document.createElement("link");
-  link.rel = "stylesheet";
-  link.href = `${COMMENTS_ORIGIN}/native.css`;
-  link.dataset.commentsStyle = COMMENTS_ORIGIN;
-  document.head.append(link);
-}
-
-/**
- * Native giscusflare rendering (comments.sang.id.vn), not the iframe embed.
- * Cloudflare injects its RUM beacon into HTML widget responses served from
- * sang.id.vn, and the widget's own CSP blocks that script. Rendering natively
- * removes the iframe document and its CSP from the page.
- */
-export function Comments() {
+export function Comments(props: { ready: boolean }) {
   const location = useLocation();
   const app = useApp();
-  const [comments, setComments] = createSignal<CommentsModule | null>(null);
-  let slot!: HTMLDivElement;
-  let mounted: MountedComments | undefined;
-  let mountedPath = "";
+  const [down, setDown] = createSignal(false);
+  const [attempt, setAttempt] = createSignal(0);
+  const [pending, setPending] = createSignal<HTMLDivElement | null>(null);
+  let section!: HTMLElement;
+  let holder!: HTMLDivElement;
 
-  onMount(() => {
-    let alive = true;
-    void loadComments()
-      .then((mod) => {
-        if (alive) setComments(() => mod);
-      })
-      .catch(() => {
-        if (alive) slot.textContent = "Không tải được bình luận.";
-      });
-    onCleanup(() => {
-      alive = false;
-      mounted?.dispose();
-      mounted = undefined;
-    });
+  const dark = () => (app.settings().theme === "night" ? "dark" : "light");
+
+  createEffect(() => {
+    const pathname = location.pathname;
+    attempt();
+    setDown(false);
+    const slot = document.createElement("div");
+    slot.id = "garrul";
+    slot.className = "min-h-16";
+    slot.dataset.slug = slugFor(pathname);
+    slot.dataset.api = COMMENTS_ORIGIN;
+    slot.dataset.lang = "vi";
+    slot.dataset.url = `${window.location.origin}${pathname}`;
+    holder.replaceChildren(slot);
+    setPending(slot);
   });
 
   createEffect(() => {
-    const mod = comments();
-    const pathname = location.pathname;
-    const theme = giscusTheme(app.settings().theme);
-    if (!mod || !slot) return;
-    if (!mounted) {
-      ensureStyles();
-      mounted = mod.mountComments(slot, {
-        service: COMMENTS_ORIGIN,
-        page: pageFor(pathname),
-        appearance: { theme, lang: "vi", reactionsEnabled: true, inputPosition: "bottom" },
+    const slot = pending();
+    if (!slot || !props.ready) return;
+
+    const load = () => {
+      setPending(null);
+      slot.dataset.title = document.title;
+      document.querySelector(`script[${SCRIPT_MARK}]`)?.remove();
+      const script = document.createElement("script");
+      script.src = `${COMMENTS_ORIGIN}/embed.js`;
+      script.defer = true;
+      script.setAttribute(SCRIPT_MARK, "");
+      script.addEventListener("error", () => {
+        script.remove();
+        if (slot.isConnected) setDown(true);
       });
-      mountedPath = pathname;
+      document.head.append(script);
+    };
+
+    if (/^#(garrul-comment-|comments$)/.test(window.location.hash)) {
+      load();
       return;
     }
-    if (mountedPath !== pathname) {
-      mounted.replacePage(pageFor(pathname));
-      mountedPath = pathname;
-    }
-    mounted.updateAppearance({ theme });
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        load();
+      },
+      { rootMargin: "200px" },
+    );
+    observer.observe(section);
+    onCleanup(() => observer.disconnect());
+  });
+
+  createEffect(() => {
+    const theme = dark();
+    location.pathname;
+    attempt();
+    queueMicrotask(() => holder.firstElementChild?.setAttribute("data-theme", theme));
   });
 
   return (
     <section
       id="comments"
+      ref={section}
       class="comments mx-auto mb-16 flex w-full max-w-3xl flex-col gap-3 px-4 pt-8"
       classList={{ "card card--default mt-6": app.settings().theme !== "night" }}
       aria-labelledby="comments-heading"
@@ -161,7 +89,21 @@ export function Comments() {
       <h2 id="comments-heading" class="text-lg font-semibold">
         Bình luận
       </h2>
-      <div id={SLOT_ID} class="min-h-16" ref={slot} />
+      <p class="text-sm text-muted">
+        Bình luận hiện sau khi được duyệt. Lưu lại: tên, nội dung, IP đã băm và loại trình duyệt.
+      </p>
+      <a class="inline-flex min-h-11 items-center self-start text-sm underline" href="/quyen-rieng-tu" target="_blank" rel="external">
+        Quyền riêng tư
+      </a>
+      <div ref={holder} />
+      <Show when={down()}>
+        <p role="status" class="flex flex-wrap items-center gap-2">
+          <span>Không tải được phần bình luận.</span>
+          <button type="button" class="button button--secondary min-h-11" onClick={() => setAttempt((n) => n + 1)}>
+            Thử lại
+          </button>
+        </p>
+      </Show>
     </section>
   );
 }
