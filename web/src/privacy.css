@@ -1,0 +1,15 @@
+/* The privacy page: HeroUI's prose typography on the reader's font and palette. */
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/google-sans-flex";
+@import "@heroui/styles/base" layer(base);
+@import "@heroui/styles/themes/default" layer(theme);
+@import "@heroui/styles/utilities";
+@import "@heroui/styles/variants";
+@import "@heroui/styles/components/typography.css" layer(components);
+@import "./theme/palette.css";
+@import "./theme/heroui-theme.css";
+@source "../quyen-rieng-tu.html";
+
+@theme {
+  --font-sans: "Google Sans Flex Variable", ui-sans-serif, system-ui, sans-serif;
+}
