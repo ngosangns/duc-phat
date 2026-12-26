@@ -98,7 +98,7 @@ export function Reader(props: { view: ReaderView }) {
   const [shown, setShown] = createSignal("");
   const [loading, setLoading] = createSignal(false);
   const [failure, setFailure] = createSignal<{ title: string; message: string } | null>(null);
-  let article: HTMLElement | undefined;
+  let article: HTMLDivElement | undefined;
   let body: HTMLDivElement | undefined;
   let token = 0;
   let anim: Animation | undefined;
@@ -297,7 +297,8 @@ export function Reader(props: { view: ReaderView }) {
       >
         <main class="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-2 px-2 pb-6 sm:px-4 md:pb-8">
           <EditionTabs view={props.view} here={frame().currentLeaf} />
-          <article
+          {/* The tab panel is a div: an article may not take that role. */}
+          <div
             class="paper sutta card card--default w-full px-4 py-6 focus-visible:focus-ring sm:px-10 sm:py-10"
             classList={{ "is-pali": props.view.col.id === "pali" && !props.view.commentary }}
             id="sutta"
@@ -338,8 +339,10 @@ export function Reader(props: { view: ReaderView }) {
                 </div>
               )}
             </Show>
-            <div class="sutta-body" ref={body} />
-          </article>
+            <article>
+              <div class="sutta-body" ref={body} />
+            </article>
+          </div>
         </main>
         <nav class="nav-sutta sticky bottom-0 z-20 flex items-center justify-between gap-2 border-t bg-surface px-3 py-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))]">
           <Show when={frame().prev} fallback={<span />}>

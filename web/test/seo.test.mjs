@@ -98,8 +98,11 @@ test("sitemap.xml lists canonical URLs, none duplicated, under the 50,000 limit"
 test("404.html is a real not-found page and there is no catch-all rewrite", () => {
   const html = readFileSync(join(dist, "404.html"), "utf8");
   assert.match(html, /noindex/);
-  assert.ok(!html.includes("<script"));
+  // No app on a not-found page: only the small inline script that picks the paper.
+  assert.ok(!/<script[\s>][^>]*(src|type)=/.test(html), "404 loads no app script");
+  assert.equal(html.match(/<script/g)?.length, 1);
   const redirects = readFileSync(join(dist, "_redirects"), "utf8");
+  assert.ok(html.includes("tvk-settings"), "404 is painted in the reader's own paper");
   assert.ok(!/^\/\*\s/m.test(redirects), "a /* rewrite would turn every URL into 200");
 });
 

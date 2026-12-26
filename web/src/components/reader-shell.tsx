@@ -67,7 +67,8 @@ export function ReaderShell(props: { sidebar: JSX.Element; children: JSX.Element
         classList={{ "invisible transition-[visibility] duration-200": closed() }}
         data-exiting={closed() ? "true" : undefined}
       >
-        <aside
+        {/* A div: an aside may not take the dialog role the drawer has. */}
+        <div
           {...dialogProps()}
           class={`reader-toc flex min-h-0 flex-col overflow-hidden bg-surface ${narrow() ? "drawer__dialog p-0!" : "h-full w-full border-r"}`}
           classList={{ open: open() }}
@@ -86,7 +87,7 @@ export function ReaderShell(props: { sidebar: JSX.Element; children: JSX.Element
             </button>
           </div>
           {props.sidebar}
-        </aside>
+        </div>
       </div>
     </div>
   );

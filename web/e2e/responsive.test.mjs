@@ -85,6 +85,8 @@ async function openReader(page, path) {
   await page.goto(base + path, { waitUntil: "domcontentloaded" });
   await page.waitForSelector('.edition-tabs [role="tab"]');
   await page.waitForSelector('#sutta[role="tabpanel"]');
+  // ARIA in HTML: neither an article nor an aside may take another role.
+  assert.equal(await page.locator("article[role], aside[role]").count(), 0);
   await page.waitForFunction(() => document.querySelector(".sutta-body")?.dataset.live === "1");
 }
 
@@ -115,7 +117,7 @@ function layoutState(page) {
       const r = el.getBoundingClientRect();
       const style = getComputedStyle(el);
       if (style.display === "none" || style.visibility === "hidden" || r.width === 0 || r.height === 0) continue;
-      if (el.closest("article#sutta") || el.classList.contains("toc-scrim") || el.hasAttribute("tabindex") && el.getAttribute("tabindex") === "-1") continue;
+      if (el.closest("#sutta") || el.classList.contains("toc-scrim") || el.hasAttribute("tabindex") && el.getAttribute("tabindex") === "-1") continue;
       if (el.classList.contains("rtoc-link")) continue;
       if (r.width < 43.5 || r.height < 43.5) {
         smallTargets.push({
@@ -242,6 +244,7 @@ test("mobile and tablet use the drawer, return focus to its button and never ove
 
       await page.locator(".toc-drawer").click();
       await page.waitForSelector(".reader-toc.open");
+      assert.equal(await page.locator("article[role], aside[role]").count(), 0);
       // Let the slide-in finish before measuring.
       await page.waitForFunction(() => {
         const drawer = document.querySelector(".reader-toc");
