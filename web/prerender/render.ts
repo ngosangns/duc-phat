@@ -233,12 +233,15 @@ function homeBody(cat: Catalog): string {
 function notFoundHtml(shell: string): string {
   const icons = (shell.match(/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*>/g) ?? []).join("\n    ");
   const styles = (shell.match(/<link rel="stylesheet"[^>]*>/g) ?? []).join("\n    ");
+  // The reader's paper, so a night reader does not get a light page.
+  const paper = shell.match(/<script>(?:(?!<\/script>)[\s\S])*tvk-settings[\s\S]*?<\/script>/)?.[0] ?? "";
   return `<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
+    ${paper}
     <title>Không tìm thấy — Thư viện Kinh điển</title>
     ${icons}
     ${styles}
