@@ -22,6 +22,10 @@
   "dependencies": {
     "@fontsource-variable/google-sans-flex": "^5.3.5",
     "@fontsource-variable/noto-sans": "^5.3.1",
+    "@solid-primitives/event-listener": "^2.4.8",
+    "@solid-primitives/media": "^2.3.8",
+    "@solid-primitives/resize-observer": "^2.2.2",
+    "@solid-primitives/scheduled": "^1.5.4",
     "@solidjs/router": "^1.0.0",
     "@zag-js/dialog": "^1.49.5",
     "@zag-js/popover": "~1.49.5",

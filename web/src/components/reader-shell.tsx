@@ -1,9 +1,10 @@
+import { createMediaQuery } from "@solid-primitives/media";
 import * as dialog from "@zag-js/dialog";
 import { normalizeProps, useMachine } from "@zag-js/solid";
 import X from "lucide-solid/icons/x";
 import { createEffect, createMemo, Show, type JSX } from "solid-js";
 import { useApp } from "../app-state";
-import { createMediaQuery, NARROW } from "../media";
+import { NARROW } from "../media";
 
 /**
  * List + detail: the list column of gnasdev/infra's AppShell beside the reading column.

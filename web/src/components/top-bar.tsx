@@ -1,4 +1,5 @@
-import { onCleanup, onMount, Show } from "solid-js";
+import { createResizeObserver } from "@solid-primitives/resize-observer";
+import { Show } from "solid-js";
 import Bookmark from "lucide-solid/icons/bookmark";
 import List from "lucide-solid/icons/list";
 import { useApp } from "../app-state";
@@ -18,16 +19,12 @@ export function TopBar(props: {
   const app = useApp();
   const label = () => (props.marked ? "Bỏ đánh dấu (B)" : "Đánh dấu chỗ đang đọc (B)");
   let bar!: HTMLElement;
-  onMount(() => {
-    // Publish the real rendered height (incl. safe-area + wrapped rows) so
-    // sticky elements below can anchor to it instead of a hardcoded guess.
-    const set = () =>
-      document.documentElement.style.setProperty("--top-h", `${bar.offsetHeight}px`);
-    set();
-    const ro = new ResizeObserver(set);
-    ro.observe(bar);
-    onCleanup(() => ro.disconnect());
-  });
+  // Publish the real rendered height (incl. safe-area + wrapped rows) so
+  // sticky elements below can anchor to it instead of a hardcoded guess.
+  createResizeObserver(
+    () => bar,
+    () => document.documentElement.style.setProperty("--top-h", `${bar.offsetHeight}px`),
+  );
   return (
     <header
       class="top sticky top-0 z-40 border-b bg-surface pt-[env(safe-area-inset-top)] pr-[env(safe-area-inset-right)] pl-[env(safe-area-inset-left)]"

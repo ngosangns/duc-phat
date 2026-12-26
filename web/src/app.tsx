@@ -1,4 +1,5 @@
-import { createEffect, onCleanup, onMount, type JSX } from "solid-js";
+import { makeEventListener } from "@solid-primitives/event-listener";
+import { createEffect, onMount, type JSX } from "solid-js";
 import { Route, Router, useBeforeLeave, useLocation, useNavigate } from "@solidjs/router";
 import { useApp } from "./app-state";
 import { installTransitions } from "./nav";
@@ -20,19 +21,14 @@ function Root(props: { children?: JSX.Element }) {
       if (!next || next === location.pathname) return;
       navigate(next, { replace: true, scroll: false });
     };
-    window.addEventListener("hashchange", onHash);
+    makeEventListener(window, "hashchange", onHash);
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     const flush = () => flushSession();
     const onHide = () => {
       if (document.visibilityState === "hidden") flush();
     };
-    window.addEventListener("pagehide", flush);
-    document.addEventListener("visibilitychange", onHide);
-    onCleanup(() => {
-      window.removeEventListener("pagehide", flush);
-      document.removeEventListener("visibilitychange", onHide);
-      window.removeEventListener("hashchange", onHash);
-    });
+    makeEventListener(window, "pagehide", flush);
+    makeEventListener(document, "visibilitychange", onHide);
   });
 
   let previous = "";

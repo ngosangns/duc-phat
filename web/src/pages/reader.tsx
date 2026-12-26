@@ -1,3 +1,5 @@
+import { makeEventListener } from "@solid-primitives/event-listener";
+import { debounce } from "@solid-primitives/scheduled";
 import { createEffect, createMemo, createSignal, on, onCleanup, onMount, Show } from "solid-js";
 import { useNavigate } from "@solidjs/router";
 import ArrowLeft from "lucide-solid/icons/arrow-left";
@@ -102,7 +104,6 @@ export function Reader(props: { view: ReaderView }) {
   let body: HTMLDivElement | undefined;
   let token = 0;
   let anim: Animation | undefined;
-  let scrollTimer = 0;
 
   const placeNow = () => {
     if (!article) return null;
@@ -132,14 +133,13 @@ export function Reader(props: { view: ReaderView }) {
     navigate(pathOf(hop.href), { scroll: false });
   };
 
+  // Save the place once scrolling settles. The debounce is dropped with the page.
+  const onScroll = debounce(() => {
+    flushSession();
+    refreshMark();
+  }, 180);
+
   onMount(() => {
-    const onScroll = () => {
-      window.clearTimeout(scrollTimer);
-      scrollTimer = window.setTimeout(() => {
-        flushSession();
-        refreshMark();
-      }, 180);
-    };
     const onKey = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
       const tag = target?.tagName;
@@ -164,12 +164,9 @@ export function Reader(props: { view: ReaderView }) {
       else if (event.key === "j") jumpPara(1);
       else if (event.key === "k") jumpPara(-1);
     };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("keydown", onKey);
+    makeEventListener(window, "scroll", onScroll, { passive: true });
+    makeEventListener(window, "keydown", onKey);
     onCleanup(() => {
-      window.clearTimeout(scrollTimer);
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("keydown", onKey);
       anim?.cancel();
       flushSession();
       setSession(null);
